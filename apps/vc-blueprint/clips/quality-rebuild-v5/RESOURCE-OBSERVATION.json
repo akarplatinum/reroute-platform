@@ -1,0 +1,38 @@
+{
+  "observation_saved_utc": "2026-11-15T17:35:02.151768+00:00",
+  "gpu_scope": "existing reroute-gpu video host, not miner fleet status",
+  "hardware": "NVIDIA A10G, reported 23028 MiB total",
+  "successful_runs": [
+    {
+      "name": "appearance-preservation-v1",
+      "frames": 33,
+      "steps": 35,
+      "elapsed_seconds": 285.7,
+      "peak_torch_gpu_gib": 14.78
+    },
+    {
+      "name": "directed-head-turn-v2",
+      "frames": 33,
+      "steps": 35,
+      "elapsed_seconds": 274.3,
+      "peak_torch_gpu_gib": 14.78,
+      "creative_qa": "rejected anatomy drift"
+    }
+  ],
+  "last_gpu_observation": "0 MiB allocation, 0% utilization after both jobs",
+  "new_instances_launched": false,
+  "training_performed": false,
+  "higgsfield_credits_used": 0,
+  "aws_actual_billed_cost": "unavailable",
+  "aws_credit_balance": "not verified",
+  "software": {
+    "torch": "2.4.1+cu121",
+    "diffusers": "0.36.0 in isolated target",
+    "transformers": "4.52.4"
+  },
+  "limitations": [
+    "per-process cuDNN disable workaround",
+    "per-process SDPA adapter rejects true GQA and strips only false enable_gqa keyword",
+    "full-speed human visual playback not verified"
+  ]
+}

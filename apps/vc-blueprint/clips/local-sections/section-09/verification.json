@@ -1,0 +1,17 @@
+{
+  "duration_seconds": 10,
+  "frames": 240,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "fps": 24,
+  "audio_present": true,
+  "full_decode": "passed",
+  "links": "passed",
+  "js_syntax": "passed",
+  "browser_interaction": "not tested",
+  "creative_approval": "pending",
+  "sha256": "2bae38f02493e31bbfafd5ac597d0da78e7b41c24a7feb8d221f68d5f84ceee5",
+  "revision": "connected transaction, desktop workflow and two-stage retail vision"
+}

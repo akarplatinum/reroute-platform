@@ -1,0 +1,21 @@
+{
+  "artifact": "kurzgesagt-style-test.mp4",
+  "scene": "classes",
+  "scene_start": 6,
+  "seconds": 5,
+  "silent": true,
+  "provider_calls": 0,
+  "full_decode": "passed",
+  "creative_acceptance": "pending user review",
+  "sha256": "18bd268dd2fb12d1a9a41f92fad87887a51f967ba487f59b5c79993ea7c8d1c5",
+  "streams": [
+    {
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "5.000000",
+      "nb_read_frames": "120"
+    }
+  ]
+}

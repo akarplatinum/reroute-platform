@@ -1,0 +1,1 @@
+Two-wing corrected ten-second animation. Broad feather fans replace human-style forearms; near and far wings are both drawn. Payout contact follows the rotating fan edge. Full decode and SHA-256 download verification passed. No provider calls. This is a candidate for Sean review, not approval of the full film. The full V5 film remains unchanged.

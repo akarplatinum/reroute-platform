@@ -1,0 +1,106 @@
+{
+  "section": "01",
+  "title": "Retail brands meet marketplaces",
+  "duration_seconds": 34,
+  "fps": 24,
+  "size": [
+    1280,
+    720
+  ],
+  "scenes": [
+    {
+      "start": 0,
+      "end": 3,
+      "name": "clouds"
+    },
+    {
+      "start": 3,
+      "end": 8,
+      "name": "store-exterior"
+    },
+    {
+      "start": 8,
+      "end": 14,
+      "name": "store-interior"
+    },
+    {
+      "start": 14,
+      "end": 30,
+      "name": "brand-boardroom"
+    },
+    {
+      "start": 30,
+      "end": 34,
+      "name": "reseller-window"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 3,
+      "text": "Marketplace autopilots for legacy brands."
+    },
+    {
+      "start": 3,
+      "end": 8,
+      "text": "Your favorite retail brands know their stores."
+    },
+    {
+      "start": 8,
+      "end": 11,
+      "text": "They know their products. Their shelves. Their customers."
+    },
+    {
+      "start": 11,
+      "end": 14,
+      "text": "Online marketplaces bring a different set of workflows."
+    },
+    {
+      "start": 14,
+      "end": 17,
+      "text": "Marketplaces were a different operating world."
+    },
+    {
+      "start": 17,
+      "end": 21,
+      "text": "In Q2 2026, e-commerce was about 17% of U.S. retail sales."
+    },
+    {
+      "start": 21,
+      "end": 25,
+      "text": "Marketplaces were only part of that online channel."
+    },
+    {
+      "start": 25,
+      "end": 30,
+      "text": "Imagine its early days: small, unfamiliar, and easy to outsource."
+    },
+    {
+      "start": 30,
+      "end": 34,
+      "text": "But demand grew\u2014and resellers built businesses around it."
+    }
+  ],
+  "status": "local market-context revision; creative acceptance pending",
+  "revision": "v2",
+  "reused_intro_seconds": 14,
+  "reused_intro_sha256": "beb4e22d3a89e3ed4f0ed77958a2f72f68a0c728f676cc98f429dad0193eae48",
+  "marketplace_8_percent_status": "not verified; omitted from chart and narration",
+  "ecommerce_share": {
+    "value": 17.1,
+    "period": "Q2 2026",
+    "geography": "US",
+    "adjustment": "seasonally adjusted",
+    "release_date": "2026-08-18",
+    "source": "https://www.census.gov/retail/ecommerce.html"
+  },
+  "audio": "locally synthesized ambience/effects, no final narration",
+  "higgsfield_calls": 0,
+  "higgsfield_credits_spent": 0,
+  "network_calls": 0,
+  "render_seconds": 333.24,
+  "video_sha256": "07bf692032545e829102d395b1dcb8e9e56e258ad452808dca8c9bbbc96099a1",
+  "source_sha256": "8df01f67e01de5645016de35678e53008b51a62c611af6b2450179c67549fea3",
+  "rig_source": "/home/sean/reroute-vc-blueprint/clips/isolated-performance-v6/render_listing.py",
+  "timing_normalization": "Output normalized to constant 24 fps after first export."
+}

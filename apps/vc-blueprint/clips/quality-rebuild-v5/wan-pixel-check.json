@@ -1,0 +1,5 @@
+{
+  "source_to_reconstructed_first_frame_rgb_mae_0_to255": 1.3394460967092803,
+  "first_to_last_frame_rgb_mae_0_to255": 3.602877530184659,
+  "caveat": "Technical signal only. Does not measure aesthetic quality or script adherence."
+}

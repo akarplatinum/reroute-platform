@@ -1,0 +1,8 @@
+{
+  "syntax": "passed",
+  "tiny_fixture_audio_padding": "passed",
+  "tiny_fixture_video_packet_hash_unchanged": true,
+  "actual_remote_repair": "not yet run",
+  "reported_remote_video_frames": 4320,
+  "reported_remote_audio_duration": 179.517
+}

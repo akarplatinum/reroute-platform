@@ -1,0 +1,20 @@
+{
+  "source": "https://www2.census.gov/programs-surveys/cbp/datasets/2023/cbp23us.zip",
+  "publication_page": "https://www.census.gov/data/datasets/2023/econ/cbp/2023-cbp.html",
+  "year": 2023,
+  "geography": "US",
+  "classification": "NAICS2017",
+  "unit": "employer establishments",
+  "filter": "lfo=- (all legal forms), est field; retail44 minus nonstore454",
+  "raw_counts": {
+    "44----": 1043373,
+    "454///": 87725,
+    "493///": 21521,
+    "4931//": 21521
+  },
+  "retail_excluding_nonstore": 955648,
+  "warehousing_storage": 21521,
+  "ratio": 44.405371497606986,
+  "limits": "Not pure 3PL facility count; not a count of fulfillment-ready participating stores; no square-footage/capacity equivalence.",
+  "zip_sha256": "3f9018f807f1ffd7bcbb00690f9792573bc2bc6bb4cfab9df14ca7ab3eac0862"
+}

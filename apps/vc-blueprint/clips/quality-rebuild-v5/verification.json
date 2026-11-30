@@ -1,0 +1,70 @@
+{
+  "decode": "latest final MP4 full-file decode passed",
+  "color_continuity_checks": [
+    {
+      "seconds": 2.35,
+      "expected_main_body_colors": [
+        "quail"
+      ],
+      "observed": [
+        "quail"
+      ],
+      "pixels": {
+        "quail": 120385,
+        "arbitrageur": 0,
+        "masked": 0,
+        "counterfeit": 0
+      }
+    },
+    {
+      "seconds": 4.7,
+      "expected_main_body_colors": [
+        "quail",
+        "arbitrageur",
+        "masked",
+        "counterfeit"
+      ],
+      "observed": [
+        "quail",
+        "arbitrageur",
+        "masked",
+        "counterfeit"
+      ],
+      "pixels": {
+        "quail": 47397,
+        "arbitrageur": 39207,
+        "masked": 26543,
+        "counterfeit": 30330
+      }
+    },
+    {
+      "seconds": 9.3,
+      "expected_main_body_colors": [
+        "quail",
+        "arbitrageur",
+        "masked",
+        "counterfeit"
+      ],
+      "observed": [
+        "quail",
+        "arbitrageur",
+        "masked",
+        "counterfeit"
+      ],
+      "pixels": {
+        "quail": 47850,
+        "arbitrageur": 40615,
+        "masked": 27675,
+        "counterfeit": 31900
+      }
+    }
+  ],
+  "sha256": "9639e2f289faad5400b78d6909a38d13c2f6b567da454c5eb464180b39bec021",
+  "aesthetic_parity": false,
+  "full_speed_playback_review": false,
+  "last_polish": [
+    "mask fabric seam replaces open-mouth shape",
+    "badge removed from portraits",
+    "bounded-memory frame-file render"
+  ]
+}

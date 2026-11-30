@@ -1,0 +1,32 @@
+{
+  "duration_seconds": 10,
+  "fps": 24,
+  "native_resolution": [
+    1920,
+    1080
+  ],
+  "artwork": "original vector layers; reference video used for visual comparison only",
+  "reference": "/home/sean/Kurzgesagt-animation-style-dark-navy-ba.mp4",
+  "render": "CairoSVG at native 1080p; articulated body, wings, eyes, feet; deterministic cut timeline",
+  "sound": "locally synthesized original stereo effects; no voiceover",
+  "credits_used": {
+    "higgsfield": 0
+  },
+  "audio_peak_before_soft_limit": 0.10519698054265383,
+  "status": "unapproved revised motion proof; not the full opening film",
+  "source_sha256": "55adea3ae06befac7ed142713157e8920622712e1b47b2e39ec7fd3e8e40e27d",
+  "video_sha256": "9639e2f289faad5400b78d6909a38d13c2f6b567da454c5eb464180b39bec021",
+  "main_cast": [
+    "helpful quail",
+    "derpy arbitrage chicken",
+    "masked bad actor",
+    "counterfeit seller"
+  ],
+  "final_polish": [
+    "mask fabric seam",
+    "no clipped portrait badge",
+    "larger readable standoff",
+    "independent character poses"
+  ],
+  "quality_status": "improved unapproved motion study; full-speed comparison not established"
+}

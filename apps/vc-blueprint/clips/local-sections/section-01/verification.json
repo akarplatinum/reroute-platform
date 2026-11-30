@@ -1,0 +1,35 @@
+{
+  "observed_utc": "2026-11-16T02:33:39.572015+00:00",
+  "artifact_sha256": "beb4e22d3a89e3ed4f0ed77958a2f72f68a0c728f676cc98f429dad0193eae48",
+  "verified_duration_seconds": 24,
+  "verified_size": [
+    1280,
+    720
+  ],
+  "verified_frame_rate": "24/1",
+  "verified_video_frames": 576,
+  "verified_audio": {
+    "codec": "aac",
+    "channels": 2
+  },
+  "full_ffmpeg_decode": {
+    "exit_code": 0,
+    "stderr_empty": true
+  },
+  "renderer_smoke_check": {
+    "passed": true,
+    "scope": "valid SVG/nonblank rendered plates and image changes within five scenes"
+  },
+  "review_links": {
+    "all_local_targets_exist": true
+  },
+  "review_javascript": {
+    "node_syntax_check_exit_code": 0
+  },
+  "decoded_contact_sheet": "decoded-contact.jpg",
+  "manual_review": "Decoded scene samples visually inspected; full-speed browser playback and note interaction not verified.",
+  "creative_acceptance": "pending",
+  "network_or_higgsfield_calls_in_section_renderer": 0,
+  "source_sha256": "d1e76d264e257a96945db8fbe690d47f319369e9b695ad88a6e7522dfb30c3a3",
+  "rig_sha256": "7c7701422d60a9786e8e75fd96253cb901cd0bbe03535a0c4845d5dce32d523e"
+}

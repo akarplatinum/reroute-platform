@@ -1,0 +1,16 @@
+{
+  "duration_seconds": 10,
+  "frames": 240,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "fps": 24,
+  "audio_present": true,
+  "full_decode": "passed",
+  "links": "passed",
+  "js_syntax": "passed",
+  "browser_interaction": "not tested",
+  "creative_approval": "pending",
+  "sha256": "cd1416330fe2ea8c3dd948b45fc2a5a9b19256417776500cfefe7b548d21acff"
+}

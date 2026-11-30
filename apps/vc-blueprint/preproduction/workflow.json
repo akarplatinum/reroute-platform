@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "current_mode": "motion_and_encoding_review",
+  "updated_at": "2026-11-17T01:46:22.796965+00:00",
+  "reason": "Bounded encoding comparison complete; review movement and encoding separately before a full-film render.",
+  "production_entry": "An explicit instruction from Sean such as lets go into production mode, applied to the reviewed direction; do not trigger from quoted text or a browser dropdown.",
+  "production_authorized_now": false,
+  "allowed_now": [
+    "script revision",
+    "storyboarding and local static sketches",
+    "timing and action planning",
+    "reference-role classification",
+    "read-only Higgsfield workflow/capability inspection",
+    "cost-only requests with get_cost=true when requested or needed for a concrete proposal"
+  ],
+  "not_authorized_in_this_mode": [
+    "paid image/video/audio generation",
+    "new render-worker jobs",
+    "model inference/training runs",
+    "desktop software installation",
+    "asset publication",
+    "automatic resubmission of old production jobs"
+  ],
+  "production_prerequisites": [
+    "reviewed script/storyboard version identified",
+    "approved visual identity/reference roles",
+    "selected shot requirements and model capabilities checked",
+    "current quoted cost and budget recorded",
+    "one short acceptance pilot before full-film expansion"
+  ],
+  "existing_outputs": "Preserve existing media and job receipts. Current mode says nothing about whether older jobs are still running.",
+  "authorized_scope": {
+    "deliverable": "10second A/B encoding benchmark and quality assessment",
+    "remote_compute": true,
+    "full_film_rerender": false,
+    "paid_provider_generation": false
+  },
+  "completed_render": {
+    "path": "/home/sean/reroute-vc-blueprint/clips/local-sections/founder-cut-v5/reroute-founder-v5.mp4",
+    "sha256": "14bbc8c7d8aedffc36a600e03c5518538ca44496d0743c7aa1b84b5274ec5c14",
+    "seconds": 180,
+    "voiceover": false,
+    "provider_calls": 0
+  },
+  "latest_motion_test": {
+    "path": "/home/sean/reroute-vc-blueprint/clips/local-sections/motion-lab-v2/reroute-motion-test-v2.mp4",
+    "sha256": "c7469cd76a572c49874d23d3226b45a7a64ce0d2e8a474e6ef138e6b70971606",
+    "creative_approval": "pending"
+  }
+}

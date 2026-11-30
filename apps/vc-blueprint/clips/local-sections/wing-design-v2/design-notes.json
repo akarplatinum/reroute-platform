@@ -1,0 +1,13 @@
+{
+  "scope": "static design only; no video rerender",
+  "wings_per_character": 2,
+  "reviewed_poses_per_identity": 3,
+  "human_wrist_or_hand": false,
+  "status": "pending visual review",
+  "notes": [
+    "far wing explicitly drawn behind torso",
+    "near wing redesigned as broad feather fan",
+    "old two-link arm is not reused in this design preview",
+    "full motion-test V1 remains rejected; no automatic promotion"
+  ]
+}

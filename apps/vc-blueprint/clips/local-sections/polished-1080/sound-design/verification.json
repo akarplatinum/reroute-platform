@@ -1,0 +1,323 @@
+{
+  "revision": "sfx-v2",
+  "source": "Original local procedural synthesis",
+  "voiceover": false,
+  "music": false,
+  "external_samples": false,
+  "higgsfield_calls": 0,
+  "cues": 150,
+  "delivery_loudness": {
+    "input_i": "-17.22",
+    "input_tp": "-1.77",
+    "input_lra": "11.10",
+    "input_thresh": "-29.24",
+    "output_i": "-17.78",
+    "output_tp": "-2.00",
+    "output_lra": "8.20",
+    "output_thresh": "-29.39",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.22"
+  },
+  "files": [
+    {
+      "file": "reroute-opening-1080.mp4",
+      "sfx_file": "reroute-opening-1080-sfx.mp4",
+      "seconds": 180,
+      "frames": 4320,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "audio_decode": "passed",
+      "video_payload_unchanged": true,
+      "video_payload_sha256": "034beb563437369de26dc366c68728fc9d25876adf347dde1a82c265c6bd51e6",
+      "full_decode": "passed",
+      "sha256": "259ba1661faa96cd598a7a482465efb27ab2633ee8bae2900375cef5d42814df",
+      "sound_revision": "sfx-v2",
+      "voiceover": false
+    },
+    {
+      "file": "part-01-1080.mp4",
+      "sfx_file": "part-01-1080-sfx.mp4",
+      "seconds": 82,
+      "frames": 1968,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "audio_decode": "passed",
+      "video_payload_unchanged": true,
+      "video_payload_sha256": "3b52a3e5c20440a435168bc34be305ae8ed299512962bbdbddc3b28f510d68a2",
+      "full_decode": "passed",
+      "sha256": "fe15f5f81e4d564f639de220e702d35003c53d57a3f7c4ae6eac782c457c4bc8",
+      "sound_revision": "sfx-v2",
+      "voiceover": false
+    },
+    {
+      "file": "part-02-1080.mp4",
+      "sfx_file": "part-02-1080-sfx.mp4",
+      "seconds": 48,
+      "frames": 1152,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "audio_decode": "passed",
+      "video_payload_unchanged": true,
+      "video_payload_sha256": "d188d3da100025d16c8ff44cb643f480c3f0732285b0712f8f102a4b52f98600",
+      "full_decode": "passed",
+      "sha256": "de833207e08a33855c4bdbdc56794170daa30febd67e6c60e926e22168264a46",
+      "sound_revision": "sfx-v2",
+      "voiceover": false
+    },
+    {
+      "file": "part-03-1080.mp4",
+      "sfx_file": "part-03-1080-sfx.mp4",
+      "seconds": 50,
+      "frames": 1200,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "audio_decode": "passed",
+      "video_payload_unchanged": true,
+      "video_payload_sha256": "80c2680e46a9d6d3acf66d0d0bb83c9b4f014807844027855abe15ec25eae4a7",
+      "full_decode": "passed",
+      "sha256": "1a330b2b7bc886fcdfd6913399cc699c77191a5a523ae6331dd2fea09de07439",
+      "sound_revision": "sfx-v2",
+      "voiceover": false
+    },
+    {
+      "file": "centered-agent-demo.mp4",
+      "sfx_file": "centered-agent-demo-sfx.mp4",
+      "seconds": 20,
+      "frames": 480,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "audio_decode": "passed",
+      "video_payload_unchanged": true,
+      "video_payload_sha256": "2596993a426492e03b371eb6197be0130111d18dd79f27696b370513daaa7fa7",
+      "full_decode": "passed",
+      "sha256": "60ec4fff898b8c9b08d34780ecc49ecdcca931df17d6290ed0c3a48ea002eb73",
+      "sound_revision": "sfx-v2",
+      "voiceover": false
+    },
+    {
+      "file": "section-01-1080.mp4",
+      "sfx_file": "section-01-1080-sfx.mp4",
+      "seconds": 34,
+      "frames": 816,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "audio_decode": "passed",
+      "video_payload_unchanged": true,
+      "video_payload_sha256": "9885956acae2166f156dcc883ee8dbae089870ad0d5c7ede98688440729908a1",
+      "full_decode": "not repeated; picture payload unchanged and full AAC track decoded",
+      "sha256": "7718351f46d55df6aaf57d65661c21bf6eca104f6a081b571fa538f9ba15bc97",
+      "sound_revision": "sfx-v2",
+      "voiceover": false
+    },
+    {
+      "file": "section-02-1080.mp4",
+      "sfx_file": "section-02-1080-sfx.mp4",
+      "seconds": 24,
+      "frames": 576,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "audio_decode": "passed",
+      "video_payload_unchanged": true,
+      "video_payload_sha256": "e7b0501b512ab9400bc098a192b7b777b34d623786079678c9294f7957dfce05",
+      "full_decode": "not repeated; picture payload unchanged and full AAC track decoded",
+      "sha256": "285e13995bf25e596c16c4a0f5edf51a6bdfb022d013858459ed3133c759b7e4",
+      "sound_revision": "sfx-v2",
+      "voiceover": false
+    },
+    {
+      "file": "section-03-1080.mp4",
+      "sfx_file": "section-03-1080-sfx.mp4",
+      "seconds": 24,
+      "frames": 576,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "audio_decode": "passed",
+      "video_payload_unchanged": true,
+      "video_payload_sha256": "46f43ad2463e8608163a700e539f37bf784e709e119b98e38dfdb330fd06d7aa",
+      "full_decode": "not repeated; picture payload unchanged and full AAC track decoded",
+      "sha256": "2bbf5257ba03c7b232a4f51eaa8889ae6d451101d2a8f4451408f70519ce61ca",
+      "sound_revision": "sfx-v2",
+      "voiceover": false
+    },
+    {
+      "file": "section-04-1080.mp4",
+      "sfx_file": "section-04-1080-sfx.mp4",
+      "seconds": 24,
+      "frames": 576,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "audio_decode": "passed",
+      "video_payload_unchanged": true,
+      "video_payload_sha256": "e543936174662f5bbe36c74a9cdda72e7d0e14eed383e6a21bc860abdad9a38e",
+      "full_decode": "not repeated; picture payload unchanged and full AAC track decoded",
+      "sha256": "962c745b2e88fd07d8a389fd228a3bff22a9e1ef86558006caa0b3d645a856b4",
+      "sound_revision": "sfx-v2",
+      "voiceover": false
+    },
+    {
+      "file": "section-05-1080.mp4",
+      "sfx_file": "section-05-1080-sfx.mp4",
+      "seconds": 24,
+      "frames": 576,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "audio_decode": "passed",
+      "video_payload_unchanged": true,
+      "video_payload_sha256": "6ac04c07952dca9e00fa0c87959d128df2c0bcb065a0831eabaabc23d08a50d2",
+      "full_decode": "not repeated; picture payload unchanged and full AAC track decoded",
+      "sha256": "602a0b137dc9fe202da5352a64587ebc78a913f1c57afc475a42ff164f47e92a",
+      "sound_revision": "sfx-v2",
+      "voiceover": false
+    },
+    {
+      "file": "section-06-1080.mp4",
+      "sfx_file": "section-06-1080-sfx.mp4",
+      "seconds": 10,
+      "frames": 240,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "audio_decode": "passed",
+      "video_payload_unchanged": true,
+      "video_payload_sha256": "3ce10b0008c3b544b155268a8f6f43beda0ee95e2e9cedb35ab4ab8b986c6e83",
+      "full_decode": "not repeated; picture payload unchanged and full AAC track decoded",
+      "sha256": "be5888e6aece435b7c519c881402870ab3764025482377f45a099742547f59c5",
+      "sound_revision": "sfx-v2",
+      "voiceover": false
+    },
+    {
+      "file": "section-07-1080.mp4",
+      "sfx_file": "section-07-1080-sfx.mp4",
+      "seconds": 10,
+      "frames": 240,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "audio_decode": "passed",
+      "video_payload_unchanged": true,
+      "video_payload_sha256": "f6d0139cffef1b6d37607c627c0c92e72384eea87c12989f81dac07fdc0b4fe6",
+      "full_decode": "not repeated; picture payload unchanged and full AAC track decoded",
+      "sha256": "60ba70859d721f04c4f249173cc103851133c12a5b38d712a40c09985ca9cae8",
+      "sound_revision": "sfx-v2",
+      "voiceover": false
+    },
+    {
+      "file": "section-08-1080.mp4",
+      "sfx_file": "section-08-1080-sfx.mp4",
+      "seconds": 10,
+      "frames": 240,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "audio_decode": "passed",
+      "video_payload_unchanged": true,
+      "video_payload_sha256": "8f6e403990a351c1b56049fb0af1a35e7b34f9f0ba663fb15288b0cfdf887c73",
+      "full_decode": "not repeated; picture payload unchanged and full AAC track decoded",
+      "sha256": "b4a630cd702d5efd8e2b8dee5afbc77c4a1f5830f5382de8401949f433bf8a16",
+      "sound_revision": "sfx-v2",
+      "voiceover": false
+    },
+    {
+      "file": "section-09-1080.mp4",
+      "sfx_file": "section-09-1080-sfx.mp4",
+      "seconds": 10,
+      "frames": 240,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "audio_decode": "passed",
+      "video_payload_unchanged": true,
+      "video_payload_sha256": "d695477f73d979d933abd48874d9678b0dd314bc3478edbeef5a3d8243679ba7",
+      "full_decode": "not repeated; picture payload unchanged and full AAC track decoded",
+      "sha256": "60e315af494c8dddca3d6d581727dd36be4208fa60222db86fbf1399627bdd57",
+      "sound_revision": "sfx-v2",
+      "voiceover": false
+    },
+    {
+      "file": "section-10-1080.mp4",
+      "sfx_file": "section-10-1080-sfx.mp4",
+      "seconds": 10,
+      "frames": 240,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "audio_decode": "passed",
+      "video_payload_unchanged": true,
+      "video_payload_sha256": "c53dd2a9f8eac136d77004f6414c855e0197d1ce15f6d7fe7a818b8b4d0762ce",
+      "full_decode": "not repeated; picture payload unchanged and full AAC track decoded",
+      "sha256": "005f7ea8bde65e1b08f3ec99079076a028e2c9236202a11db9fea845fcdd63cd",
+      "sound_revision": "sfx-v2",
+      "voiceover": false
+    }
+  ]
+}

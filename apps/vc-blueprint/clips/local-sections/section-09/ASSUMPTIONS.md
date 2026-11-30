@@ -1,0 +1,1 @@
+Source: U.S. Census 2023 CBP national file, all legal forms. Retail44 total1,043,373 minus nonstore454 total87,725 =955,648 retail employer establishments excluding nonstore retailers. Warehousing/storage493=21,521 employer establishments. Ratio44.4x. Not a pure3PL facility count, store participation census, square-footage/capacity ratio or fulfillment-ready node count.

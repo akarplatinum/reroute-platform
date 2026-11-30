@@ -1,0 +1,216 @@
+{
+  "version": "v2",
+  "mode": "script_and_storyboard",
+  "productionAuthorized": false,
+  "target_seconds": 180,
+  "beats": [
+    {
+      "id": "O01",
+      "start": 0,
+      "end": 12,
+      "title": "The store",
+      "description": "Logo in clouds; move down into the retail store. Follow the product into the brand boardroom.",
+      "poses": [
+        "Logo above the store",
+        "Shopper picks the product",
+        "Same SKU on boardroom table"
+      ],
+      "transition": "The product carries the cut into the boardroom.",
+      "animation_direction": "One connected push; checkout scan becomes projector click.",
+      "vo_draft": "Your favorite retail brand may not be the one selling its products on Amazon.",
+      "approval": "awaiting_review"
+    },
+    {
+      "id": "O02",
+      "start": 12,
+      "end": 28,
+      "title": "Someone else can handle it",
+      "description": "Projector shows the current channel, then rewinds. A marketplace checklist unrolls through the door; helpful quail accepts the laptop.",
+      "poses": [
+        "NOW: current e-commerce share",
+        "REWIND: tiny early channel",
+        "Helpful quail takes laptop"
+      ],
+      "transition": "Follow the laptop into the reseller workspace.",
+      "animation_direction": "Checklist joke develops in frame; no idle confused-human loop.",
+      "vo_draft": "When marketplaces were small, brands could leave the setup and operating work to resellers.",
+      "approval": "awaiting_review"
+    },
+    {
+      "id": "O03",
+      "start": 28,
+      "end": 40,
+      "title": "A useful reseller",
+      "description": "The original quail sets up the page and its offer, pricing, inventory and fulfillment. A dated sales graph grows behind it.",
+      "poses": [
+        "Quail at product listing",
+        "Offer and fulfillment ready",
+        "Dated channel growth chart"
+      ],
+      "transition": "Research-tool window becomes a tutorial video.",
+      "animation_direction": "Show useful work before introducing the crowded market.",
+      "vo_draft": "The reseller got the listing selling. As marketplaces grew, this became a much larger business.",
+      "approval": "awaiting_review"
+    },
+    {
+      "id": "O04",
+      "start": 40,
+      "end": 56,
+      "title": "Buy my course",
+      "description": "Derpy chicken watches a reseller class. Tools reveal demand and margins for the same SKU. The sports-car backdrop can wobble.",
+      "poses": [
+        "Influencer filming a class",
+        "Student checks demand tools",
+        "Click: sign up for my class"
+      ],
+      "transition": "The signup click primes a portal into the listing.",
+      "animation_direction": "Exact course text is composited; restrained comic timing.",
+      "vo_draft": "Software made the work easier to learn and repeat. Soon people were selling classes on how to sell other people\u2019s products.",
+      "approval": "awaiting_review"
+    },
+    {
+      "id": "O05",
+      "start": 56,
+      "end": 76,
+      "title": "One listing, a growing flock",
+      "description": "Original quail receives one settlement. Other birds teleport in with different prices and sources. Later orders go to different sellers.",
+      "poses": [
+        "Original seller gets paid",
+        "New offers teleport in",
+        "Sellers notice each other"
+      ],
+      "transition": "Carry the offers and eye lines into the standoff.",
+      "animation_direction": "One customer order pays one seller. No box becomes a character.",
+      "vo_draft": "They could all sell through the same product page, competing for the orders already happening there.",
+      "approval": "awaiting_review"
+    },
+    {
+      "id": "O06",
+      "start": 76,
+      "end": 90,
+      "title": "The stare-off",
+      "description": "Reciprocal glare, a quiet one-cent undercut, then a short fight cloud. Offer price falls against a fixed MSRP guide; contribution waterfall crosses zero.",
+      "poses": [
+        "Reciprocal eye-line glare",
+        "One bird quietly reprices",
+        "Offer price and margin fall"
+      ],
+      "transition": "Online price lands next to the local shelf price.",
+      "animation_direction": "Silence before the click; one legible waterfall, no repeated payout lecture.",
+      "vo_draft": "Once the sellers were competing for the same orders, price became the obvious lever.",
+      "approval": "awaiting_review"
+    },
+    {
+      "id": "O07",
+      "start": 90,
+      "end": 102,
+      "title": "The store pays for the chaos",
+      "description": "Distraught retailer compares prices. Clearly masked bird steals inventory and runs through a portal onto the listing; separate counterfeit seller arrives.",
+      "poses": [
+        "Retailer sees online price",
+        "Masked bird runs with goods",
+        "Bad actors join the listing"
+      ],
+      "transition": "Freeze the scene and find the founder in the marketplace.",
+      "animation_direction": "Legitimate sellers stay distinct. Theft and counterfeit are separate routes.",
+      "vo_draft": "The effects reach the store, too. Stolen and counterfeit goods can enter the same marketplace alongside legitimate inventory.",
+      "approval": "awaiting_review"
+    },
+    {
+      "id": "O08",
+      "start": 102,
+      "end": 116,
+      "title": "Sean has been here before",
+      "description": "Sean chicken with black afro through ten years reselling, building a CPG brand and selling it. Benjamin has brown afro; place him only where the actual history supports it.",
+      "poses": [
+        "Sean: black afro",
+        "Reselling and building a brand",
+        "Brand exit milestone"
+      ],
+      "transition": "Founder timeline arrives at Invidica.",
+      "animation_direction": "Keep identity and SKU consistent; founder dates and exact chronology need confirmation.",
+      "vo_draft": "We knew the business because we were resellers ourselves. I had spent more than ten years in it, including building and selling a brand.",
+      "approval": "awaiting_review"
+    },
+    {
+      "id": "O09",
+      "start": 116,
+      "end": 128,
+      "title": "Invidica",
+      "description": "Invidica equips sellers with tools and workflows. They enter existing listings and capture orders. Show founder-reported financing and results.",
+      "poses": [
+        "Founders build Invidica",
+        "Equipped sellers enter listings",
+        "Over $20M routed to sellers"
+      ],
+      "transition": "Follow one order to the grandmother.",
+      "animation_direction": "Over $1M raised; 1517 Fund and 500 Global. No invented share percentages.",
+      "vo_draft": "Our last company, Invidica, raised over $1 million and helped route over $20 million in sales to our sellers.",
+      "approval": "awaiting_review"
+    },
+    {
+      "id": "O10",
+      "start": 128,
+      "end": 138,
+      "title": "The grandmother",
+      "description": "An older reseller chicken searches for her email while an order arrives. Founder notices the capability could serve the brand.",
+      "poses": [
+        "Grandma looks for email",
+        "Order notification arrives",
+        "Founder looks toward brand"
+      ],
+      "transition": "Transfer the operating capability to the brand, not the reseller account.",
+      "animation_direction": "Email confusion is the real anecdote. No literal blindness gag or second money shower.",
+      "vo_draft": "One of those sellers was someone\u2019s grandmother. She struggled to check her email, but she was capturing sales.",
+      "approval": "awaiting_review"
+    },
+    {
+      "id": "O11",
+      "start": 138,
+      "end": 160,
+      "title": "The brand runs its own account",
+      "description": "Muse-like desktop. Human brand operator, centered ReRoute robotic pigeon, tabs for forecast, shipments, documents and tasks. One request becomes reviewed work.",
+      "poses": [
+        "Brand asks what to replenish",
+        "Forecast and plan appear",
+        "Approval, labels, tasks, records"
+      ],
+      "transition": "Finish inbound planning before introducing a new customer order.",
+      "animation_direction": "Show proposal versus execution and actual permissions. All product actions are labeled simulation.",
+      "vo_draft": "ReRoute brings that intelligence and execution to the brand\u2019s own seller account: forecasting inventory, preparing shipments and documents, and keeping track of the work.",
+      "approval": "awaiting_review"
+    },
+    {
+      "id": "O12",
+      "start": 160,
+      "end": 172,
+      "title": "Back to the store",
+      "description": "FUTURE VISION: a new customer order routes through ReRoute to the opening store. Staff pick and scan; a driver collects it and delivers to a home.",
+      "poses": [
+        "New online customer order",
+        "Store picks and scans",
+        "Driver collects and delivers"
+      ],
+      "transition": "Store network resolves into the closing ReRoute composition.",
+      "animation_direction": "Store participation and routing are roadmap, not a live capability claim.",
+      "vo_draft": "We see the future through retail stores. Marketplace operations are the starting point for connecting online orders to stores already carrying the brand.",
+      "approval": "awaiting_review"
+    },
+    {
+      "id": "O13",
+      "start": 172,
+      "end": 180,
+      "title": "The next stage",
+      "description": "Calm closing frame: two brands granted controls; next 30 over 18 months; raising $5M. CTA opens the interactive listing and money flow below.",
+      "poses": [
+        "Two brand-control grants",
+        "Next 30: 18-month target",
+        "Raising $5M / Learn more"
+      ],
+      "transition": "Click into listings, economics, sources and booking.",
+      "animation_direction": "Final frame is crowded at six seconds: review what moves onto the page. Retail fulfillment is a three-year vision.",
+      "vo_draft": "We\u2019re raising $5 million. Explore how the marketplace works and what changes when the brand operates it directly.",
+      "approval": "awaiting_review"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-11-16T19:37:17.603464+00:00",
+  "mode": "script_and_storyboard",
+  "production_authorized": false,
+  "gate_type": "Saved agent workflow instruction, not a shell security boundary",
+  "sections": 10,
+  "poses": 30,
+  "tentative_seconds": 176,
+  "timeline_contiguous": true,
+  "queue_microtiming_contiguous": true,
+  "svg_parse": "passed",
+  "reference_hash": "matched original",
+  "review_page_local_links": "passed",
+  "review_page_javascript": "syntax passed",
+  "browser_interaction_visual_test": "not performed",
+  "new_generation_jobs": 0,
+  "new_render_jobs": 0,
+  "new_training_jobs": 0,
+  "voiceover_recorded": false,
+  "review_status": "draft, awaiting Sean direction review"
+}

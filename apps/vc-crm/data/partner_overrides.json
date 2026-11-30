@@ -1,0 +1,635 @@
+{
+  "Equal Ventures": {
+    "name": "Chelsea Zhang",
+    "title": "Partner",
+    "focus": "retail/supply chain/commerce",
+    "why_this_partner": "Partner leading retail and supply-chain investing in legacy-industry commerce, a direct fit for marketplace orchestration.",
+    "linkedin": "https://www.linkedin.com/in/zhangchelsea/"
+  },
+  "Founder Collective": {
+    "name": "David Frankel",
+    "title": "Managing Partner",
+    "focus": "seed commerce/marketplace",
+    "why_this_partner": "Co-founder and Managing Partner; led seed in Coupang and SeatGeek, deep commerce/marketplace track record.",
+    "linkedin": "https://www.linkedin.com/in/davidafrankel1/"
+  },
+  "Interlace Ventures": {
+    "name": "Vincent Diallo",
+    "title": "Founder & Managing Partner",
+    "focus": "commerce/retail",
+    "why_this_partner": "Founder of a fund dedicated to reimagining commerce and retail infrastructure."
+  },
+  "Sugar Capital": {
+    "name": "Brian Sugar",
+    "title": "Founder & Managing Partner",
+    "focus": "commerce/consumer",
+    "why_this_partner": "Founder investing at the intersection of technology and commerce (Everlane, Afterpay).",
+    "linkedin": "https://www.linkedin.com/in/briansugar/",
+    "twitter_x": "https://x.com/briansugar"
+  },
+  "Commerce Ventures": {
+    "name": "Matt Nichols",
+    "title": "General Partner",
+    "focus": "retail-tech/commerce",
+    "why_this_partner": "GP leading retail-tech investing at a sector fund focused on retail tech and e-commerce enablement.",
+    "linkedin": "https://www.linkedin.com/in/matthewnichols"
+  },
+  "Point Nine Capital": {
+    "name": "Christoph Janz",
+    "title": "Co-founder & Managing Partner",
+    "focus": "B2B SaaS/marketplace",
+    "why_this_partner": "Co-founder investing in seed-stage SaaS, B2B software, and marketplaces (Zendesk, Algolia).",
+    "linkedin": "https://www.linkedin.com/in/christophjanz"
+  },
+  "NFX": {
+    "name": "Pete Flint",
+    "title": "General Partner",
+    "focus": "marketplaces/proptech/fintech",
+    "why_this_partner": "Founded Trulia (a marketplace); leads NFX marketplace and consumer-commerce investing, directly relevant to ReRoute",
+    "linkedin": "https://www.linkedin.com/in/peteflint"
+  },
+  "Mucker Capital": {
+    "name": "William Hsu",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "B2B SaaS/commerce seed",
+    "why_this_partner": "Runs Mucker's seed practice; led first checks into Honey and ServiceTitan, strong commerce/SaaS seed fit",
+    "linkedin": "https://www.linkedin.com/in/william-hsu-032273"
+  },
+  "Peterson Ventures": {
+    "name": "Ben Capell",
+    "title": "Managing Director",
+    "focus": "enterprise SaaS/commerce",
+    "why_this_partner": "Leads Peterson's early-stage SaaS and commerce investing since inception; 6 unicorns in 10 years",
+    "linkedin": "https://www.linkedin.com/in/bencapell"
+  },
+  "Vinyl Capital": {
+    "name": "TJ Mahony",
+    "title": "Co-Founder & General Partner",
+    "focus": "consumer tech/e-commerce",
+    "why_this_partner": "Vinyl is a seed fund dedicated to consumer tech and e-commerce; writes $250K-$3M seed checks, direct ReRoute fit",
+    "linkedin": "https://www.linkedin.com/in/tjmahony"
+  },
+  "First Round Capital": {
+    "name": "Hayley Barna",
+    "title": "Partner",
+    "focus": "commerce/supply chain",
+    "why_this_partner": "Co-founded Birchbox (subscription e-commerce); invests in commerce and supply-chain founders at seed",
+    "linkedin": "https://www.linkedin.com/in/hbarna"
+  },
+  "Fika Ventures": {
+    "name": "Arteen Arabshahi",
+    "title": "General Partner",
+    "focus": "B2B SaaS/commerce infrastructure",
+    "why_this_partner": "Fika is a B2B software seed fund ($1-5M checks); Arteen spent 4 years at Route in e-commerce, strong marketplace/commerce-software fit",
+    "linkedin": "https://www.linkedin.com/in/arteeninla"
+  },
+  "Costanoa Ventures": {
+    "name": "Amy Cheetham",
+    "title": "Partner",
+    "focus": "fintech/modern SaaS",
+    "why_this_partner": "Leads early-stage B2B SaaS/fintech investments and expanded Costanoa's software practice — fits ReRoute's B2B SaaS commerce angle",
+    "linkedin": "https://www.linkedin.com/in/amy-cheetham-61835127"
+  },
+  "Uncork Capital": {
+    "name": "Susan Liu",
+    "title": "General Partner",
+    "focus": "B2B SaaS/applied AI",
+    "why_this_partner": "Seed-stage GP backing founders using AI to modernize legacy industries and SMB/enterprise software — direct fit for ReRoute",
+    "linkedin": "https://www.linkedin.com/in/susanwliu"
+  },
+  "NextView Ventures": {
+    "name": "Rob Go",
+    "title": "Co-Founder & Partner",
+    "focus": "commerce/marketplaces",
+    "why_this_partner": "Seed investor focused on the 'Everyday Economy' — consumer, marketplaces, vertical SaaS — core to ReRoute's marketplace orchestration",
+    "linkedin": "https://www.linkedin.com/in/robgo/"
+  },
+  "Lerer Hippeau": {
+    "name": "Ben Lerer",
+    "title": "Managing Partner",
+    "focus": "commerce/consumer",
+    "why_this_partner": "Co-founder and Managing Partner of NYC seed firm with deep commerce/consumer roots — relevant for retail-tech marketplace deals",
+    "linkedin": "https://www.linkedin.com/in/benlerer"
+  },
+  "Bain Capital Ventures": {
+    "name": "Scott Friend",
+    "title": "Partner",
+    "focus": "commerce/retail-tech",
+    "why_this_partner": "Commerce-tech specialist (Mirakl, Attentive, ShipBob, Rent the Runway); former commerce analytics founder — strong marketplace/retail fit",
+    "linkedin": "https://www.linkedin.com/in/scottcfriend/"
+  },
+  "Greylock": {
+    "name": "Mike Duboe",
+    "title": "General Partner",
+    "focus": "commerce/marketplace",
+    "why_this_partner": "Ex-Stitch Fix growth lead investing in commerce infrastructure, marketplaces, and Shopify ecosystem — squarely ReRoute's space",
+    "linkedin": "https://www.linkedin.com/in/mikeduboe/"
+  },
+  "Hyde Park Venture Partners": {
+    "name": "Ira Weiss",
+    "title": "Founder & General Partner",
+    "focus": "B2B SaaS / Midwest early-stage",
+    "why_this_partner": "Founding GP still active; named 2026-27 IVCA chair, backs commerce/SaaS like ShipBob"
+  },
+  "Ludlow Ventures": {
+    "name": "Jonathon Triest",
+    "title": "Founder & Managing Partner",
+    "focus": "seed B2B SaaS / consumer",
+    "why_this_partner": "Founder still leading firm as of late 2025/2026, writes early seed checks",
+    "linkedin": "https://www.linkedin.com/in/jtriest"
+  },
+  "1984 Ventures": {
+    "name": "Ramy Adeeb",
+    "title": "Founder & Managing Partner",
+    "focus": "seed vertical SaaS / commerce",
+    "why_this_partner": "Founder still leading; firm focuses on seed vertical SaaS incl. commerce/retail-tech"
+  },
+  "Vertical Venture Partners": {
+    "name": "Brad Corona",
+    "title": "Managing Director",
+    "focus": "SaaS / marketplaces",
+    "why_this_partner": "Confirmed on firm team page; explicitly invests in SaaS and marketplaces, ex-ecommerce founder",
+    "linkedin": "https://www.linkedin.com/in/bradcorona"
+  },
+  "XRC Ventures": {
+    "name": "Pano Anthos",
+    "title": "Founder & Managing Partner",
+    "focus": "retail-tech / consumer commerce",
+    "why_this_partner": "Founder still leading; writes first checks in retail/consumer commerce companies",
+    "linkedin": "https://www.linkedin.com/in/panoanthos"
+  },
+  "SignalFire": {
+    "name": "Wayne Hu",
+    "title": "Partner",
+    "focus": "consumer / commerce seed",
+    "why_this_partner": "Active seed partner in 2026 (recent deals Mega, Solace); leads consumer/commerce seed",
+    "linkedin": "https://www.linkedin.com/in/wayne-hu-05570132"
+  },
+  "Flybridge Capital Partners": {
+    "name": "Jeff Bussgang",
+    "title": "General Partner & Co-Founder",
+    "focus": "AI/vertical SaaS/fintech",
+    "why_this_partner": "Co-founder GP investing in vertical SaaS and applied AI; fits B2B commerce-tech seed",
+    "linkedin": "https://www.linkedin.com/in/bussgang"
+  },
+  "Pear VC": {
+    "name": "Ajay Kamat",
+    "title": "Partner",
+    "focus": "consumer/marketplace/commerce",
+    "why_this_partner": "Ex-founder of Wedding Party (acq. by Instacart); leads Pear's consumer/marketplace/e-commerce investing after Keith Bender left for Vocation Capital"
+  },
+  "Primary Venture Partners": {
+    "name": "Ben Sun",
+    "title": "Co-Founder & General Partner",
+    "focus": "commerce/consumer",
+    "why_this_partner": "Midas-List NYC seed GP behind Coupang, Jet.com and Ollie; deep commerce/marketplace track record",
+    "linkedin": "https://www.linkedin.com/in/benjaminsun"
+  },
+  "Newark Venture Partners": {
+    "name": "Vaughn Crowe",
+    "title": "Managing Partner",
+    "focus": "B2B software/vertical AI",
+    "why_this_partner": "Leads the firm's B2B software and vertical-AI investing; fits B2B SaaS commerce-tech seed",
+    "linkedin": "https://www.linkedin.com/in/vaughn-crowe-319156236"
+  },
+  "645 Ventures": {
+    "name": "Aaron Holiday",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "commerce/consumer/enterprise",
+    "why_this_partner": "Led seed deals in commerce/marketplace winners like Goldbelly, Resident and Iterable",
+    "linkedin": "https://www.linkedin.com/in/aholidayiii"
+  },
+  "Craft Ventures": {
+    "name": "Jeff Fluhr",
+    "title": "Venture Partner",
+    "focus": "marketplace/commerce",
+    "why_this_partner": "StubHub founder; Craft's marketplace/commerce/payments specialist (Route, Warby Parker); role changed from GP to Venture Partner but still at firm",
+    "linkedin": "https://www.linkedin.com/in/jefffluhr"
+  },
+  "Alpaca VC": {
+    "name": "David Goldberg",
+    "title": "Board Partner (Commerce)",
+    "focus": "Commerce and e-commerce enablement, consumer, marketplaces, retail tech, and proptech at early stage",
+    "why_this_partner": "Alpaca's longtime commerce-focused partner whose e-commerce enablement and marketplace thesis maps directly to ReRoute's Amazon/Walmart reseller-recapture wedge.",
+    "linkedin": "https://www.linkedin.com/in/david-goldberg-056a973/"
+  },
+  "BoxGroup": {
+    "name": "David Tisch",
+    "title": "Founder & Managing Partner",
+    "focus": "Generalist early-stage seed across fintech, commerce, consumer, B2B SaaS, infrastructure, and AI",
+    "why_this_partner": "A top NYC seed check-writer (Ramp, Plaid, Clay, Ro) who backs B2B SaaS and commerce infrastructure at exactly ReRoute's stage.",
+    "linkedin": "https://www.linkedin.com/in/davetisch/"
+  },
+  "Wischoff Ventures": {
+    "name": "Nichole Wischoff",
+    "title": "Founder & General Partner (Solo GP)",
+    "focus": "Pre-seed and seed in 'unsexy' B2B: fintech infrastructure, logistics, freight, construction, and vertical software",
+    "why_this_partner": "Solo GP who writes conviction seed checks into unglamorous B2B software and commerce-infrastructure plays, a natural fit for ReRoute's marketplace-ops software.",
+    "linkedin": "https://www.linkedin.com/in/nicholewischoff/"
+  },
+  "Interplay": {
+    "name": "Mark Peter Davis",
+    "title": "Managing Partner & Founder",
+    "focus": "Early-stage B2B SaaS, enterprise software, fintech, marketplaces, consumer, and AI",
+    "why_this_partner": "Seed-stage B2B SaaS and marketplace investor (Knot, Provi) whose enterprise-software thesis aligns with ReRoute's applied-AI commerce platform.",
+    "linkedin": "https://www.linkedin.com/in/markpeterdavis/"
+  },
+  "ATX Venture Partners": {
+    "name": "Chris Shonk",
+    "title": "Partner / Co-Founder",
+    "focus": "Early-stage B2B SaaS, applied AI, commerce and retail tech, and enterprise software",
+    "why_this_partner": "Co-founder investing seed checks across enterprise SaaS and applied-AI verticals, matching ReRoute's B2B commerce-software profile.",
+    "linkedin": "https://www.linkedin.com/in/chrisshonk/"
+  },
+  "Project A Ventures": {
+    "name": "Uwe Horstmann",
+    "title": "General Partner & Co-founder",
+    "focus": "Early-stage B2B SaaS, marketplaces, commerce, fintech, and digital health, primarily European",
+    "why_this_partner": "Project A co-founder with deep commerce/marketplace and operational-VC roots relevant to ReRoute's marketplace-orchestration model.",
+    "linkedin": "https://www.linkedin.com/in/uwehorstmann"
+  },
+  "Speedinvest": {
+    "name": "Jeroen Arts",
+    "title": "Partner, Marketplaces & Consumer",
+    "focus": "Early-stage marketplaces, consumer, and network-effects / platform businesses",
+    "why_this_partner": "Now leads Speedinvest's Marketplaces & Consumer practice and founded the Marketplace Conference, a direct thesis fit for ReRoute's marketplace-recapture product (Mathias Ockenfels left for b2venture).",
+    "linkedin": "https://www.linkedin.com/in/jeroenarts84/"
+  },
+  "Peak": {
+    "name": "Marnix Broer",
+    "title": "General Partner",
+    "focus": "Early-stage marketplaces, platforms, and B2B/consumer SaaS across Europe",
+    "why_this_partner": "Ex-StuDocu founder/CEO who scaled a marketplace to global hypergrowth and now backs early-stage marketplace/SaaS founders, a strong operator fit for ReRoute (Johan van Mil departed Peak on sabbatical after 19 years).",
+    "linkedin": "https://www.linkedin.com/in/marnixbroer"
+  },
+  "Silicon Road Ventures": {
+    "name": "Sid Mookerji",
+    "title": "Founder & Managing Partner",
+    "focus": "Early-stage commerce and retail technology, B2B commerce enablement, and agentic AI for commerce",
+    "why_this_partner": "Runs a fund investing exclusively in commerce/retail-tech, so ReRoute's Amazon/Walmart revenue-recapture is squarely on-thesis.",
+    "linkedin": "https://www.linkedin.com/in/mookerji"
+  },
+  "Felicis": {
+    "name": "Astasia Myers",
+    "title": "General Partner",
+    "focus": "Early-stage AI, data infrastructure, developer tools, open source, and security",
+    "why_this_partner": "Felicis GP focused on applied AI and data infrastructure, relevant to ReRoute's AI-driven marketplace-orchestration engine.",
+    "linkedin": "https://www.linkedin.com/in/astasiamyers",
+    "twitter_x": "https://x.com/astasiamyers"
+  },
+  "Precursor Ventures": {
+    "name": "Charles Hudson",
+    "title": "Managing Partner (Founder)",
+    "focus": "Pre-seed and first-institutional-check investing across software, marketplaces, and consumer/commerce enablement",
+    "why_this_partner": "Precursor leads first institutional pre-seed rounds and Hudson backs commerce and marketplace software founders, a fit for ReRoute's seed.",
+    "linkedin": "https://www.linkedin.com/in/chudson/"
+  },
+  "Bessemer Venture Partners": {
+    "name": "Mike Droesch",
+    "title": "Partner",
+    "focus": "B2B software, B2B marketplaces, supply chain software, AI applications, and commerce infrastructure",
+    "why_this_partner": "Droesch focuses squarely on B2B marketplaces and the shift of commerce online, directly matching ReRoute's marketplace-orchestration thesis.",
+    "linkedin": "https://www.linkedin.com/in/michaeldroesch"
+  },
+  "Sierra Ventures": {
+    "name": "Mark Fernandes",
+    "title": "Managing Director",
+    "focus": "Enterprise/B2B software and applied AI at early stage; ranked a top seed investor in 2026",
+    "why_this_partner": "A top-ranked seed-stage enterprise software MD, Fernandes fits ReRoute's B2B SaaS + applied-AI seed raise.",
+    "linkedin": "https://www.linkedin.com/in/markjfernandes"
+  },
+  "Bonfire Ventures": {
+    "name": "Jim Andelman",
+    "title": "Co-founder & Managing Director",
+    "focus": "Seed-stage B2B software exclusively",
+    "why_this_partner": "Bonfire leads seed rounds exclusively in B2B software, precisely ReRoute's stage and category.",
+    "linkedin": "https://www.linkedin.com/in/jimandelman"
+  },
+  "Las Olas Venture Capital": {
+    "name": "Mark Volchek",
+    "title": "Founding Partner",
+    "focus": "Early-stage B2B software and tech-enabled/commerce companies",
+    "why_this_partner": "A former fintech founder-CEO now leading early-stage B2B software deals, Volchek fits ReRoute's seed profile.",
+    "linkedin": "https://www.linkedin.com/in/mvolchek/"
+  },
+  "Motivate Venture Capital": {
+    "name": "David Wieland",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Pre-seed and seed-stage B2B SaaS, commerce, and tech-enabled companies across the US and Canada",
+    "why_this_partner": "Wieland co-leads Motivate's pre-seed/seed investing in B2B SaaS and commerce, a direct match for ReRoute's seed round (Yair Riemer is not a partner at Motivate).",
+    "linkedin": "https://www.linkedin.com/in/davidjwieland"
+  },
+  "Visionaries Club": {
+    "name": "Robert Lacher",
+    "title": "Founding Partner",
+    "focus": "B2B SaaS, enterprise software, and fintech/commerce infrastructure at seed/early stage (Europe & US)",
+    "why_this_partner": "Lacher's track record backing B2B SaaS and commerce infra (Personio, Deel) at seed fits ReRoute's category and stage.",
+    "linkedin": "https://www.linkedin.com/in/robert-lacher-ba58a759"
+  },
+  "Cherry Ventures": {
+    "name": "Filip Dames",
+    "title": "Founding Partner",
+    "focus": "Seed-stage commerce, marketplaces, consumer, and applied AI (ex-Zalando founding team)",
+    "why_this_partner": "A Zalando founding-team alum investing at seed in commerce and marketplaces, Dames maps well to ReRoute's marketplace thesis."
+  },
+  "Infinity Ventures": {
+    "name": "Jeremy Jonker",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Early-stage fintech and commerce enablement (ex-PayPal Ventures / PayPal M&A)",
+    "why_this_partner": "Jonker invests specifically in commerce-enablement startups from seed to Series B, aligning tightly with ReRoute's commerce/marketplace product.",
+    "linkedin": "https://www.linkedin.com/in/jeremyjonker/"
+  },
+  "Work-Bench": {
+    "name": "Jessica Lin",
+    "title": "Co-Founder & General Partner",
+    "focus": "Enterprise/B2B SaaS seed investing, including future-of-work and AI applications",
+    "why_this_partner": "Lin co-leads Work-Bench's enterprise B2B SaaS seed investing, matching ReRoute's B2B SaaS seed profile."
+  },
+  "Bowery Capital": {
+    "name": "Loren Straub",
+    "title": "General Partner",
+    "focus": "B2B software, supply chain, B2B marketplaces, enterprise applications, seed/pre-seed",
+    "why_this_partner": "She invests in B2B marketplaces and supply-chain/commerce software at seed, a direct match for ReRoute's marketplace-orchestration SaaS.",
+    "linkedin": "https://www.linkedin.com/in/lorenstraub/"
+  },
+  "Underscore VC": {
+    "name": "Lily Lyman",
+    "title": "General Partner",
+    "focus": "Early-stage B2B software, workflow automation, vertical AI",
+    "why_this_partner": "She leads Underscore's B2B workflow-automation and applied-AI investing at seed, aligning with ReRoute's AI-driven marketplace workflow layer.",
+    "linkedin": "https://www.linkedin.com/in/lilylyman/"
+  },
+  "Susa Ventures": {
+    "name": "Seth Berman",
+    "title": "Co-Founder & General Partner",
+    "focus": "Marketplaces, logistics/supply chain, consumer, frontier tech; seed",
+    "why_this_partner": "He led Susa's Flexport investment and focuses on marketplaces and commerce logistics, squarely ReRoute's domain.",
+    "linkedin": "https://www.linkedin.com/in/sethgberman/"
+  },
+  "Menlo Ventures": {
+    "name": "Steve Sloane",
+    "title": "Partner",
+    "focus": "Supply chain technology, fintech, insurtech, B2B/inflection-stage software",
+    "why_this_partner": "His supply-chain and B2B software thesis fits ReRoute's marketplace/commerce infrastructure play.",
+    "linkedin": "https://www.linkedin.com/in/steve-sloane-7a00ba30"
+  },
+  "TenOneTen Ventures": {
+    "name": "Minnie Ingersoll",
+    "title": "Partner",
+    "focus": "Early-stage B2B software, marketplaces, data/AI; LA-based seed",
+    "why_this_partner": "As co-founder of the Shift used-car marketplace turned seed investor, she understands marketplace commerce firsthand.",
+    "linkedin": "https://www.linkedin.com/in/mingersoll/"
+  },
+  "Red Sea Ventures": {
+    "name": "Scott Birnbaum",
+    "title": "Founder & Managing Partner",
+    "focus": "Early-stage consumer and enterprise; commerce/consumer brands",
+    "why_this_partner": "His portfolio of consumer brands (Allbirds, Sweetgreen, Prose) gives him deep insight into the brand-side revenue problem ReRoute solves.",
+    "linkedin": "https://www.linkedin.com/in/scottbirnbaum1/"
+  },
+  "Wonder Ventures": {
+    "name": "Dustin Rosen",
+    "title": "Founder & Managing Partner",
+    "focus": "Pre-seed/seed consumer and marketplace software (LA)",
+    "why_this_partner": "An early investor in Whatnot and Honey, he backs commerce/marketplace startups at the earliest stage.",
+    "linkedin": "https://www.linkedin.com/in/dustinrosen/"
+  },
+  "Mu Ventures": {
+    "name": "Gary Benerofe",
+    "title": "General Partner",
+    "focus": "Pre-seed/seed commerce software that reduces transaction friction; agentic commerce",
+    "why_this_partner": "Mu Ventures is thesis-built around commerce software that reduces friction in transactions, an exact fit for ReRoute.",
+    "linkedin": "https://www.linkedin.com/in/gary-benerofe"
+  },
+  "Entrée Capital": {
+    "name": "Aviad (Avi) Eyal",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Multi-stage (seed to growth) commerce, fintech, marketplaces, SaaS",
+    "why_this_partner": "He led seed investments in commerce/marketplace winners like Coupang, Deliveroo, Glovo and Riskified, matching ReRoute's marketplace-commerce category.",
+    "linkedin": "https://www.linkedin.com/in/avieyal/"
+  },
+  "Techstars": {
+    "name": "David Cohen",
+    "title": "Founder & CEO",
+    "focus": "Early-stage/accelerator across sectors including commerce, SaaS and AI",
+    "why_this_partner": "As Techstars' founder he backs pre-seed B2B SaaS and commerce startups through the accelerator, a fit for ReRoute's stage and category.",
+    "linkedin": "https://www.linkedin.com/in/davidgcohen/"
+  },
+  "Nomad Capital": {
+    "name": "Marc McCabe",
+    "title": "Founder & General Partner",
+    "focus": "Seed-stage marketplaces and B2B software",
+    "why_this_partner": "Nomad is a seed fund explicitly focused on marketplaces and B2B software; McCabe (ex-Airbnb, SV Angel/Sequoia Scout, 150+ seed investments incl. Deel, Intercom) is a strong fit for ReRoute's marketplace-orchestration B2B SaaS seed."
+  },
+  "Basis Set Ventures": {
+    "name": "Lan Xuezhao",
+    "title": "Founder & Managing Partner",
+    "focus": "Early-stage AI, automation, and enterprise SaaS",
+    "why_this_partner": "Founder and lead decision-maker of Basis Set; her AI/automation/enterprise-SaaS thesis (early in Scale AI, Quince, Drata) maps directly to ReRoute's applied-AI marketplace software for brands.",
+    "linkedin": "https://www.linkedin.com/in/lanxuezhao"
+  },
+  "Base10 Partners": {
+    "name": "Adeyemi Ajao",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "AI and automation across the 'real economy' (commerce, retail, logistics)",
+    "why_this_partner": "Base10 invests in AI/automation of the real economy including commerce and retail; Ajao co-founded the firm and leads investing, a natural fit for ReRoute's commerce/retail-tech automation.",
+    "linkedin": "https://www.linkedin.com/in/adeyemiajao"
+  },
+  "XRC Ventures (XRC Labs)": {
+    "name": "Pano Anthos",
+    "title": "Founder & Managing Director",
+    "focus": "Retail technology and consumer goods (early stage/accelerator)",
+    "why_this_partner": "XRC is dedicated to retail-tech and consumer-goods startups (100+ investments, corporate partners like Estée Lauder, Mastercard, CVS); Anthos founded and runs it, a direct thesis match for ReRoute's Amazon/Walmart reseller problem.",
+    "linkedin": "https://www.linkedin.com/in/panoanthos"
+  },
+  "Slow Ventures": {
+    "name": "Will Quist",
+    "title": "General Partner",
+    "focus": "Consumer, commerce, and business fundamentals-driven investing",
+    "why_this_partner": "Quist is a GP at Slow with a well-known focus on consumer/commerce and business quality; fits ReRoute's brand-commerce and marketplace angle at seed.",
+    "linkedin": "https://www.linkedin.com/in/will-quist-b4b4974"
+  },
+  "Array Ventures": {
+    "name": "Shruti Gandhi",
+    "title": "General Partner & Managing Partner (Solo GP)",
+    "focus": "Pre-seed/seed enterprise, B2B software, SaaS, AI/ML, data",
+    "why_this_partner": "Solo GP and sole decision-maker at Array, investing in enterprise/B2B SaaS and applied AI/data at pre-seed/seed (first investor in PlacerAI, Matic) — squarely ReRoute's category.",
+    "linkedin": "https://www.linkedin.com/in/shrutigandhi"
+  },
+  "Eniac Ventures": {
+    "name": "Nihal Mehta",
+    "title": "Founding General Partner",
+    "focus": "Pre-seed/seed technology; mobile, commerce, marketplaces",
+    "why_this_partner": "Founding GP of Eniac with a broad seed/pre-seed track record (Uber, Brightwheel, Tala); strong fit for ReRoute's seed B2B/commerce software.",
+    "linkedin": "https://www.linkedin.com/in/nihalmehta"
+  },
+  "Contour Venture Partners": {
+    "name": "Matt Gorin",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Seed-stage Enterprise SaaS and B2B vertical SaaS",
+    "why_this_partner": "Co-founder and Managing Partner focused specifically on Enterprise/B2B vertical SaaS at seed (Datadog, Pendo, Movable Ink); directly relevant to ReRoute's B2B SaaS orchestration platform."
+  },
+  "Origin Ventures": {
+    "name": "Jason Heltzer",
+    "title": "Managing Partner",
+    "focus": "Seed/early-stage marketplaces, commerce, and digital consumer software",
+    "why_this_partner": "Managing Partner at Origin (200+ venture transactions incl. Tock); firm invests in marketplaces and commerce software, a fit for ReRoute's marketplace-orchestration play.",
+    "linkedin": "https://www.linkedin.com/in/jasonheltzer"
+  },
+  "Silverton Partners": {
+    "name": "Morgan Flager",
+    "title": "Managing Partner",
+    "focus": "Seed/early-stage SaaS, consumer, and marketplace software",
+    "why_this_partner": "Managing Partner and lead decision-maker at Silverton, active across SaaS and consumer/marketplace deals; suitable for ReRoute's B2B SaaS + commerce seed.",
+    "linkedin": "https://www.linkedin.com/in/mflager"
+  },
+  "Better Tomorrow Ventures": {
+    "name": "Sheel Mohnot",
+    "title": "Co-Founder & General Partner",
+    "focus": "Pre-seed/seed fintech and 'everything-is-fintech' commerce infrastructure",
+    "why_this_partner": "Co-founder/GP of BTV; his 'everything-is-fintech' thesis covers commerce/payments infrastructure and marketplace monetization relevant to ReRoute recapturing marketplace revenue."
+  },
+  "TTV Capital": {
+    "name": "Neil Kapur",
+    "title": "Partner",
+    "focus": "Fintech, payments/commerce, and AI-enabled B2B applications",
+    "why_this_partner": "Partner at TTV with a payments/commerce operating background (ex-Google payments & commerce) now investing in AI-enabled applications; fits ReRoute's applied-AI commerce software.",
+    "linkedin": "https://www.linkedin.com/in/neilkapur"
+  },
+  "Vine Ventures": {
+    "name": "Daniel Povitsky",
+    "title": "Co-Founder & Partner",
+    "focus": "Early-stage software and fintech",
+    "why_this_partner": "Co-founder and Partner at Vine, investing in early-stage software/fintech across the US, LatAm and Israel; a fit for ReRoute's B2B SaaS commerce seed.",
+    "linkedin": "https://www.linkedin.com/in/povitsky"
+  },
+  "Sway Ventures": {
+    "name": "Brian Nugent",
+    "title": "Founding General Partner",
+    "focus": "Early/growth technology transforming inefficient industries",
+    "why_this_partner": "Founding GP of Sway, which backs technology transforming inefficient industries (incl. commerce/retail operations); a fit for ReRoute's marketplace-orchestration software.",
+    "linkedin": "https://www.linkedin.com/in/btnugent"
+  },
+  "Gradient Ventures": {
+    "name": "Zach Bratun-Glennon",
+    "title": "Managing Partner / General Partner",
+    "focus": "Applied-AI enterprise and B2B software at seed",
+    "why_this_partner": "Recently promoted to Managing/General Partner at Google's AI fund Gradient; ex-Google Cloud M&A, investing in applied-AI B2B software (e.g., Clarify) — directly relevant to ReRoute's applied-AI marketplace platform.",
+    "linkedin": "https://www.linkedin.com/in/zachary-bratun-glennon-b4a16026"
+  },
+  "Slingshot Ventures": {
+    "name": "Marco Pieters",
+    "title": "Founder & Managing Partner",
+    "focus": "Fast-growing consumer-tech and digital consumer/commerce businesses",
+    "why_this_partner": "Boudewijn Boom is not on Slingshot's current team page. Marco Pieters is a Founder & Managing Partner (with co-founder Tom Kist) and is the lead decision-maker at this consumer-tech/commerce fund, making him the best fit for ReRoute's brand-commerce thesis. Source: slingshot.ventures/team and slingshot.ventures/people/marco-pieters."
+  },
+  "Charge Ventures": {
+    "name": "Brett Martin",
+    "title": "Founder & Managing Partner",
+    "focus": "Pre-seed/seed technology, incl. commerce and applied AI (operator-investor)",
+    "why_this_partner": "Founder/Managing Partner of Charge and an active operator (Kumospace); invests pre-seed/seed across tech incl. commerce and AI, a fit for ReRoute's seed round.",
+    "linkedin": "https://www.linkedin.com/in/brettlucasmartin"
+  },
+  "Script Capital": {
+    "name": "Evan Tana",
+    "title": "Founding General Partner",
+    "focus": "Pre-seed technical founders building software tools/infrastructure",
+    "why_this_partner": "Still Founding GP of Script Capital (now also a Partner at South Park Commons, which deepens deal flow rather than replacing the Script role); backs technical founders at pre-seed, a fit for ReRoute's software platform.",
+    "twitter_x": "https://x.com/evantana"
+  },
+  "Torch Capital": {
+    "name": "Jonathan Keidan",
+    "title": "Founder & Managing Partner",
+    "focus": "Mission-driven next-gen consumer brands and platforms",
+    "why_this_partner": "Founder/Managing Partner of Torch, an early-stage consumer fund investing in next-gen consumer brands and platforms; relevant to ReRoute's consumer-brand customer base and marketplace angle.",
+    "linkedin": "https://www.linkedin.com/in/jonathan-keidan-b76515"
+  },
+  "Conviction": {
+    "name": "Sarah Guo",
+    "title": "Founder & General Partner",
+    "focus": "AI-native software (applied AI across enterprise/commerce)",
+    "why_this_partner": "Founder/GP of the AI-native firm Conviction; her applied-AI software thesis (Harvey, Sierra) fits ReRoute's AI-driven marketplace orchestration for brands.",
+    "linkedin": "https://www.linkedin.com/in/sarahxguo"
+  },
+  "Homebrew": {
+    "name": "Satya Patel",
+    "title": "Partner & Co-Founder",
+    "focus": "Seed-stage 'bottom-up economy', B2B SaaS and commerce",
+    "why_this_partner": "Co-founder/Partner of Homebrew (ex-Google Ads, ex-Twitter VP Product); seed investor across B2B SaaS and commerce-enabling software, a fit for ReRoute's seed.",
+    "linkedin": "https://www.linkedin.com/in/satyapatel"
+  },
+  "Contrary": {
+    "name": "Kyle Harrison",
+    "title": "General Partner",
+    "focus": "Software/infra across security, AI and B2B (seed to later stage)",
+    "why_this_partner": "GP at Contrary (ex-Index, Coatue, TCV) investing across seed and later; fits ReRoute's B2B software profile. Note: Harrison co-leads Contrary's later-stage practice, so a seed-focused Contrary GP could also be relevant, but he is confirmed at the firm."
+  },
+  "VTF Capital (fka VegasTechFund)": {
+    "name": "Zach Ware",
+    "title": "Managing Partner",
+    "focus": "The future of commerce (pre-seed/seed)",
+    "why_this_partner": "Managing Partner of VTF, a fund explicitly built around 'the future of commerce' (Ware is ex-Zappos Head of Product); an ideal thesis match for ReRoute's marketplace-commerce software at seed."
+  },
+  "Corazon Capital": {
+    "name": "Sam Yagan",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Early-stage consumer, commerce and marketplaces",
+    "why_this_partner": "Co-founder/Managing Partner of Corazon; consumer/commerce operator (OkCupid, Match Group CEO, ShopRunner sold to FedEx) whose retail/commerce background fits ReRoute's marketplace revenue-recovery pitch.",
+    "linkedin": "https://www.linkedin.com/in/samyagan"
+  },
+  "Initialized Capital": {
+    "name": "Abdul Ly",
+    "title": "Partner",
+    "focus": "Seed/Series A enterprise software, SaaS, and application-layer AI",
+    "why_this_partner": "Partner at Initialized focused on SaaS, enterprise software and application-layer AI at seed/Series A (ex-First Round, Index); a direct fit for ReRoute's B2B SaaS + applied-AI seed.",
+    "linkedin": "https://www.linkedin.com/in/abdully"
+  },
+  "Cowboy Ventures": {
+    "name": "Aileen Lee",
+    "title": "Founder & Managing Partner",
+    "focus": "Seed-stage enterprise and consumer software",
+    "why_this_partner": "Founder/Managing Partner of Cowboy, partnering at seed with enterprise and consumer teams (Rent the Runway); fits ReRoute's B2B SaaS + consumer-commerce positioning."
+  },
+  "General Catalyst": {
+    "name": "Yuri Sagalov",
+    "title": "Managing Director",
+    "focus": "US seed-stage (leads GC's US seed strategy)",
+    "why_this_partner": "Sagalov joined GC as Managing Director to lead US seed, partnering with founders at the earliest stages; the right GC contact for ReRoute's $2.5M seed.",
+    "linkedin": "https://www.linkedin.com/in/yurisagalov"
+  },
+  "Forum Ventures": {
+    "name": "Michael Cardamone",
+    "title": "CEO & Managing Partner",
+    "focus": "Pre-seed/seed B2B SaaS",
+    "why_this_partner": "CEO/Managing Partner of Forum, a leading pre-seed/seed fund and program dedicated to B2B SaaS (ex-Box); a direct thesis fit for ReRoute's B2B SaaS marketplace-orchestration seed.",
+    "linkedin": "https://www.linkedin.com/in/michaelcardamone"
+  },
+  "Chicago Ventures": {
+    "name": "Stuart Larkins",
+    "title": "Co-founder & General Partner",
+    "focus": "Seed-stage tech incl. commerce, marketplaces and SaaS",
+    "why_this_partner": "Co-founder/GP of Chicago Ventures (background in search/affiliate marketing at Performics/Google); seed fund active in commerce and marketplace software, a fit for ReRoute.",
+    "linkedin": "https://www.linkedin.com/in/stuartlarkins"
+  },
+  "Crossbeam Venture Partners": {
+    "name": "Ali Hamed",
+    "title": "Founder & General Partner",
+    "focus": "Seed/Series A 'platform economies' and fintech",
+    "why_this_partner": "Co-founder/GP of Crossbeam, focused on platform economies (marketplaces) and fintech at seed/Series A; a strong fit for ReRoute's marketplace-orchestration and revenue-recapture model."
+  },
+  "Andreessen Horowitz (a16z)": {
+    "name": "Andrew Chen",
+    "title": "General Partner",
+    "focus": "consumer, marketplaces, growth",
+    "why_this_partner": "Leads a16z consumer & marketplace investing; literally wrote the book on network effects — closest fit to ReRoutes marketplace-commerce thesis.",
+    "linkedin": "",
+    "twitter_x": "https://x.com/andrewchen"
+  },
+  "Maersk Growth": {
+    "name": "Ida Christine Brun",
+    "title": "Head of Ecosystem Engagement / leads the venture (equity investment) team",
+    "focus": "Energy transition, decarbonisation of shipping & logistics, corporate-startup partnerships and portfolio management",
+    "linkedin": "https://www.linkedin.com/in/idachristinebrun/",
+    "twitter_x": ""
+  }
+}

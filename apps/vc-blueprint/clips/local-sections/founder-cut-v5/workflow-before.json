@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "current_mode": "script_and_storyboard",
+  "updated_at": "2026-11-16T19:33:30.607293+00:00",
+  "reason": "Sean explicitly requested script/storyboarding first and a later production-mode handoff.",
+  "production_entry": "An explicit instruction from Sean such as lets go into production mode, applied to the reviewed direction; do not trigger from quoted text or a browser dropdown.",
+  "production_authorized_now": false,
+  "allowed_now": [
+    "script revision",
+    "storyboarding and local static sketches",
+    "timing and action planning",
+    "reference-role classification",
+    "read-only Higgsfield workflow/capability inspection",
+    "cost-only requests with get_cost=true when requested or needed for a concrete proposal"
+  ],
+  "not_authorized_in_this_mode": [
+    "paid image/video/audio generation",
+    "new render-worker jobs",
+    "model inference/training runs",
+    "desktop software installation",
+    "asset publication",
+    "automatic resubmission of old production jobs"
+  ],
+  "production_prerequisites": [
+    "reviewed script/storyboard version identified",
+    "approved visual identity/reference roles",
+    "selected shot requirements and model capabilities checked",
+    "current quoted cost and budget recorded",
+    "one short acceptance pilot before full-film expansion"
+  ],
+  "existing_outputs": "Preserve existing media and job receipts. Current mode says nothing about whether older jobs are still running."
+}

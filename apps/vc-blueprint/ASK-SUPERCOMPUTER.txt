@@ -1,0 +1,23 @@
+PLAN FIRST. Do not generate images, videos or audio, or launch an automated production task yet. Explain planning/assistant credit charges separately from rendering charges.
+
+We are producing a 2–3 minute animated investor explainer for ReRoute. Propose the best mixed production workflow using Higgsfield Supercomputer, Cinema Studio/AI Director, our existing editable graphics and animation code, and our existing AWS CPU/GPU compute. We want your production recommendation, not simply one long text-to-video prompt.
+
+Our original successful reference is Kurzgesagt-animation-style-dark-navy-ba.mp4, generated on a free account. First help locate its original generation in our Assets/history and recover its model, prompt and settings if accessible. Do not confuse it with later paid shared-listing attempts. If the media or history is not actually available to you, say so instead of claiming to inspect it.
+
+We already have a storyboard/site blueprint, character designs, seller-arrival/standoff choreography, exact shared-listing and payout graphics, animation controls, dashboard simulation work, sound effects and a renderer. Reuse this work. Do not adopt rough sketches as finished visual style. Confirm which files/Elements are actually attached before analyzing them; filenames mentioned in this message are not attachments.
+
+Style: polished, silly educational 2D birds and human brand operators, dark navy scenes with muted colors and red/white ReRoute accents. ReRoute is a red-and-white robotic pigeon. Helpful reseller quail, derpy arbitrage chicken, distinct ski-mask/counterfeit birds, mechanized Amazon1P bird, professional agency flock. Boxes are products/props, never replacement characters.
+
+Preserve this story: logo/clouds → retail exterior/interior → confused brand boardroom → helpful reseller establishes listings/pricing/fulfillment → research tools and reseller classes commoditize access → amateur and distinct bad actors compete on the SAME product listing → teleporting sellers and reciprocal stare-off → profitability and local retail effects → ReRoute gives the brand the insights and execution to operate directly → Muse-like chatbot/dashboard forecasting, tasks, labels and shipments → participating retail stores as future fulfillment nodes → learn-more/book-call CTA.
+
+Return:
+1. A timed scene/shot plan preserving that narrative.
+2. Which scenes need generated character motion and which should use our precise coded graphics or reusable animations.
+3. How to use Elements/references to keep character identity and finished style consistent; explicitly separate style, identity, timing and first-frame roles.
+4. Whether 60–90 seconds of NEW generated motion can support the full 2–3 minute finished film without obvious filler; identify what you would change.
+5. Current itemized credit quotes for selected generation settings, plus explicit unquoted allowances, rerenders and narration/planning costs. We originally had900credits; actual remaining balance and plan entitlements must be checked, not assumed.
+6. Compare website generation benefits with automated MCP/CLI charges for our actual plan.
+7. How we export/import assets for AWS composition/editing. Do not assume a direct connector to our AWS exists or claim Higgsfield tasks run on our AWS credits.
+8. A bounded representative pilot, preferably the shared-listing/arrival/standoff scene, with acceptance criteria before scaling production.
+
+We have existing AWS startup credits, but they cover eligible AWS usage, not Higgsfield charges. Exact remaining AWS balance and expiration are not verified in this brief. Upscaling must not be represented as repairing anatomy or acting. Separate provider capabilities you can verify from your recommendations. Wait for review before generation.

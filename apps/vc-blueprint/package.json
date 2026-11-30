@@ -1,0 +1,10 @@
+{
+  "name": "@reroute/vc-blueprint",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VC demo and pitch materials",
+  "scripts": {
+    "dev": "echo 'VC Blueprint - see handoff/ for current materials'",
+    "build": "echo 'No build needed - static materials'"
+  }
+}

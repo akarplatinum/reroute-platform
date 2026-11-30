@@ -1,0 +1,444 @@
+{
+  "series": "ECOMSA",
+  "title": "U.S. retail e-commerce sales",
+  "source": "U.S. Census Bureau via FRED",
+  "source_url": "https://fred.stlouisfed.org/data/ECOMSA",
+  "retrieved_at": "2026-11-17T02:43:35.504735+00:00",
+  "source_sha256": "31c32d83b2b09e5a88fcef27ef71355b021111cf7e3db1eb9dca017aafede296",
+  "frequency": "quarterly",
+  "units": "USD millions per quarter",
+  "seasonal_adjustment": "seasonally adjusted",
+  "inflation_adjustment": "not adjusted; nominal dollars",
+  "source_updated_at": "2026-08-18",
+  "observations": [
+    {
+      "date": "1999-10-01",
+      "usd_millions": 4467
+    },
+    {
+      "date": "2000-01-01",
+      "usd_millions": 5613
+    },
+    {
+      "date": "2000-04-01",
+      "usd_millions": 6357
+    },
+    {
+      "date": "2000-07-01",
+      "usd_millions": 7345
+    },
+    {
+      "date": "2000-10-01",
+      "usd_millions": 7663
+    },
+    {
+      "date": "2001-01-01",
+      "usd_millions": 7990
+    },
+    {
+      "date": "2001-04-01",
+      "usd_millions": 8156
+    },
+    {
+      "date": "2001-07-01",
+      "usd_millions": 8167
+    },
+    {
+      "date": "2001-10-01",
+      "usd_millions": 9056
+    },
+    {
+      "date": "2002-01-01",
+      "usd_millions": 9684
+    },
+    {
+      "date": "2002-04-01",
+      "usd_millions": 10491
+    },
+    {
+      "date": "2002-07-01",
+      "usd_millions": 11253
+    },
+    {
+      "date": "2002-10-01",
+      "usd_millions": 11920
+    },
+    {
+      "date": "2003-01-01",
+      "usd_millions": 12422
+    },
+    {
+      "date": "2003-04-01",
+      "usd_millions": 13437
+    },
+    {
+      "date": "2003-07-01",
+      "usd_millions": 14457
+    },
+    {
+      "date": "2003-10-01",
+      "usd_millions": 15170
+    },
+    {
+      "date": "2004-01-01",
+      "usd_millions": 16219
+    },
+    {
+      "date": "2004-04-01",
+      "usd_millions": 16966
+    },
+    {
+      "date": "2004-07-01",
+      "usd_millions": 17863
+    },
+    {
+      "date": "2004-10-01",
+      "usd_millions": 19037
+    },
+    {
+      "date": "2005-01-01",
+      "usd_millions": 20185
+    },
+    {
+      "date": "2005-04-01",
+      "usd_millions": 21605
+    },
+    {
+      "date": "2005-07-01",
+      "usd_millions": 22981
+    },
+    {
+      "date": "2005-10-01",
+      "usd_millions": 23673
+    },
+    {
+      "date": "2006-01-01",
+      "usd_millions": 25637
+    },
+    {
+      "date": "2006-04-01",
+      "usd_millions": 26472
+    },
+    {
+      "date": "2006-07-01",
+      "usd_millions": 27916
+    },
+    {
+      "date": "2006-10-01",
+      "usd_millions": 29236
+    },
+    {
+      "date": "2007-01-01",
+      "usd_millions": 30765
+    },
+    {
+      "date": "2007-04-01",
+      "usd_millions": 32553
+    },
+    {
+      "date": "2007-07-01",
+      "usd_millions": 33898
+    },
+    {
+      "date": "2007-10-01",
+      "usd_millions": 34827
+    },
+    {
+      "date": "2008-01-01",
+      "usd_millions": 35126
+    },
+    {
+      "date": "2008-04-01",
+      "usd_millions": 35612
+    },
+    {
+      "date": "2008-07-01",
+      "usd_millions": 35363
+    },
+    {
+      "date": "2008-10-01",
+      "usd_millions": 32227
+    },
+    {
+      "date": "2009-01-01",
+      "usd_millions": 33121
+    },
+    {
+      "date": "2009-04-01",
+      "usd_millions": 34388
+    },
+    {
+      "date": "2009-07-01",
+      "usd_millions": 36558
+    },
+    {
+      "date": "2009-10-01",
+      "usd_millions": 37327
+    },
+    {
+      "date": "2010-01-01",
+      "usd_millions": 38593
+    },
+    {
+      "date": "2010-04-01",
+      "usd_millions": 40581
+    },
+    {
+      "date": "2010-07-01",
+      "usd_millions": 42724
+    },
+    {
+      "date": "2010-10-01",
+      "usd_millions": 44309
+    },
+    {
+      "date": "2011-01-01",
+      "usd_millions": 46168
+    },
+    {
+      "date": "2011-04-01",
+      "usd_millions": 47887
+    },
+    {
+      "date": "2011-07-01",
+      "usd_millions": 49159
+    },
+    {
+      "date": "2011-10-01",
+      "usd_millions": 52109
+    },
+    {
+      "date": "2012-01-01",
+      "usd_millions": 54158
+    },
+    {
+      "date": "2012-04-01",
+      "usd_millions": 55407
+    },
+    {
+      "date": "2012-07-01",
+      "usd_millions": 57407
+    },
+    {
+      "date": "2012-10-01",
+      "usd_millions": 59584
+    },
+    {
+      "date": "2013-01-01",
+      "usd_millions": 60986
+    },
+    {
+      "date": "2013-04-01",
+      "usd_millions": 62708
+    },
+    {
+      "date": "2013-07-01",
+      "usd_millions": 64547
+    },
+    {
+      "date": "2013-10-01",
+      "usd_millions": 66916
+    },
+    {
+      "date": "2014-01-01",
+      "usd_millions": 68811
+    },
+    {
+      "date": "2014-04-01",
+      "usd_millions": 71765
+    },
+    {
+      "date": "2014-07-01",
+      "usd_millions": 74192
+    },
+    {
+      "date": "2014-10-01",
+      "usd_millions": 76128
+    },
+    {
+      "date": "2015-01-01",
+      "usd_millions": 78568
+    },
+    {
+      "date": "2015-04-01",
+      "usd_millions": 81165
+    },
+    {
+      "date": "2015-07-01",
+      "usd_millions": 84020
+    },
+    {
+      "date": "2015-10-01",
+      "usd_millions": 86662
+    },
+    {
+      "date": "2016-01-01",
+      "usd_millions": 89559
+    },
+    {
+      "date": "2016-04-01",
+      "usd_millions": 92432
+    },
+    {
+      "date": "2016-07-01",
+      "usd_millions": 95484
+    },
+    {
+      "date": "2016-10-01",
+      "usd_millions": 98389
+    },
+    {
+      "date": "2017-01-01",
+      "usd_millions": 102558
+    },
+    {
+      "date": "2017-04-01",
+      "usd_millions": 106406
+    },
+    {
+      "date": "2017-07-01",
+      "usd_millions": 109930
+    },
+    {
+      "date": "2017-10-01",
+      "usd_millions": 115160
+    },
+    {
+      "date": "2018-01-01",
+      "usd_millions": 119491
+    },
+    {
+      "date": "2018-04-01",
+      "usd_millions": 123042
+    },
+    {
+      "date": "2018-07-01",
+      "usd_millions": 125807
+    },
+    {
+      "date": "2018-10-01",
+      "usd_millions": 129353
+    },
+    {
+      "date": "2019-01-01",
+      "usd_millions": 130188
+    },
+    {
+      "date": "2019-04-01",
+      "usd_millions": 135548
+    },
+    {
+      "date": "2019-07-01",
+      "usd_millions": 144130
+    },
+    {
+      "date": "2019-10-01",
+      "usd_millions": 150245
+    },
+    {
+      "date": "2020-01-01",
+      "usd_millions": 156916
+    },
+    {
+      "date": "2020-04-01",
+      "usd_millions": 208112
+    },
+    {
+      "date": "2020-07-01",
+      "usd_millions": 212375
+    },
+    {
+      "date": "2020-10-01",
+      "usd_millions": 217160
+    },
+    {
+      "date": "2021-01-01",
+      "usd_millions": 227949
+    },
+    {
+      "date": "2021-04-01",
+      "usd_millions": 236010
+    },
+    {
+      "date": "2021-07-01",
+      "usd_millions": 232168
+    },
+    {
+      "date": "2021-10-01",
+      "usd_millions": 239825
+    },
+    {
+      "date": "2022-01-01",
+      "usd_millions": 243978
+    },
+    {
+      "date": "2022-04-01",
+      "usd_millions": 247967
+    },
+    {
+      "date": "2022-07-01",
+      "usd_millions": 251988
+    },
+    {
+      "date": "2022-10-01",
+      "usd_millions": 252656
+    },
+    {
+      "date": "2023-01-01",
+      "usd_millions": 262965
+    },
+    {
+      "date": "2023-04-01",
+      "usd_millions": 269738
+    },
+    {
+      "date": "2023-07-01",
+      "usd_millions": 275176
+    },
+    {
+      "date": "2023-10-01",
+      "usd_millions": 276781
+    },
+    {
+      "date": "2024-01-01",
+      "usd_millions": 283038
+    },
+    {
+      "date": "2024-04-01",
+      "usd_millions": 288822
+    },
+    {
+      "date": "2024-07-01",
+      "usd_millions": 295249
+    },
+    {
+      "date": "2024-10-01",
+      "usd_millions": 300329
+    },
+    {
+      "date": "2025-01-01",
+      "usd_millions": 297701
+    },
+    {
+      "date": "2025-04-01",
+      "usd_millions": 303284
+    },
+    {
+      "date": "2025-07-01",
+      "usd_millions": 310817
+    },
+    {
+      "date": "2025-10-01",
+      "usd_millions": 317999
+    },
+    {
+      "date": "2026-01-01",
+      "usd_millions": 327861
+    },
+    {
+      "date": "2026-04-01",
+      "usd_millions": 340244
+    }
+  ],
+  "note": "Use quarterly observations consistently; latest point is not a full-year 2026 result. No invented interpolated observations."
+}

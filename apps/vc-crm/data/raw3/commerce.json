@@ -1,0 +1,691 @@
+[
+ {
+  "firm": "Align Ventures",
+  "type": "VC",
+  "website": "https://align.vc",
+  "hq": "Miami, FL",
+  "category": [
+   "Retail",
+   "Commerce",
+   "E-Commerce",
+   "Consumer",
+   "Supply Chain"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "Seed\u2013Series A checks into consumer brands and next-gen retail/commerce technology; founded 2016",
+  "leads_rounds": true,
+  "thesis": "Backs companies that transform how consumers discover, buy and engage with products, plus technology modernizing retail operations and supply chains.",
+  "relevant_portfolio": [
+   "RADAR \u2014 RFID + computer-vision platform tracking in-store inventory (retail ops tech)",
+   "Coterie \u2014 DTC diapers/wipes brand selling direct and on marketplaces",
+   "Retail-operations and commerce-enablement software alongside DTC brands"
+  ],
+  "best_partner": {
+   "name": "Grant Hosking",
+   "title": "Managing Partner",
+   "focus": "Retail technology, commerce infrastructure",
+   "why_this_partner": "Leads Align's retail-tech deals with a VC/banking/PE background \u2014 the natural owner for a B2B commerce-orchestration play like ReRoute"
+  },
+  "fit_score": 84,
+  "fit_rationale": "A dedicated retail-and-commerce-technology seed fund whose thesis maps directly onto ReRoute.",
+  "source": "https://align.vc/"
+ },
+ {
+  "firm": "Fernbrook Capital",
+  "type": "VC",
+  "website": "https://www.fernbrookmgmt.com",
+  "hq": "New York, NY",
+  "category": [
+   "Marketplace",
+   "E-Commerce",
+   "Commerce",
+   "B2B SaaS",
+   "Consumer"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "Seed\u2013Series A into tech-enabled consumer, marketplaces, B2B e-commerce, payments and merchant services",
+  "leads_rounds": true,
+  "thesis": "Female-led firm backing software platforms enabling operational excellence, marketplace businesses, and DTC/commerce brands.",
+  "relevant_portfolio": [
+   "Archive \u2014 peer-to-peer resale marketplace built for brands",
+   "Swivel Beauty \u2014 stylist marketplace",
+   "Universal Standard \u2014 DTC apparel commerce",
+   "Westman Atelier \u2014 DTC beauty brand selling across channels"
+  ],
+  "best_partner": {
+   "name": "Marigay McKee",
+   "title": "General Partner",
+   "focus": "Retail, commerce and consumer brands",
+   "why_this_partner": "Former Chief Merchant of Harrods and President of Saks Fifth Avenue \u2014 an operator who has lived the brand-vs-channel economics ReRoute solves"
+  },
+  "fit_score": 82,
+  "fit_rationale": "Explicit thesis on marketplaces and B2B e-commerce infrastructure, led by a partner with deep retail-channel operating experience.",
+  "source": "https://www.fernbrookmgmt.com/investments/"
+ },
+ {
+  "firm": "Golden Ventures",
+  "type": "Micro-VC",
+  "website": "https://www.golden.ventures",
+  "hq": "Toronto, ON",
+  "category": [
+   "Marketplace",
+   "B2B SaaS",
+   "Commerce",
+   "AI"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "$500K\u2013$2M seed checks, leads; Fund V ~C$140M (2023)",
+  "leads_rounds": true,
+  "thesis": "One of Canada's earliest seed funds; backs SaaS-enabled and B2B marketplaces, AI and fintech across North America.",
+  "relevant_portfolio": [
+   "Faire \u2014 B2B wholesale marketplace connecting brands and retailers (directly adjacent to ReRoute's marketplace-commerce thesis)",
+   "Ritual \u2014 restaurant order-ahead marketplace",
+   "Inkbox \u2014 DTC e-commerce brand (acquired)"
+  ],
+  "best_partner": {
+   "name": "Matt Golden",
+   "title": "Founder & Managing Partner",
+   "focus": "Marketplaces, B2B software, AI at seed",
+   "why_this_partner": "Built the firm around network-effect marketplaces (early Faire backer) \u2014 understands the brand-vs-channel dynamics ReRoute attacks"
+  },
+  "fit_score": 82,
+  "fit_rationale": "Seed lead with a marketplace-infrastructure thesis and Faire in the portfolio \u2014 the clearest commerce-marketplace analog to ReRoute.",
+  "source": "https://www.golden.ventures/portfolio"
+ },
+ {
+  "firm": "VentureFriends",
+  "type": "VC",
+  "website": "https://www.venturefriends.vc",
+  "hq": "Athens, GR",
+  "category": [
+   "Marketplace",
+   "E-Commerce",
+   "Commerce",
+   "B2B SaaS",
+   "Consumer"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "\u20ac500K\u2013\u20ac3M initial checks, leads; \u20ac170M+ across 3 funds; Europe/MENA",
+  "leads_rounds": true,
+  "thesis": "Founded by serial e-commerce and marketplace entrepreneurs; invests in marketplaces, fintech, proptech, travel and SaaS.",
+  "relevant_portfolio": [
+   "InstaShop \u2014 grocery marketplace (exited to Delivery Hero)",
+   "Spotawheel \u2014 used-car marketplace",
+   "Flexcar \u2014 car-subscription marketplace",
+   "Blueground \u2014 furnished-rentals marketplace"
+  ],
+  "best_partner": {
+   "name": "George Dimopoulos",
+   "title": "Co-founder & Partner",
+   "focus": "Marketplaces and e-commerce",
+   "why_this_partner": "Built one of Greece's first e-commerce/marketplace businesses \u2014 an operator-investor who intuitively gets reseller/Buy-Box economics"
+  },
+  "fit_score": 80,
+  "fit_rationale": "Marketplace-specialist seed lead run by ex-e-commerce founders; ReRoute's marketplace-orchestration angle is squarely in their wheelhouse.",
+  "source": "https://www.venturefriends.vc/"
+ },
+ {
+  "firm": "Wave Capital",
+  "type": "Micro-VC",
+  "website": "https://wave.capital",
+  "hq": "San Francisco, CA",
+  "category": [
+   "Marketplace",
+   "Commerce",
+   "Consumer"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "Leads seed rounds; concentrated (~4/yr); debut fund $55M (2018)",
+  "leads_rounds": true,
+  "thesis": "'Airbnb mafia' fund founded by ex-Airbnb operators; leads seed rounds in marketplace startups and helps design marketplace supply/demand.",
+  "relevant_portfolio": [
+   "The Luupe \u2014 photographer marketplace",
+   "Locale \u2014 hospitality/real-estate marketplace",
+   "Board-level involvement in marketplace design, data and strategy"
+  ],
+  "best_partner": {
+   "name": "Sara Adler",
+   "title": "Partner",
+   "focus": "Consumer marketplaces",
+   "why_this_partner": "Ex-Airbnb and a16z partner focused on marketplace mechanics \u2014 well-suited to a company reshaping how brands win on marketplaces"
+  },
+  "fit_score": 76,
+  "fit_rationale": "Pure marketplace-specialist seed lead; strong thesis fit though narrower (consumer marketplaces) than ReRoute's B2B model.",
+  "source": "https://wave.capital/"
+ },
+ {
+  "firm": "HDS Capital",
+  "type": "VC",
+  "website": "https://www.hdscapital.com",
+  "hq": "New York, NY",
+  "category": [
+   "Retail",
+   "Commerce",
+   "E-Commerce",
+   "Consumer"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "Leads/participates pre-seed\u2013Series A; 70+ companies, 5 unicorns",
+  "leads_rounds": true,
+  "thesis": "Invests at the intersection of technology, retail and fashion, offering portfolio companies deep retail/brand corporate access.",
+  "relevant_portfolio": [
+   "Rothy's \u2014 DTC sustainable footwear (unicorn)",
+   "Kidbox \u2014 kids' apparel subscription commerce",
+   "Shift Technology \u2014 enterprise SaaS"
+  ],
+  "best_partner": {
+   "name": "Haim Dabah",
+   "title": "Managing Partner & Co-founder",
+   "focus": "Retail, fashion and consumer technology",
+   "why_this_partner": "A pioneer of proprietary-brand retail with decades of channel relationships \u2014 credible check-writer for brand-side commerce tooling"
+  },
+  "fit_score": 76,
+  "fit_rationale": "Retail/commerce-tech specialist that leads early rounds and brings brand relationships useful to ReRoute's ICP.",
+  "source": "https://www.hdscapital.com/"
+ },
+ {
+  "firm": "s16vc",
+  "type": "Micro-VC",
+  "website": "https://www.s16vc.com",
+  "hq": "Amsterdam, NL",
+  "category": [
+   "B2B SaaS",
+   "Commerce",
+   "AI",
+   "Consumer"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "Founders-for-founders fund; pre-seed\u2013Series A; Fund II (2020); US & Europe",
+  "leads_rounds": false,
+  "thesis": "Global-first B2B and consumer technology fund powered by 80+ founder-operators; pre-seed to Series A.",
+  "relevant_portfolio": [
+   "Nudge \u2014 agentic-commerce platform for consumer brands (directly on ReRoute's 'agents working for the brand' thesis)",
+   "Synthesia \u2014 AI video platform",
+   "B2B/vertical-SaaS and applied-AI portfolio"
+  ],
+  "best_partner": {
+   "name": "Aleks Shamis",
+   "title": "Co-founder & Co-Managing Partner",
+   "focus": "B2B software and applied AI",
+   "why_this_partner": "Backed Nudge's agentic-commerce round \u2014 already has conviction on AI agents acting for brands, ReRoute's core narrative"
+  },
+  "fit_score": 74,
+  "fit_rationale": "Recently seeded an agentic-commerce-for-brands company, showing live conviction in ReRoute's exact thesis.",
+  "source": "https://retailtechinnovationhub.com/home/2026/6/23/nudge-agentic-commerce-platform"
+ },
+ {
+  "firm": "Stride VC",
+  "type": "VC",
+  "website": "https://stride.vc",
+  "hq": "London, UK",
+  "category": [
+   "Marketplace",
+   "E-Commerce",
+   "Commerce",
+   "B2B SaaS",
+   "Consumer"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "\u00a3250K\u2013\u00a34M pre-seed/seed; Fund II $138.6M (2021)",
+  "leads_rounds": true,
+  "thesis": "Hands-on early-stage fund backing B2C, marketplaces, e-commerce and SaaS, favoring prototypes over decks.",
+  "relevant_portfolio": [
+   "Cazoo \u2014 used-car marketplace",
+   "Deliveroo \u2014 food-delivery marketplace",
+   "PillPack \u2014 e-commerce pharmacy (acquired by Amazon)"
+  ],
+  "best_partner": {
+   "name": "Fred Destin",
+   "title": "Co-founder & General Partner",
+   "focus": "Marketplaces, e-commerce, consumer",
+   "why_this_partner": "Long track record leading marketplace and commerce seed rounds; ReRoute's marketplace-orchestration story fits his pattern"
+  },
+  "fit_score": 74,
+  "fit_rationale": "Seed lead with a strong marketplace/e-commerce portfolio and a partner who consistently backs commerce infrastructure.",
+  "source": "https://stride.vc/"
+ },
+ {
+  "firm": "MAGIC Fund",
+  "type": "Micro-VC",
+  "website": "https://www.magic.fund",
+  "hq": "Los Angeles, CA",
+  "category": [
+   "Commerce",
+   "E-Commerce",
+   "B2B SaaS",
+   "Consumer",
+   "Retail"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "Founder-collective micro-fund; small pre-seed/seed checks; 100+ companies",
+  "leads_rounds": false,
+  "thesis": "Built by repeat founders; backs pre-seed/seed across fintech, retail, e-commerce and vertical SaaS globally.",
+  "relevant_portfolio": [
+   "ORDA \u2014 restaurant commerce/POS software",
+   "Retail, e-commerce and vertical-SaaS portfolio across 100+ companies",
+   "Global network of founder-GPs sourcing commerce deals"
+  ],
+  "best_partner": {
+   "name": "Troy Osinoff",
+   "title": "General Partner",
+   "focus": "DTC / e-commerce growth",
+   "why_this_partner": "Founder of e-commerce growth agency JUICE; directly operates in the Amazon/Shopify brand-marketing world ReRoute serves"
+  },
+  "fit_score": 70,
+  "fit_rationale": "Founder-run micro-fund with real DTC/e-commerce operators and a retail/commerce portfolio, though it co-invests more than it leads.",
+  "source": "https://www.magic.fund/"
+ },
+ {
+  "firm": "UpHonest Capital",
+  "type": "Micro-VC",
+  "website": "https://www.uphonestcapital.com",
+  "hq": "Palo Alto, CA",
+  "category": [
+   "E-Commerce",
+   "Consumer",
+   "B2B SaaS",
+   "AI"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "Seed / Pre-A / Series A; 400+ portfolio companies; cross-border US\u2013Asia",
+  "leads_rounds": false,
+  "thesis": "Early-stage fund with explicit 'new e-commerce' and 'new brand' focus; many companies graduate to a16z/Sequoia/Accel.",
+  "relevant_portfolio": [
+   "Instacart \u2014 grocery marketplace",
+   "Hims & Hers \u2014 DTC health commerce",
+   "Lime \u2014 mobility marketplace"
+  ],
+  "best_partner": {
+   "name": "Wei Guo",
+   "title": "Founding Partner",
+   "focus": "Consumer tech, new e-commerce and brands",
+   "why_this_partner": "Runs UpHonest's new-e-commerce thesis and has an established commerce portfolio to plug ReRoute into"
+  },
+  "fit_score": 70,
+  "fit_rationale": "Names 'new e-commerce' as a core sector and holds a commerce/consumer portfolio, though typically co-invests rather than leads.",
+  "source": "https://www.uphonestcapital.com/portfolios"
+ },
+ {
+  "firm": "Crush Ventures",
+  "type": "Micro-VC",
+  "website": "https://crush.ventures",
+  "hq": "Los Angeles, CA",
+  "category": [
+   "Commerce",
+   "Consumer",
+   "Retail"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "$1M\u2013$5M initial checks (up to ~$20M); ~25\u201328 company portfolio",
+  "leads_rounds": false,
+  "thesis": "Venture arm of Crush Music investing at the intersection of media, culture and commerce \u2014 how brands and artists engage and monetize fans.",
+  "relevant_portfolio": [
+   "Dolce Glow \u2014 DTC beauty brand",
+   "Big Champagne \u2014 commerce/media data (acquired by Live Nation)",
+   "Superlayer \u2014 consumer/commerce platform"
+  ],
+  "best_partner": {
+   "name": "Daniel Kruchkow",
+   "title": "CMO & Head of Early-Stage Investments",
+   "focus": "Early-stage consumer, media and commerce",
+   "why_this_partner": "Runs Crush's early-stage deal sourcing and commerce/brand investing \u2014 the point person for a brand-monetization tool"
+  },
+  "fit_score": 66,
+  "fit_rationale": "Media-and-commerce seed investor with a consumer-brand portfolio; adjacent to ReRoute but more brand/culture than commerce infrastructure.",
+  "source": "https://crush.ventures/"
+ },
+ {
+  "firm": "BrandProject",
+  "type": "Studio",
+  "website": "https://www.brandproject.com",
+  "hq": "Toronto, ON",
+  "category": [
+   "Consumer",
+   "E-Commerce",
+   "Commerce",
+   "Retail"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "Seed venture studio + fund; 30+ founders backed, 9 acquisitions",
+  "leads_rounds": true,
+  "thesis": "Venture studio that co-builds and seeds digital consumer brands with hands-on operating support from experienced brand builders.",
+  "relevant_portfolio": [
+   "Our Place \u2014 DTC cookware e-commerce brand",
+   "Daily Harvest \u2014 DTC food commerce",
+   "Ritual \u2014 DTC supplements brand"
+  ],
+  "best_partner": {
+   "name": "Andrew Black",
+   "title": "Founder & Managing Partner",
+   "focus": "Digital consumer brands / commerce",
+   "why_this_partner": "Built and scaled DTC commerce brands (ex-Virgin, LEGO, Nike) \u2014 understands the marketplace revenue leakage ReRoute recaptures"
+  },
+  "fit_score": 66,
+  "fit_rationale": "Seed builder of DTC/commerce brands that live on marketplaces; strong consumer-commerce fit though more brand-building than B2B SaaS.",
+  "source": "https://www.vcsheet.com/fund/brandproject"
+ },
+ {
+  "firm": "TheVentureCity",
+  "type": "VC",
+  "website": "https://www.theventurecity.com",
+  "hq": "Miami, FL",
+  "category": [
+   "E-Commerce",
+   "Commerce",
+   "B2B SaaS",
+   "AI",
+   "Marketplace"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "~$180M AUM; pre-seed\u2013Series A; data-driven; Miami/Madrid/SF/S\u00e3o Paulo",
+  "leads_rounds": false,
+  "thesis": "Data-driven, product-led early-stage fund backing AI-defensible software, commerce and consumer companies globally.",
+  "relevant_portfolio": [
+   "Sidekick \u2014 consumer fintech",
+   "Moonflow \u2014 commerce/collections SaaS",
+   "Data-and-AI-first software across commerce and consumer sectors"
+  ],
+  "best_partner": {
+   "name": "Laura Gonz\u00e1lez-Est\u00e9fani",
+   "title": "Founder & CEO / General Partner",
+   "focus": "Product- and data-led consumer & commerce tech",
+   "why_this_partner": "Ex-eBay and Facebook growth leader \u2014 deep marketplace-platform background relevant to ReRoute's data moat"
+  },
+  "fit_score": 66,
+  "fit_rationale": "Data/AI-first early-stage fund with a founder rooted in marketplace platforms (eBay), a reasonable fit for ReRoute's applied-AI commerce angle.",
+  "source": "https://www.theventurecity.com/"
+ },
+ {
+  "firm": "Sonoma Brands Capital",
+  "type": "VC",
+  "website": "https://www.sonomabrands.com",
+  "hq": "Sonoma, CA",
+  "category": [
+   "Consumer",
+   "E-Commerce",
+   "Commerce"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "Early to growth checks into consumer brands across physical and digital commerce",
+  "leads_rounds": true,
+  "thesis": "Consumer-economy investor building brands from early positioning through supply chain, marketing and omnichannel distribution.",
+  "relevant_portfolio": [
+   "KRAVE Jerky \u2014 founder's consumer brand (sold to Hershey)",
+   "Consumer/e-commerce brands scaled across DTC and retail",
+   "Supply-chain and commercialization support for portfolio brands"
+  ],
+  "best_partner": {
+   "name": "Jon Sebastiani",
+   "title": "Founder & Managing Partner",
+   "focus": "Consumer brands and commerce",
+   "why_this_partner": "Founder-operator who scaled a consumer brand across marketplaces and retail; understands where reseller/channel margin leaks"
+  },
+  "fit_score": 64,
+  "fit_rationale": "Consumer-commerce investor spanning physical and digital channels; brand-side empathy for ReRoute but more brand-equity than commerce-software focused.",
+  "source": "https://www.sonomabrands.com/investments/"
+ },
+ {
+  "firm": "Morrison Seger Venture Capital Partners",
+  "type": "Micro-VC",
+  "website": "https://www.morrisonseger.com",
+  "hq": "Dallas, TX",
+  "category": [
+   "Consumer",
+   "B2B SaaS",
+   "Commerce",
+   "Marketplace"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "Seed checks (e.g., $1.8M into BirdDog); CPG-to-SaaS; founded 2022",
+  "leads_rounds": true,
+  "thesis": "Invests in emerging companies from CPG to SaaS, spanning consumer goods, software, logistics and marketplaces.",
+  "relevant_portfolio": [
+   "BirdDog \u2014 hunt-booking marketplace",
+   "G.O.A.T. Fuel \u2014 CPG beverage brand",
+   "Harbor \u2014 software"
+  ],
+  "best_partner": {
+   "name": "Rogers Healy",
+   "title": "Founder",
+   "focus": "Consumer, marketplaces and SaaS",
+   "why_this_partner": "Serial entrepreneur investing across CPG and marketplace software; open to commerce-enablement seed bets"
+  },
+  "fit_score": 64,
+  "fit_rationale": "Seed fund spanning consumer and marketplace software; plausible ReRoute backer though broad, generalist mandate.",
+  "source": "https://www.morrisonseger.com/ourteam"
+ },
+ {
+  "firm": "Eka Ventures",
+  "type": "VC",
+  "website": "https://www.ekavc.com",
+  "hq": "London, UK",
+  "category": [
+   "Consumer",
+   "E-Commerce",
+   "Commerce",
+   "Marketplace",
+   "B2B SaaS"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "Pre-seed/seed; Fund I ~\u00a395M, Fund II \u20ac91.5M (2026)",
+  "leads_rounds": true,
+  "thesis": "Backs category-defining consumer-technology companies, including sustainable-consumption and commerce platforms across the UK.",
+  "relevant_portfolio": [
+   "Gousto \u2014 recipe-box e-commerce (scaled DTC)",
+   "Bloom & Wild \u2014 DTC flowers e-commerce",
+   "Consumer marketplaces and commerce-tech"
+  ],
+  "best_partner": {
+   "name": "Camilla Dolan",
+   "title": "Co-founding Partner",
+   "focus": "Consumer technology and commerce",
+   "why_this_partner": "Early backer of scaled consumer-commerce companies (Gousto, Bloom & Wild); understands DTC-vs-marketplace economics"
+  },
+  "fit_score": 62,
+  "fit_rationale": "Consumer-commerce seed lead with a strong DTC/e-commerce track record, though its impact/sustainability lens is broader than ReRoute's core.",
+  "source": "https://www.ekavc.com/"
+ },
+ {
+  "firm": "Helium-3 Ventures",
+  "type": "Micro-VC",
+  "website": "https://www.helium-3ventures.com",
+  "hq": "New York, NY",
+  "category": [
+   "E-Commerce",
+   "Retail",
+   "Marketplace",
+   "B2B SaaS",
+   "Commerce"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "$100K\u2013$5M ($1.5M sweet spot); seed & pre-seed",
+  "leads_rounds": false,
+  "thesis": "Seed fund backing web marketplaces, SaaS platforms, retail/e-commerce, fintech and manufacturing technology.",
+  "relevant_portfolio": [
+   "Web-marketplace and retail/e-commerce software at seed stage",
+   "Payments and merchant-services companies",
+   "AI/data and manufacturing-modernization bets"
+  ],
+  "best_partner": {
+   "name": "David Hendrickson",
+   "title": "Co-founder & Managing Partner",
+   "focus": "Software, marketplaces and retail/e-commerce",
+   "why_this_partner": "Co-runs a seed thesis that explicitly names web marketplaces and retail/e-commerce software"
+  },
+  "fit_score": 62,
+  "fit_rationale": "Seed fund that lists retail/e-commerce and web marketplaces as target sectors, matching ReRoute's category.",
+  "source": "https://www.helium-3ventures.com/"
+ },
+ {
+  "firm": "District Ventures Capital",
+  "type": "VC",
+  "website": "https://www.districtventurescapital.com",
+  "hq": "Calgary, AB",
+  "category": [
+   "Consumer",
+   "E-Commerce",
+   "Commerce"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "Seed\u2013Series B; Funds I & II ~$100M+; food/bev, health & wellness, beauty CPG",
+  "leads_rounds": true,
+  "thesis": "Invests in and commercializes consumer CPG brands, adding marketing, programming and retail-distribution support.",
+  "relevant_portfolio": [
+   "Huha \u2014 DTC underwear brand",
+   "Canadian food, beverage, health and beauty CPG brands scaled into national retail and e-commerce distribution"
+  ],
+  "best_partner": {
+   "name": "Arlene Dickinson",
+   "title": "General Partner",
+   "focus": "Consumer CPG brands and commercialization",
+   "why_this_partner": "CPG/marketing operator (Dragons' Den) who lives the retail-and-marketplace distribution problem ReRoute addresses"
+  },
+  "fit_score": 60,
+  "fit_rationale": "Consumer-brand seed lead focused on getting products into retail and online channels; adjacent but more brand/CPG than commerce software.",
+  "source": "https://www.districtventurescapital.com/about"
+ },
+ {
+  "firm": "Branded Hospitality Ventures",
+  "type": "VC",
+  "website": "https://branded.global",
+  "hq": "New York, NY",
+  "category": [
+   "Commerce",
+   "Retail",
+   "E-Commerce",
+   "Consumer",
+   "Supply Chain"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "$100K\u2013$1M (sweet spot ~$250K); pre-seed\u2013Series A",
+  "leads_rounds": false,
+  "thesis": "Invests in and accelerates technology and emerging brands across food service, hospitality, retail and e-commerce.",
+  "relevant_portfolio": [
+   "Ottonomy.IO \u2014 autonomous delivery-robot fleets",
+   "Mr Bing \u2014 CPG sauce brand selling DTC and retail",
+   "Order-ahead / commerce platforms for food and hospitality operators"
+  ],
+  "best_partner": {
+   "name": "Jimmy Frischling",
+   "title": "Founder & Managing Partner",
+   "focus": "Commerce, hospitality and retail technology",
+   "why_this_partner": "Runs the investment side of a hospitality-and-retail-tech platform; comfortable with commerce-enablement software bets"
+  },
+  "fit_score": 58,
+  "fit_rationale": "Active pre-seed/seed commerce-and-retail-tech investor, though its center of gravity is hospitality/food-service rather than Amazon-style marketplaces.",
+  "source": "https://branded.global/"
+ },
+ {
+  "firm": "Quest Venture Partners",
+  "type": "Micro-VC",
+  "website": "https://www.questvp.com",
+  "hq": "Palo Alto, CA",
+  "category": [
+   "E-Commerce",
+   "Marketplace",
+   "Commerce",
+   "B2B SaaS",
+   "Consumer"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "$300K\u2013$1.5M ($500K typical) seed checks; ~83 companies; founded 2007",
+  "leads_rounds": false,
+  "thesis": "Early-stage fund listing E-Commerce & Marketplaces among its core focus areas alongside enterprise software, consumer and fintech.",
+  "relevant_portfolio": [
+   "Amplitude \u2014 product-analytics platform used by commerce teams (IPO)",
+   "Focus on E-Commerce & Marketplaces plus consumer apps",
+   "Enterprise and consumer software portfolio across ~80 companies"
+  ],
+  "best_partner": {
+   "name": "Marcus Ogawa",
+   "title": "Managing Partner",
+   "focus": "Consumer, e-commerce and enterprise software",
+   "why_this_partner": "Co-runs a fund that explicitly targets e-commerce and marketplaces at seed with operator experience"
+  },
+  "fit_score": 62,
+  "fit_rationale": "Names e-commerce and marketplaces as core focus areas and writes seed checks, though its recent portfolio skews to broader software.",
+  "source": "https://www.questvp.com/"
+ },
+ {
+  "firm": "Two Culture Capital",
+  "type": "Micro-VC",
+  "website": "https://www.twoculturecap.com",
+  "hq": "Dublin, IE",
+  "category": [
+   "Consumer",
+   "Commerce",
+   "B2B SaaS",
+   "Marketplace"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "Seed to early-stage; ~38 companies; invests US (NY/SF) and India",
+  "leads_rounds": false,
+  "thesis": "Seed-to-early-stage firm investing across consumer, fintech/commerce infrastructure and enterprise IT in the US and Asia.",
+  "relevant_portfolio": [
+   "Klarna \u2014 checkout/BNPL powering online commerce",
+   "Wise \u2014 cross-border payments",
+   "Consumer and commerce-adjacent software"
+  ],
+  "best_partner": {
+   "focus": "Consumer and commerce-infrastructure investing",
+   "why_this_partner": "Two Culture backs consumer-commerce and payments infrastructure at seed, the layer ReRoute plugs into"
+  },
+  "fit_score": 58,
+  "fit_rationale": "Seed investor with consumer and commerce-infrastructure exposure (Klarna); a broader, more opportunistic fit than the pure retail-tech funds.",
+  "source": "https://www.crunchbase.com/organization/two-culture-capital"
+ }
+]

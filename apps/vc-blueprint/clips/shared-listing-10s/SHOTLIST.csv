@@ -1,0 +1,10 @@
+start_seconds,end_seconds,action,characters,camera
+0,1.2,"Quail operates one offer on one product page","CH01","Stable medium-wide"
+1.2,4.6,"Two chickens plus masked and counterfeit birds arrive sequentially","CH01;CH02-A;CH02-B;CH03A;CH03B","Same wide; subtle push-in"
+4.6,5.2,"Offers settle; sellers notice each other","Same five","Wide; pause"
+5.2,5.8,"Serious quail eye glance","CH01","Hard-cut close-up"
+5.8,6.4,"Derpy chicken delayed blink","CH02","Hard-cut close-up"
+6.4,7,"Masked bird side-eye","CH03A","Hard-cut close-up"
+7,7.6,"Counterfeit bird awkward glance","CH03B","Hard-cut close-up"
+7.6,8.2,"Four diagonal eye panels together","CH01;CH02;CH03A;CH03B","Composited split-panel hold"
+8.2,10,"Snap back to same listing and five sellers; offer nudge","Same five","Original wide framing; hold"

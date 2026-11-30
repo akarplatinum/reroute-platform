@@ -1,0 +1,13 @@
+{
+  "seconds": 13,
+  "fps": 24,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "settlement_events": 1,
+  "voiceover": false,
+  "provider_calls": 0,
+  "sha256": "678a19346b7e6fb2b4eadd3483b5aa1c7dfa97bb7cf61169047a5971d70c1efa",
+  "render_seconds": 21.8
+}

@@ -1,0 +1,60 @@
+{
+  "status": "test prepared; not yet accepted",
+  "baseline": "../founder-cut-v5/reroute-founder-v5.mp4",
+  "test": "reroute-motion-test-v1.mp4",
+  "notes": [
+    {
+      "feedback": "Wings look like face tumors",
+      "cause": "single ovoid head/body; wing too close to face",
+      "change": "separate head, neck, torso; low attached wing",
+      "check": "full-size neutral and reach silhouette review; shoulder below head"
+    },
+    {
+      "feedback": "Arms feel frozen or arbitrary",
+      "cause": "fixed resting shape plus periodic flapping",
+      "change": "two-link constrained reach with a reason and contact",
+      "check": "101 fixed-length samples; inspect payout catch and return"
+    },
+    {
+      "feedback": "Movement lacks life",
+      "cause": "synchronized loops and teleport without weight",
+      "change": "eye lead, delayed head/body response, landing compression and feather follow-through",
+      "check": "compare 4.4/4.74/5.05/5.4 and 6.6s frames plus playback"
+    },
+    {
+      "feedback": "Background/detail too weak",
+      "cause": "flat white field without environment or hierarchy",
+      "change": "subdued seller-floor set, perspective, contact shadows, warmer product card",
+      "check": "character separation and catalog readability at full frame"
+    },
+    {
+      "feedback": "Are we learning from reviews?",
+      "cause": "notes not reliably linked to reusable fixes and acceptance",
+      "change": "fixed test contract, source, before/after and independent critique together",
+      "check": "do not promote rig until Sean approves; record failures instead of calling them learned"
+    },
+    {
+      "feedback": "Independent review: arriving crest intersects catalog panel",
+      "cause": "arrival height was not constrained against the UI above",
+      "change": "reduce arrival drop145px to36px, constrain crest clearance",
+      "check": "conservative head bound leaves >12px below catalog at arrival; rerender contact sheet and test"
+    }
+  ],
+  "motion_timing_seconds": {
+    "payout_launch": 0.98,
+    "payout_contact": 1.83,
+    "portal_anticipation": 3.75,
+    "arrival_start": 4.15,
+    "foot_contact": 4.7,
+    "original_eye_notice": 5.04,
+    "original_head_response": 5.2,
+    "original_body_response": 5.36,
+    "newcomer_eye_response": 6.28,
+    "newcomer_head_response": 6.46,
+    "glare_original": 7,
+    "glare_newcomer": 7.48
+  },
+  "model_weights_trained": false,
+  "provider_calls": 0,
+  "review_revision": "arrival clearance and mirrored head response corrected before delivery"
+}

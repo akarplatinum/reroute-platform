@@ -35,9 +35,18 @@ reroute-platform/
 │   │   └── nuxt.config.ts
 │   ├── api-gateway/      # Main API (Cerebro-OS)
 │   │   └── src/          # 14 TypeScript files
-│   └── python-tools/     # Intelligence Engine
-│       ├── mining/       # Product discovery & analysis
-│       └── requirements.txt
+│   ├── python-tools/     # Intelligence Engine
+│   │   ├── mining/       # Product discovery & analysis
+│   │   └── requirements.txt
+│   ├── vc-crm/           # Investor CRM
+│   │   ├── server.js     # Local Node server
+│   │   ├── data/         # VCs, pipeline, intros
+│   │   └── sync/         # D1 sync scripts
+│   ├── vc-blueprint/     # VC Demo Materials
+│   │   ├── handoff/      # Current creative direction
+│   │   └── preproduction/ # Story, scripts, storyboards
+│   └── video-production/ # Multi-Agent Video
+│       └── coordination/ # Agent orchestration
 ├── workers/              # 13 Specialized Cloudflare Workers
 │   ├── asin-miner/       # Discover ASINs by brand
 │   ├── bsr-estimator/    # Sales estimation
@@ -89,6 +98,21 @@ pnpm deploy:workers   # Just workers
 3. **CRM** (`/crm`) - Unified entity store for brands, resellers, investors
 4. **Portal** (`/portal`) - Reseller network management and MAP enforcement
 5. **Admin** (`/admin`) - System health, worker status, database monitoring
+
+**Additional Apps:**
+
+6. **VC CRM** (`apps/vc-crm`) - Investor management system (VCs + angels), scoring, warm intro generation
+   - Local Node server on port 4317
+   - D1 schemas: fundraising ops, investors, intros, spend
+   - Claude on Bedrock for intro generation
+   
+7. **VC Blueprint** (`apps/vc-blueprint`) - VC demo and pitch materials
+   - Current creative direction and scripts
+   - Video storyboards and assets
+   
+8. **Video Production** (`apps/video-production`) - Multi-agent video coordination
+   - Agent orchestration for video generation
+   - GitHub + R2 integration
 
 **AI Command Palette:**
 - Press **CMD+K** anywhere to open

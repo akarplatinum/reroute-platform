@@ -1,0 +1,519 @@
+{
+  "investors": [
+    {
+      "firm": "Construct Capital",
+      "type": "VC",
+      "website": "https://www.constructcap.com",
+      "hq": "Washington, DC / San Francisco, CA",
+      "category": ["Supply Chain", "Logistics", "B2B SaaS", "AI"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$2M–$10M",
+      "leads_rounds": true,
+      "thesis": "Backs the transformation of 'foundational industries' — manufacturing, transportation, supply chain and logistics — that have been historically underfunded, pairing capital with deep operational support. Software modernizing legacy supply-chain and commerce operations is squarely in their wheelhouse.",
+      "relevant_portfolio": [
+        "Veho — last-mile logistics / delivery network for e-commerce brands",
+        "BackOps — logistics operating system automating back-office ops",
+        "Kinetic — automotive/industrial ops technology"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Dayna Grayson",
+        "title": "Co-founder & Managing Partner",
+        "focus": "Supply chain, logistics, industrial and deep-tech software",
+        "why_this_partner": "Former NEA partner who has spent her career backing software that rewires physical/industrial and supply-chain operations; ReRoute's marketplace-orchestration angle fits her thesis on modernizing foundational commerce infrastructure.",
+        "linkedin": "https://www.linkedin.com/in/daynagrayson",
+        "twitter_x": "https://twitter.com/daynagrayson"
+      },
+      "other_partners": [
+        {"name": "Rachel Holt", "title": "Co-founder & Managing Partner", "focus": "Operations scaling, mobility and logistics (ex-Uber US/Canada Rides)"}
+      ],
+      "fit_score": 74,
+      "fit_rationale": "Core supply-chain/logistics thesis and a stated appetite for software modernizing commerce operations. ReRoute is pure SaaS rather than the industrial/hardware-heavy plays Construct sometimes favors, so a strong adjacency rather than dead-center.",
+      "source": "constructcap.com; TechCrunch; Failory supply-chain VC list; Crunchbase"
+    },
+    {
+      "firm": "1984 Ventures",
+      "type": "VC",
+      "website": "https://www.1984.vc",
+      "hq": "San Francisco, CA",
+      "category": ["Commerce", "E-Commerce", "Logistics", "Marketplace", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$500K–$3M",
+      "leads_rounds": true,
+      "thesis": "Deliberately backs software attacking large, 'unsexy' real-world industries — logistics, e-commerce, marketplaces, business back-office and finance — rather than hyped sectors. A near-perfect thematic match for ReRoute's marketplace-operations software.",
+      "relevant_portfolio": [
+        "Syrup — logistics/supply-chain operations platform",
+        "Postscript — SMS marketing for Shopify/e-commerce brands",
+        "Shelf Engine — inventory optimization for retail/grocery"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Ramy Adeeb",
+        "title": "Founder & Managing Partner",
+        "focus": "Software for overlooked, legacy real-world industries (logistics, commerce, back office)",
+        "why_this_partner": "Built the entire 1984 thesis around applying technology to antiquated commerce and logistics workflows — exactly the revenue-recapture, channel-control problem ReRoute addresses for consumer brands.",
+        "linkedin": "https://www.linkedin.com/in/ramyadeeb",
+        "twitter_x": "https://twitter.com/ramy"
+      },
+      "other_partners": [],
+      "fit_score": 80,
+      "fit_rationale": "Explicit focus on logistics, e-commerce and marketplace software in unsexy industries; leads pre-seed/seed with checks that fit a $2.5M round. One of the cleanest thesis matches in this segment.",
+      "source": "1984.vc; vcsheet.com; CB Insights; f4.fund"
+    },
+    {
+      "firm": "Project A Ventures",
+      "type": "VC",
+      "website": "https://www.project-a.vc",
+      "hq": "Berlin, Germany / London, UK",
+      "category": ["Commerce", "E-Commerce", "Supply Chain", "B2B SaaS", "Marketplace"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$10M",
+      "leads_rounds": true,
+      "thesis": "Leading European early-stage investor with explicit focus areas in commerce, supply chain, enterprise software and data infrastructure, backed by a 140-person operational platform team. Deep track record in digital commerce and supply-chain operations.",
+      "relevant_portfolio": [
+        "sennder — digital freight forwarding / logistics marketplace",
+        "SellerX — Amazon marketplace brand aggregator (direct marketplace-operations relevance)",
+        "Spryker — enterprise commerce platform / composable commerce"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Uwe Horstmann",
+        "title": "General Partner & Co-founder",
+        "focus": "Commerce, marketplaces, supply chain and B2B software",
+        "why_this_partner": "Co-founded Project A and has led its commerce and supply-chain investing; portfolio like SellerX and sennder shows direct comfort with marketplace-operations and channel-economics businesses like ReRoute.",
+        "linkedin": "https://www.linkedin.com/in/uwehorstmann",
+        "twitter_x": "https://twitter.com/uhorstmann"
+      },
+      "other_partners": [
+        {"name": "Florian Heinemann", "title": "General Partner & Co-founder", "focus": "Digital commerce, marketing analytics, marketplaces"}
+      ],
+      "fit_score": 80,
+      "fit_rationale": "Direct portfolio in Amazon-marketplace brand economics (SellerX), digital freight (sennder) and commerce platforms (Spryker). Strong thesis fit; the only friction is geography (Europe-centric, though they invest in the US selectively).",
+      "source": "project-a.vc; Sifted; PitchBook; Crunchbase"
+    },
+    {
+      "firm": "Cherry Ventures",
+      "type": "VC",
+      "website": "https://www.cherry.vc",
+      "hq": "Berlin, Germany / London, UK",
+      "category": ["Marketplace", "Logistics", "Supply Chain", "E-Commerce", "Consumer"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$1M–$10M",
+      "leads_rounds": true,
+      "thesis": "Operator-led European seed firm (team built Zalando, Spotify) with named focus areas in Marketplaces, Logistics & Supply Chain, and Consumer Internet. Strong pattern of backing commerce and logistics operators.",
+      "relevant_portfolio": [
+        "Forto — digital freight forwarding / supply-chain logistics",
+        "SellerX — Amazon marketplace brand aggregator (marketplace-operations relevance)",
+        "Flink — instant commerce / retail operations"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Filip Dames",
+        "title": "Founding Partner",
+        "focus": "Marketplaces, commerce, logistics and supply chain",
+        "why_this_partner": "Ex-Zalando operator who leads Cherry's commerce and marketplace investing; backed Forto and SellerX, showing direct affinity for the marketplace-economics and channel-control problem ReRoute solves.",
+        "linkedin": "https://www.linkedin.com/in/filipdames",
+        "twitter_x": "https://twitter.com/filipdames"
+      },
+      "other_partners": [
+        {"name": "Christian Meermann", "title": "Founding Partner", "focus": "Consumer, commerce, marketplaces"}
+      ],
+      "fit_score": 78,
+      "fit_rationale": "Explicit marketplaces + logistics/supply-chain focus and a marketplace-aggregator portfolio (SellerX, Forto). Very strong thematic fit; primarily European in geographic focus.",
+      "source": "cherry.vc; NFX Signal; parsers.vc; Foundersuite"
+    },
+    {
+      "firm": "Speedinvest",
+      "type": "VC",
+      "website": "https://www.speedinvest.com",
+      "hq": "Vienna, Austria (offices Berlin, London, Munich, Paris)",
+      "category": ["Marketplace", "Supply Chain", "B2B SaaS", "AI", "Consumer"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "€600K–€2.5M",
+      "leads_rounds": true,
+      "thesis": "One of Europe's most active seed investors with dedicated sector teams including 'Marketplaces & Consumer' and 'Industrial Tech.' Backs commerce, marketplace and operations software at pre-seed/seed with a large operational platform.",
+      "relevant_portfolio": [
+        "Wayflyer — revenue-based financing for e-commerce brands (commerce-economics relevance)",
+        "TIER Mobility — mobility/logistics operations at scale",
+        "Bitpanda — consumer marketplace/platform"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Mathias Ockenfels",
+        "title": "General Partner, Marketplaces & Consumer",
+        "focus": "Marketplaces, network-effects businesses, digital commerce",
+        "why_this_partner": "Leads Speedinvest's Marketplaces & Consumer practice and publishes its marketplace scorecard; ReRoute's marketplace-orchestration and channel-control model maps directly to his investment focus.",
+        "linkedin": "https://www.linkedin.com/in/mathiasockenfels",
+        "twitter_x": "https://twitter.com/ockenfels"
+      },
+      "other_partners": [
+        {"name": "Oliver Holle", "title": "CEO & Managing Partner", "focus": "Firm strategy, deep tech, B2B"}
+      ],
+      "fit_score": 76,
+      "fit_rationale": "Dedicated marketplaces and industrial-tech teams, active seed leader with checks fitting a $2.5M round. Strong commerce-ops thesis; Europe-weighted but invests broadly.",
+      "source": "speedinvest.com; TechCrunch; Sifted; Silicon Canals"
+    },
+    {
+      "firm": "Eclipse Ventures",
+      "type": "VC",
+      "website": "https://eclipse.capital",
+      "hq": "Palo Alto, CA",
+      "category": ["Supply Chain", "Logistics", "B2B SaaS", "AI"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$5M–$15M",
+      "leads_rounds": true,
+      "thesis": "Full-stack industrial-technology investor 'reinventing physical industries' — manufacturing, supply chain, logistics, transportation — by combining hardware, software and data. Supply-chain and logistics software is a central pillar.",
+      "relevant_portfolio": [
+        "Bright Machines — software-defined manufacturing/supply-chain automation",
+        "Cheetah — supply-chain / distribution technology for food",
+        "Fictiv — distributed manufacturing supply-chain platform"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Lior Susan",
+        "title": "Founder & Managing Partner",
+        "focus": "Physical industries — supply chain, manufacturing, logistics, transportation",
+        "why_this_partner": "Founded Eclipse around modernizing supply-chain and industrial operations; a software layer that recaptures brand revenue across marketplaces fits his 'digitize physical commerce' worldview.",
+        "linkedin": "https://www.linkedin.com/in/liorsusan",
+        "twitter_x": "https://twitter.com/liorsusan"
+      },
+      "other_partners": [],
+      "fit_score": 70,
+      "fit_rationale": "Deep supply-chain/logistics thesis and seed activity, but Eclipse leans toward hardware+software full-stack industrial bets and writes larger seed checks; ReRoute is pure marketplace SaaS, making this a solid adjacency.",
+      "source": "eclipse.capital; Manufacturing Dive; vcsheet.com; Tracxn"
+    },
+    {
+      "firm": "Picus Capital",
+      "type": "VC",
+      "website": "https://www.picuscap.com",
+      "hq": "Munich, Germany",
+      "category": ["E-Commerce", "Logistics", "B2B SaaS", "AI", "Fintech"],
+      "stages": ["Pre-seed", "Seed", "Series A"],
+      "check_size": "$500K–$5M",
+      "leads_rounds": true,
+      "thesis": "Long-term early-stage investor with named verticals in e-commerce and logistics & mobility, starting at pre-seed/seed. Backs software that reorganizes commerce fulfillment and operations.",
+      "relevant_portfolio": [
+        "Hive — fulfillment and shipping operations for online merchants",
+        "Pulsar — real-time analytics for manufacturing/operations",
+        "Deel — global operations/back-office platform"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Robin Godenrath",
+        "title": "Managing Director & Co-founder",
+        "focus": "E-commerce, logistics, B2B software",
+        "why_this_partner": "Co-leads Picus's early-stage commerce and logistics investing (e.g., fulfillment platform Hive); ReRoute's marketplace-operations software is in his commerce/logistics lane.",
+        "linkedin": "https://www.linkedin.com/in/robin-godenrath",
+        "twitter_x": ""
+      },
+      "other_partners": [
+        {"name": "Oliver Heinrich", "title": "Managing Director & Co-founder", "focus": "B2B software, fintech, deep tech"}
+      ],
+      "fit_score": 74,
+      "fit_rationale": "Explicit e-commerce and logistics verticals with a fulfillment-ops portfolio (Hive) and pre-seed/seed entry. Strong commerce-ops adjacency; Europe-based.",
+      "source": "picuscap.com; PitchBook; Crunchbase; Tracxn"
+    },
+    {
+      "firm": "Lorimer Ventures",
+      "type": "Micro-VC",
+      "website": "https://www.lorimerventures.com",
+      "hq": "Brooklyn, NY",
+      "category": ["Commerce", "Logistics", "Supply Chain", "B2B SaaS", "Fintech"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$250K–$1M",
+      "leads_rounds": false,
+      "thesis": "Operator-led inception-stage fund (only companies with <$1.5M raised) with named focus areas in Fintech & Commerce Tools and Industrial Automation Software (manufacturing, supply chain, logistics). NYC operator LP network provides hands-on GTM support.",
+      "relevant_portfolio": [
+        "Web/mobile commerce tooling companies (stated Commerce Tools focus)",
+        "Industrial automation / supply-chain software startups (stated focus vertical)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Zach Magdovitz",
+        "title": "Co-founder & General Partner",
+        "focus": "Commerce tools, B2B software, GTM",
+        "why_this_partner": "Ex-Attentive and Yext PM whose fund explicitly targets commerce tools and supply-chain/logistics automation software; ReRoute sits at that intersection, and Lorimer's operator LPs can source brand customers.",
+        "linkedin": "https://www.linkedin.com/in/zachmagdovitz",
+        "twitter_x": ""
+      },
+      "other_partners": [
+        {"name": "Stephan Cizmar", "title": "Co-founder & General Partner", "focus": "Commerce, enterprise software (ex-Yext Corp Strategy)"}
+      ],
+      "fit_score": 74,
+      "fit_rationale": "Named focus on commerce tools plus supply-chain/logistics automation software, inception-stage checks that fit a first close, and operator LPs useful for brand GTM. Small checks mean they co-invest rather than lead.",
+      "source": "lorimerventures.com; vcsheet.com; Crunchbase; f4.fund"
+    },
+    {
+      "firm": "Trucks Venture Capital",
+      "type": "Micro-VC",
+      "website": "https://www.trucks.vc",
+      "hq": "San Francisco, CA",
+      "category": ["Logistics", "Supply Chain", "AI", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$500K–$2M",
+      "leads_rounds": true,
+      "thesis": "Seed fund for the future of transportation and logistics; roughly a third of the portfolio touches trucking/freight, with a criterion of making transportation safer, cleaner and more accessible. Freight and logistics operations are core.",
+      "relevant_portfolio": [
+        "Gatik — autonomous B2B short-haul logistics",
+        "FreightWaves (ecosystem) — freight data & markets",
+        "Roadster — automotive commerce/retail software"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Reilly Brennan",
+        "title": "Founding General Partner",
+        "focus": "Transportation, logistics, freight and supply-chain technology",
+        "why_this_partner": "Has spent a decade investing at the seed stage in logistics and freight software; ReRoute's channel/distribution-control angle is adjacent to his supply-chain-operations interests.",
+        "linkedin": "https://www.linkedin.com/in/reillybrennan",
+        "twitter_x": "https://twitter.com/reillybrennan"
+      },
+      "other_partners": [
+        {"name": "Puneeth Meruva", "title": "Partner", "focus": "Transportation, robotics, logistics tech"}
+      ],
+      "fit_score": 66,
+      "fit_rationale": "Strong logistics/freight thesis and clean seed check sizes, but the fund centers on transportation/mobility hardware and freight rather than brand-side marketplace operations, so it's an adjacency stretch for ReRoute.",
+      "source": "trucks.vc; TechCrunch; NFX Signal; GTK Partners"
+    },
+    {
+      "firm": "Fontinalis Partners",
+      "type": "VC",
+      "website": "https://fontinalis.com",
+      "hq": "Detroit, MI / Boston, MA",
+      "category": ["Logistics", "Supply Chain", "AI", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed", "Series A"],
+      "check_size": "$250K–$5M",
+      "leads_rounds": true,
+      "thesis": "Early-stage 'next-generation mobility' investor (co-founded by Bill Ford) whose thesis explicitly spans logistics & supply-chain software, AI and enterprise SaaS enabling the efficient movement of goods.",
+      "relevant_portfolio": [
+        "Gatik — B2B short-haul autonomous logistics",
+        "FreightWaves — freight data/content platform",
+        "Robust.AI — industrial robotics for logistics/warehousing"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Chris Stallman",
+        "title": "Partner",
+        "focus": "Logistics & supply-chain software, enterprise SaaS, mobility",
+        "why_this_partner": "Leads Fontinalis's logistics/supply-chain software investing; ReRoute's goods-movement and channel-control software sits near his enterprise-SaaS-for-logistics focus.",
+        "linkedin": "https://www.linkedin.com/in/christopherstallman",
+        "twitter_x": "https://twitter.com/chrisstallman"
+      },
+      "other_partners": [
+        {"name": "Chris Cheever", "title": "Co-founder & Partner", "focus": "Mobility, logistics, transportation software"}
+      ],
+      "fit_score": 68,
+      "fit_rationale": "Explicit logistics & supply-chain software thesis with enterprise-SaaS appetite and pre-seed/seed activity. Mobility/transportation is their center of gravity, so ReRoute's marketplace-ops focus is adjacent rather than core.",
+      "source": "fontinalis.com; TechCrunch; FreightWaves; MichiganVCA"
+    },
+    {
+      "firm": "Ubiquity Ventures",
+      "type": "Micro-VC",
+      "website": "https://www.ubiquity.vc",
+      "hq": "Menlo Park, CA",
+      "category": ["AI", "B2B SaaS", "Supply Chain", "Logistics"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$500K–$2M",
+      "leads_rounds": true,
+      "thesis": "Seed-stage fund for 'software beyond the screen' — B2B companies applying AI and software to physical, real-world problems and operations, often pre-incorporation. Applied-AI-for-operations is the core mandate.",
+      "relevant_portfolio": [
+        "Halter — AI/IoT operations platform for livestock (real-world ops)",
+        "Revi — kiosk/online ordering operations for restaurants (commerce ops)",
+        "Croptide — sensing/AI for agriculture operations"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Sunil Nagaraj",
+        "title": "Founder & Managing Partner",
+        "focus": "Applied AI/ML to physical and operational problems",
+        "why_this_partner": "Built Ubiquity around backing technical founders applying AI to messy real-world operations; ReRoute's applied-AI marketplace orchestration for physical-goods brands fits his 'software beyond the screen' thesis.",
+        "linkedin": "https://www.linkedin.com/in/nagarajs",
+        "twitter_x": "https://twitter.com/nagarajs"
+      },
+      "other_partners": [],
+      "fit_score": 70,
+      "fit_rationale": "Applied-AI-for-real-world-operations mandate and clean seed checks map to ReRoute's applied-AI + physical-commerce nature. Ubiquity skews toward hardware/edge-ML, so pure marketplace SaaS is an adjacency.",
+      "source": "ubiquity.vc; TechCrunch; PR Newswire; Waveup"
+    },
+    {
+      "firm": "Fly Ventures",
+      "type": "Micro-VC",
+      "website": "https://www.fly.vc",
+      "hq": "Berlin, Germany (offices London, Paris, Zurich)",
+      "category": ["AI", "B2B SaaS", "Supply Chain", "Logistics"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "€1M–€4M",
+      "leads_rounds": true,
+      "thesis": "Seed fund backing deeply technical founders in enterprise and deep tech, with ~45% of investments in AI and ~35% in vertical applications and industrial tech, including operations and supply-chain automation.",
+      "relevant_portfolio": [
+        "Inato — clinical-trials marketplace (marketplace operations)",
+        "Salv — AML/transaction-monitoring operations software",
+        "Orbital Materials — applied AI foundation models"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Gabriel Matuschka",
+        "title": "Partner & Co-founder",
+        "focus": "Applied AI, vertical software, industrial/operations tech",
+        "why_this_partner": "Co-founded Fly and invests in vertical AI and industrial/operations software; ReRoute's applied-AI marketplace-operations layer aligns with his vertical-AI focus.",
+        "linkedin": "https://www.linkedin.com/in/matuschka",
+        "twitter_x": "https://twitter.com/matuschka"
+      },
+      "other_partners": [
+        {"name": "Marie Brayer", "title": "Partner", "focus": "Enterprise software, applied AI, vertical apps"},
+        {"name": "Fredrik Bergenlid", "title": "Partner", "focus": "Deep tech, enterprise AI"}
+      ],
+      "fit_score": 70,
+      "fit_rationale": "Vertical-AI and industrial/operations software focus with strong seed check sizes matches ReRoute's applied-AI-for-commerce-ops profile. Deep-tech lean and European base make it an adjacency.",
+      "source": "fly.vc; TechCrunch; Tech.eu; Vestbee"
+    },
+    {
+      "firm": "Seedcamp",
+      "type": "VC",
+      "website": "https://seedcamp.com",
+      "hq": "London, UK",
+      "category": ["Marketplace", "B2B SaaS", "AI", "Fintech", "Generalist"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$300K–$1.3M",
+      "leads_rounds": true,
+      "thesis": "Europe's original seed fund, backing large-market software across SaaS, marketplaces, fintech, and AI/ML. Marketplaces and B2B SaaS are historically strong fits and it leads ~70% of its deals.",
+      "relevant_portfolio": [
+        "wefox / marketplace-model companies (marketplaces focus)",
+        "Various B2B SaaS operations platforms across 550+ portfolio",
+        "AI/ML applied-software startups (stated focus)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Carlos Espinal",
+        "title": "Managing Partner",
+        "focus": "Marketplaces, B2B SaaS, network-effects businesses",
+        "why_this_partner": "Long-time Seedcamp partner who writes and invests heavily on marketplace dynamics; ReRoute's marketplace-orchestration model fits his area of expertise.",
+        "linkedin": "https://www.linkedin.com/in/carlosespinal",
+        "twitter_x": "https://twitter.com/cee"
+      },
+      "other_partners": [
+        {"name": "Reshma Sohoni", "title": "Co-founder & Managing Partner", "focus": "B2B SaaS, fintech, early-stage"}
+      ],
+      "fit_score": 70,
+      "fit_rationale": "Strong marketplaces + B2B SaaS thesis and lead-investor posture at pre-seed/seed. More generalist than supply-chain-specialized, and expanding US footprint, so a good but broad fit.",
+      "source": "seedcamp.com; Crunchbase News; TechCrunch; vcsheet.com"
+    },
+    {
+      "firm": "R7 Partners",
+      "type": "VC",
+      "website": "https://www.r7.partners",
+      "hq": "Chicago, IL / New York, NY",
+      "category": ["Supply Chain", "Logistics", "AI", "B2B SaaS"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$5M",
+      "leads_rounds": true,
+      "thesis": "Industrial-technology fund built on the thesis that 'intelligence is coming into the physical world' via AI and robotics, with explicit interest in supply chain and logistics — reinforced by hiring Flexport's former CRO as a partner.",
+      "relevant_portfolio": [
+        "Moddule — supply-chain platform (seed round participant)",
+        "Bloom Energy — industrial infrastructure (prior exit)",
+        "Industrial AI/robotics operations companies (core thesis)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Will Urban",
+        "title": "Partner",
+        "focus": "Supply chain & logistics technology (ex-Flexport CRO)",
+        "why_this_partner": "As Flexport's former Chief Revenue Officer he brings deep supply-chain/logistics operating knowledge to R7; ReRoute's marketplace-and-distribution-control problem maps to his commercial expertise.",
+        "linkedin": "https://www.linkedin.com/in/willurban",
+        "twitter_x": ""
+      },
+      "other_partners": [
+        {"name": "Tyler Engh", "title": "Founder & General Partner", "focus": "Industrial tech, hardtech, deep tech"}
+      ],
+      "fit_score": 66,
+      "fit_rationale": "Supply-chain interest plus a Flexport-veteran partner are pluses, but R7 centers on capex-heavy hardtech/industrial and physical AI, whereas ReRoute is pure marketplace SaaS — an adjacency held together by the logistics partner.",
+      "source": "r7.partners; vcsheet.com; Tracxn; Crunchbase"
+    },
+    {
+      "firm": "Maersk Growth",
+      "type": "VC",
+      "website": "https://www.maersk.com/growth",
+      "hq": "Copenhagen, Denmark",
+      "category": ["Supply Chain", "Logistics", "E-Commerce", "B2B SaaS"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$5M",
+      "leads_rounds": false,
+      "thesis": "Corporate venture arm of A.P. Moller–Maersk investing to digitize, democratize and decarbonize global supply chains, with a venture-clienting model that runs pilots with portfolio startups. Supply-chain and commerce-enablement software is the core mandate.",
+      "relevant_portfolio": [
+        "Loop — supply-chain audit/payments operations",
+        "Wonderwerk / commerce-enablement startups (e-commerce logistics)",
+        "Portcast — supply-chain visibility and prediction"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Shereen Zarkani",
+        "title": "Partner / Head of Maersk Growth",
+        "focus": "Supply-chain digitization, logistics, e-commerce enablement",
+        "why_this_partner": "Leads Maersk's venture and venture-clienting efforts in supply-chain software; ReRoute's marketplace-operations layer for brands is relevant to Maersk's e-commerce logistics interests and could plug into pilots.",
+        "linkedin": "https://www.linkedin.com/in/shereenzarkani",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 68,
+      "fit_rationale": "Core supply-chain and e-commerce-enablement thesis with seed activity and a pilot-driven model useful for a young company. As a strategic CVC it typically co-invests and skews to carrier/logistics-side supply chain rather than brand-side marketplace control.",
+      "source": "maersk.com/growth; PitchBook; f4.fund; Tracxn"
+    },
+    {
+      "firm": "Motion Ventures",
+      "type": "VC",
+      "website": "https://www.motion.vc",
+      "hq": "Singapore",
+      "category": ["Supply Chain", "Logistics", "AI", "B2B SaaS"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$250K–$10M",
+      "leads_rounds": true,
+      "thesis": "Maritime and supply-chain technology fund backed by 17+ shipping, ports and logistics corporates that provide pilots and commercialization pathways. Focused on digitizing global maritime supply chains and trade operations.",
+      "relevant_portfolio": [
+        "Voyager Portal — maritime operations/workflow software",
+        "Supply-chain visibility and trade-operations startups (core thesis)",
+        "Decarbonization/efficiency software across maritime value chain"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Shaun Hon",
+        "title": "Founder & Managing Partner",
+        "focus": "Supply chain, maritime, logistics and trade technology",
+        "why_this_partner": "Built Motion around digitizing supply-chain and trade operations with a corporate-backed pilot network; ReRoute's marketplace-operations software is an adjacency within his broader supply-chain thesis.",
+        "linkedin": "https://www.linkedin.com/in/shaunhon",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 66,
+      "fit_rationale": "Genuine supply-chain/logistics thesis with a strategic corporate network, but the fund is maritime/trade-operations specialized and Asia-based, which is well outside ReRoute's brand-side marketplace focus — an adjacency, not a core fit.",
+      "source": "motion.vc; TechNode Global; Smart Maritime Network; vcsheet.com"
+    },
+    {
+      "firm": "Alante Capital",
+      "type": "Micro-VC",
+      "website": "https://www.alantecapital.com",
+      "hq": "New York, NY",
+      "category": ["Retail", "Supply Chain", "Consumer", "E-Commerce"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$500K–$2M",
+      "leads_rounds": false,
+      "thesis": "Early-stage fund investing in technology that enables a resilient, sustainable future for apparel production and retail — from supply-chain inputs to the rack — connecting startups to brands and retailers.",
+      "relevant_portfolio": [
+        "FIT:MATCH.ai — AI sizing/fit for retail commerce",
+        "Retraced — apparel supply-chain traceability software",
+        "Circ — materials/supply-chain circularity"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Karla Mora",
+        "title": "Founder & Managing Partner",
+        "focus": "Retail and apparel supply-chain technology, brand partnerships",
+        "why_this_partner": "Built Alante at the intersection of consumer brands, retail and supply-chain software with a deep brand-relationship network; ReRoute's brand-revenue-recapture pitch resonates with her retail-and-supply-chain lens.",
+        "linkedin": "https://www.linkedin.com/in/karlamora",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 66,
+      "fit_rationale": "Retail + consumer-brand supply-chain focus and a strong brand LP/partner network relevant to ReRoute's customers. However Alante centers on sustainable production/materials rather than marketplace channel control, so it's an adjacency.",
+      "source": "alantecapital.com; Impact Investor; Crunchbase; Tracxn"
+    }
+  ]
+}

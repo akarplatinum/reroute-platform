@@ -1,0 +1,19 @@
+[Unit]
+Description=ReRoute CRM nightly snapshot (D1 -> disk -> S3)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/reroute-crm.env
+WorkingDirectory=/opt/reroute-crm
+ExecStart=/bin/sh -c '\
+  set -e; \
+  out=$(/usr/bin/env node /opt/reroute-crm/rr.js backup /var/backups/reroute-crm); \
+  echo "$out"; \
+  file=$(echo "$out" | cut -d" " -f1); \
+  if [ -n "$RR_S3_BUCKET" ]; then aws s3 cp "$file" "s3://$RR_S3_BUCKET/crm/"; fi; \
+  find /var/backups/reroute-crm -name "crm-*.json" -mtime +30 -delete'
+Nice=15
+IOSchedulingClass=idle
+TimeoutStartSec=300

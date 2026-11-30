@@ -1,0 +1,546 @@
+{
+  "investors": [
+    {
+      "firm": "Torch Capital",
+      "type": "VC",
+      "website": "https://www.torchcapital.vc",
+      "hq": "New York, NY",
+      "category": "Consumer",
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$3M",
+      "leads_rounds": true,
+      "thesis": "Early-stage consumer-tech firm ($400M+ AUM) backing brand-differentiated companies with durable consumer relationships across consumer tech, fintech, foodtech, health/wellness, and commerce. Spends most of its time at seed.",
+      "relevant_portfolio": [
+        "Ro — DTC health commerce brand that lives and dies by marketplace/direct economics ReRoute optimizes",
+        "Acorns — consumer subscription commerce scaling",
+        "Highsnobiety — commerce/media brand (acquired by Zalando), marketplace-native",
+        "Rho — B2B fintech showing Torch's comfort with software, not just brands"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Jonathan Keidan",
+        "title": "Founder & Managing Partner",
+        "focus": "Consumer tech, brand-building, commerce",
+        "why_this_partner": "Built Torch around brand differentiation and consumer relationships; angel in Sir Kensington's, Acorns, Sweetgreen — understands how brands lose margin to intermediaries, ReRoute's exact wedge",
+        "linkedin": "https://www.linkedin.com/in/jonathan-keidan-b76515",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 75,
+      "fit_rationale": "Strong: NY consumer-tech seed lead that funds the software/commerce enablers, not just CPG brands. ReRoute's revenue-recapture-for-brands thesis maps directly to Keidan's brand-economics lens. Writes $1–3M leads at seed — right size for a $2.5M round.",
+      "source": "torchcapital.vc; TechCrunch (2019 Fund I $60M); BusinessWire (2023, $200M+ new funding); Crunchbase"
+    },
+    {
+      "firm": "Slauson & Co.",
+      "type": "VC",
+      "website": "https://www.slauson.co",
+      "hq": "Los Angeles, CA",
+      "category": "Consumer",
+      "stages": ["Pre-Seed", "Seed"],
+      "check_size": "$250K–$1M",
+      "leads_rounds": true,
+      "thesis": "LA early-stage firm ($100M Fund II) rooted in economic inclusion, investing in SMB SaaS and culturally aligned consumer tech for diverse communities and the tools that serve them.",
+      "relevant_portfolio": [
+        "The Folklore Group — B2B commerce/wholesale platform for global brands (raised $3.4M seed)",
+        "Prado — food logistics/supply-chain software for the commerce ecosystem",
+        "Pressed Roots — consumer brand ($3.1M seed) showing brand-side deal flow"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Austin Clements",
+        "title": "Co-Founder & Managing Partner",
+        "focus": "SMB SaaS, consumer tech, commerce enablement",
+        "why_this_partner": "Explicitly funds SMB SaaS and commerce-tooling (The Folklore, Prado) — ReRoute is exactly the kind of software-that-serves-brands he backs, and he leads pre-seed/seed",
+        "linkedin": "https://www.linkedin.com/in/austinjclements",
+        "twitter_x": ""
+      },
+      "other_partners": ["Ajay Relan (Co-Founder & Managing Partner)"],
+      "fit_score": 72,
+      "fit_rationale": "Strong: one of the few on this list that funds commerce SOFTWARE (SMB SaaS) and leads pre-seed/seed at $250K–$1M. Folklore/Prado prove appetite for commerce infrastructure. ReRoute fits the SMB-SaaS-for-brands thesis cleanly.",
+      "source": "slauson.co; TechCrunch (2024, $100M Fund II); Forbes; dot.LA"
+    },
+    {
+      "firm": "Imaginary Ventures",
+      "type": "VC",
+      "website": "https://www.imaginary.co",
+      "hq": "New York, NY",
+      "category": "Retail",
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$5M",
+      "leads_rounds": true,
+      "thesis": "Consumer/retail firm (>$1B AUM) co-founded by Net-a-Porter's Natalie Massenet and Nick Brown, investing in generation-defining consumer brands AND the technology businesses that support them. Frequently leads seed rounds.",
+      "relevant_portfolio": [
+        "Glossier — DTC beauty brand where marketplace control is existential",
+        "Skims — omni-channel consumer brand navigating retail + marketplace distribution",
+        "Farfetch — luxury marketplace, direct evidence of marketplace-tech thesis"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Nick Brown",
+        "title": "Co-Founder & Managing Partner",
+        "focus": "Consumer brands and the retail-tech that supports them",
+        "why_this_partner": "Early investor in Glossier, Warby Parker, The RealReal; the fund's explicit mandate includes 'technology businesses that support' brands — ReRoute's category",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Natalie Massenet (Co-Founder & Managing Partner)"],
+      "fit_score": 72,
+      "fit_rationale": "Strong: retail-native fund that explicitly backs the tech supporting brands, not only the brands. Leads seed at $1–5M. Slightly brand-weighted portfolio tempers the score, but marketplace-control problem is squarely in their worldview.",
+      "source": "imaginary.co; PitchBook; WWD; Entrepreneur; vcsheet"
+    },
+    {
+      "firm": "Coalition Operators",
+      "type": "Micro-VC",
+      "website": "https://www.coalitionoperators.com",
+      "hq": "San Francisco, CA",
+      "category": "Consumer",
+      "stages": ["Pre-Seed", "Seed"],
+      "check_size": "~$500K",
+      "leads_rounds": false,
+      "thesis": "$12.5M operator fund backing pre-seed/seed companies with capital plus a network of senior women operators; strength in consumer goods/commerce, enterprise software, and healthcare.",
+      "relevant_portfolio": [
+        "45+ company portfolio spanning consumer goods/commerce and enterprise software — commerce-tools and DTC-adjacent",
+        "Consumer/commerce companies backed alongside B2B SaaS, matching ReRoute's B2B-SaaS-for-brands profile"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Ashley Mayer",
+        "title": "Co-Founder & General Partner",
+        "focus": "Consumer, commerce, enterprise software",
+        "why_this_partner": "Operator-investor whose network and commerce-goods focus fit a software tool sold to consumer brands; writes early pre-seed/seed checks",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 69,
+      "fit_rationale": "Good: pre-seed/seed operator fund with explicit consumer-commerce + enterprise-software overlap — ReRoute sits in the intersection. Small fund and typically not lead (~$500K), so more likely a strong participating check than the round lead.",
+      "source": "coalitionoperators.com; CB Insights; vcsheet; f4.fund"
+    },
+    {
+      "firm": "Collaborative Fund",
+      "type": "VC",
+      "website": "https://collabfund.com",
+      "hq": "New York, NY",
+      "category": "Consumer",
+      "stages": ["Seed", "Series A"],
+      "check_size": "$500K–$1M",
+      "leads_rounds": true,
+      "thesis": "~$1B AUM firm funding seed/early consumer and climate companies with a values/differentiation lens; 15-year track record backing category-defining consumer brands and marketplaces.",
+      "relevant_portfolio": [
+        "The Farmer's Dog — DTC subscription commerce brand at scale",
+        "OLIPOP — CPG brand fighting for marketplace/retail control",
+        "Reddit / Lyft — marketplaces, showing beyond-CPG range"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Craig Shapiro",
+        "title": "Founder & Managing Partner",
+        "focus": "Consumer, marketplaces, values-driven brands",
+        "why_this_partner": "Leads seed in consumer and marketplace businesses; deep DTC portfolio means direct empathy for the reseller-margin problem ReRoute solves",
+        "linkedin": "https://www.linkedin.com/in/craigjshapiro",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 66,
+      "fit_rationale": "Good: established consumer seed lead with marketplace/DTC portfolio and $500K–$1M checks. Leans toward funding brands and consumer products rather than commerce SaaS, which caps the score, but the thesis overlap is real.",
+      "source": "collabfund.com; Wikipedia; Crunchbase; Signal/NFX"
+    },
+    {
+      "firm": "Companion Fund",
+      "type": "VC",
+      "website": "https://www.companionfund.com",
+      "hq": "New York, NY",
+      "category": "Consumer",
+      "stages": ["Seed", "Series A"],
+      "check_size": "$500K–$2M",
+      "leads_rounds": false,
+      "thesis": "NY seed fund (with strategic CPG/Mars ties) applying unit-economics and profitability discipline to consumer, retail, and tech companies; ~25 companies, average seed round ~$3.45M.",
+      "relevant_portfolio": [
+        "Portfolio spans Retail, Consumer (B2C), and software — 15 consumer companies plus tech/software bets",
+        "Exits include Royal Canin, Whistle, BluePearl (pet-commerce lineage via Mars ties)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "",
+        "title": "",
+        "focus": "",
+        "why_this_partner": "",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 64,
+      "fit_rationale": "Good: seed fund investing across retail/consumer with genuine software exposure and a unit-economics discipline that aligns with ReRoute's ROI-provable pitch. Downgraded for uncertain partner attribution and a CPG-strategic tilt; typically a participant, not lead.",
+      "source": "Tracxn; CB Insights; Massinvestor; vcsheet consumer-funds"
+    },
+    {
+      "firm": "Debut Capital",
+      "type": "Micro-VC",
+      "website": "https://debutcapital.com",
+      "hq": "Brooklyn, NY",
+      "category": "Consumer",
+      "stages": ["Pre-Seed", "Seed"],
+      "check_size": "$100K–$500K",
+      "leads_rounds": true,
+      "thesis": "Pre-seed/seed fund backing Black, Latinx, and Indigenous founders across consumer AND B2B software/HR/recruiting; founders bring 100+ product launches for American Express and Sephora.",
+      "relevant_portfolio": [
+        "Ami Cole — clean beauty DTC brand (marketplace/retail distribution challenges)",
+        "Somewhere Good — consumer social/community platform",
+        "Software, HR and recruiting bets — shows B2B SaaS comfort, not brand-only"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Bobak Emamian",
+        "title": "Co-Founder & Managing Partner",
+        "focus": "Consumer and B2B software",
+        "why_this_partner": "Ex-Prolific mobile-agency operator who now funds both consumer brands and software; ReRoute's B2B-SaaS-for-brands profile fits his dual mandate",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Pilar Johnson (Co-Founder & Managing Partner)"],
+      "fit_score": 65,
+      "fit_rationale": "Good: genuinely early (pre-seed/seed) with both consumer-brand and software deal flow, so a commerce SaaS tool fits. Small checks ($100K–$500K) mean a supporting or co-lead role in a $2.5M round rather than sole lead.",
+      "source": "debutcapital.com; TechCrunch; Crunchbase; Spring Point Partners"
+    },
+    {
+      "firm": "Cleveland Avenue",
+      "type": "VC",
+      "website": "https://www.clevelandavenue.com",
+      "hq": "Chicago, IL",
+      "category": "Consumer",
+      "stages": ["Pre-Seed", "Seed", "Series A"],
+      "check_size": "$250K–$2M",
+      "leads_rounds": true,
+      "thesis": "Chicago firm founded by ex-McDonald's CEO Don Thompson investing in restaurant, food-tech, beverage, and lifestyle-consumer companies — including food-service technology, supply chain, and commerce enablement — with a ~50-person operating team.",
+      "relevant_portfolio": [
+        "FoodBoss — food-delivery search/commerce engine (Cleveland Avenue led $2M)",
+        "Restaurant and food-service technology and supply-chain bets — B2B tooling for consumer businesses"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Don Thompson",
+        "title": "Founder & CEO",
+        "focus": "Food-tech, restaurant/commerce technology, consumer brands",
+        "why_this_partner": "Fortune-500 operator who backs the technology and supply-chain layer under consumer businesses, not just the brands — adjacent to ReRoute's marketplace-orchestration wedge",
+        "linkedin": "https://www.linkedin.com/in/don-thompson-67212916a",
+        "twitter_x": ""
+      },
+      "other_partners": ["Liz Thompson (Co-Founder)"],
+      "fit_score": 64,
+      "fit_rationale": "Good: invests across pre-seed to Series A and explicitly funds food-service tech, supply chain, and commerce enablement — closer to SaaS than pure CPG. Food/restaurant orientation is a partial mismatch with ReRoute's Amazon/Walmart focus, capping the score.",
+      "source": "clevelandavenue.com; Crain's Chicago; vcsheet; f4.fund"
+    },
+    {
+      "firm": "Serena Ventures",
+      "type": "VC",
+      "website": "https://www.serenaventures.com",
+      "hq": "San Francisco, CA",
+      "category": "Consumer",
+      "stages": ["Pre-Seed", "Seed", "Series A"],
+      "check_size": "$100K–$500K",
+      "leads_rounds": false,
+      "thesis": "$111M institutional fund backing founders whose perspectives level the playing field, across consumer/e-commerce, fintech, and health; 85+ companies, 16 unicorns. Co-leads and follows strong leads.",
+      "relevant_portfolio": [
+        "Consumer technology and e-commerce bets (Calico, Rebel, Parfait) — DTC/commerce exposure",
+        "Esusu, GoodCash — fintech showing software comfort beyond brands"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Alison Rapaport Stilman",
+        "title": "Founding Partner",
+        "focus": "Consumer, e-commerce, early-stage",
+        "why_this_partner": "Runs day-to-day investing and leads consumer/e-commerce deals; ReRoute's DTC-brand customer base fits the portfolio's commerce lane",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Serena Williams (Founder)"],
+      "fit_score": 62,
+      "fit_rationale": "Moderate-good: real consumer/e-commerce seed exposure and software (fintech) deals, but small checks ($100K–$500K), a co-lead/follow model, and a founder-diversity mandate that ReRoute must fit to qualify. Value-add is network more than commerce-domain depth.",
+      "source": "serenaventures.com; Forbes; Signal/NFX; Tracxn"
+    },
+    {
+      "firm": "Cleo Capital",
+      "type": "Micro-VC",
+      "website": "https://www.cleocap.com",
+      "hq": "San Francisco, CA",
+      "category": "Consumer",
+      "stages": ["Pre-Seed", "Seed"],
+      "check_size": "$100K–$1M",
+      "leads_rounds": true,
+      "thesis": "Pre-seed/seed generalist (60+ investments) across fintech, consumer, enterprise, SaaS and the creator economy, organized around 'Future of Income,' 'Complicated Consumer,' and 'Decentralized Enterprise' theses.",
+      "relevant_portfolio": [
+        "Hill House Home — DTC consumer brand navigating commerce channels",
+        "Modern Treasury — B2B payments software, proof of enterprise-SaaS appetite",
+        "Ellevest — consumer fintech platform"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Sarah Kunst",
+        "title": "Managing Director & Founder",
+        "focus": "Consumer, SaaS, fintech at pre-seed/seed",
+        "why_this_partner": "Her 'Complicated Consumer' thesis and enterprise-SaaS bets (Modern Treasury) make a commerce SaaS sold to consumer brands a natural fit; leads pre-seed",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 62,
+      "fit_rationale": "Moderate-good: genuinely early, funds both consumer and enterprise SaaS, and leads pre-seed — the profile ReRoute needs. Generalist mandate means commerce is one lane of many, so domain conviction is shallower than a dedicated commerce fund.",
+      "source": "cleocap.com; Signal/NFX; vcsheet; f4.fund"
+    },
+    {
+      "firm": "SoGal Ventures",
+      "type": "Micro-VC",
+      "website": "https://www.sogalventures.com",
+      "hq": "New York, NY",
+      "category": "Consumer",
+      "stages": ["Pre-Seed", "Seed"],
+      "check_size": "$100K–$500K",
+      "leads_rounds": false,
+      "thesis": "Women-led, next-gen firm investing in world-class women and diverse founders across consumer tech, digital health/wellness, and future of work; 54+ investments.",
+      "relevant_portfolio": [
+        "Consumer-tech and commerce companies across a 54-company portfolio with multiple unicorns",
+        "Future-of-work and health SaaS bets showing software comfort"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Pocket Sun",
+        "title": "Co-Founder & Managing Partner",
+        "focus": "Consumer tech, future of work",
+        "why_this_partner": "Leads consumer-tech investing and networks with commerce-focused seed investors; ReRoute's brand-facing SaaS fits her consumer-tech lane",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Elizabeth Galbut (Co-Founder & Managing Partner)"],
+      "fit_score": 60,
+      "fit_rationale": "Moderate: consumer-tech seed investor with software exposure, but small checks, a co-invest posture, and a diverse-founder mandate ReRoute must satisfy. Commerce is adjacent to, not the center of, the thesis.",
+      "source": "sogalventures.com; Signal/NFX; Tracxn; f4.fund"
+    },
+    {
+      "firm": "Springbank Collective",
+      "type": "Micro-VC",
+      "website": "https://www.springbank.vc",
+      "hq": "New York, NY",
+      "category": "Consumer",
+      "stages": ["Pre-Seed", "Seed"],
+      "check_size": "$500K–$1.5M",
+      "leads_rounds": true,
+      "thesis": "$35M early-stage fund investing in the infrastructure serving women and working families across care, career, and consumer — reframing everyday systems as economic infrastructure. Backed by USV, Foundry, Lux, Anthemis as LPs.",
+      "relevant_portfolio": [
+        "Wellthy — B2B2C care software/services platform",
+        "Guaranteed, Summer Health — consumer + infrastructure/SaaS hybrids"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Jen Lee Koss",
+        "title": "Co-Founder & General Partner",
+        "focus": "Consumer, care infrastructure, early-stage software",
+        "why_this_partner": "Consumer/retail operating background (co-founded BRIKA) plus an infrastructure/SaaS lens; ReRoute's software-serving-consumer-businesses model fits her thesis",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Courtney Leimkuhler (Co-Founder & GP)", "Elana Berkowitz (Co-Founder & GP)"],
+      "fit_score": 60,
+      "fit_rationale": "Moderate: leads seed at $500K–$1.5M and funds consumer + infrastructure software, so the SaaS shape fits. But the fund's explicit focus is women/working-families infrastructure — ReRoute's marketplace-orchestration angle is off-thesis, limiting conviction.",
+      "source": "springbank.vc; Femtech Insider; vcsheet; Forbes"
+    },
+    {
+      "firm": "L'ATTITUDE Ventures",
+      "type": "VC",
+      "website": "https://lattitudeventures.com",
+      "hq": "San Diego, CA",
+      "category": "Consumer",
+      "stages": ["Pre-Seed", "Seed", "Series A"],
+      "check_size": "$250K–$1M",
+      "leads_rounds": true,
+      "thesis": "$100M+ institutional fund investing exclusively in early-stage U.S. Latino-founded companies across technology, AI, fintech, and consumer products; 35 companies, deployed $64M+ in 2025.",
+      "relevant_portfolio": [
+        "Nopalera — DTC consumer brand undergoing major retail expansion",
+        "Camino Financial — fintech software serving thousands of entrepreneurs"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Sol Trujillo",
+        "title": "Co-Founder & Managing Partner",
+        "focus": "Technology, consumer, go-to-market",
+        "why_this_partner": "Ex-Fortune-100 chairman/CEO focused on GTM and strategic partnerships; the fund funds both consumer brands and software, fitting ReRoute if founder criteria are met",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Laura Moreno Lucas (Partner)", "Oscar Munoz (Partner)", "Pete Amaro (Partner)"],
+      "fit_score": 60,
+      "fit_rationale": "Moderate: early-stage fund that backs both consumer products and tech/AI/fintech software, leads rounds, and writes $250K–$1M. Latino-founder-exclusive mandate is a hard gate ReRoute must clear, which is the main constraint on fit.",
+      "source": "lattitudeventures.com; TechCrunch; BusinessWire; f4.fund"
+    },
+    {
+      "firm": "GingerBread Capital",
+      "type": "VC",
+      "website": "https://gingerbreadcap.com",
+      "hq": "San Mateo, CA",
+      "category": "Consumer",
+      "stages": ["Seed", "Series A"],
+      "check_size": "$250K–$1M",
+      "leads_rounds": false,
+      "thesis": "Women-investing-in-women platform (>$100M deployed) backing female-founded companies across enterprise software, digital health, fintech, consumer, and climate at early and growth stages; also an LP in 25+ emerging funds.",
+      "relevant_portfolio": [
+        "94-company portfolio spanning enterprise software and consumer goods",
+        "75+ female-founded companies across consumer and B2B SaaS"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Linnea Conrad Roberts",
+        "title": "Founder & CEO",
+        "focus": "Consumer, enterprise software, female founders",
+        "why_this_partner": "Ex-Goldman tech partner who funds both consumer and enterprise software; a commerce SaaS with a qualifying founder fits her cross-sector mandate",
+        "linkedin": "https://www.linkedin.com/in/linnea-roberts-5a3630292",
+        "twitter_x": ""
+      },
+      "other_partners": ["Ita Ekpoudom (Partner)"],
+      "fit_score": 58,
+      "fit_rationale": "Moderate: real consumer + enterprise-software portfolio and check sizes that fit a seed, but typically participates rather than leads, invests only in female-founded companies, and splits attention with an LP/fund-of-funds strategy.",
+      "source": "gingerbreadcap.com; Forbes; vcsheet; Entrepreneur"
+    },
+    {
+      "firm": "Fearless Fund",
+      "type": "Micro-VC",
+      "website": "https://www.fearless.fund",
+      "hq": "Atlanta, GA",
+      "category": "Consumer",
+      "stages": ["Pre-Seed", "Seed", "Series A"],
+      "check_size": "$100K–$500K",
+      "leads_rounds": true,
+      "thesis": "Venture fund built by women of color for women of color, investing pre-seed to Series A across consumer, fintech, and healthcare; 37+ portfolio companies, initial checks $100K–$500K up to $3M.",
+      "relevant_portfolio": [
+        "Partake Foods — CPG consumer brand scaling into retail",
+        "The Lip Bar — DTC/retail beauty brand",
+        "Slutty Vegan — consumer food brand"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Arian Simone",
+        "title": "Co-Founder & General Partner",
+        "focus": "Consumer, retail, women-of-color founders",
+        "why_this_partner": "Leads consumer/retail investing; the portfolio's DTC/retail brands are exactly ReRoute's customer profile, giving her empathy for the reseller problem",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Ayana Parsons (Co-Founder)", "Keshia Knight Pulliam (Co-Founder)"],
+      "fit_score": 58,
+      "fit_rationale": "Moderate: invests early across consumer with real DTC/retail brands (Fearless funds the brands ReRoute would sell to), but its checks are small, it backs brands more than software, and it requires WOC founders. Better as a customer-empathy signal than a SaaS lead.",
+      "source": "fearless.fund; Crunchbase News; BusinessWire; vcsheet"
+    },
+    {
+      "firm": "CAVU Consumer Partners",
+      "type": "VC",
+      "website": "https://cavuconsumer.com",
+      "hq": "Santa Monica, CA",
+      "category": "Consumer",
+      "stages": ["Seed", "Series A", "Growth"],
+      "check_size": "$1M–$5M",
+      "leads_rounds": true,
+      "thesis": "Consumer specialist (~$1.4B AUM, $325M Fund V) investing in 'better-for-you' branded consumer products across food & beverage, beauty, pet, and human performance, with an in-house operating platform (UNCOMMON).",
+      "relevant_portfolio": [
+        "Poppi — beverage brand (acquired by PepsiCo for $1.95B) — exactly a brand fighting marketplace resellers",
+        "The Farmer's Dog, Thrive Market — DTC/marketplace consumer companies"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Rohan Oza",
+        "title": "Co-Founder & Partner",
+        "focus": "Consumer brands, food & beverage, brand-building",
+        "why_this_partner": "Legendary consumer brand-builder (Vitaminwater, Bai) who deeply understands where brands lose margin in distribution — ReRoute's core pain — even if CAVU funds the brands, not the tools",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Clayton Christopher (Co-Founder)", "Brett Thomas (Co-Founder)"],
+      "fit_score": 60,
+      "fit_rationale": "Moderate — this is a CPG-BRAND fund, not a software fund: they invest in the consumer products ReRoute serves, not in B2B SaaS. Scored 60 per the brand-fund guidance. Value is as a warm-intro/customer channel and domain expertise, not a likely lead on a software seed.",
+      "source": "cavuconsumer.com; Yahoo Finance (Fund V $325M); CB Insights"
+    },
+    {
+      "firm": "BFG Partners",
+      "type": "VC",
+      "website": "https://www.bfgpartners.com",
+      "hq": "Boulder, CO",
+      "category": "Consumer",
+      "stages": ["Seed", "Series A", "Series B"],
+      "check_size": "$3M–$5M",
+      "leads_rounds": true,
+      "thesis": "Boulder firm ($287M+ across three funds) backing healthy and sustainable consumer brands from seed to Series B across food & beverage, personal care, and pet, with strategic backing from Continental Grain and Rabobank.",
+      "relevant_portfolio": [
+        "OLIPOP — fast-growing beverage brand navigating marketplace channels",
+        "Bobo's, Mid-Day Squares — CPG brands with retail/marketplace distribution"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Tom Spier",
+        "title": "Founder & Managing Partner",
+        "focus": "Healthy/sustainable consumer brands",
+        "why_this_partner": "Consumer-goods founder/operator who funds the brands that suffer reseller margin loss; a channel to ReRoute's customers more than a software investor",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Dayton Miller (Managing Partner)"],
+      "fit_score": 57,
+      "fit_rationale": "Lower — pure CPG-brand fund that invests in products, not SaaS, with $3–5M checks aimed at brands. Scored 57 per brand-fund guidance. Real value is warm access to consumer-brand customers, not as a lead on a commerce-software seed.",
+      "source": "bfgpartners.com; Forbes (2024, $125M Fund III); Caplight; Crunchbase"
+    },
+    {
+      "firm": "Beechwood Capital",
+      "type": "VC",
+      "website": "https://www.beechwoodcap.com",
+      "hq": "Boston, MA",
+      "category": "Retail",
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$5M",
+      "leads_rounds": false,
+      "thesis": "Boston investment group backing growth- and venture-stage branded consumer products and specialty retail/restaurant concepts across food & beverage, beauty, apparel, footwear, and pet.",
+      "relevant_portfolio": [
+        "Kosas — DTC/retail beauty brand",
+        "Once Upon a Farm — consumer food brand",
+        "Banza, Tatcha — CPG/retail brands"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "",
+        "title": "",
+        "focus": "",
+        "why_this_partner": "",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 55,
+      "fit_rationale": "Lower — branded-consumer and specialty-retail fund that invests in products, not commerce software, and leans growth-stage. Scored 55 per brand-fund guidance. Relevant only as a network into consumer-brand customers; unlikely to lead a SaaS seed.",
+      "source": "beechwoodcap.com; Crunchbase; Tracxn; Massinvestor"
+    },
+    {
+      "firm": "AF Ventures",
+      "type": "VC",
+      "website": "https://www.afventures.vc",
+      "hq": "New York, NY",
+      "category": "Consumer",
+      "stages": ["Seed", "Series A"],
+      "check_size": "$250K–$1M",
+      "leads_rounds": false,
+      "thesis": "NY consumer firm (formerly AccelFoods) investing in emerging consumer brands across food & beverage, health & wellness, personal/household care, beauty, and pet, with hands-on brand-building support.",
+      "relevant_portfolio": [
+        "Siete Foods — CPG brand (acquired by PepsiCo for $1.2B)",
+        "Cirkul — consumer beverage-tech brand (unicorn)",
+        "Harmless Harvest, Koia — DTC/retail consumer brands"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Jordan Gaspar",
+        "title": "Managing Partner",
+        "focus": "Consumer brands, food & beverage",
+        "why_this_partner": "Leads AF Ventures' consumer-brand investing; deep relationships with the exact DTC/CPG brands that are ReRoute's target customers",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Andrew Fuselier (Partner)", "William Madden (Partner)"],
+      "fit_score": 57,
+      "fit_rationale": "Lower — CPG-brand fund that backs consumer products, not commerce SaaS. Scored 57 per brand-fund guidance. Cirkul (beverage-tech) hints at tech openness, but ReRoute is off their core thesis; best treated as a customer-intro channel.",
+      "source": "afventures.vc; CB Insights; Crunchbase; f4.fund"
+    }
+  ]
+}

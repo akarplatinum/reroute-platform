@@ -1,0 +1,19 @@
+{
+  "name": "storyboard",
+  "repo": "langchain-ai/design-agent",
+  "ref": "a389e53c6d16b8139c233d7c666cda1255e30cb1",
+  "bytes": 11302,
+  "files": 3,
+  "archive_sha256": "90d143a8e9b7ad567d75a1937bbc9a445680dd3b915b8ed34dd0ec475e8b98c2",
+  "installed_to": "/home/sean/reroute-vc-blueprint/.agents/skills/storyboard",
+  "codex_link": "/home/sean/reroute-vc-blueprint/.codex/skills/storyboard",
+  "file_hashes": {
+    "SKILL.md": "69128abf265aa393fbc9dca782eae73bb11b13778bcb924a245767e2c8927a9c",
+    "UPSTREAM-LICENSE": "21c74324584ca851e4ca58a53dda3936a18ec8799506f82c97b35898d16ff043",
+    "UPSTREAM-NOTICE.md": "329ea2eeb13cf08652db4087fd43c946c35cb23998ed0340e47f2ce449fdb496",
+    "references/beats-and-handoffs.md": "866466d9a7f2df609eb2984056d886c86ead057b479d72bf0e7dc0ccf6a43a3c",
+    "templates/layer-manifest.json": "90d40b7288ac1e4b4de97d3ff8d544aac91afe02828ed600614bce3299aa1c1a"
+  },
+  "install_method": "Pinned GitHub archive fetched via curl; official Codex installer safe extraction, validation and copy helpers",
+  "provider_runtime_installed": false
+}

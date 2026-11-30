@@ -1,0 +1,28 @@
+{
+  "model": "Wan2.2-TI2V-5B-Diffusers",
+  "weights_revision": "b8fff7315c768468a5333511427288870b2e9635",
+  "source_video_sha256": "55adea3ae06befac7ed142713157e8920622712e1b47b2e39ec7fd3e8e40e27d",
+  "result_sha256": "77e77327a936646447b20e7a5a47c4d43b69da43bdfb9fd48342e63bebdae42f",
+  "resolution": [
+    1280,
+    704
+  ],
+  "fps": 24,
+  "frames": 33,
+  "duration_seconds": 1.375,
+  "steps": 35,
+  "seed": 731105,
+  "elapsed_seconds": 285.7,
+  "peak_torch_gpu_gib": 14.78,
+  "reference_type": "actual-video frame at 0.7 seconds; no storyboard/rig image",
+  "decode": "passed locally",
+  "sampled_observation": "reference palette and general shapes retained; modest movement; lettering remains unreliable and some input lettering was already distorted",
+  "not_established": [
+    "full-speed animation quality",
+    "new narrative capability",
+    "cross-shot consistency",
+    "reference-quality parity"
+  ],
+  "higgsfield_credits_used": 0,
+  "aws_actual_billed_cost": "unavailable"
+}

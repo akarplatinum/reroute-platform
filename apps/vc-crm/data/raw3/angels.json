@@ -1,0 +1,670 @@
+[
+ {
+  "firm": "David Bell",
+  "type": "Angel",
+  "website": "https://www.davidbell.co",
+  "hq": "New York, NY",
+  "category": [
+   "Commerce",
+   "E-Commerce",
+   "Consumer",
+   "Retail",
+   "Marketplace"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "$25K\u2013$150K",
+  "leads_rounds": false,
+  "thesis": "Ex-Wharton marketing professor dubbed the 'guru of DTC'; one of the earliest and most prolific seed investors in commerce, now via Idea Farm Ventures.",
+  "relevant_portfolio": [
+   "Jet.com \u2014 Amazon-challenger marketplace, exactly ReRoute's competitive arena",
+   "Diapers.com/Quidsi \u2014 third-party marketplace commerce",
+   "Warby Parker & Harry's \u2014 DTC brands fighting for channel control",
+   "Bonobos \u2014 brand-direct commerce vs. resellers"
+  ],
+  "best_partner": {
+   "name": "David Bell",
+   "title": "Founder, Idea Farm Ventures / ex-Wharton professor",
+   "focus": "E-commerce & DTC seed investing",
+   "why_this_partner": "No angel understands the brand-vs-marketplace revenue dynamic better; he backed the companies whose 3P-channel pain ReRoute now solves"
+  },
+  "fit_score": 88,
+  "fit_rationale": "The definitive DTC/e-commerce seed angel whose entire thesis is brands recapturing value from intermediaries.",
+  "source": "https://www.davidbell.co/bio"
+ },
+ {
+  "firm": "Jason Finger",
+  "type": "Angel",
+  "website": "https://www.jasonfinger.com",
+  "hq": "New York, NY",
+  "category": [
+   "Marketplace",
+   "Commerce",
+   "B2B SaaS",
+   "Logistics",
+   "Consumer"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "$25K\u2013$100K",
+  "leads_rounds": false,
+  "thesis": "Founder/CEO of Seamless (merged into Grubhub); prolific marketplace angel who wrote the first check into Thrasio and Clearco.",
+  "relevant_portfolio": [
+   "Thrasio \u2014 first check into the largest Amazon aggregator, directly adjacent to ReRoute's marketplace-reseller thesis",
+   "Clearco/Clearbanc \u2014 commerce financing",
+   "ZocDoc & Betterment \u2014 marketplace/consumer platforms",
+   "Blue Apron \u2014 DTC commerce"
+  ],
+  "best_partner": {
+   "name": "Jason Finger",
+   "title": "Founder of Seamless / investor at Upper90",
+   "focus": "Marketplaces & logistics-heavy commerce",
+   "why_this_partner": "He cut the first check into an Amazon aggregator; understands the reseller economics ReRoute disrupts"
+  },
+  "fit_score": 87,
+  "fit_rationale": "Marketplace founder-angel with the exact Amazon-aggregator/marketplace pattern recognition ReRoute needs.",
+  "source": "https://sacra.com/p/jason-finger-upper90/"
+ },
+ {
+  "firm": "Eddie Machaalani",
+  "type": "Angel",
+  "website": "https://foundersuite.com/investors/eddie-machaalani",
+  "hq": "Sydney, AU",
+  "category": [
+   "E-Commerce",
+   "Commerce",
+   "B2B SaaS",
+   "AI",
+   "Marketplace"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "$50K\u2013$200K",
+  "leads_rounds": false,
+  "thesis": "Co-founder of BigCommerce (public e-commerce platform); now Managing Partner of Mach Ventures, writing $50K\u2013$200K pre-seed/seed checks into e-commerce, SaaS, AI and fintech.",
+  "relevant_portfolio": [
+   "BigCommerce \u2014 founded a leading brand-direct commerce platform, the exact buyer persona for ReRoute",
+   "ReShop \u2014 returns/commerce infrastructure",
+   "Manufactured \u2014 commerce supply-chain software",
+   "Flexbase & Betterteam \u2014 B2B SaaS tooling"
+  ],
+  "best_partner": {
+   "name": "Eddie Machaalani",
+   "title": "Co-founder of BigCommerce / Managing Partner, Mach Ventures",
+   "focus": "E-commerce platforms & commerce SaaS",
+   "why_this_partner": "Built the platform brands use to escape marketplace dependence; deeply gets ReRoute's brand-control value prop"
+  },
+  "fit_score": 86,
+  "fit_rationale": "BigCommerce co-founder actively angel-investing in commerce SaaS \u2014 direct domain credibility.",
+  "source": "https://foundersuite.com/investors/eddie-machaalani"
+ },
+ {
+  "firm": "Kal Vepuri",
+  "type": "Angel",
+  "website": "https://www.linkedin.com/company/brainchild-holdings",
+  "hq": "New York, NY",
+  "category": [
+   "Consumer",
+   "Commerce",
+   "E-Commerce",
+   "Marketplace",
+   "AI"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "$25K\u2013$250K",
+  "leads_rounds": false,
+  "thesis": "Serial consumer/commerce angel; via Brainchild Holdings has seeded 250+ startups and was an early investor in Warby Parker, Harry's and ClassPass.",
+  "relevant_portfolio": [
+   "Warby Parker \u2014 DTC brand seed",
+   "Harry's \u2014 DTC brand seed",
+   "ClassPass \u2014 marketplace",
+   "The Arrivals/Onomie \u2014 DTC commerce brands he founded"
+  ],
+  "best_partner": {
+   "name": "Kal Vepuri",
+   "title": "Founder, Brainchild Holdings / serial consumer angel",
+   "focus": "Consumer & commerce seed investing",
+   "why_this_partner": "One of the most prolific consumer-commerce seed angels; understands both the operator and channel side of DTC brands"
+  },
+  "fit_score": 85,
+  "fit_rationale": "Extremely prolific consumer/commerce seed angel with a portfolio built on brand-direct commerce.",
+  "source": "https://tracxn.com/d/people/kal-vepuri/"
+ },
+ {
+  "firm": "Casey Gauss",
+  "type": "Angel",
+  "website": "https://www.linkedin.com/in/caseygauss/",
+  "hq": "United States",
+  "category": [
+   "Marketplace",
+   "Commerce",
+   "AI",
+   "E-Commerce"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "$25K\u2013$100K",
+  "leads_rounds": false,
+  "thesis": "Founder/CEO of Viral Launch (Amazon seller software driving $8B+ in Amazon sales) and former VP at Thrasio; now angel-investing in vertical-AI and commerce startups through Lab 1113.",
+  "relevant_portfolio": [
+   "Viral Launch \u2014 Amazon seller/marketplace software, ReRoute's exact ecosystem",
+   "Thrasio \u2014 VP at the largest Amazon aggregator",
+   "Lab 1113 \u2014 vertical-AI startups incl. AI commerce/procurement tooling"
+  ],
+  "best_partner": {
+   "name": "Casey Gauss",
+   "title": "Founder of Viral Launch / Lab 1113, ex-VP Thrasio",
+   "focus": "Amazon marketplace software & applied AI",
+   "why_this_partner": "Deep Amazon-marketplace operator (seller tools + aggregator) who now backs applied-AI commerce startups \u2014 ReRoute is squarely in his wheelhouse",
+   "linkedin": "https://www.linkedin.com/in/caseygauss/"
+  },
+  "fit_score": 85,
+  "fit_rationale": "Amazon-native operator (seller software + aggregator) now angel-investing in AI commerce \u2014 bullseye domain fit.",
+  "source": "https://www.linkedin.com/in/caseygauss/"
+ },
+ {
+  "firm": "Anthony Soohoo",
+  "type": "Angel",
+  "website": "https://www.cbinsights.com/investor/anthony-soohoo",
+  "hq": "Dallas, TX",
+  "category": [
+   "Commerce",
+   "Retail",
+   "E-Commerce",
+   "Marketplace",
+   "Consumer"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "$25K\u2013$100K",
+  "leads_rounds": false,
+  "thesis": "Former EVP/Group GM of Walmart eCommerce (led Home and multiple marketplace units) and now MoneyGram CEO; angel investor and early backer/advisor to Pinterest, Iterable, Brandfolder.",
+  "relevant_portfolio": [
+   "Walmart eCommerce \u2014 ran a top-3 US marketplace, ReRoute's second target channel after Amazon",
+   "Dot & Bo \u2014 home commerce startup he led",
+   "Iterable/Brandfolder \u2014 commerce/brand SaaS advisory"
+  ],
+  "best_partner": {
+   "name": "Anthony Soohoo",
+   "title": "ex-EVP Walmart eCommerce / CEO MoneyGram",
+   "focus": "Marketplace & retail commerce",
+   "why_this_partner": "Ran Walmart's marketplace at scale \u2014 he lived the brand-vs-3P-seller tension ReRoute solves on Walmart and Amazon"
+  },
+  "fit_score": 84,
+  "fit_rationale": "Walmart-eCommerce marketplace exec who angel-invests in commerce/brand SaaS.",
+  "source": "https://www.cbinsights.com/investor/anthony-soohoo"
+ },
+ {
+  "firm": "Julie Bornstein",
+  "type": "Angel",
+  "website": "https://www.forbes.com/profile/julie-bornstein/",
+  "hq": "San Francisco, CA",
+  "category": [
+   "Retail",
+   "E-Commerce",
+   "Commerce",
+   "AI",
+   "Consumer"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "$25K\u2013$100K",
+  "leads_rounds": false,
+  "thesis": "One of retail's most senior e-commerce operators \u2014 COO of Stitch Fix, digital chief at Sephora and Nordstrom, founder of The Yes (acq. Pinterest) and now Daydream.",
+  "relevant_portfolio": [
+   "The Yes / Daydream \u2014 AI-powered shopping platforms she founded",
+   "Archive \u2014 resale/marketplace platform",
+   "Exponent Beauty & Honeybee Health \u2014 DTC commerce"
+  ],
+  "best_partner": {
+   "name": "Julie Bornstein",
+   "title": "Founder Daydream / ex-COO Stitch Fix, ex-Sephora & Nordstrom digital",
+   "focus": "Retail & AI-driven e-commerce",
+   "why_this_partner": "Top-tier retail e-commerce operator who understands merchandising, channel and marketplace dynamics end to end"
+  },
+  "fit_score": 84,
+  "fit_rationale": "Elite retail/e-commerce operator angel with deep marketplace and merchandising credibility.",
+  "source": "https://www.forerunnerventures.com/perspectives/how-the-yes-founder-julie-bornstein"
+ },
+ {
+  "firm": "Chris Cantino",
+  "type": "Angel",
+  "website": "https://www.chriscantino.com",
+  "hq": "Los Angeles, CA",
+  "category": [
+   "Consumer",
+   "Commerce",
+   "E-Commerce",
+   "Retail",
+   "Marketplace"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "$100K\u2013$250K",
+  "leads_rounds": false,
+  "thesis": "Former CMO of Schmidt's Naturals (scaled to Unilever acquisition); now investing across CPG, marketplaces, e-commerce and emerging media via Color Capital.",
+  "relevant_portfolio": [
+   "Schmidt's Naturals \u2014 scaled a CPG brand across DTC and retail channels to exit",
+   "Color Capital \u2014 consumer fund investing in CPG, marketplaces and e-commerce"
+  ],
+  "best_partner": {
+   "name": "Chris Cantino",
+   "title": "Co-founder Color Capital / ex-CMO Schmidt's Naturals",
+   "focus": "Modern consumer brands, marketplaces & e-commerce",
+   "why_this_partner": "Operator who scaled a CPG brand through omni-channel and now funds commerce/marketplace startups \u2014 grasps ReRoute's channel-control value",
+   "linkedin": "https://www.linkedin.com/in/chriscantino"
+  },
+  "fit_score": 82,
+  "fit_rationale": "CPG operator turned consumer/commerce investor focused on marketplaces and e-commerce.",
+  "source": "https://www.color.capital/about"
+ },
+ {
+  "firm": "Amit Jhawar",
+  "type": "Angel",
+  "website": "https://signal.nfx.com/investors/amit-jhawar",
+  "hq": "San Francisco, CA",
+  "category": [
+   "Commerce",
+   "B2B SaaS",
+   "Consumer",
+   "Marketplace"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "$5K\u2013$50K",
+  "leads_rounds": false,
+  "thesis": "COO/CFO who scaled Braintree, then CEO of Venmo, and now CEO of Attentive (commerce marketing SaaS). Active seed angel in consumer-internet and fintech.",
+  "relevant_portfolio": [
+   "Braintree/Venmo \u2014 payments infrastructure powering commerce",
+   "Attentive \u2014 commerce/retention marketing SaaS he now leads",
+   "Pagos \u2014 payments intelligence"
+  ],
+  "best_partner": {
+   "name": "Amit Jhawar",
+   "title": "CEO of Attentive / ex-CEO Venmo, ex-COO Braintree",
+   "focus": "Commerce payments & retention SaaS",
+   "why_this_partner": "Runs a commerce-marketing SaaS and scaled commerce payments \u2014 understands the brand tooling stack ReRoute plugs into"
+  },
+  "fit_score": 82,
+  "fit_rationale": "Commerce-payments and commerce-SaaS operator who actively writes seed angel checks.",
+  "source": "https://signal.nfx.com/investors/amit-jhawar"
+ },
+ {
+  "firm": "Alex Song",
+  "type": "Angel",
+  "website": "https://www.crunchbase.com/person/alex-song",
+  "hq": "New York, NY",
+  "category": [
+   "E-Commerce",
+   "Commerce",
+   "Consumer",
+   "B2B SaaS",
+   "AI"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "$25K\u2013$100K",
+  "leads_rounds": false,
+  "thesis": "Founder/CEO of Innovation Department (e-commerce/DTC startup studio) and now Proxima (e-commerce data/marketing platform); angel investor since 2014 across e-commerce, SaaS and consumer.",
+  "relevant_portfolio": [
+   "Proxima \u2014 e-commerce marketing/data platform he founded",
+   "Innovation Department \u2014 built DTC/e-commerce brands",
+   "ClassPass & Aloha \u2014 consumer/commerce"
+  ],
+  "best_partner": {
+   "name": "Alex Song",
+   "title": "Founder & CEO of Proxima / Innovation Department",
+   "focus": "E-commerce data, DTC brand-building",
+   "why_this_partner": "Builds and funds the exact e-commerce data/marketing tooling category ReRoute lives in",
+   "linkedin": "https://www.linkedin.com/in/alexsong2009"
+  },
+  "fit_score": 82,
+  "fit_rationale": "E-commerce/DTC operator-builder and active angel in commerce data and brand tooling.",
+  "source": "https://www.crunchbase.com/person/alex-song"
+ },
+ {
+  "firm": "James Reinhart",
+  "type": "Angel",
+  "website": "https://www.linkedin.com/in/jamesgreinhart",
+  "hq": "Oakland, CA",
+  "category": [
+   "Marketplace",
+   "E-Commerce",
+   "Commerce",
+   "Retail",
+   "Consumer"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "$25K\u2013$100K",
+  "leads_rounds": false,
+  "thesis": "Co-founder/CEO of ThredUp (public resale marketplace) and an angel investor in early-stage commerce and consumer startups.",
+  "relevant_portfolio": [
+   "ThredUp \u2014 built and took public a large online resale marketplace",
+   "Rubi Laboratories \u2014 sustainable materials/commerce seed"
+  ],
+  "best_partner": {
+   "name": "James Reinhart",
+   "title": "Co-founder & CEO of ThredUp",
+   "focus": "Marketplaces & resale commerce",
+   "why_this_partner": "Operates a public marketplace at scale and understands multi-seller channel dynamics central to ReRoute",
+   "linkedin": "https://www.linkedin.com/in/jamesgreinhart"
+  },
+  "fit_score": 80,
+  "fit_rationale": "Public-marketplace founder who angel-invests in commerce and consumer startups.",
+  "source": "https://najafi.capital/individual-investor/individual-angel-james-reinhart/"
+ },
+ {
+  "firm": "Rob Solomon",
+  "type": "Angel",
+  "website": "https://www.crunchbase.com/person/rob-solomon",
+  "hq": "San Francisco, CA",
+  "category": [
+   "Commerce",
+   "Marketplace",
+   "Consumer",
+   "E-Commerce"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "$25K\u2013$100K",
+  "leads_rounds": false,
+  "thesis": "President/COO of Groupon and Chairman/CEO of GoFundMe, ex-Accel venture partner and ex-Yahoo commerce lead; active angel and now co-founder/CEO of Kite (digital-commerce brand roll-up).",
+  "relevant_portfolio": [
+   "Groupon \u2014 scaled a commerce marketplace from 100 to 5,000+ employees",
+   "Kite \u2014 digital-first consumer brand acquirer/operator he now runs",
+   "SpotHero/SafeGraph/Okra \u2014 marketplace & data seed investments"
+  ],
+  "best_partner": {
+   "name": "Rob Solomon",
+   "title": "Co-founder/CEO Kite / ex-President Groupon, ex-CEO GoFundMe",
+   "focus": "Digital commerce & marketplaces",
+   "why_this_partner": "Career commerce-marketplace operator now acquiring/operating consumer brands \u2014 attuned to brand channel economics"
+  },
+  "fit_score": 80,
+  "fit_rationale": "Veteran commerce/marketplace operator and angel now building a consumer-brand roll-up.",
+  "source": "https://pitchbook.com/profiles/investor/230463-55"
+ },
+ {
+  "firm": "Nick Huzar",
+  "type": "Angel",
+  "website": "https://intro.co/NickHuzar",
+  "hq": "Bellevue, WA",
+  "category": [
+   "Marketplace",
+   "Commerce",
+   "Consumer",
+   "AI"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "$10K\u2013$50K",
+  "leads_rounds": false,
+  "thesis": "Co-founder/CEO of OfferUp (largest US mobile marketplace, $4B+ GMV), now board director and active angel investor.",
+  "relevant_portfolio": [
+   "OfferUp \u2014 built the largest US mobile C2C marketplace, deep multi-seller marketplace expertise",
+   "Juicer Energy \u2014 new venture he co-founded"
+  ],
+  "best_partner": {
+   "name": "Nick Huzar",
+   "title": "Co-founder of OfferUp",
+   "focus": "Marketplaces & consumer commerce",
+   "why_this_partner": "Built a national marketplace from scratch; understands seller behavior and marketplace trust \u2014 adjacent to ReRoute's problem"
+  },
+  "fit_score": 78,
+  "fit_rationale": "Marketplace founder who now actively angel-invests in early-stage consumer/commerce startups.",
+  "source": "https://alejandrocremades.com/nick-huzar/"
+ },
+ {
+  "firm": "Jennifer Hyman",
+  "type": "Angel",
+  "website": "https://www.linkedin.com/in/jennifer-hyman-14970017/",
+  "hq": "New York, NY",
+  "category": [
+   "Commerce",
+   "Retail",
+   "Marketplace",
+   "Consumer",
+   "E-Commerce"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "$25K\u2013$100K",
+  "leads_rounds": false,
+  "thesis": "Co-founder/CEO of Rent the Runway (public rental-commerce marketplace) and an angel investor supporting female-founded commerce and consumer businesses.",
+  "relevant_portfolio": [
+   "Rent the Runway \u2014 built and took public a rental/commerce marketplace with complex inventory and brand relationships"
+  ],
+  "best_partner": {
+   "name": "Jennifer Hyman",
+   "title": "Co-founder & CEO of Rent the Runway",
+   "focus": "Commerce marketplaces & consumer brands",
+   "why_this_partner": "Runs a public commerce marketplace juggling 400+ brand partners \u2014 she lives the brand-channel relationship ReRoute optimizes",
+   "linkedin": "https://www.linkedin.com/in/jennifer-hyman-14970017/"
+  },
+  "fit_score": 78,
+  "fit_rationale": "Public commerce-marketplace founder and angel with deep brand-partner and inventory expertise.",
+  "source": "https://www.crunchbase.com/person/jennifer-hyman"
+ },
+ {
+  "firm": "Payam Zamani",
+  "type": "Angel",
+  "website": "https://www.oneplanetgroup.com/meetpayam",
+  "hq": "Walnut Creek, CA",
+  "category": [
+   "Commerce",
+   "Marketplace",
+   "E-Commerce",
+   "B2B SaaS",
+   "Consumer"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "$100K\u2013$500K",
+  "leads_rounds": false,
+  "thesis": "Founder of AutoWeb (early online car marketplace, IPO 1999) and now One Planet Group, which runs operating internet businesses plus an angel fund and incubator; 50+ investments.",
+  "relevant_portfolio": [
+   "AutoWeb \u2014 pioneering online marketplace",
+   "One Planet Group \u2014 owns Buyerlink, MerchantCircle and an angel fund investing in early-stage commerce/internet"
+  ],
+  "best_partner": {
+   "name": "Payam Zamani",
+   "title": "Founder & CEO, One Planet Group / founder AutoWeb",
+   "focus": "Marketplaces & internet commerce",
+   "why_this_partner": "Marketplace pioneer running an active angel fund; brings operating and capital depth to commerce startups",
+   "linkedin": "https://www.linkedin.com/in/payamzamani/"
+  },
+  "fit_score": 78,
+  "fit_rationale": "Marketplace-founder angel with a dedicated angel fund and 50+ commerce/internet investments.",
+  "source": "https://signal.nfx.com/investors/payam-zamani"
+ },
+ {
+  "firm": "Josh Abramson",
+  "type": "Angel",
+  "website": "https://signal.nfx.com/investors/josh-abramson",
+  "hq": "New York, NY",
+  "category": [
+   "Consumer",
+   "Commerce",
+   "E-Commerce",
+   "B2B SaaS"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "$25K\u2013$100K",
+  "leads_rounds": false,
+  "thesis": "Serial founder (CollegeHumor, Vimeo, BustedTees, Vint) and FirstMark venture partner; active angel investor in DTC and commerce startups.",
+  "relevant_portfolio": [
+   "BarkBox \u2014 early angel in the DTC subscription-commerce brand",
+   "Shinesty \u2014 DTC apparel brand",
+   "ManagedByQ \u2014 B2B marketplace",
+   "BustedTees/Vint \u2014 commerce ventures he founded"
+  ],
+  "best_partner": {
+   "name": "Josh Abramson",
+   "title": "Co-founder CollegeHumor/Vimeo, venture partner FirstMark",
+   "focus": "DTC & consumer commerce",
+   "why_this_partner": "Repeat DTC-commerce founder and angel who backs brands navigating direct vs. third-party sales"
+  },
+  "fit_score": 76,
+  "fit_rationale": "Serial consumer/DTC founder and active angel in commerce brands.",
+  "source": "https://signal.nfx.com/investors/josh-abramson"
+ },
+ {
+  "firm": "Godard Abel",
+  "type": "Angel",
+  "website": "https://pitchbook.com/profiles/investor/264611-08",
+  "hq": "Chicago, IL",
+  "category": [
+   "B2B SaaS",
+   "Marketplace",
+   "AI"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "$25K\u2013$100K",
+  "leads_rounds": false,
+  "thesis": "Five-time SaaS founder \u2014 BigMachines (acq. Oracle), SteelBrick (acq. Salesforce) and co-founder/CEO of G2, the leading software marketplace/review platform; active B2B software angel.",
+  "relevant_portfolio": [
+   "G2 \u2014 built the dominant software marketplace, deep marketplace mechanics",
+   "BigMachines/SteelBrick \u2014 commerce-adjacent CPQ SaaS with two exits",
+   "Bluebirds & Ampersand \u2014 B2B SaaS seed investments"
+  ],
+  "best_partner": {
+   "name": "Godard Abel",
+   "title": "Co-founder & CEO of G2 / founder BigMachines, SteelBrick",
+   "focus": "B2B SaaS & marketplaces",
+   "why_this_partner": "Repeat B2B SaaS/marketplace founder who evaluates GTM and marketplace dynamics \u2014 relevant to ReRoute's SaaS motion",
+   "linkedin": "https://www.linkedin.com/in/godardabel"
+  },
+  "fit_score": 74,
+  "fit_rationale": "Prolific B2B SaaS and marketplace founder-angel with relevant CPQ/commerce exits.",
+  "source": "https://www.crunchbase.com/person/godard-abel"
+ },
+ {
+  "firm": "Bob Moore",
+  "type": "Angel",
+  "website": "https://www.robertjmoore.com",
+  "hq": "Philadelphia, PA",
+  "category": [
+   "B2B SaaS",
+   "E-Commerce",
+   "AI"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "$10K\u2013$50K",
+  "leads_rounds": false,
+  "thesis": "Three-time B2B SaaS founder \u2014 RJMetrics (e-commerce analytics, acq. Magento/Adobe), Stitch (acq. Talend) and co-founder/CEO of Crossbeam; angel investor.",
+  "relevant_portfolio": [
+   "RJMetrics \u2014 e-commerce analytics platform (Adobe/Magento), directly relevant data domain",
+   "Crossbeam \u2014 partner-ecosystem GTM SaaS",
+   "Stitch Data \u2014 data pipeline SaaS"
+  ],
+  "best_partner": {
+   "name": "Bob Moore",
+   "title": "Co-founder & CEO Crossbeam / founder RJMetrics & Stitch",
+   "focus": "B2B SaaS & e-commerce data",
+   "why_this_partner": "Built e-commerce analytics and partner-GTM SaaS; understands both the data and go-to-market ReRoute depends on"
+  },
+  "fit_score": 74,
+  "fit_rationale": "Serial B2B SaaS founder-angel with direct e-commerce-analytics roots.",
+  "source": "https://www.robertjmoore.com/bio"
+ },
+ {
+  "firm": "Ryan Denehy",
+  "type": "Angel",
+  "website": "https://www.linkedin.com/in/ryandenehy",
+  "hq": "New York, NY",
+  "category": [
+   "B2B SaaS",
+   "Retail",
+   "AI"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "$10K\u2013$50K",
+  "leads_rounds": false,
+  "thesis": "Three-time founder \u2014 retail-analytics startup Swarm Mobile (acq. Groupon) and now Founder/CEO of Electric (AI-driven IT SaaS unicorn); angel investor.",
+  "relevant_portfolio": [
+   "Swarm Mobile \u2014 retail analytics (acq. Groupon)",
+   "Electric \u2014 AI/automation B2B SaaS at scale",
+   "Select Star \u2014 data SaaS investment"
+  ],
+  "best_partner": {
+   "name": "Ryan Denehy",
+   "title": "Founder & CEO of Electric",
+   "focus": "B2B SaaS & applied AI",
+   "why_this_partner": "Scaled an AI-automation SaaS to unicorn status with a retail-analytics background \u2014 relevant to ReRoute's SaaS + AI model",
+   "linkedin": "https://www.linkedin.com/in/ryandenehy"
+  },
+  "fit_score": 72,
+  "fit_rationale": "B2B SaaS operator-angel with a retail-tech background and applied-AI scaling experience.",
+  "source": "https://bowerycap.com/blog/insights/founders-who-fundraise-ryan-denehy-electric-ai"
+ },
+ {
+  "firm": "Ooshma Garg",
+  "type": "Angel",
+  "website": "https://www.crunchbase.com/person/ooshma-garg",
+  "hq": "Palo Alto, CA",
+  "category": [
+   "Consumer",
+   "Commerce",
+   "E-Commerce"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "$10K\u2013$50K",
+  "leads_rounds": false,
+  "thesis": "Founder/CEO of Gobble (DTC meal-kit commerce, Walmart retail partnership, 9-figure acquisition) and an Investing Partner at XFactor Ventures.",
+  "relevant_portfolio": [
+   "Gobble \u2014 scaled a DTC commerce brand and struck a Walmart retail-channel partnership",
+   "XFactor Ventures \u2014 early-stage consumer/commerce investing partner"
+  ],
+  "best_partner": {
+   "name": "Ooshma Garg",
+   "title": "Founder & CEO of Gobble / Investing Partner, XFactor Ventures",
+   "focus": "Consumer & DTC commerce",
+   "why_this_partner": "Built a DTC brand across its own channel and a Walmart partnership \u2014 understands the channel-mix tension ReRoute addresses"
+  },
+  "fit_score": 70,
+  "fit_rationale": "DTC commerce founder and consumer-focused early-stage investor with retail-channel experience.",
+  "source": "https://fortune.com/2018/08/06/walmart-meal-kit-gobble/"
+ }
+]

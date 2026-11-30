@@ -1,0 +1,14 @@
+[Unit]
+Description=ReRoute CRM reply watcher (marks intro emails that have been answered)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/reroute-crm.env
+WorkingDirectory=/opt/reroute-crm
+ExecStart=/usr/bin/env node /opt/reroute-crm/replies.js
+# The box also runs the Keepa harvest; keep this out of its way.
+Nice=10
+IOSchedulingClass=idle
+TimeoutStartSec=180

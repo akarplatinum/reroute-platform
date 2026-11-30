@@ -1,0 +1,42 @@
+{
+  "style": "ReRoute red/white robotic bird; original editable vector artwork",
+  "assets": [
+    {
+      "file": "assets/pigeon-blink.svg",
+      "sha256": "98d0da4bf929266fd76c9962bab68f8ec1178f77f7a25ab5c01e5e1458e2ef58",
+      "kind": "editable vector pose"
+    },
+    {
+      "file": "assets/pigeon-ready.svg",
+      "sha256": "bce81e01130541adc98637b687394eb75750498909d5a5dc8fbb8c8c37e8e06e",
+      "kind": "editable vector pose"
+    },
+    {
+      "file": "assets/pigeon-working-left.svg",
+      "sha256": "051c4489ee253fcd4bf1d12c2e8ff421dc3295f90d4fa09cd526064fb47575d7",
+      "kind": "editable vector pose"
+    },
+    {
+      "file": "assets/pigeon-working-right.svg",
+      "sha256": "c9075374fefe1eb8f31949861f0c0e99e55aadd464bfb08b9cefd9589f8dfe1a",
+      "kind": "editable vector pose"
+    },
+    {
+      "file": "assets/retail-store-0.png",
+      "sha256": "76af9e93a2d278ae78dfa4355572335c6ccab9dc24810dc4c574cfb3050805a8",
+      "kind": "transparent retail illustration"
+    },
+    {
+      "file": "assets/retail-store-1.png",
+      "sha256": "2c57857b255efdedd6bda753bad76876d4e75ab1d32ac4e70cf56a4422f7b8e7",
+      "kind": "transparent retail illustration"
+    },
+    {
+      "file": "assets/retail-store-2.png",
+      "sha256": "f56f2bfc10183ed0f95b87d4ad07d7197828d68c0dc77f648b8db1fd4633e877",
+      "kind": "transparent retail illustration"
+    }
+  ],
+  "rig_source": "../render.py: character_svg",
+  "external_generation": false
+}

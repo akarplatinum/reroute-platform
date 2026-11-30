@@ -1,0 +1,1058 @@
+{
+  "sample_rate": 48000,
+  "duration": 180,
+  "channels": 2,
+  "source": "Original deterministic procedural synthesis; no external samples, narration or music",
+  "events": [
+    {
+      "at": 0.2,
+      "kind": "air",
+      "duration": 1.7,
+      "amplitude": 0.13,
+      "pan": -0.3
+    },
+    {
+      "at": 2.8,
+      "kind": "swish",
+      "duration": 0.48,
+      "amplitude": 0.17,
+      "pan": 0.25
+    },
+    {
+      "at": 3.25,
+      "kind": "door",
+      "duration": 0.6,
+      "amplitude": 0.15,
+      "pan": -0.35
+    },
+    {
+      "at": 4.2,
+      "kind": "step",
+      "duration": 0.17,
+      "amplitude": 0.1,
+      "pan": -0.3486303089654353
+    },
+    {
+      "at": 4.85,
+      "kind": "step",
+      "duration": 0.17,
+      "amplitude": 0.1,
+      "pan": -0.3962186143866853
+    },
+    {
+      "at": 5.5,
+      "kind": "step",
+      "duration": 0.17,
+      "amplitude": 0.1,
+      "pan": -0.2822161302281568
+    },
+    {
+      "at": 6.15,
+      "kind": "step",
+      "duration": 0.17,
+      "amplitude": 0.1,
+      "pan": -0.053116763541006695
+    },
+    {
+      "at": 8,
+      "kind": "room",
+      "duration": 5.8,
+      "amplitude": 0.013,
+      "pan": 0
+    },
+    {
+      "at": 8.5,
+      "kind": "step",
+      "duration": 0.17,
+      "amplitude": 0.1,
+      "pan": 0.31939484504939614
+    },
+    {
+      "at": 9.1,
+      "kind": "step",
+      "duration": 0.17,
+      "amplitude": 0.1,
+      "pan": 0.12763934493974086
+    },
+    {
+      "at": 10.1,
+      "kind": "scanner",
+      "duration": 0.12,
+      "amplitude": 0.18,
+      "pan": 0.35
+    },
+    {
+      "at": 10.28,
+      "kind": "scanner",
+      "duration": 0.1,
+      "amplitude": 0.15,
+      "pan": 0.35
+    },
+    {
+      "at": 11.3,
+      "kind": "paper",
+      "duration": 0.28,
+      "amplitude": 0.1,
+      "pan": 0
+    },
+    {
+      "at": 12.4,
+      "kind": "step",
+      "duration": 0.17,
+      "amplitude": 0.1,
+      "pan": -0.06624167017932377
+    },
+    {
+      "at": 14,
+      "kind": "click",
+      "duration": 0.07,
+      "amplitude": 0.15,
+      "pan": 0
+    },
+    {
+      "at": 14.1,
+      "kind": "projector",
+      "duration": 15.7,
+      "amplitude": 0.012,
+      "pan": 0
+    },
+    {
+      "at": 17,
+      "kind": "swish",
+      "duration": 0.28,
+      "amplitude": 0.11,
+      "pan": 0
+    },
+    {
+      "at": 21,
+      "kind": "click",
+      "duration": 0.06,
+      "amplitude": 0.12,
+      "pan": 0
+    },
+    {
+      "at": 25,
+      "kind": "paper",
+      "duration": 0.32,
+      "amplitude": 0.13,
+      "pan": 0
+    },
+    {
+      "at": 30.62,
+      "kind": "knock",
+      "duration": 0.12,
+      "amplitude": 0.18,
+      "pan": 0.6
+    },
+    {
+      "at": 30.88,
+      "kind": "knock",
+      "duration": 0.12,
+      "amplitude": 0.15,
+      "pan": 0.6
+    },
+    {
+      "at": 31.2,
+      "kind": "servo",
+      "duration": 0.52,
+      "amplitude": 0.1,
+      "pan": 0.6
+    },
+    {
+      "at": 34,
+      "kind": "swish",
+      "duration": 0.35,
+      "amplitude": 0.16,
+      "pan": -0.2
+    },
+    {
+      "at": 35,
+      "kind": "typing",
+      "duration": 1.3,
+      "amplitude": 0.14,
+      "pan": -0.25
+    },
+    {
+      "at": 37.2,
+      "kind": "click",
+      "duration": 0.06,
+      "amplitude": 0.15,
+      "pan": -0.1
+    },
+    {
+      "at": 37.32,
+      "kind": "confirm",
+      "duration": 0.19,
+      "amplitude": 0.12,
+      "pan": 0.15
+    },
+    {
+      "at": 39.4,
+      "kind": "click",
+      "duration": 0.06,
+      "amplitude": 0.15,
+      "pan": -0.1
+    },
+    {
+      "at": 39.519999999999996,
+      "kind": "confirm",
+      "duration": 0.19,
+      "amplitude": 0.12,
+      "pan": 0.15
+    },
+    {
+      "at": 41.4,
+      "kind": "click",
+      "duration": 0.06,
+      "amplitude": 0.15,
+      "pan": -0.1
+    },
+    {
+      "at": 41.519999999999996,
+      "kind": "confirm",
+      "duration": 0.19,
+      "amplitude": 0.12,
+      "pan": 0.15
+    },
+    {
+      "at": 42.8,
+      "kind": "paper",
+      "duration": 0.36,
+      "amplitude": 0.12,
+      "pan": 0
+    },
+    {
+      "at": 44,
+      "kind": "swish",
+      "duration": 0.35,
+      "amplitude": 0.17,
+      "pan": 0
+    },
+    {
+      "at": 45.1,
+      "kind": "typing",
+      "duration": 0.75,
+      "amplitude": 0.12,
+      "pan": 0
+    },
+    {
+      "at": 46.3,
+      "kind": "ui",
+      "duration": 0.18,
+      "amplitude": 0.14,
+      "pan": 0
+    },
+    {
+      "at": 49,
+      "kind": "play",
+      "duration": 0.23,
+      "amplitude": 0.2,
+      "pan": 0
+    },
+    {
+      "at": 50.4,
+      "kind": "boing",
+      "duration": 0.32,
+      "amplitude": 0.12,
+      "pan": -0.3
+    },
+    {
+      "at": 52.1,
+      "kind": "click",
+      "duration": 0.07,
+      "amplitude": 0.17,
+      "pan": 0.15
+    },
+    {
+      "at": 52.25,
+      "kind": "coin",
+      "duration": 0.32,
+      "amplitude": 0.2,
+      "pan": 0.25
+    },
+    {
+      "at": 55,
+      "kind": "pop",
+      "duration": 0.11,
+      "amplitude": 0.13,
+      "pan": -0.5
+    },
+    {
+      "at": 55.7,
+      "kind": "pop",
+      "duration": 0.11,
+      "amplitude": 0.13,
+      "pan": 0.0
+    },
+    {
+      "at": 56.4,
+      "kind": "pop",
+      "duration": 0.11,
+      "amplitude": 0.13,
+      "pan": 0.5
+    },
+    {
+      "at": 58,
+      "kind": "swish",
+      "duration": 0.35,
+      "amplitude": 0.16,
+      "pan": 0
+    },
+    {
+      "at": 60.1,
+      "kind": "scanner",
+      "duration": 0.11,
+      "amplitude": 0.13,
+      "pan": 0
+    },
+    {
+      "at": 62,
+      "kind": "paper",
+      "duration": 0.25,
+      "amplitude": 0.12,
+      "pan": 0
+    },
+    {
+      "at": 64,
+      "kind": "servo",
+      "duration": 0.45,
+      "amplitude": 0.16,
+      "pan": -0.35
+    },
+    {
+      "at": 65.1,
+      "kind": "click",
+      "duration": 0.06,
+      "amplitude": 0.11,
+      "pan": 0
+    },
+    {
+      "at": 67.4,
+      "kind": "typing",
+      "duration": 0.8,
+      "amplitude": 0.11,
+      "pan": 0
+    },
+    {
+      "at": 70.2,
+      "kind": "step",
+      "duration": 0.18,
+      "amplitude": 0.13,
+      "pan": -0.17399999999999965
+    },
+    {
+      "at": 71.1,
+      "kind": "step",
+      "duration": 0.18,
+      "amplitude": 0.13,
+      "pan": -0.057000000000000745
+    },
+    {
+      "at": 72,
+      "kind": "step",
+      "duration": 0.18,
+      "amplitude": 0.13,
+      "pan": 0.06
+    },
+    {
+      "at": 72.4,
+      "kind": "paper",
+      "duration": 0.65,
+      "amplitude": 0.14,
+      "pan": 0.2
+    },
+    {
+      "at": 73.1,
+      "kind": "step",
+      "duration": 0.18,
+      "amplitude": 0.13,
+      "pan": 0.20299999999999924
+    },
+    {
+      "at": 74,
+      "kind": "step",
+      "duration": 0.18,
+      "amplitude": 0.13,
+      "pan": 0.32
+    },
+    {
+      "at": 75.8,
+      "kind": "alarm",
+      "duration": 0.65,
+      "amplitude": 0.1,
+      "pan": 0.6
+    },
+    {
+      "at": 77,
+      "kind": "swish",
+      "duration": 0.42,
+      "amplitude": 0.17,
+      "pan": 0
+    },
+    {
+      "at": 79,
+      "kind": "stamp",
+      "duration": 0.18,
+      "amplitude": 0.18,
+      "pan": -0.2
+    },
+    {
+      "at": 80.2,
+      "kind": "coin",
+      "duration": 0.32,
+      "amplitude": 0.17,
+      "pan": 0.3
+    },
+    {
+      "at": 82,
+      "kind": "swish",
+      "duration": 0.35,
+      "amplitude": 0.17,
+      "pan": 0
+    },
+    {
+      "at": 83,
+      "kind": "click",
+      "duration": 0.07,
+      "amplitude": 0.18,
+      "pan": 0.4
+    },
+    {
+      "at": 83.25,
+      "kind": "coin",
+      "duration": 0.36,
+      "amplitude": 0.19,
+      "pan": -0.3
+    },
+    {
+      "at": 85.2,
+      "kind": "coin",
+      "duration": 0.28,
+      "amplitude": 0.16,
+      "pan": -0.3
+    },
+    {
+      "at": 87,
+      "kind": "air",
+      "duration": 0.45,
+      "amplitude": 0.15,
+      "pan": 0
+    },
+    {
+      "at": 90,
+      "kind": "portal",
+      "duration": 0.6,
+      "amplitude": 0.25,
+      "pan": -0.25
+    },
+    {
+      "at": 90.36,
+      "kind": "land",
+      "duration": 0.22,
+      "amplitude": 0.18,
+      "pan": -0.25
+    },
+    {
+      "at": 93,
+      "kind": "portal",
+      "duration": 0.6,
+      "amplitude": 0.25,
+      "pan": 0.3
+    },
+    {
+      "at": 93.36,
+      "kind": "land",
+      "duration": 0.22,
+      "amplitude": 0.18,
+      "pan": 0.3
+    },
+    {
+      "at": 96,
+      "kind": "portal",
+      "duration": 0.6,
+      "amplitude": 0.25,
+      "pan": 0.7
+    },
+    {
+      "at": 96.36,
+      "kind": "land",
+      "duration": 0.22,
+      "amplitude": 0.18,
+      "pan": 0.7
+    },
+    {
+      "at": 97.2,
+      "kind": "click",
+      "duration": 0.055,
+      "amplitude": 0.13,
+      "pan": -0.4
+    },
+    {
+      "at": 97.33,
+      "kind": "coin",
+      "duration": 0.32,
+      "amplitude": 0.18,
+      "pan": -0.4
+    },
+    {
+      "at": 99.4,
+      "kind": "click",
+      "duration": 0.055,
+      "amplitude": 0.13,
+      "pan": -0.1
+    },
+    {
+      "at": 99.53,
+      "kind": "coin",
+      "duration": 0.32,
+      "amplitude": 0.18,
+      "pan": -0.1
+    },
+    {
+      "at": 101.3,
+      "kind": "click",
+      "duration": 0.055,
+      "amplitude": 0.13,
+      "pan": 0.35
+    },
+    {
+      "at": 101.42999999999999,
+      "kind": "coin",
+      "duration": 0.32,
+      "amplitude": 0.18,
+      "pan": 0.35
+    },
+    {
+      "at": 102,
+      "kind": "standoff",
+      "duration": 3.65,
+      "amplitude": 0.2,
+      "pan": 0
+    },
+    {
+      "at": 102,
+      "kind": "glint",
+      "duration": 0.2,
+      "amplitude": 0.18,
+      "pan": -0.8
+    },
+    {
+      "at": 102.13,
+      "kind": "glint",
+      "duration": 0.2,
+      "amplitude": 0.18,
+      "pan": -0.3
+    },
+    {
+      "at": 102.26,
+      "kind": "glint",
+      "duration": 0.2,
+      "amplitude": 0.18,
+      "pan": 0.3
+    },
+    {
+      "at": 102.39,
+      "kind": "glint",
+      "duration": 0.2,
+      "amplitude": 0.18,
+      "pan": 0.8
+    },
+    {
+      "at": 103.3,
+      "kind": "heartbeat",
+      "duration": 0.28,
+      "amplitude": 0.15,
+      "pan": 0
+    },
+    {
+      "at": 104.15,
+      "kind": "heartbeat",
+      "duration": 0.28,
+      "amplitude": 0.15,
+      "pan": 0
+    },
+    {
+      "at": 105,
+      "kind": "heartbeat",
+      "duration": 0.28,
+      "amplitude": 0.15,
+      "pan": 0
+    },
+    {
+      "at": 105.72,
+      "kind": "impact",
+      "duration": 0.23,
+      "amplitude": 0.19,
+      "pan": 0
+    },
+    {
+      "at": 106,
+      "kind": "swish",
+      "duration": 0.3,
+      "amplitude": 0.19,
+      "pan": 0
+    },
+    {
+      "at": 106.65,
+      "kind": "drop",
+      "duration": 0.27,
+      "amplitude": 0.18,
+      "pan": 0
+    },
+    {
+      "at": 107,
+      "kind": "pop",
+      "duration": 0.08,
+      "amplitude": 0.1,
+      "pan": 0.07391269782426699
+    },
+    {
+      "at": 108,
+      "kind": "pop",
+      "duration": 0.08,
+      "amplitude": 0.1,
+      "pan": 0.37072740216711403
+    },
+    {
+      "at": 108.35,
+      "kind": "drop",
+      "duration": 0.27,
+      "amplitude": 0.18,
+      "pan": 0
+    },
+    {
+      "at": 109,
+      "kind": "pop",
+      "duration": 0.08,
+      "amplitude": 0.1,
+      "pan": 0.3266970426545268
+    },
+    {
+      "at": 110,
+      "kind": "pop",
+      "duration": 0.08,
+      "amplitude": 0.1,
+      "pan": -0.017697071234028385
+    },
+    {
+      "at": 110.15,
+      "kind": "drop",
+      "duration": 0.27,
+      "amplitude": 0.18,
+      "pan": 0
+    },
+    {
+      "at": 111,
+      "kind": "pop",
+      "duration": 0.08,
+      "amplitude": 0.1,
+      "pan": -0.3458205794442433
+    },
+    {
+      "at": 112,
+      "kind": "stamp",
+      "duration": 0.16,
+      "amplitude": 0.16,
+      "pan": 0
+    },
+    {
+      "at": 112.5,
+      "kind": "paper",
+      "duration": 0.25,
+      "amplitude": 0.13,
+      "pan": 0
+    },
+    {
+      "at": 113.0,
+      "kind": "coin",
+      "duration": 0.28,
+      "amplitude": 0.16,
+      "pan": 0.25
+    },
+    {
+      "at": 115.5,
+      "kind": "coin",
+      "duration": 0.28,
+      "amplitude": 0.16,
+      "pan": 0.25
+    },
+    {
+      "at": 117.3,
+      "kind": "coin",
+      "duration": 0.28,
+      "amplitude": 0.16,
+      "pan": 0.25
+    },
+    {
+      "at": 118,
+      "kind": "swish",
+      "duration": 0.28,
+      "amplitude": 0.17,
+      "pan": 0
+    },
+    {
+      "at": 120.5,
+      "kind": "confirm",
+      "duration": 0.24,
+      "amplitude": 0.18,
+      "pan": 0
+    },
+    {
+      "at": 124,
+      "kind": "swish",
+      "duration": 0.3,
+      "amplitude": 0.16,
+      "pan": 0
+    },
+    {
+      "at": 125.4,
+      "kind": "door",
+      "duration": 0.42,
+      "amplitude": 0.12,
+      "pan": -0.5
+    },
+    {
+      "at": 127.1,
+      "kind": "click",
+      "duration": 0.07,
+      "amplitude": 0.14,
+      "pan": 0.5
+    },
+    {
+      "at": 130,
+      "kind": "servo",
+      "duration": 0.63,
+      "amplitude": 0.17,
+      "pan": -0.65
+    },
+    {
+      "at": 131.15,
+      "kind": "paper",
+      "duration": 0.22,
+      "amplitude": 0.13,
+      "pan": 0.5
+    },
+    {
+      "at": 133,
+      "kind": "swish",
+      "duration": 0.4,
+      "amplitude": 0.19,
+      "pan": 0
+    },
+    {
+      "at": 134.2,
+      "kind": "ui",
+      "duration": 0.24,
+      "amplitude": 0.17,
+      "pan": 0
+    },
+    {
+      "at": 135.7,
+      "kind": "servo",
+      "duration": 0.22,
+      "amplitude": 0.09,
+      "pan": 0
+    },
+    {
+      "at": 137.5,
+      "kind": "servo",
+      "duration": 0.22,
+      "amplitude": 0.09,
+      "pan": 0
+    },
+    {
+      "at": 140,
+      "kind": "room",
+      "duration": 20,
+      "amplitude": 0.006,
+      "pan": 0
+    },
+    {
+      "at": 140,
+      "kind": "typing",
+      "duration": 1,
+      "amplitude": 0.13,
+      "pan": -0.15
+    },
+    {
+      "at": 141.1,
+      "kind": "typing",
+      "duration": 1.5,
+      "amplitude": 0.13,
+      "pan": 0.05
+    },
+    {
+      "at": 142.5,
+      "kind": "click",
+      "duration": 0.06,
+      "amplitude": 0.16,
+      "pan": 0.15
+    },
+    {
+      "at": 142.6,
+      "kind": "typing",
+      "duration": 1.9,
+      "amplitude": 0.13,
+      "pan": -0.25
+    },
+    {
+      "at": 144.5,
+      "kind": "confirm",
+      "duration": 0.2,
+      "amplitude": 0.14,
+      "pan": -0.35
+    },
+    {
+      "at": 145,
+      "kind": "typing",
+      "duration": 0.6,
+      "amplitude": 0.13,
+      "pan": -0.2
+    },
+    {
+      "at": 145,
+      "kind": "click",
+      "duration": 0.06,
+      "amplitude": 0.16,
+      "pan": 0.15
+    },
+    {
+      "at": 145.1,
+      "kind": "pop",
+      "duration": 0.1,
+      "amplitude": 0.12,
+      "pan": -0.3
+    },
+    {
+      "at": 145.45,
+      "kind": "pop",
+      "duration": 0.1,
+      "amplitude": 0.12,
+      "pan": -0.3
+    },
+    {
+      "at": 145.8,
+      "kind": "pop",
+      "duration": 0.1,
+      "amplitude": 0.12,
+      "pan": -0.3
+    },
+    {
+      "at": 148,
+      "kind": "click",
+      "duration": 0.06,
+      "amplitude": 0.16,
+      "pan": 0.15
+    },
+    {
+      "at": 150,
+      "kind": "typing",
+      "duration": 1,
+      "amplitude": 0.13,
+      "pan": -0.15
+    },
+    {
+      "at": 150,
+      "kind": "click",
+      "duration": 0.06,
+      "amplitude": 0.16,
+      "pan": 0.15
+    },
+    {
+      "at": 151,
+      "kind": "typing",
+      "duration": 1.3,
+      "amplitude": 0.13,
+      "pan": 0.1
+    },
+    {
+      "at": 151.5,
+      "kind": "paper",
+      "duration": 0.4,
+      "amplitude": 0.14,
+      "pan": -0.3
+    },
+    {
+      "at": 152.1,
+      "kind": "printer",
+      "duration": 1.0,
+      "amplitude": 0.14,
+      "pan": -0.35
+    },
+    {
+      "at": 153.9,
+      "kind": "click",
+      "duration": 0.07,
+      "amplitude": 0.18,
+      "pan": -0.35
+    },
+    {
+      "at": 154,
+      "kind": "send",
+      "duration": 0.58,
+      "amplitude": 0.22,
+      "pan": -0.2
+    },
+    {
+      "at": 154.5,
+      "kind": "confirm",
+      "duration": 0.2,
+      "amplitude": 0.17,
+      "pan": 0
+    },
+    {
+      "at": 156,
+      "kind": "click",
+      "duration": 0.06,
+      "amplitude": 0.16,
+      "pan": 0.15
+    },
+    {
+      "at": 157,
+      "kind": "typing",
+      "duration": 0.35,
+      "amplitude": 0.13,
+      "pan": 0.3
+    },
+    {
+      "at": 157.5,
+      "kind": "confirm",
+      "duration": 0.25,
+      "amplitude": 0.17,
+      "pan": 0.35
+    },
+    {
+      "at": 158.2,
+      "kind": "paper",
+      "duration": 0.23,
+      "amplitude": 0.1,
+      "pan": 0
+    },
+    {
+      "at": 160,
+      "kind": "swish",
+      "duration": 0.38,
+      "amplitude": 0.18,
+      "pan": 0
+    },
+    {
+      "at": 160.8,
+      "kind": "servo",
+      "duration": 0.52,
+      "amplitude": 0.13,
+      "pan": 0
+    },
+    {
+      "at": 162.1,
+      "kind": "click",
+      "duration": 0.07,
+      "amplitude": 0.14,
+      "pan": 0
+    },
+    {
+      "at": 163,
+      "kind": "swish",
+      "duration": 0.35,
+      "amplitude": 0.15,
+      "pan": 0
+    },
+    {
+      "at": 163.15,
+      "kind": "ui",
+      "duration": 0.06,
+      "amplitude": 0.07,
+      "pan": 0
+    },
+    {
+      "at": 163.36,
+      "kind": "ui",
+      "duration": 0.06,
+      "amplitude": 0.07,
+      "pan": 0
+    },
+    {
+      "at": 163.57,
+      "kind": "ui",
+      "duration": 0.06,
+      "amplitude": 0.07,
+      "pan": 0
+    },
+    {
+      "at": 163.78,
+      "kind": "ui",
+      "duration": 0.06,
+      "amplitude": 0.07,
+      "pan": 0
+    },
+    {
+      "at": 164.2,
+      "kind": "impact",
+      "duration": 0.25,
+      "amplitude": 0.12,
+      "pan": 0
+    },
+    {
+      "at": 167,
+      "kind": "swish",
+      "duration": 0.28,
+      "amplitude": 0.16,
+      "pan": 0
+    },
+    {
+      "at": 167.3,
+      "kind": "ui",
+      "duration": 0.16,
+      "amplitude": 0.13,
+      "pan": -0.5
+    },
+    {
+      "at": 168.2,
+      "kind": "ui",
+      "duration": 0.16,
+      "amplitude": 0.13,
+      "pan": 0
+    },
+    {
+      "at": 169.2,
+      "kind": "ui",
+      "duration": 0.16,
+      "amplitude": 0.13,
+      "pan": 0.55
+    },
+    {
+      "at": 169.65,
+      "kind": "door",
+      "duration": 0.35,
+      "amplitude": 0.1,
+      "pan": 0.55
+    },
+    {
+      "at": 170,
+      "kind": "air",
+      "duration": 0.8,
+      "amplitude": 0.16,
+      "pan": 0
+    },
+    {
+      "at": 174,
+      "kind": "stamp",
+      "duration": 0.19,
+      "amplitude": 0.15,
+      "pan": 0
+    },
+    {
+      "at": 177,
+      "kind": "confirm",
+      "duration": 0.23,
+      "amplitude": 0.18,
+      "pan": 0
+    },
+    {
+      "at": 179.15,
+      "kind": "ui",
+      "duration": 0.25,
+      "amplitude": 0.16,
+      "pan": 0
+    }
+  ]
+}

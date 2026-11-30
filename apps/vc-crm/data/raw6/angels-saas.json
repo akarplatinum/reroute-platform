@@ -1,0 +1,636 @@
+{
+  "investors": [
+    {
+      "firm": "Jack Altman",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/jackealtman",
+      "hq": "San Francisco, USA",
+      "category": ["B2B SaaS", "Fintech", "Generalist"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$25K-$250K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and former CEO of Lattice (HR/people-management SaaS), now exec chairman. One of the most prolific operator-angels of his generation with 50+ personal deals before formalizing into Alt Capital ($150M in 2024, $275M in 2025). Deep bias toward founders building operational software and infrastructure for modern businesses — directly relevant to ReRoute's B2B marketplace-orchestration wedge.",
+      "relevant_portfolio": [
+        "Ramp — corporate card / spend-management SaaS, an operational-infrastructure bet",
+        "Mercury — startup banking; backs commerce/fintech operating systems",
+        "Rippling — HR/IT/payroll platform; workflow-consolidation thesis mirrors ReRoute"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Jack Altman",
+        "title": "Founder, Alt Capital (ex-CEO, Lattice)",
+        "focus": "Operator-led B2B SaaS and infrastructure",
+        "why_this_partner": "Writes real angel/seed checks into operational software founders and is famously responsive; ReRoute's 'run your own marketplace' operating-system framing is squarely his lane.",
+        "linkedin": "https://www.linkedin.com/in/jackealtman",
+        "twitter_x": "https://x.com/jaltma"
+      },
+      "other_partners": [],
+      "fit_score": 85,
+      "fit_rationale": "Prolific, well-capitalized operator-angel with a clear B2B-operational-software thesis and a track record of backing infrastructure at seed. High relevance, high accessibility.",
+      "source": [
+        "https://en.wikipedia.org/wiki/Jack_Altman_(entrepreneur)",
+        "https://techcrunch.com/2025/09/16/jack-altman-raised-a-new-275m-early-stage-fund"
+      ]
+    },
+    {
+      "firm": "Wade Foster",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/wadefoster/",
+      "hq": "San Francisco, USA",
+      "category": ["B2B SaaS", "Productivity", "AI"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$25K-$100K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and CEO of Zapier, the category-defining workflow-automation company built to be an integration/orchestration layer across business tools. That is almost exactly ReRoute's shape — a workflow aggregation layer over fragmented marketplace operations — making him an unusually on-thesis operator-angel.",
+      "relevant_portfolio": [
+        "OneSchema — CSV/data-import developer tooling; commerce/data-plumbing infrastructure",
+        "Adalo — no-code app builder; automation/enablement tooling",
+        "Ravenna — AI internal help desk; workflow-automation bet (Apr 2025)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Wade Foster",
+        "title": "Co-founder & CEO, Zapier",
+        "focus": "Workflow automation, integrations, SMB software",
+        "why_this_partner": "Built the canonical orchestration/automation layer for business tools; instinctively understands and values ReRoute's aggregation-layer positioning.",
+        "linkedin": "https://www.linkedin.com/in/wadefoster/",
+        "twitter_x": "https://x.com/wadefoster"
+      },
+      "other_partners": [],
+      "fit_score": 83,
+      "fit_rationale": "His entire company thesis (orchestration/automation across fragmented tools) rhymes with ReRoute's; active angel with a tracked portfolio in dev/data infra.",
+      "source": [
+        "https://www.cbinsights.com/investor/wade-foster",
+        "https://www.crunchbase.com/person/wade-foster"
+      ]
+    },
+    {
+      "firm": "Peter Reinhardt",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/peterreinhardt",
+      "hq": "San Francisco, USA",
+      "category": ["B2B SaaS", "Commerce", "Generalist"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$10K-$50K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and former CEO of Segment (customer-data infrastructure, acquired by Twilio for $3.2B). Deep expertise in data plumbing that sits underneath commerce and marketing stacks — the exact layer ReRoute operates in. Documented angel who has led seed checks (e.g., $20K into Lumina).",
+      "relevant_portfolio": [
+        "Retool — low-code internal tools; operational-software infrastructure",
+        "Newfront — software-driven brokerage; verticalized B2B software",
+        "Medallion — provider credentialing; workflow automation in a vertical"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Peter Reinhardt",
+        "title": "Co-founder & ex-CEO, Segment",
+        "focus": "Data infrastructure, B2B SaaS, developer/ops tooling",
+        "why_this_partner": "Built the customer-data layer under thousands of commerce brands; understands the data/orchestration substrate ReRoute depends on.",
+        "linkedin": "https://www.linkedin.com/in/peterreinhardt",
+        "twitter_x": "https://x.com/reinpk"
+      },
+      "other_partners": [],
+      "fit_score": 81,
+      "fit_rationale": "Segment pedigree gives strong signal on commerce-adjacent data infra; verified active angel who writes and occasionally leads seed checks.",
+      "source": [
+        "https://www.crunchbase.com/person/peter-reinhardt",
+        "https://www.cbinsights.com/investor/peter-reinhardt"
+      ]
+    },
+    {
+      "firm": "Calvin French-Owen",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/calvinfo/",
+      "hq": "San Francisco, USA",
+      "category": ["B2B SaaS", "AI", "Generalist"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$10K-$50K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and former CTO of Segment (customer-data infrastructure, acquired by Twilio); later helped launch Codex at OpenAI. Technical operator-angel with 20+ investments concentrated in B2B infrastructure, developer tooling, and applied AI — a natural evaluator of ReRoute's data/orchestration engine.",
+      "relevant_portfolio": [
+        "Tesseral — open-source B2B auth; named angel in $3.3M YC seed",
+        "Statsig — experimentation/analytics infrastructure (acquired by OpenAI)",
+        "Metomic — SaaS data-security tooling"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Calvin French-Owen",
+        "title": "Co-founder & ex-CTO, Segment",
+        "focus": "B2B infrastructure, developer tooling, applied AI",
+        "why_this_partner": "Technical Segment co-founder who backs infra founders; credible diligence partner for ReRoute's data plumbing and applied-AI layer.",
+        "linkedin": "https://www.linkedin.com/in/calvinfo/",
+        "twitter_x": "https://x.com/calvinfo"
+      },
+      "other_partners": [],
+      "fit_score": 78,
+      "fit_rationale": "Strong technical infra pedigree and an active 20+ deal angel portfolio; slightly less commerce-specific than his co-founder, hence mid-band.",
+      "source": [
+        "https://www.thesaasnews.com/news/tesseral-raises-3-3-million-in-seed-round",
+        "https://www.cbinsights.com/investor/calvin-french-owen"
+      ]
+    },
+    {
+      "firm": "Zach Perret",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/zperret/",
+      "hq": "San Francisco, USA",
+      "category": ["Fintech", "B2B SaaS", "Payments"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$25K-$100K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and CEO of Plaid, the connectivity/infrastructure layer for fintech. Invests personally and via Mischief (~$30M fund, 2021) to back founders building financial and commerce infrastructure. ReRoute's role as a connective orchestration layer across marketplaces echoes Plaid's connective-tissue thesis.",
+      "relevant_portfolio": [
+        "SentiLink — identity/fraud infrastructure for fintech",
+        "Metronome — usage-based billing infrastructure for software",
+        "CoinTracker — crypto tax/financial data software"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Zach Perret",
+        "title": "Co-founder & CEO, Plaid; Mischief",
+        "focus": "Fintech and financial/commerce infrastructure",
+        "why_this_partner": "Built the canonical connectivity layer in fintech; drawn to infrastructure that unifies fragmented systems, as ReRoute does for marketplaces.",
+        "linkedin": "https://www.linkedin.com/in/zperret/",
+        "twitter_x": "https://x.com/zachperret"
+      },
+      "other_partners": [],
+      "fit_score": 80,
+      "fit_rationale": "Infrastructure-layer thesis and an active investing vehicle (Mischief); commerce relevance is adjacent via payments/fintech rather than direct.",
+      "source": [
+        "https://www.axios.com/2021/05/17/plaids-ceo-vc-fund",
+        "https://zachperret.com/about"
+      ]
+    },
+    {
+      "firm": "Eric Glyman",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/eglyman/",
+      "hq": "New York, USA",
+      "category": ["Fintech", "B2B SaaS", "Payments"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$25K-$100K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and CEO of Ramp (spend management), and earlier co-founder of Paribus (acquired by Capital One) — a company built entirely around recapturing money merchants and consumers were leaving on the table, structurally analogous to ReRoute recapturing reseller-taken revenue. Active NYC operator-angel with 12-20+ investments.",
+      "relevant_portfolio": [
+        "NexHealth — healthcare booking API; named angel in $125M Series C",
+        "Pomelo — LatAm card-issuing fintech; $35M Series A",
+        "Ramp — spend-management platform he built (revenue-recapture DNA)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Eric Glyman",
+        "title": "Co-founder & CEO, Ramp",
+        "focus": "Fintech, spend/savings infrastructure, B2B SaaS",
+        "why_this_partner": "Paribus and Ramp are both revenue-recapture/efficiency plays; ReRoute's 'recover the margin resellers take' pitch maps directly to his instincts.",
+        "linkedin": "https://www.linkedin.com/in/eglyman/",
+        "twitter_x": "https://x.com/eglyman"
+      },
+      "other_partners": [],
+      "fit_score": 82,
+      "fit_rationale": "Revenue-recapture founder DNA (Paribus/Ramp) is unusually on-thesis for ReRoute; verified active angel with press-named deals.",
+      "source": [
+        "https://www.cbinsights.com/investor/eric-glyman",
+        "https://techcrunch.com/2021/03/10/nexhealth-raises-125-million"
+      ]
+    },
+    {
+      "firm": "Howie Liu",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/howieliu/",
+      "hq": "San Francisco, USA",
+      "category": ["B2B SaaS", "AI", "Productivity"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$10K-$50K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and CEO of Airtable (low-code operational-platform SaaS), earlier co-founded Etacts (acquired by Salesforce). Angel investor (~18 companies, AngelList profile) with a bias toward tools that let operators build and run workflows — the same operator empowerment ReRoute sells to brands.",
+      "relevant_portfolio": [
+        "Decagon — AI customer-support agents; commerce-adjacent applied AI",
+        "Fireworks AI — gen-AI inference platform infrastructure",
+        "Galileo AI — text-to-UI tooling (acquired by Google)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Howie Liu",
+        "title": "Co-founder & CEO, Airtable",
+        "focus": "Operational software, no-code/low-code, applied AI",
+        "why_this_partner": "Built the operator's workflow platform; naturally values software that gives brand operators control over fragmented processes.",
+        "linkedin": "https://www.linkedin.com/in/howieliu/",
+        "twitter_x": "https://x.com/howietl"
+      },
+      "other_partners": [],
+      "fit_score": 81,
+      "fit_rationale": "Airtable's operator-empowerment thesis aligns with ReRoute; established angel with an AngelList profile and ~18 tracked deals.",
+      "source": [
+        "https://signal.nfx.com/investors/howie-liu",
+        "https://www.crunchbase.com/person/howie-liu"
+      ]
+    },
+    {
+      "firm": "David Hsu",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/dvdhsu",
+      "hq": "San Francisco, USA",
+      "category": ["B2B SaaS", "AI", "Productivity"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$10K-$50K",
+      "leads_rounds": false,
+      "thesis": "Founder and CEO of Retool (internal-tools/operational-software platform, ~$3.2B). Publicly documents an active, numbered personal angel portfolio (20+ deals) with written diligence rationale, concentrated in B2B and AI-agent infrastructure — the tooling category adjacent to ReRoute's operations engine.",
+      "relevant_portfolio": [
+        "Hyperspell — infrastructure for AI agents at work (his deal '#21', with public rationale)",
+        "Retool — internal-tools platform he built (operator-software DNA)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "David Hsu",
+        "title": "Founder & CEO, Retool",
+        "focus": "Operational software, internal tools, AI-agent infrastructure",
+        "why_this_partner": "Retool is the operator's build-your-own-tooling platform; he backs founders building software that runs a business's operational core, like ReRoute.",
+        "linkedin": "https://www.linkedin.com/in/dvdhsu",
+        "twitter_x": "https://x.com/dvdhsu"
+      },
+      "other_partners": [],
+      "fit_score": 78,
+      "fit_rationale": "Verifiably active angel (self-documented 20+ deals) with strong operational-software instincts; only one investee is confirmable by name from open web, so scored mid-band.",
+      "source": [
+        "https://www.forbes.com/profile/david-hsu",
+        "https://www.sequoiacap.com/founder/david-hsu"
+      ]
+    },
+    {
+      "firm": "Christina Cacioppo",
+      "type": "Angel",
+      "website": "https://christinacacioppo.com",
+      "hq": "San Francisco, USA",
+      "category": ["B2B SaaS", "Supply Chain", "AI"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$10K-$50K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and CEO of Vanta (security/compliance automation SaaS). Ex-USV, she has angel-invested since well before Vanta (backed Notion in 2016) and keeps a public personal portfolio, favoring B2B software and infrastructure — a knowledgeable evaluator of ReRoute's compliance-heavy, data-driven marketplace tooling.",
+      "relevant_portfolio": [
+        "Notion — productivity software (backed 2016, pre-Vanta)",
+        "Chainguard — software supply-chain security infrastructure",
+        "Socket — open-source supply-chain security"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Christina Cacioppo",
+        "title": "Co-founder & CEO, Vanta",
+        "focus": "B2B SaaS, security/compliance, infrastructure",
+        "why_this_partner": "Long-time B2B operator-angel with a public portfolio; understands infrastructure software sold to operationally complex businesses.",
+        "linkedin": "https://www.linkedin.com/in/ccacioppo/",
+        "twitter_x": "https://x.com/christinacaci"
+      },
+      "other_partners": [],
+      "fit_score": 78,
+      "fit_rationale": "Established B2B operator-angel with a public portfolio and long angel history; commerce relevance is via supply-chain/infra rather than direct.",
+      "source": [
+        "https://christinacacioppo.com",
+        "https://www.crunchbase.com/person/christina-cacioppo"
+      ]
+    },
+    {
+      "firm": "Mathilde Collin",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/mathilde-collin-bb59492a/",
+      "hq": "San Francisco, USA",
+      "category": ["B2B SaaS", "Productivity", "Fintech"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$10K-$50K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and executive chair (former CEO) of Front (customer-communication SaaS). Self-described angel investor with ~46 tracked portfolio companies, focused on B2B software and infrastructure — an experienced evaluator of operator-facing SaaS like ReRoute.",
+      "relevant_portfolio": [
+        "Mercury — startup banking / commerce-adjacent fintech",
+        "Loom — async video (realized exit via Atlassian, 2023)",
+        "Meter — networking infrastructure"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Mathilde Collin",
+        "title": "Co-founder & exec chair, Front",
+        "focus": "B2B SaaS, customer operations, infrastructure",
+        "why_this_partner": "Built customer-ops software for operators and angel-invests broadly across B2B; a fit for ReRoute's operator-facing platform.",
+        "linkedin": "https://www.linkedin.com/in/mathilde-collin-bb59492a/",
+        "twitter_x": "https://x.com/collinmathilde"
+      },
+      "other_partners": [],
+      "fit_score": 80,
+      "fit_rationale": "Prolific B2B operator-angel (~46 deals) with a realized exit; strong SaaS relevance, commerce adjacency via fintech.",
+      "source": [
+        "https://www.sequoiacap.com/founder/mathilde-collin/",
+        "https://www.cbinsights.com/investor/mathilde-collin"
+      ]
+    },
+    {
+      "firm": "Josh Reeves",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/joshuareeves/",
+      "hq": "San Francisco, USA",
+      "category": ["B2B SaaS", "Fintech", "Productivity"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$25K-$50K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and CEO of Gusto (payroll/benefits/HR platform for SMBs). Documented active angel (~15-19 investments, $25K-$50K checks) backing operational and vertical B2B software — a natural fit for ReRoute selling operational control to consumer brands.",
+      "relevant_portfolio": [
+        "Retool — internal-tools/operational-software platform",
+        "Digits — AI accounting software",
+        "Gecko Robotics — industrial inspection/ops software+robotics"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Josh Reeves",
+        "title": "Co-founder & CEO, Gusto",
+        "focus": "SMB operational software, fintech, vertical SaaS",
+        "why_this_partner": "Built the operating system for SMB back-office; values software that consolidates operational workflows for growing businesses.",
+        "linkedin": "https://www.linkedin.com/in/joshuareeves/",
+        "twitter_x": "https://x.com/joshuareeves"
+      },
+      "other_partners": [],
+      "fit_score": 81,
+      "fit_rationale": "SMB operating-system builder and consistent seed-stage angel with defined check sizes; strong operational-SaaS relevance.",
+      "source": [
+        "https://signal.nfx.com/investors/joshua-reeves",
+        "https://pitchbook.com/profiles/investor/106310-08"
+      ]
+    },
+    {
+      "firm": "Tomer London",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/tomerlondon",
+      "hq": "San Francisco, USA",
+      "category": ["B2B SaaS", "Fintech", "Productivity"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$10K-$50K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and Chief Product Officer of Gusto. Active SF operator-angel with a named public portfolio spanning fintech, developer tools, and operational SaaS — a product-minded evaluator of ReRoute's brand-facing operations platform.",
+      "relevant_portfolio": [
+        "Mercury — commerce-adjacent fintech / startup banking",
+        "Retool — internal-tools/operational software",
+        "Checkr — background-check API infrastructure"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Tomer London",
+        "title": "Co-founder & CPO, Gusto",
+        "focus": "Product-led B2B SaaS, fintech, infrastructure APIs",
+        "why_this_partner": "Product leader who built SMB operational software; appreciates well-crafted operator tools like ReRoute and writes personal checks into them.",
+        "linkedin": "https://www.linkedin.com/in/tomerlondon",
+        "twitter_x": "https://x.com/tomerlondon"
+      },
+      "other_partners": [],
+      "fit_score": 79,
+      "fit_rationale": "Named public angel portfolio in fintech/infra and a product pedigree in operational SaaS; solid but slightly less commerce-specific.",
+      "source": [
+        "https://www.crunchbase.com/person/tomer-london",
+        "https://boringbusinessnerd.com/investor/tomer-london"
+      ]
+    },
+    {
+      "firm": "Zack Kanter",
+      "type": "Angel",
+      "website": "https://zackkanter.com",
+      "hq": "San Francisco, USA",
+      "category": ["Commerce", "B2B SaaS", "Supply Chain"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$10K-$50K",
+      "leads_rounds": false,
+      "thesis": "Founder and CEO of Stedi (EDI / B2B commerce-data infrastructure) and a former auto-parts e-commerce operator. Individual angel (~8-13 deals) with deep intuition for the plumbing of B2B commerce transactions — one of the most on-thesis backgrounds in this set for ReRoute's marketplace-data layer.",
+      "relevant_portfolio": [
+        "Parabola — no-code data-automation for operations (confirmed via Parabola's $24M Series B)",
+        "TrueLayer — open-banking API infrastructure"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Zack Kanter",
+        "title": "Founder & CEO, Stedi",
+        "focus": "Commerce-data infrastructure (EDI), B2B SaaS, ops automation",
+        "why_this_partner": "Stedi is literally B2B commerce-transaction plumbing and Kanter came from e-commerce ops; ReRoute's marketplace-data moat is deeply intuitive to him.",
+        "linkedin": "https://www.linkedin.com/in/zkanter",
+        "twitter_x": "https://x.com/zackkanter"
+      },
+      "other_partners": [],
+      "fit_score": 83,
+      "fit_rationale": "Commerce-data-infrastructure founder plus e-commerce operating background make him unusually on-thesis; active individual angel.",
+      "source": [
+        "https://www.crunchbase.com/person/zack-kanter",
+        "https://homepage.parabola.io/blog/announcing-parabolas-24m-series-b"
+      ]
+    },
+    {
+      "firm": "Ed Hallen",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/edhallen",
+      "hq": "Boulder, USA",
+      "category": ["E-Commerce", "Commerce", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$10K-$50K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and Chief Strategy Officer of Klaviyo (e-commerce marketing/data platform, IPO'd). One of the clearest commerce-infrastructure operator-angels available: a public portfolio of e-commerce enablement and billing-infra tools, plus board seats. Directly understands the brand/Amazon/DTC economics ReRoute addresses.",
+      "relevant_portfolio": [
+        "Wonderment — post-purchase order-tracking for e-commerce brands",
+        "soona — e-commerce content/photography platform (board seat)",
+        "m3ter — usage-based billing infrastructure for SaaS"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Ed Hallen",
+        "title": "Co-founder & Chief Strategy Officer, Klaviyo",
+        "focus": "E-commerce enablement, commerce data/marketing infrastructure",
+        "why_this_partner": "Built the data/marketing layer under thousands of DTC brands; ReRoute's brand-side marketplace-revenue thesis is squarely in his wheelhouse.",
+        "linkedin": "https://www.linkedin.com/in/edhallen",
+        "twitter_x": "https://x.com/edhallen"
+      },
+      "other_partners": [],
+      "fit_score": 87,
+      "fit_rationale": "Klaviyo commerce pedigree plus a real e-commerce-enablement angel portfolio and board work make him one of the best-fit angels in this segment.",
+      "source": [
+        "https://www.crunchbase.com/person/ed-hallen",
+        "https://edhallen.com"
+      ]
+    },
+    {
+      "firm": "Finbarr Taylor",
+      "type": "Angel",
+      "website": "https://finbarr.site",
+      "hq": "San Francisco, USA",
+      "category": ["E-Commerce", "Commerce", "AI"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$10K-$50K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and former CEO of Shogun (e-commerce storefront/page-builder platform), now Visiting Group Partner at Y Combinator. States on his own site that he has backed 60+ startups as an angel, with strong e-commerce and applied-AI concentration — a prolific, commerce-native angel and a direct fit for ReRoute.",
+      "relevant_portfolio": [
+        "Depict.ai — AI product discovery/search for e-commerce",
+        "Fathom — AI meeting assistant (applied AI)",
+        "DEX Screener — crypto DEX analytics"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Finbarr Taylor",
+        "title": "Ex-CEO, Shogun; Visiting Group Partner, Y Combinator",
+        "focus": "E-commerce infrastructure, applied AI, developer tooling",
+        "why_this_partner": "Built commerce infrastructure used by DTC brands and angel-invests prolifically in e-commerce; a natural, well-connected backer for ReRoute.",
+        "linkedin": "https://www.linkedin.com/in/finbarrtaylor",
+        "twitter_x": "https://x.com/finbarr"
+      },
+      "other_partners": [],
+      "fit_score": 86,
+      "fit_rationale": "Commerce-infrastructure founder, 60+ angel deals, YC partner network, and e-commerce-focused portfolio — high relevance and high connectivity.",
+      "source": [
+        "https://finbarr.site",
+        "https://www.crunchbase.com/person/finbarr-taylor"
+      ]
+    },
+    {
+      "firm": "Vlad Magdalin",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/vladmagdalin",
+      "hq": "San Francisco, USA",
+      "category": ["B2B SaaS", "Commerce", "AI"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$10K-$50K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and former CEO (now Chairman/Chief Innovation Officer) of Webflow (visual web/commerce development platform). Documented angel portfolio (~7-9 deals) across community, research, and conversational-AI software; has publicly advocated founders angel-investing. Understands the DTC/commerce brand builder ReRoute sells to.",
+      "relevant_portfolio": [
+        "Dovetail — customer/user-research platform",
+        "Voiceflow — build conversational/voice AI agents",
+        "Commsor — community-led growth software"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Vlad Magdalin",
+        "title": "Co-founder & Chairman, Webflow",
+        "focus": "Commerce/web software, B2B SaaS, applied AI",
+        "why_this_partner": "Built a visual commerce/web platform for brands and marketers; appreciates tools that give commerce operators control, like ReRoute.",
+        "linkedin": "https://www.linkedin.com/in/vladmagdalin",
+        "twitter_x": "https://x.com/callmevlad"
+      },
+      "other_partners": [],
+      "fit_score": 82,
+      "fit_rationale": "Commerce-adjacent platform founder with a real angel portfolio and public pro-angel stance; strong relevance to DTC brand tooling.",
+      "source": [
+        "https://www.cbinsights.com/investor/vlad-magdalin",
+        "https://x.com/callmevlad"
+      ]
+    },
+    {
+      "firm": "Shahed Khan",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/shahedkhan",
+      "hq": "San Francisco, USA",
+      "category": ["B2B SaaS", "Productivity", "AI"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$25K-$250K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and former President of Loom (async video, acquired by Atlassian for ~$975M). Active angel (Signal-tracked deals) and founder/GP of the Hyper accelerator and seed fund writing ~$250-300K checks. Backs B2B SaaS and infrastructure founders at the earliest stage — a strong, well-networked pre-seed partner for ReRoute.",
+      "relevant_portfolio": [
+        "Replit — browser-based collaborative developer platform",
+        "NexHealth — healthcare booking/records API infrastructure",
+        "Givebutter — nonprofit fundraising software"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Shahed Khan",
+        "title": "Co-founder, Loom; Founder/GP, Hyper",
+        "focus": "Pre-seed B2B SaaS and infrastructure",
+        "why_this_partner": "Runs an early-stage fund/accelerator (Hyper) plus personal angel checks into B2B infra; can both back and open doors for ReRoute at pre-seed.",
+        "linkedin": "https://www.linkedin.com/in/shahedkhan",
+        "twitter_x": "https://x.com/_shahedk"
+      },
+      "other_partners": [],
+      "fit_score": 82,
+      "fit_rationale": "Successful SaaS founder plus an active early-stage fund (Hyper) means larger checks and network leverage; broad B2B relevance.",
+      "source": [
+        "https://signal.nfx.com/investors/shahed-khan",
+        "https://www.vcsheet.com/who/shahed-khan"
+      ]
+    },
+    {
+      "firm": "Jonathan Poma",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/pomajp",
+      "hq": "Columbus, USA",
+      "category": ["E-Commerce", "Commerce", "Retail"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$10K-$50K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and Board Chair (former CEO) of Loop (returns/post-purchase platform for Shopify brands). Commerce-native operator who angel-invests in e-commerce enablement — his firsthand knowledge of DTC brand economics and marketplace friction maps closely to ReRoute's problem space.",
+      "relevant_portfolio": [
+        "Wonderment — post-purchase order-tracking for e-commerce (later acquired by Loop)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Jonathan Poma",
+        "title": "Co-founder & Board Chair, Loop",
+        "focus": "E-commerce enablement, post-purchase, DTC operations",
+        "why_this_partner": "Built post-purchase infrastructure for thousands of DTC brands; intimately understands the brand-side revenue and channel problems ReRoute solves.",
+        "linkedin": "https://www.linkedin.com/in/pomajp",
+        "twitter_x": "https://x.com/pomajp"
+      },
+      "other_partners": [],
+      "fit_score": 84,
+      "fit_rationale": "Highly on-thesis commerce-enablement founder; angel activity is real but thinly documented (one public deal), so scored below the prolific commerce angels.",
+      "source": [
+        "https://www.cbinsights.com/investor/jonathan-poma",
+        "https://www.crunchbase.com/person/jonathan-poma"
+      ]
+    },
+    {
+      "firm": "Alex Beller",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/alex-beller-70452852",
+      "hq": "New York, USA",
+      "category": ["E-Commerce", "Commerce", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$10K-$50K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and President of Postscript (SMS marketing for Shopify brands, YC W19). Commerce-native operator who angel-invests; deep firsthand understanding of DTC brand acquisition, retention, and channel economics — the world ReRoute operates in.",
+      "relevant_portfolio": [
+        "Metriport — open-source universal API for data (participated in $2.4M seed)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Alex Beller",
+        "title": "Co-founder & President, Postscript",
+        "focus": "E-commerce enablement, DTC marketing infrastructure",
+        "why_this_partner": "Built a leading DTC marketing channel and lives the brand-side channel economics that ReRoute is designed to improve.",
+        "linkedin": "https://www.linkedin.com/in/alex-beller-70452852",
+        "twitter_x": "https://x.com/ringmybeller"
+      },
+      "other_partners": [],
+      "fit_score": 82,
+      "fit_rationale": "Commerce-enablement founder with strong DTC channel knowledge; angel activity is real but lightly documented, hence mid-band.",
+      "source": [
+        "https://metriport.com/blog/metriport-seed-round-launch-2022",
+        "https://www.crunchbase.com/person/alex-beller"
+      ]
+    },
+    {
+      "firm": "Omri Cohen",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/omric",
+      "hq": "Tel Aviv, Israel",
+      "category": ["E-Commerce", "Commerce", "Retail"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$10K-$50K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and co-CEO/COO of Yotpo (e-commerce marketing suite: reviews, SMS, loyalty). Listed as an active angel ($5K-$50K, ~$25K sweet spot) with e-commerce concentration. Commerce-native operator who understands DTC brand retention and channel economics relevant to ReRoute.",
+      "relevant_portfolio": [
+        "Cogsy — real-time inventory/ops planning for e-commerce merchants (participated in $6M seed)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Omri Cohen",
+        "title": "Co-founder & co-CEO, Yotpo",
+        "focus": "E-commerce marketing/retention, DTC operations",
+        "why_this_partner": "Co-built a major e-commerce enablement suite and angels in commerce ops; understands the merchant-side problems ReRoute targets.",
+        "linkedin": "https://www.linkedin.com/in/omric",
+        "twitter_x": "https://x.com/omricohe"
+      },
+      "other_partners": [],
+      "fit_score": 81,
+      "fit_rationale": "Commerce-enablement founder with an on-thesis (inventory/ops) angel deal; activity is documented but light, so mid-band.",
+      "source": [
+        "https://signal.nfx.com/investors/omri-cohen_3",
+        "https://www.crunchbase.com/person/omri-cohen-2"
+      ]
+    }
+  ]
+}

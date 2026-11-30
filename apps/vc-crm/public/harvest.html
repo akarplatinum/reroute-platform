@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harvest · ReRoute CRM</title>
+<style>
+  :root{color-scheme:light dark}
+  *{box-sizing:border-box} html,body{height:100%;margin:0;font:14px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+  body{display:flex;flex-direction:column;background:#0b0f14;color:#e8eef4}
+  .bar{display:flex;gap:10px;align-items:center;padding:10px 16px;border-bottom:1px solid #223040;background:#131a22}
+  .bar b{font-weight:650}
+  .bar .muted{color:#8ba0b4;font-size:12px}
+  .bar button{margin-left:auto;background:#1c2733;color:#e8eef4;border:1px solid #223040;border-radius:8px;padding:6px 12px;cursor:pointer}
+  iframe{flex:1;border:0;width:100%}
+  .setup{max-width:460px;margin:8vh auto;padding:24px;background:#131a22;border:1px solid #223040;border-radius:14px}
+  .setup h1{font-size:16px;margin:0 0 4px} .setup p{color:#8ba0b4;font-size:13px}
+  .setup label{display:block;margin:14px 0 4px;font-size:12px;color:#8ba0b4}
+  .setup input{width:100%;padding:9px 11px;border-radius:8px;border:1px solid #223040;background:#0b0f14;color:#e8eef4;font-size:13px}
+  .setup button{margin-top:18px;width:100%;padding:10px;border-radius:8px;border:0;background:#4ea1ff;color:#04121f;font-weight:650;cursor:pointer}
+</style>
+</head>
+<body>
+<script>
+  // The box URL + token live only in this browser (localStorage) — never in the repo.
+  const cfg = () => ({ url: localStorage.getItem('harvest_url')||'', token: localStorage.getItem('harvest_token')||'' });
+  function save(e){ e.preventDefault();
+    localStorage.setItem('harvest_url', document.getElementById('u').value.trim().replace(/\/+$/,''));
+    localStorage.setItem('harvest_token', document.getElementById('t').value.trim());
+    render(); }
+  function clearCfg(){ localStorage.removeItem('harvest_url'); localStorage.removeItem('harvest_token'); render(); }
+  function render(){
+    const c = cfg();
+    if(!c.url || !c.token){
+      document.body.innerHTML = `<form class=setup onsubmit="save(event)">
+        <h1>Connect the harvest monitor</h1>
+        <p>Point this at the API running on your always-on box. Stored only in this browser.</p>
+        <label>API base URL</label><input id=u placeholder="http://50.19.134.243:8788" value="${c.url}">
+        <label>API token</label><input id=t placeholder="HARVEST_API_TOKEN" value="${c.token}">
+        <button>Connect</button></form>`;
+      return;
+    }
+    const src = c.url + '/?token=' + encodeURIComponent(c.token);
+    document.body.innerHTML = `<div class=bar><b>Harvest monitor</b>
+      <span class=muted>${c.url}</span><button onclick="clearCfg()">Change / disconnect</button></div>
+      <iframe src="${src}" title="harvest"></iframe>`;
+  }
+  render();
+</script>
+</body>
+</html>

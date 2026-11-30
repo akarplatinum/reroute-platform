@@ -1,0 +1,608 @@
+{
+  "investors": [
+    {
+      "firm": "Infinity Ventures",
+      "type": "VC",
+      "website": "https://www.infinity.ventures",
+      "hq": "San Francisco, CA",
+      "category": ["Fintech", "Commerce", "Payments", "B2B SaaS", "E-Commerce"],
+      "stages": ["Pre-seed", "Seed", "Series A"],
+      "check_size": "$500K–$3M",
+      "leads_rounds": true,
+      "thesis": "Operators-first firm founded by three ex-PayPal Ventures execs investing in companies enabling the future of fintech and commerce, with a focus on B2B fintech and commerce enablement infrastructure.",
+      "relevant_portfolio": [
+        "Rainforest — PayFac-as-a-service payments platform for software companies, directly commerce/payments-enablement",
+        "Skipify — commerce identity and one-click checkout platform spanning payments and e-commerce",
+        "Badge — no-code Apple/Google wallet platform for commerce engagement automation"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Jeremy Jonker",
+        "title": "Co-Founder & Managing Partner",
+        "focus": "B2B fintech and commerce enablement",
+        "why_this_partner": "Led PayPal's investments in Plaid, Divvy, Olo, Extend and executed M&A of Honey and Happy Returns — deeply networked in commerce-margin and marketplace tooling that maps to ReRoute recapturing reseller revenue.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Jay Ganatra (Co-Founder & Managing Partner)", "Mario Ruiz (Co-Founder & Managing Partner)"],
+      "fit_score": 82,
+      "fit_rationale": "Explicit commerce + fintech enablement thesis, checks pre-seed through Series A, and portfolio (Rainforest, Skipify, Happy Returns lineage) sits squarely at the intersection of brand payments, returns, and marketplace revenue recovery that ReRoute occupies.",
+      "source": ["https://techcrunch.com/2022/05/16/three-paypal-ventures-alums-strike-out-with-their-own-158m-fund/", "https://www.businesswire.com/news/home/20241022917946/en/Infinity-Ventures-Closes-$184M-Fund-II-to-Scale-Its-Operators-First-Investors-Second-Approach-to-Global-Fintech-and-Commerce-Investing"]
+    },
+    {
+      "firm": "Torch Capital",
+      "type": "VC",
+      "website": "https://www.torchcapital.vc",
+      "hq": "New York, NY",
+      "category": ["Consumer", "Commerce", "AI", "Fintech", "E-Commerce"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$5M",
+      "leads_rounds": true,
+      "thesis": "Backs AI-powered companies transforming how consumers and businesses operate at the intersection of consumer tech, commerce, health, and fintech — funding both brand-layer companies and the infrastructure enabling next-gen commerce experiences.",
+      "relevant_portfolio": [
+        "Acorns — consumer fintech showing the firm's fintech comfort",
+        "Boosted Commerce — Amazon aggregator / brand operator, direct marketplace-commerce relevance",
+        "Sweetgreen — consumer commerce brand (exited via IPO)",
+        "Ro — direct-to-consumer commerce and health platform"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Jonathan Keidan",
+        "title": "Founder & Managing Partner",
+        "focus": "Consumer technology, commerce, and AI infrastructure",
+        "why_this_partner": "Built Torch around translating consumer behavior into critical commerce infrastructure; his Boosted Commerce and Acorns bets show appetite for Amazon-marketplace economics and margin-recovery software.",
+        "linkedin": "https://www.linkedin.com/in/jonathan-keidan-b76515",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 78,
+      "fit_rationale": "One of NYC's most active consumer/commerce/AI seed leads with a $116M Fund II; Boosted Commerce and Acorns demonstrate direct interest in Amazon-marketplace and brand-margin businesses like ReRoute, though the firm leans more consumer-brand than pure B2B SaaS.",
+      "source": ["https://techcrunch.com/2019/06/25/with-a-portfolio-including-acorns-sweetgreen-and-ro-health-torch-capital-raises-60m-for-its-first-fund/", "https://www.torchcapital.vc/team-core-team/jonathan-keidan"]
+    },
+    {
+      "firm": "Nava Ventures",
+      "type": "VC",
+      "website": "https://www.nava.vc",
+      "hq": "San Francisco, CA",
+      "category": ["Commerce", "Marketplace", "B2B SaaS", "AI", "Fintech", "E-Commerce"],
+      "stages": ["Pre-seed", "Seed", "Series A"],
+      "check_size": "$500K–$3M",
+      "leads_rounds": true,
+      "thesis": "Modern early-stage firm concentrating in enterprise software, AI applications, fintech, and commerce, led by operators with deep e-commerce and marketplace roots.",
+      "relevant_portfolio": [
+        "GrowthBook — B2B experimentation/feature platform used by commerce teams",
+        "Legion — workforce software with retail/commerce operator relevance",
+        "Open Loop — commerce/health platform in the portfolio"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Cory Rellas",
+        "title": "Co-Founder & General Partner",
+        "focus": "E-commerce, marketplaces, and consumer platforms",
+        "why_this_partner": "Founded and ran Drizly through its Uber acquisition, giving him direct marketplace-economics and alcohol-e-commerce operating scars that map to ReRoute's marketplace revenue-recovery thesis.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 72,
+      "fit_rationale": "Explicit commerce focus and an ex-Drizly marketplace founder as GP; invests pre-seed through Series A. Portfolio skews broad enterprise/AI so it's a strong-but-not-perfect commerce match for ReRoute.",
+      "source": ["https://www.nava.vc/", "https://www.crunchbase.com/organization/nava-ventures-2187"]
+    },
+    {
+      "firm": "Laconia",
+      "type": "Micro-VC",
+      "website": "https://www.laconiacapitalgroup.com",
+      "hq": "New York, NY",
+      "category": ["B2B SaaS", "Fintech", "Supply Chain", "Retail", "Productivity"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$1M–$2M (leads $2–4M rounds)",
+      "leads_rounds": true,
+      "thesis": "Leads pre-seed and seed rounds in must-have B2B software for mission-critical industries including finance, retail, and supply chain, typically leading $2–4M rounds in the Northeast US and Canada.",
+      "relevant_portfolio": [
+        "SportsRecruits — B2B software vertical, acquired by IMG Academy (2025)",
+        "B2B software across fintech, martech, and supply chain verticals per firm thesis"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Geri Kirilova",
+        "title": "Partner",
+        "focus": "B2B software including fintech, retail, and supply chain",
+        "why_this_partner": "Active pre-seed/seed B2B SaaS partner at a firm that explicitly names retail and supply chain as mission-critical verticals, and Laconia leads rounds — valuable for a $2.5M seed like ReRoute.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Jeffrey Silverman (Partner)", "David Arcara (Partner)"],
+      "fit_score": 70,
+      "fit_rationale": "Dedicated pre-seed/seed B2B SaaS lead investor that explicitly targets retail, finance, and supply-chain software — ReRoute's exact profile. Sector-agnostic within B2B so it's a solid structural fit rather than a thematic bullseye.",
+      "source": ["https://www.laconiacapitalgroup.com/", "https://www.vcsheet.com/fund/laconia"]
+    },
+    {
+      "firm": "Victress Capital",
+      "type": "VC",
+      "website": "https://www.victresscapital.com",
+      "hq": "Boston, MA",
+      "category": ["Consumer", "Commerce", "E-Commerce", "B2B SaaS"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$500K–$3M",
+      "leads_rounds": true,
+      "thesis": "Invests in early-stage, high-growth companies meeting the needs of the evolving consumer landscape, with deep operational experience in consumer-facing and tech-enabled commerce; requires at least one woman on the founding team.",
+      "relevant_portfolio": [
+        "Alyce — B2B gifting/commerce platform, tech-enabled commerce relevance",
+        "Summersalt — direct-to-consumer commerce brand",
+        "Daily Harvest — consumer commerce/subscription brand"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Suzanne Norris",
+        "title": "Co-Founder & Managing Partner",
+        "focus": "Consumer, e-commerce, and tech-enabled commerce",
+        "why_this_partner": "Brings an e-commerce leadership and investment-banking background to a portfolio of 30+ tech-enabled commerce brands and platforms like Alyce.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Lori Cashman (Co-Founder & Managing Partner)"],
+      "fit_score": 68,
+      "fit_rationale": "Consumer/commerce specialist that backs both brands and tech-enabled commerce platforms (Alyce) at seed/Series A. Diversity mandate (woman on founding team) is a gating factor to verify against ReRoute's cap table before outreach.",
+      "source": ["https://www.victresscapital.com", "https://www.cbinsights.com/investor/victress-capital"]
+    },
+    {
+      "firm": "Alpha Edison",
+      "type": "VC",
+      "website": "https://www.alphaedison.com",
+      "hq": "Los Angeles, CA",
+      "category": ["Marketplace", "Fintech", "B2B SaaS", "AI", "Consumer"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$5M",
+      "leads_rounds": true,
+      "thesis": "Knowledge-driven firm using data science and behavioral research to back category-creating companies across software/AI, fintech, and marketplaces, targeting markets where customers tolerate bad solutions.",
+      "relevant_portfolio": [
+        "BuildOps — vertical SaaS for commercial contractors",
+        "HouseCanary — real-estate data marketplace/fintech",
+        "Assembly — software platform in the portfolio"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Nick Grouf",
+        "title": "Founder & Managing Partner",
+        "focus": "Software/AI, fintech, and marketplaces",
+        "why_this_partner": "Leads a research-driven firm that explicitly invests in marketplaces and fintech at seed/Series A, the two structural pillars of ReRoute's model.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Jami Hunt (Managing Partner)", "Steve Horowitz (Partner)", "Angela Jones (Partner)"],
+      "fit_score": 66,
+      "fit_rationale": "Names marketplaces and fintech among core sectors and leads early rounds; portfolio is broad (health, deep tech, SaaS) so ReRoute would compete for attention, but the marketplace + applied-AI thesis is a genuine fit.",
+      "source": ["https://www.alphaedison.com/portfolio", "https://www.vcsheet.com/fund/alpha-edison"]
+    },
+    {
+      "firm": "Financial Venture Studio",
+      "type": "Micro-VC",
+      "website": "https://www.finventurestudio.com",
+      "hq": "San Francisco, CA",
+      "category": ["Fintech", "Payments", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$100K–$1M",
+      "leads_rounds": false,
+      "thesis": "Pre-seed/seed fintech firm pairing capital with a bespoke six-month business-development program that helps founders navigate the financial-services industry; average initial check ~$100K.",
+      "relevant_portfolio": [
+        "Dave — consumer challenger bank / fintech",
+        "Fintech alumni that raised ~$60M in follow-on from QED, a16z, Kleiner, and Matrix"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Ryan Falvey",
+        "title": "Managing Partner",
+        "focus": "Early-stage fintech and financial infrastructure",
+        "why_this_partner": "Has invested in 40+ early-stage fintech firms and built the firm's financial-services navigation playbook — useful given ReRoute's brand-revenue/margin (fintech-adjacent) angle.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Tyler Griffin (Co-Founder & Managing Partner)"],
+      "fit_score": 65,
+      "fit_rationale": "Disciplined pre-seed/seed fintech specialist with a hands-on program; ReRoute's revenue/margin-recovery angle is fintech-adjacent rather than core fintech, and FVS writes small non-lead checks, so a good-fit participant rather than a lead.",
+      "source": ["https://techcrunch.com/2020/11/19/pre-seed-fintech-firm-financial-venture-studio-closes-on-debut-fund-to-build-on-legacy-of-top-investments/", "https://www.globenewswire.com/news-release/2022/08/09/2495105/0/en/Financial-Venture-Studio-Closes-40-Million-Fund-II.html"]
+    },
+    {
+      "firm": "MissionOG",
+      "type": "VC",
+      "website": "https://missionog.com",
+      "hq": "Philadelphia, PA",
+      "category": ["Fintech", "Payments", "Commerce", "B2B SaaS"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$5M–$10M",
+      "leads_rounds": true,
+      "thesis": "Partners with high-growth B2B technology companies driving the digitization of the economy across financial services and payments, data platforms, and recurring-revenue software.",
+      "relevant_portfolio": [
+        "Alternative Payments — B2B payments platform, direct commerce-payments relevance",
+        "Infinicept — embedded payments / payfac infrastructure",
+        "Clip — payments/commerce platform (Mexico), marketplace-adjacent"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "George Krautzel",
+        "title": "Co-Founder & Managing Partner",
+        "focus": "Fintech, payments, and B2B commerce software",
+        "why_this_partner": "Co-founded MissionOG around payments and data B2B businesses; the payments-enablement portfolio (Infinicept, Alternative Payments) aligns with ReRoute's brand-revenue-flow thesis.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 64,
+      "fit_rationale": "Strong B2B payments/commerce-data thesis and leads rounds, but its $5–10M checks skew toward Series A / proven recurring revenue, so ReRoute fits at the earliest edge of their range.",
+      "source": ["https://missionog.com/partner-companies/", "https://www.businesswire.com/news/home/20220405005602/en/MissionOG-Closes-%24167M-Fund-To-Invest-and-Partner-With-High-Growth-Companies-In-FinTech-Data-and-Software"]
+    },
+    {
+      "firm": "Fiat Ventures",
+      "type": "Micro-VC",
+      "website": "https://www.fiat.vc",
+      "hq": "San Francisco, CA",
+      "category": ["Fintech", "Payments", "Consumer"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$250K–$1M",
+      "leads_rounds": false,
+      "thesis": "Early-stage fintech firm, spun out of the Fiat Growth consultancy, backing companies expanding financial access and inclusion with operational growth support from a 250+ expert network.",
+      "relevant_portfolio": [
+        "Copper — teen banking fintech app",
+        "EarlyBird — custodial investment/gifting platform, acquired by Acorns",
+        "Breeze — insurtech in the portfolio"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Marcos Fernandez",
+        "title": "Co-Founder & Managing Partner",
+        "focus": "Early-stage fintech and growth",
+        "why_this_partner": "Runs a firm that pairs capital with hands-on growth support (via Fiat Growth), relevant to ReRoute's go-to-market against resellers.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Alex Harris (Co-Founder & General Partner)", "Drew Glover (Co-Founder & General Partner)"],
+      "fit_score": 63,
+      "fit_rationale": "Active pre-seed/seed fintech fund with strong growth-operator DNA; thesis centers on consumer financial access rather than B2B commerce, so ReRoute is adjacent — a plausible participant, not a natural lead.",
+      "source": ["https://www.fiat.vc/", "https://www.businesswire.com/news/home/20221116005189/en/Fiat-Ventures-Launches-$25M-Fund-to-Invest-in-the-Future-of-Financial-Access-and-Inclusion"]
+    },
+    {
+      "firm": "FinTech Collective",
+      "type": "VC",
+      "website": "https://fintech.io",
+      "hq": "New York, NY",
+      "category": ["Fintech", "Payments", "B2B SaaS"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$5M",
+      "leads_rounds": true,
+      "thesis": "Global early-stage firm backing entrepreneurs rewiring how money moves across capital markets, banking, lending, payments, and insurance; manages close to $1B.",
+      "relevant_portfolio": [
+        "MoneyLion — consumer fintech platform (NYC)",
+        "Ocrolus — document/data automation used in lending and commerce underwriting",
+        "Vestwell — retirement/savings infrastructure"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Brooks Gibbins",
+        "title": "Founder & Managing Partner",
+        "focus": "Payments, banking, and fintech infrastructure",
+        "why_this_partner": "Built and exited four fintech businesses and leads seed/Series A payments investing — relevant to ReRoute's money-movement and revenue-recovery mechanics.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 62,
+      "fit_rationale": "Established seed/Series A fintech lead with deep payments expertise; core thesis is money movement and emerging markets, so ReRoute's commerce-margin angle is adjacent rather than central.",
+      "source": ["https://fintech.io/portfolio", "https://www.vcsheet.com/fund/fintech-collective"]
+    },
+    {
+      "firm": "Cambrian Ventures",
+      "type": "Micro-VC",
+      "website": "https://www.cambrian.vc",
+      "hq": "San Francisco, CA",
+      "category": ["Fintech", "Payments", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$300K–$1M+",
+      "leads_rounds": true,
+      "thesis": "Solo-GP pre-seed/seed fintech fund built around a 1,500+ member fintech-operator community that drives sourcing, co-investment, and distribution; will lead, co-lead, or participate.",
+      "relevant_portfolio": [
+        "Fintech companies where ~half have graduated to Series A per firm data",
+        "LP base of operators from Plaid, SoFi, Betterment, Melio supporting portfolio distribution"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Rex Salisbury",
+        "title": "Solo General Partner",
+        "focus": "Pre-seed and seed fintech",
+        "why_this_partner": "Founding member of a16z's fintech practice (invested in Deel) now writing early fintech checks and willing to lead — a well-networked fit for ReRoute's fintech-adjacent revenue angle.",
+        "linkedin": "https://www.linkedin.com/in/rexsalisbury/",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 62,
+      "fit_rationale": "Credible, active pre-seed/seed fintech solo GP who leads rounds and brings a strong operator community. Thesis is core fintech; ReRoute's commerce-margin story is fintech-adjacent, making this a strong network fit at moderate thematic overlap.",
+      "source": ["https://www.cambrian.vc/", "https://techcrunch.com/2025/07/16/rex-salisburys-cambrian-ventures-raises-new-fund-bucking-fintech-slowdown/"]
+    },
+    {
+      "firm": "Deciens Capital",
+      "type": "VC",
+      "website": "https://deciens.com",
+      "hq": "San Francisco, CA",
+      "category": ["Fintech", "Payments", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$1M–$5M",
+      "leads_rounds": true,
+      "thesis": "Concentrated fintech-only firm aiming to be the first material capital into 12–15 companies of consequence per fund, focused on infrastructure, distribution, embedded finance, and verticalized financial solutions.",
+      "relevant_portfolio": [
+        "Treasury Prime — banking-as-a-service / embedded finance infrastructure",
+        "Sydecar — capital-flows infrastructure",
+        "Gynger — embedded financing for software purchases, commerce-adjacent"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Daniel Kimerling",
+        "title": "Founder & Managing Partner",
+        "focus": "Early-stage fintech infrastructure and embedded finance",
+        "why_this_partner": "Leads a high-conviction fintech fund that writes first checks and takes meaningful ownership — a fit if ReRoute frames its margin recovery as embedded-finance-adjacent.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Ishan Sachdev (General Partner)", "Vishal Rana (Partner)"],
+      "fit_score": 61,
+      "fit_rationale": "High-conviction pre-seed/seed fintech lead with embedded-finance focus, but strictly financial-services in scope; ReRoute is commerce software with a fintech edge, so overlap is real but partial.",
+      "source": ["https://deciens.com/companies", "https://www.vcsheet.com/fund/deciens-capital"]
+    },
+    {
+      "firm": "Core Innovation Capital",
+      "type": "VC",
+      "website": "https://corevc.com",
+      "hq": "Los Angeles, CA",
+      "category": ["Fintech", "Payments", "B2B SaaS"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$5M",
+      "leads_rounds": true,
+      "thesis": "Early-stage firm investing in platforms that power wealth and health across financial services, insurance, and proptech — trillion-dollar sectors where innovation unlocks value.",
+      "relevant_portfolio": [
+        "NerdWallet — consumer finance marketplace (IPO)",
+        "Unit21 — risk/fraud infrastructure used across fintech and commerce",
+        "PayJoy — consumer lending/payments in emerging markets"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Arjan Schütte",
+        "title": "Founder & Managing Partner",
+        "focus": "Fintech, financial inclusion, and enterprise applications",
+        "why_this_partner": "Long-time fintech lead investor (NerdWallet, Oportun) writing seed/Series A checks; relevant if ReRoute leans into revenue/margin analytics as financial infrastructure.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Edwin Andrade (Partner)", "David Roos (Partner)", "Susan Ehrlich (Partner)"],
+      "fit_score": 61,
+      "fit_rationale": "Seasoned fintech lead investor with marketplace exposure (NerdWallet) and enterprise-applications appetite; wealth/health framing means ReRoute's commerce core is adjacent, so a moderate fit.",
+      "source": ["https://corevc.com/portfolio/", "https://www.vcsheet.com/fund/core-innovation-capital"]
+    },
+    {
+      "firm": "Propel Venture Partners",
+      "type": "VC",
+      "website": "https://propel.vc",
+      "hq": "San Francisco, CA",
+      "category": ["Fintech", "Payments", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed", "Series A"],
+      "check_size": "$500K–$5M",
+      "leads_rounds": true,
+      "thesis": "Seed-stage firm (backed by long-term LP BBVA) investing in startups redefining how financial value is created, moved, and secured — both vertical fintech apps and horizontal financial technologies.",
+      "relevant_portfolio": [
+        "SumUp — SMB payments/commerce hardware and software",
+        "Newfront — insurance brokerage tech",
+        "Guideline — retirement/benefits fintech infrastructure"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Jay Reinemann",
+        "title": "General Partner",
+        "focus": "Payments and financial infrastructure",
+        "why_this_partner": "Ex-BBVA/Visa payments investor co-leading Propel; SumUp bet shows appetite for commerce-payments enablement relevant to ReRoute.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["David Mort (General Partner)"],
+      "fit_score": 61,
+      "fit_rationale": "Pre-seed through Series A fintech lead with genuine commerce-payments exposure (SumUp) and Americas focus; thesis is financial-value movement, so ReRoute is fintech-adjacent rather than a core mandate.",
+      "source": ["https://propel.vc/", "https://vcwire.tech/2025/07/11/propel-venture-partners-closes-fund-v-at-100m/"]
+    },
+    {
+      "firm": "Fintech Ventures Fund",
+      "type": "Micro-VC",
+      "website": "https://www.fintechv.com",
+      "hq": "Atlanta, GA",
+      "category": ["Fintech", "Payments", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$250K–$2M",
+      "leads_rounds": true,
+      "thesis": "Pre-seed/seed firm hyperfocused on founders transforming legacy verticals of financial services, with a specific emphasis on lending and private-credit business models and first institutional debt facilities.",
+      "relevant_portfolio": [
+        "18 fintech/insurtech portfolio companies that secured $2.7B+ in follow-on financing",
+        "Portfolio backed by follow-on strategics including Apollo, KKR, and MassMutual"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Lucas Timberlake",
+        "title": "Co-Founder & General Partner",
+        "focus": "Pre-seed/seed fintech and insurtech, lending/private credit",
+        "why_this_partner": "Writes $250K–$2M pre-seed/seed fintech checks and structures first debt facilities — relevant if ReRoute needs both equity and working-capital partners.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Serguei Kouzmine (Co-Founder & General Partner)"],
+      "fit_score": 60,
+      "fit_rationale": "Active pre-seed/seed fintech lead with strong follow-on track record, but heavily lending/insurtech-oriented; ReRoute's commerce-software core is adjacent, so a plausible but not thematically central fit.",
+      "source": ["https://www.fintechv.com/", "https://www.crunchbase.com/organization/fintech-ventures-fund"]
+    },
+    {
+      "firm": "Fuel Venture Capital",
+      "type": "VC",
+      "website": "https://fuelventurecapital.com",
+      "hq": "Miami, FL",
+      "category": ["Fintech", "B2B SaaS", "Consumer", "AI"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$5M",
+      "leads_rounds": true,
+      "thesis": "Founder-focused, investor-driven firm backing seed and early-growth companies across fintech, enterprise SaaS, consumer tech, and financial markets, with Miami and San Francisco offices.",
+      "relevant_portfolio": [
+        "RecargaPay — LatAm payments/commerce fintech",
+        "CookUnity — consumer commerce/marketplace platform",
+        "Curve — fintech card/payments aggregator"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Maggie Vo",
+        "title": "Managing General Partner & Chief Investment Officer",
+        "focus": "Fintech, enterprise SaaS, and consumer technology",
+        "why_this_partner": "Leads investing at a firm spanning fintech, SaaS, and consumer commerce (RecargaPay, CookUnity) at seed/Series A — a natural multi-category fit for ReRoute.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Selene Casabal (Managing General Partner & Chief Venture Officer)"],
+      "fit_score": 60,
+      "fit_rationale": "Multi-stage generalist-tech firm with fintech, SaaS, and consumer-commerce holdings; breadth means ReRoute fits the mandate but competes with many themes, and checks skew toward proven traction.",
+      "source": ["https://fuelventurecapital.com/portfolio", "https://refreshmiami.com/news/fuel-venture-capital-launches-300m-flagship-fund-ii/"]
+    },
+    {
+      "firm": "L'Attitude Ventures",
+      "type": "VC",
+      "website": "https://lattitudeventures.com",
+      "hq": "San Diego, CA",
+      "category": ["Consumer", "Commerce", "Fintech", "E-Commerce", "B2B SaaS"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$3M",
+      "leads_rounds": true,
+      "thesis": "Backs early-stage companies founded or led by U.S. Latino entrepreneurs across consumer, commerce, fintech, and software, combining Fortune 100 executive experience with operational support.",
+      "relevant_portfolio": [
+        "Reel — debt-free shopping / commerce platform",
+        "Camino Financial — AI-powered SMB lending fintech",
+        "Nopalera — consumer products/commerce brand"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Laura Moreno Lucas",
+        "title": "Partner",
+        "focus": "Early-stage consumer, commerce, and fintech",
+        "why_this_partner": "Invests $1–3M in early-stage commerce and fintech companies (Reel, Camino) — a fit if ReRoute's founding team qualifies under the firm's Latino-founder mandate.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Sol Trujillo (Co-Founder & Managing Partner)", "Oscar Munoz (Partner)", "Pete Amaro (Partner)"],
+      "fit_score": 60,
+      "fit_rationale": "Backs commerce and fintech at seed/Series A and leads rounds, but investing is gated to U.S. Latino-founded/led companies — a hard eligibility filter to confirm before ReRoute engages.",
+      "source": ["https://lattitudeventures.com/portfolio", "https://techcrunch.com/2022/08/03/lattitude-ventures-closes-on-100m-fund-to-back-latinao-owned-early-stage-companies/"]
+    },
+    {
+      "firm": "GingerBread Capital",
+      "type": "Micro-VC",
+      "website": "https://gingerbreadcap.com",
+      "hq": "San Mateo, CA",
+      "category": ["Consumer", "Commerce", "B2B SaaS", "Fintech"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$250K–$1M",
+      "leads_rounds": false,
+      "thesis": "Women-investing-in-women platform making direct early-stage investments across consumer, future-of-work, and healthcare, plus LP commitments to 25+ diverse-led funds.",
+      "relevant_portfolio": [
+        "75+ female-founded/led direct investments across consumer and commerce",
+        "Portfolio concentrated in consumer, healthcare, and future-of-work sectors"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Linnea Roberts",
+        "title": "Founder & CEO",
+        "focus": "Consumer, commerce, and female-founded companies",
+        "why_this_partner": "Ex-Goldman Sachs tech partner who took startups to IPO, now backing consumer/commerce founders — a fit if ReRoute has a woman founder or co-founder.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Ita Ekpoudom (Partner)"],
+      "fit_score": 60,
+      "fit_rationale": "Real consumer/commerce direct investor at seed/Series A, but writes smaller non-lead checks and requires a woman on the founding team — a supportive participant if ReRoute qualifies.",
+      "source": ["https://gingerbreadcap.com/about/", "https://f4.fund/firms/gingerbread-capital"]
+    },
+    {
+      "firm": "Canapi Ventures",
+      "type": "VC",
+      "website": "https://www.canapi.com",
+      "hq": "Washington, DC",
+      "category": ["Fintech", "Payments", "B2B SaaS"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$3M–$10M",
+      "leads_rounds": true,
+      "thesis": "Fintech firm backed by an alliance of 70+ banks, investing in early-to-growth-stage fintech and facilitating partnerships between its bank LPs and portfolio companies.",
+      "relevant_portfolio": [
+        "Alloy — identity/fraud infrastructure for fintech and commerce",
+        "Greenlight — family finance fintech",
+        "Thoropass — compliance automation SaaS"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Neil Underwood",
+        "title": "Co-Founder & General Partner",
+        "focus": "Fintech infrastructure and bank-fintech partnerships",
+        "why_this_partner": "Co-founded Canapi and is President of Live Oak Bancshares; unmatched bank-distribution network, relevant if ReRoute's revenue-recovery touches financial rails.",
+        "linkedin": "https://www.linkedin.com/in/neilunderwood",
+        "twitter_x": ""
+      },
+      "other_partners": ["Walker Forehand (Partner)", "Dan Beldy (Partner)", "Jeff Reitman (Partner)"],
+      "fit_score": 59,
+      "fit_rationale": "Well-capitalized fintech lead with strong bank distribution, but its $3–10M checks and financial-services focus mean ReRoute fits only at the earliest edge and as a fintech-adjacent, not core, story.",
+      "source": ["https://www.canapi.com/team", "https://www.prnewswire.com/news-releases/canapi-ventures-announces-750m-fund-ii-to-power-the-new-financial-services-economy-302006790.html"]
+    },
+    {
+      "firm": "Team8",
+      "type": "VC",
+      "website": "https://team8.vc",
+      "hq": "New York, NY",
+      "category": ["Fintech", "B2B SaaS", "AI", "Payments"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$5M",
+      "leads_rounds": true,
+      "thesis": "Venture-creation and venture-capital group building and backing companies in enterprise tech, cybersecurity, data/AI, and fintech, with a dedicated Team8 Fintech practice led by former bank and payments executives.",
+      "relevant_portfolio": [
+        "Payments/fintech companies from the Team8 Fintech practice",
+        "Enterprise infrastructure and data/AI holdings relevant to commerce operations"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Ronen Assia",
+        "title": "Managing Partner, Team8 Fintech",
+        "focus": "Fintech, payments, and consumer-facing financial platforms",
+        "why_this_partner": "Founder/ex-CPO of eToro co-leading Team8 Fintech; brings payments and consumer-finance product depth relevant to ReRoute's revenue-flow angle.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Rakefet Russak-Aminoach (Managing Partner, Team8 Fintech)", "Yuval Tal (Managing Partner, Team8 Fintech)"],
+      "fit_score": 57,
+      "fit_rationale": "US-HQ'd (NYC) fintech/enterprise seed-Series A investor with strong payments leadership, but the firm's DNA is cyber/enterprise/company-building and Israel-rooted; ReRoute's commerce-software fit is moderate and would ride the fintech practice.",
+      "source": ["https://team8.vc/portfolio/", "https://team8.vc/press-release/team8-launches-new-fintech-venture-powerhouse-press/"]
+    },
+    {
+      "firm": "BFG Partners",
+      "type": "VC",
+      "website": "https://www.bfgpartners.com",
+      "hq": "Boulder, CO",
+      "category": ["Consumer", "Commerce", "E-Commerce"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$3M–$5M",
+      "leads_rounds": true,
+      "thesis": "Backs healthy and sustainable consumer brands from seed to Series B, bringing 40+ years of combined natural-products operating and investing experience.",
+      "relevant_portfolio": [
+        "Olipop — better-for-you consumer beverage brand, ~60% of gut-health soda market",
+        "Birch Benders — consumer food brand (exited)",
+        "Chameleon Cold Brew — consumer beverage brand (exited)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Aaron Gatti",
+        "title": "Managing Partner",
+        "focus": "Better-for-you consumer and CPG brands",
+        "why_this_partner": "Leads a seed-to-Series-B consumer fund; relevant to ReRoute only insofar as its portfolio brands are the exact customers hurt by third-party Amazon resellers.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 55,
+      "fit_rationale": "A CPG-brand fund rather than a software investor, so thematically off-center for ReRoute's B2B SaaS — but included because its portfolio brands are precisely the reseller-margin victims ReRoute serves, giving strong customer-intro and thesis-validation value.",
+      "source": ["https://www.bfgpartners.com/", "https://www.forbes.com/sites/douglasyu/2024/02/26/bfg-partners-activates-100-million-plus-third-fund-to-back-healthy-consumer-products/"]
+    }
+  ]
+}

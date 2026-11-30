@@ -1,0 +1,58 @@
+[
+  {
+    "file": "shared-listing.mp4",
+    "full_decode": "passed",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "24/1",
+          "nb_frames": "312"
+        },
+        {
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "nb_frames": "611"
+        }
+      ],
+      "format": {
+        "duration": "13.000000"
+      }
+    },
+    "sha256": "678a19346b7e6fb2b4eadd3483b5aa1c7dfa97bb7cf61169047a5971d70c1efa"
+  },
+  {
+    "file": "reroute-performance-cut.mp4",
+    "full_decode": "passed",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "24/1",
+          "nb_frames": "3936"
+        },
+        {
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "nb_frames": "7689"
+        }
+      ],
+      "format": {
+        "duration": "164.041992"
+      }
+    },
+    "sha256": "368373d7f4cee100734df58e9ea8b905517bb417221cc1ac6304648145e4c799"
+  }
+]

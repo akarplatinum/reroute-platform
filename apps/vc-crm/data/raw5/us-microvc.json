@@ -1,0 +1,622 @@
+{
+  "investors": [
+    {
+      "firm": "Haystack",
+      "type": "Micro-VC",
+      "website": "https://haystack.vc",
+      "hq": "Palo Alto, CA",
+      "category": "Marketplace",
+      "stages": "Pre-seed, Seed",
+      "check_size": "$250K–$3M",
+      "leads_rounds": true,
+      "thesis": "People-before-ideas, first-check pre-seed/seed generalist that engages founders before there's a clear concept. Core Fund VIII closed at $85M in early 2026, keeping Haystack squarely a concentrated micro-fund. Strong historical marketplace/commerce lean.",
+      "relevant_portfolio": [
+        "DoorDash — marketplace/logistics network monetizing third-party demand, adjacent to ReRoute's channel-orchestration thesis",
+        "Instacart — commerce marketplace and retail-media layer over grocery brands",
+        "Opendoor — marketplace disintermediation of a legacy transaction, parallel to reclaiming reseller margin",
+        "Carta — B2B SaaS system-of-record, the kind of vertical software Haystack backs early"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Semil Shah",
+        "title": "General Partner & Founder",
+        "focus": "Pre-seed/seed marketplaces, consumer and B2B software",
+        "why_this_partner": "Wrote first checks into DoorDash and Instacart; deeply understands marketplace take-rate and channel economics, which is the core of ReRoute recovering reseller margin on Amazon/Walmart.",
+        "linkedin": "https://www.linkedin.com/in/semilshah",
+        "twitter_x": "https://x.com/semil"
+      },
+      "other_partners": [],
+      "fit_score": 70,
+      "fit_rationale": "Genuine first-check micro-VC with a marketplace/commerce track record (DoorDash, Instacart, Opendoor). Generalist but the take-rate/channel lens maps cleanly to ReRoute. A $2.5M seed is in Haystack's sweet spot.",
+      "source": "https://haystack.vc/team; https://semilshah.com/2023/09/10/announcing-haystack-vii-same-model-fresh-funds-and-new-era/"
+    },
+    {
+      "firm": "K9 Ventures",
+      "type": "Micro-VC",
+      "website": "https://www.k9ventures.com",
+      "hq": "Palo Alto, CA",
+      "category": "B2B SaaS",
+      "stages": "Pre-seed",
+      "check_size": "$250K–$750K (sweet spot $400K)",
+      "leads_rounds": true,
+      "thesis": "Coined the term 'Pre-Seed.' 'Frighteningly early' first institutional money into technical founders with a real technology and a direct revenue model. Hyper-concentrated: only 4–6 investments per year. Fund III is $42M.",
+      "relevant_portfolio": [
+        "Carta — B2B SaaS system-of-record for equity, first-institutional K9 bet",
+        "Twilio — infrastructure API business monetizing a developer workflow",
+        "Lyft — marketplace network at the earliest stage",
+        "Auth0 — B2B SaaS infrastructure sold into every software company"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Manu Kumar",
+        "title": "Founder & Chief Firestarter",
+        "focus": "Technical, revenue-generating pre-seed companies in the Bay Area",
+        "why_this_partner": "Insists on direct revenue models and real technology — exactly ReRoute's profile as revenue-recovery software with a defensible offer-snapshot data moat.",
+        "linkedin": "",
+        "twitter_x": "https://x.com/ManuKumar"
+      },
+      "other_partners": [],
+      "fit_score": 60,
+      "fit_rationale": "Legit concentrated pre-seed micro-fund that writes true first checks and prizes direct revenue models. Bay-Area-only geographic bias and tiny annual pace lower the fit, but the B2B-SaaS revenue thesis fits ReRoute.",
+      "source": "https://www.linkedin.com/pulse/announcing-k9-ventures-iii-lp-42m-pre-seed-fund-manu-kumar"
+    },
+    {
+      "firm": "Rebel Fund",
+      "type": "Micro-VC",
+      "website": "https://www.rebelfund.vc",
+      "hq": "San Juan, PR",
+      "category": "Generalist",
+      "stages": "Seed",
+      "check_size": "$100K–$500K",
+      "leads_rounds": false,
+      "thesis": "Data-driven seed fund that exclusively backs Y Combinator startups using a proprietary ML model (Rebel Theorem 4.0) plus a team of YC-alumni partners, often pre-Demo-Day. 250+ YC portfolio companies.",
+      "relevant_portfolio": [
+        "Y Combinator index (250+ companies) — diversified statistical exposure to YC-batch commerce, marketplace and B2B SaaS startups, the cohort ReRoute-style companies come from",
+        "Partners drawn from Reddit, Instacart and Cruise — operator network relevant to marketplace and commerce founders"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Jared Heyman",
+        "title": "Managing Partner",
+        "focus": "YC-only seed investing, data-driven selection",
+        "why_this_partner": "Runs the fund and the ML selection engine; the fastest path in is via a YC affiliation, so a warm intro should lead with any YC connection.",
+        "linkedin": "https://www.linkedin.com/in/jaredheyman/",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 60,
+      "fit_rationale": "Active, real micro-fund writing early seed checks, but it invests almost exclusively in YC companies and rarely leads — best as a fast-follow if ReRoute has any YC tie. Generalist, no specific commerce thesis.",
+      "source": "https://www.rebelfund.vc/; https://www.cbinsights.com/investor/rebel-fund"
+    },
+    {
+      "firm": "MetaProp",
+      "type": "Micro-VC",
+      "website": "https://www.metaprop.com",
+      "hq": "New York, NY",
+      "category": "Retail",
+      "stages": "Pre-seed, Seed, Series A",
+      "check_size": "$25K–$1M+",
+      "leads_rounds": true,
+      "thesis": "The most active early-stage PropTech investor in the US, backing real-estate and physical-commerce technology from pre-seed through Series A. Fund III is $100M. Adjacent to retail, logistics and physical-commerce infrastructure.",
+      "relevant_portfolio": [
+        "Attentive — commerce marketing/messaging platform that drives brand DTC revenue (unicorn)",
+        "Bowery Farming — vertical-farming commerce and supply-chain operator",
+        "HqO — B2B SaaS engagement platform for physical space, retail-adjacent",
+        "Morty — marketplace/transaction software disintermediating a legacy channel"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Zach Aarons",
+        "title": "Co-Founder & General Partner",
+        "focus": "Early-stage proptech, retail and physical-commerce technology",
+        "why_this_partner": "One of the most prolific early-stage physical-commerce/retail-tech investors; his Attentive bet shows appetite for software that grows brand revenue.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Aaron Block"],
+      "fit_score": 60,
+      "fit_rationale": "Real, active first-check micro-VC with retail/commerce-adjacent range and a commerce-marketing win (Attentive). Core proptech focus is a step away from ReRoute's marketplace-orchestration niche, so a mid fit.",
+      "source": "https://www.prnewswire.com/news-releases/venture-capital-firm-metaprop-closes-100m-third-fund-for-investment-in-early-stage-proptech-301314692.html"
+    },
+    {
+      "firm": "Slauson & Co.",
+      "type": "Micro-VC",
+      "website": "https://www.slauson.co",
+      "hq": "Los Angeles, CA",
+      "category": "Commerce",
+      "stages": "Pre-seed, Seed",
+      "check_size": "$100K–$5M",
+      "leads_rounds": true,
+      "thesis": "LA-based economic-inclusion firm focused on SMB SaaS and culturally-aligned consumer/commerce tech. Fund I ($75M) backed 38 companies; Fund II closed at $100M in 2024. Explicitly targets commerce and SMB software tooling.",
+      "relevant_portfolio": [
+        "The Folklore Group — B2B e-commerce/wholesale marketplace platform for brands, directly in ReRoute's commerce-software lane",
+        "Prado — food logistics/supply-chain commerce operator",
+        "Sienna Naturals — DTC/retail commerce brand (Sephora expansion)",
+        "Pressed Roots — consumer-commerce services brand"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Austin Clements",
+        "title": "Managing Partner & Co-Founder",
+        "focus": "SMB SaaS and consumer/commerce tech at pre-seed and seed",
+        "why_this_partner": "Explicitly invests in SMB SaaS and commerce enablement; ReRoute is exactly the 'software that helps brands capture more of their own revenue' thesis Slauson backs.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Ajay Relan (Co-Founder)"],
+      "fit_score": 70,
+      "fit_rationale": "Strong fit: an active first-check micro-VC that names SMB SaaS and commerce as its core focus, with e-commerce/marketplace portfolio (The Folklore Group). $100K–$5M range fits leading or anchoring a $2.5M seed.",
+      "source": "https://techcrunch.com/2024/09/04/slauson-co-raises-100m-fund-ii-proving-appetite-for-inclusion-persists/"
+    },
+    {
+      "firm": "Collab Capital",
+      "type": "Micro-VC",
+      "website": "https://www.collab.capital",
+      "hq": "Atlanta, GA",
+      "category": "Generalist",
+      "stages": "Pre-seed, Seed",
+      "check_size": "$250K–$1M",
+      "leads_rounds": true,
+      "thesis": "Atlanta-based early-stage firm ($125M+ across two funds) backing the building blocks of shared prosperity — economic mobility, healthcare access and community infrastructure — often as a first institutional check. Fund II is $75M with LPs including Apple and Goldman.",
+      "relevant_portfolio": [
+        "Goodr — waste-management logistics/supply-chain platform",
+        "Culina Health — consumer healthcare services",
+        "Hairbrella — consumer/commerce product brand",
+        "Revry — media marketplace/streaming"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Jewel Burks Solomon",
+        "title": "Managing Partner & Co-Founder",
+        "focus": "Early-stage software, commerce and logistics from underrepresented founders",
+        "why_this_partner": "Former founder (Partpic, acquired by Amazon) with direct Amazon-ecosystem experience — she understands selling into and around Amazon, ReRoute's exact battleground.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Barry Givens (Co-Founder)", "Justin Dawkins (Co-Founder)"],
+      "fit_score": 62,
+      "fit_rationale": "Active first-check micro-VC; Jewel's Partpic/Amazon-acquisition background is a real edge for an Amazon-marketplace company. Generalist thesis and logistics/consumer (not pure commerce-SaaS) portfolio keep it mid-high.",
+      "source": "https://techcrunch.com/2025/06/11/jewel-burks-solomons-collab-capital-has-closed-a-new-75m-fund/"
+    },
+    {
+      "firm": "Fusion Fund",
+      "type": "Micro-VC",
+      "website": "https://www.fusionfund.com",
+      "hq": "Palo Alto, CA",
+      "category": "AI",
+      "stages": "Pre-seed, Seed, Series A",
+      "check_size": "$500K–$3M",
+      "leads_rounds": true,
+      "thesis": "Early-stage deep-tech and applied-AI fund backing technical founders with a data moat, industrial automation and enterprise AI. Fund IV is $190M. Explicit 'data-moat' thesis mirrors ReRoute's offer-snapshot data asset.",
+      "relevant_portfolio": [
+        "GrubMarket — food commerce and supply-chain marketplace, a commerce/logistics unicorn",
+        "Vectara — enterprise AI retrieval/search infrastructure",
+        "You.com — AI application layer over search",
+        "Fusion CXO Network — 45+ Fortune 1000 executives providing enterprise commerce distribution"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Lu Zhang",
+        "title": "Founder & Managing Partner",
+        "focus": "Defensible AI, data moats and industry automation at the earliest stage",
+        "why_this_partner": "Her entire thesis is 'data moat' — she should immediately grok ReRoute's proprietary marketplace-offer dataset as the defensibility, and GrubMarket shows commerce-supply-chain appetite.",
+        "linkedin": "https://www.linkedin.com/in/luzhangvc",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 64,
+      "fit_rationale": "Active early-stage fund with a data-moat/applied-AI thesis that maps to ReRoute's data asset, plus a commerce/supply-chain win (GrubMarket). Fund IV at $190M is above strict micro scale, but it still leads seed.",
+      "source": "https://www.fusionfund.com/fund-4-announcement-1"
+    },
+    {
+      "firm": "1517 Fund",
+      "type": "Micro-VC",
+      "website": "https://www.1517fund.com",
+      "hq": "San Francisco, CA",
+      "category": "Generalist",
+      "stages": "Pre-seed, Seed",
+      "check_size": "$50K–$1M (avg $400K)",
+      "leads_rounds": true,
+      "thesis": "Founded by the creators of the Thiel Fellowship; backs young technical founders and 'renegade scientists' at the idea/R&D stage. $175M+ across four funds. Prioritizes reasoning and character over credentials.",
+      "relevant_portfolio": [
+        "Figma — B2B SaaS design platform, first-check-era bet",
+        "Loom — B2B SaaS async-video productivity tool (acquired by Atlassian)",
+        "Lambda — AI compute infrastructure",
+        "nTop — engineering/industrial software"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Danielle Strachman",
+        "title": "General Partner & Co-Founder",
+        "focus": "Earliest-stage technical founders, software and deep tech",
+        "why_this_partner": "Backs founders at the idea/R&D stage with real conviction and speed — a fit for a technical, revenue-generating seed like ReRoute.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Michael Gibson (General Partner & Co-Founder)"],
+      "fit_score": 58,
+      "fit_rationale": "Real, active first-check pre-seed fund (Figma, Loom) that writes early conviction checks. Deep-tech/young-founder framing and no commerce thesis make it a generalist mid fit, but the software track record supports ReRoute.",
+      "source": "https://www.1517fund.com/; https://f4.fund/firms/1517-fund"
+    },
+    {
+      "firm": "The House Fund",
+      "type": "Micro-VC",
+      "website": "https://www.thehouse.fund",
+      "hq": "Berkeley, CA",
+      "category": "AI",
+      "stages": "Pre-seed, Seed",
+      "check_size": "$250K–$2M",
+      "leads_rounds": true,
+      "thesis": "Backs startups founded by UC Berkeley alumni, faculty and students across AI, enterprise software, fintech and consumer. Fund III is $115M plus a dedicated $50M AI fund (2024). First-check-friendly at pre-product stage.",
+      "relevant_portfolio": [
+        "Anyscale — AI/ML distributed-compute infrastructure",
+        "Ambi Robotics — warehouse/logistics automation robotics, commerce-fulfillment adjacent",
+        "Crowdbotics — B2B SaaS application-development platform",
+        "Databricks-era Berkeley AI network — distribution into enterprise data/AI buyers"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Jeremy Fiance",
+        "title": "Founder & Managing Partner",
+        "focus": "AI, enterprise SaaS and consumer from the Berkeley ecosystem",
+        "why_this_partner": "Leads pre-seed/seed rounds and runs a dedicated AI fund; ReRoute's applied-AI marketplace software fits, especially with any Berkeley connection.",
+        "linkedin": "https://www.linkedin.com/in/jfiance",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 62,
+      "fit_rationale": "Active leading micro-VC with an AI fund and enterprise-software portfolio (Anyscale, warehouse robotics). The Berkeley-affiliation requirement is the main gate; otherwise a solid applied-AI/commerce fit.",
+      "source": "https://techcrunch.com/2023/10/25/the-house-fund-aims-to-invest-a-fresh-115m-in-berkeley-affiliated-startups/"
+    },
+    {
+      "firm": "Founders' Co-op",
+      "type": "Micro-VC",
+      "website": "https://www.founderscoop.com",
+      "hq": "Seattle, WA",
+      "category": "B2B SaaS",
+      "stages": "Pre-seed, Seed",
+      "check_size": "$1M–$1.5M",
+      "leads_rounds": true,
+      "thesis": "Seattle's longest-running seed firm (since 2008), backing Pacific-Northwest founders at the pre-product/pre-revenue stage. Fund VI is $50M. Early backer of Remitly, Outreach and Auth0 — a strong B2B-SaaS and commerce-adjacent track record.",
+      "relevant_portfolio": [
+        "Outreach — B2B SaaS sales-execution platform (unicorn), directly relevant workflow software",
+        "Remitly — fintech/payments network (IPO)",
+        "Logic — AI business-automation software",
+        "Ravenna — internal help-desk B2B SaaS"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Chris DeVore",
+        "title": "Founding Managing Partner",
+        "focus": "Pre-product B2B SaaS and marketplaces in the Pacific Northwest",
+        "why_this_partner": "Early backer of B2B-SaaS workflow leaders (Outreach) and leads seed rounds with $1M+ first checks — a natural anchor for a $2.5M B2B commerce-software seed, especially near Amazon's Seattle base.",
+        "linkedin": "https://www.linkedin.com/in/devore/",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 66,
+      "fit_rationale": "Active leading pre-seed/seed micro-VC with a real B2B-SaaS/commerce track record (Outreach, Remitly) and Seattle/Amazon proximity. PNW geographic focus is the main constraint; otherwise a high fit.",
+      "source": "https://www.geekwire.com/2025/seattle-vc-firm-founders-co-op-raises-50m-for-new-fund-to-back-more-pacific-northwest-founders/"
+    },
+    {
+      "firm": "Westbound Equity Partners",
+      "type": "Micro-VC",
+      "website": "https://www.westbound.vc",
+      "hq": "Palo Alto, CA",
+      "category": "Fintech",
+      "stages": "Seed, Series A",
+      "check_size": "$500K–$3M",
+      "leads_rounds": true,
+      "thesis": "Formerly Concrete Rose Capital; quadrupled to a $100M fund in 2024. Backs early-stage companies led by or serving underrepresented markets, using a rigorous 12-dimension rubric to counter gut-feel bias. Fintech, SaaS and future-of-work focus.",
+      "relevant_portfolio": [
+        "Esusu — fintech data/rent-reporting platform (unicorn)",
+        "Sierra — applied-AI enterprise agent company",
+        "Portfolio spans FinTech, SaaS and Future-of-Work — the enterprise-software categories ReRoute sits within"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Sean Mendy",
+        "title": "Founding Partner",
+        "focus": "Early-stage fintech, SaaS and future-of-work",
+        "why_this_partner": "Uses a structured 12-point rubric and can co-lead or lead seed/Series A; ReRoute's quantifiable revenue-recovery ROI is exactly the kind of thesis that scores well on a rubric-driven process.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 60,
+      "fit_rationale": "Real, active micro-VC (recently rebranded from Concrete Rose) that leads seed rounds in fintech/SaaS with a $100M fund. Generalist enterprise-software fit rather than a commerce specialist, so a solid mid score.",
+      "source": "https://www.forbes.com/sites/alexkonrad/2024/03/14/westbound-raises-100-million-for-underrepresented-founders/"
+    },
+    {
+      "firm": "Fuse Venture Partners",
+      "type": "Micro-VC",
+      "website": "https://fuse.vc",
+      "hq": "Bellevue, WA",
+      "category": "B2B SaaS",
+      "stages": "Pre-seed, Seed, Series A",
+      "check_size": "$500K–$12M",
+      "leads_rounds": true,
+      "thesis": "Pacific-Northwest early-stage firm (founded 2020) investing in Seed/Series A B2B software and AI that improves business processes — logistics, freight, shipping, process automation, compliance and insurance. Leads rounds with $1M–$10M checks.",
+      "relevant_portfolio": [
+        "B2B software portfolio spanning logistics, shipping and freight — the exact operational categories ReRoute's marketplace orchestration touches",
+        "Process-automation and AI-middleware companies — workflow-software peers to ReRoute",
+        "Founding partners ex-Ignition Partners and Headline — deep enterprise-software distribution"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Kellan Carter",
+        "title": "Founding Partner",
+        "focus": "B2B software and AI improving business processes, incl. logistics and commerce ops",
+        "why_this_partner": "Leads seed rounds in exactly ReRoute's category — B2B software that improves commerce/logistics processes — and can write the full seed check plus follow-on.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Cameron Borumand (Founding Partner)", "Brendan Wales (Founding Partner)"],
+      "fit_score": 68,
+      "fit_rationale": "High thematic fit: explicitly backs B2B software improving business processes across logistics, freight and process automation, and leads seed rounds. PNW-centric and larger fund size (leads Series A too) keep it just below top tier.",
+      "source": "https://fuse.vc/portfolio; https://www.prnewswire.com/news-releases/early-stage-venture-firm-fuse-launches-oversubscribed-250m-fund-to-continue-investing-in-pnw-startups-301936760.html"
+    },
+    {
+      "firm": "Amplify LA",
+      "type": "Micro-VC",
+      "website": "https://amplify.la",
+      "hq": "Venice, CA",
+      "category": "E-Commerce",
+      "stages": "Pre-seed",
+      "check_size": "$250K–$500K first check",
+      "leads_rounds": true,
+      "thesis": "LA's premier pre-seed fund and physical campus (since 2011), writing the first institutional check into technical/product-obsessed teams in sub-$2M rounds, then following on. 100+ companies backed. E-commerce and marketplace history.",
+      "relevant_portfolio": [
+        "Wish — global e-commerce marketplace, directly relevant to ReRoute's marketplace-commerce thesis",
+        "Honeybee Health — DTC/e-commerce pharmacy",
+        "Lox Club — consumer marketplace/network app"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Paul Bricault",
+        "title": "Co-Founder & Managing Partner",
+        "focus": "First-check pre-seed into e-commerce, marketplace and consumer software",
+        "why_this_partner": "Backed e-commerce marketplace Wish early; understands marketplace GMV and take-rate dynamics and reliably writes the first institutional check, the role ReRoute needs anchored in a $2.5M round.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 66,
+      "fit_rationale": "Dedicated first-check pre-seed micro-VC with real e-commerce/marketplace portfolio (Wish). Typical checks skew smaller than a $2.5M round needs to be led, but Amplify anchors and convenes the rest of the round.",
+      "source": "https://www.cbinsights.com/investor/amplify-la; https://f4.fund/firms/amplify-la"
+    },
+    {
+      "firm": "Serena Ventures",
+      "type": "Micro-VC",
+      "website": "https://www.serenaventures.com",
+      "hq": "San Francisco, CA",
+      "category": "Consumer",
+      "stages": "Seed",
+      "check_size": "$100K–$1M",
+      "leads_rounds": false,
+      "thesis": "Founded by Serena Williams and Alison Rapaport; treats the funding gap for women and founders of color as a pricing inefficiency, mining deal flow from non-traditional networks. ~60 early-stage investments across consumer, fintech and health.",
+      "relevant_portfolio": [
+        "Tonal — connected-fitness commerce/hardware brand",
+        "Little Spoon — DTC consumer-commerce brand",
+        "Propel — fintech software for consumers",
+        "MasterClass — consumer marketplace/media platform"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Alison Rapaport Stillman",
+        "title": "Founding Partner",
+        "focus": "Seed-stage consumer, commerce and fintech",
+        "why_this_partner": "Runs portfolio and new investments (ex-JPMorgan); the firm backs consumer-commerce brands and would understand ReRoute's value to the brands it serves.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Serena Williams (Founder & Managing Partner)"],
+      "fit_score": 58,
+      "fit_rationale": "Real, active seed micro-VC with consumer-commerce portfolio (Tonal, Little Spoon). Consumer-brand and diverse-founder focus is more DTC-brand than commerce-infrastructure, and it rarely leads — a fair mid fit.",
+      "source": "https://www.crunchbase.com/organization/serena-ventures; https://www.vcsheet.com/fund/serena-ventures"
+    },
+    {
+      "firm": "Xoogler Ventures",
+      "type": "Micro-VC",
+      "website": "https://www.xoogler.co",
+      "hq": "Mountain View, CA",
+      "category": "Generalist",
+      "stages": "Seed",
+      "check_size": "$50K–$200K",
+      "leads_rounds": false,
+      "thesis": "Investment arm of the 2,000+ member Xoogler.co community, deploying capital and ex-Google mentorship into early-stage companies with an ex-Google co-founder holding 10%+ equity. 100+ startups backed across two funds plus a syndicate.",
+      "relevant_portfolio": [
+        "100+ ex-Google-founded startups — diversified early-stage index with heavy B2B-SaaS and AI representation from Google alumni",
+        "2,000-member ex-Google syndicate — distribution and hiring network into enterprise/commerce buyers"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Sandeep Jain",
+        "title": "Co-Founder & Partner",
+        "focus": "Seed-stage companies with ex-Google technical founders",
+        "why_this_partner": "Co-launched the fund; strongest hook is any Google-alumni connection on ReRoute's team or network.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Howard Tung (Co-Founder & Partner)"],
+      "fit_score": 58,
+      "fit_rationale": "Active seed micro-fund and syndicate with a strong B2B-SaaS/AI ex-Google portfolio. Small checks, follow-not-lead posture, and the ex-Google-founder requirement cap the fit, but valuable network if there's a Google tie.",
+      "source": "https://www.xoogler.co/; https://www.crunchbase.com/organization/xoogler"
+    },
+    {
+      "firm": "Elefund",
+      "type": "Micro-VC",
+      "website": "https://elefund.com",
+      "hq": "Mountain View, CA",
+      "category": "E-Commerce",
+      "stages": "Pre-seed, Seed, Series A",
+      "check_size": "$250K–$2M",
+      "leads_rounds": true,
+      "thesis": "Early-stage fund (since 2015) investing across e-commerce, fintech, SaaS, consumer and health. ~63 investments with breakout wins in Robinhood, Carta and Calm. Explicit e-commerce and enterprise-B2B focus.",
+      "relevant_portfolio": [
+        "Robinhood — consumer fintech platform (breakout exit)",
+        "Carta — B2B SaaS system-of-record",
+        "Calm — consumer subscription-commerce app",
+        "E-commerce portfolio (24+ consumer, 39 B2B companies) — direct category overlap with ReRoute"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "",
+        "title": "",
+        "focus": "E-commerce, fintech and B2B SaaS at pre-seed/seed",
+        "why_this_partner": "",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 64,
+      "fit_rationale": "Active early-stage fund with explicit e-commerce and B2B-SaaS focus and strong exits (Robinhood, Carta). Direct category overlap with ReRoute; docked slightly because current GP attribution wasn't confidently verifiable.",
+      "source": "https://elefund.com/portfolio/; https://tracxn.com/d/venture-capital/elefund/__omk61W6cTuh1hqxmbP2SVuf78Jg3f1laQx7AQCBr5VA"
+    },
+    {
+      "firm": "Muse Capital",
+      "type": "Micro-VC",
+      "website": "https://www.musecapital.vc",
+      "hq": "Los Angeles, CA",
+      "category": "Consumer",
+      "stages": "Pre-seed, Seed",
+      "check_size": "$100K–$1M",
+      "leads_rounds": false,
+      "thesis": "Consumer-technology fund (since 2016) investing in companies redefining how we care, live and play — women's health, wellness, gaming and consumer commerce — with a diversity and long-term-profit lens.",
+      "relevant_portfolio": [
+        "Caribu — consumer marketplace/education platform (acquired by Mattel)",
+        "Clarity Money — consumer fintech (acquired by Goldman Sachs)",
+        "Just Women's Sports — consumer media/commerce brand",
+        "Midi — consumer health-commerce platform"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Rachel Springate",
+        "title": "Founding Partner",
+        "focus": "Early-stage consumer technology and commerce",
+        "why_this_partner": "Co-founded the fund and backs consumer-commerce companies; would understand ReRoute's value to the consumer brands whose revenue it protects.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Assia Grazioli-Venier (Founding Partner)"],
+      "fit_score": 56,
+      "fit_rationale": "Real, active consumer micro-VC with commerce/marketplace exits (Caribu, Clarity Money). Thesis skews women's health/consumer rather than commerce infrastructure, and it rarely leads — a lower-but-honest fit.",
+      "source": "https://www.musecapital.vc/team/rachel-springate; https://www.forbes.com/sites/geristengel/2025/07/16/female-venture-capitalists-bet-big-on-womens-health-and-sports/"
+    },
+    {
+      "firm": "Overlooked Ventures",
+      "type": "Micro-VC",
+      "website": "https://www.overlooked.vc",
+      "hq": "Columbus, OH",
+      "category": "Commerce",
+      "stages": "Pre-seed, Seed",
+      "check_size": "$150K–$250K",
+      "leads_rounds": true,
+      "thesis": "Industry-agnostic $50M pre-seed/seed fund (founded 2021) writing first checks into tech, tech-enabled and D2C companies from historically ignored founders. Backed by Bank of America and others; targets 80–100 startups.",
+      "relevant_portfolio": [
+        "D2C / e-commerce portfolio companies — direct commerce category overlap with ReRoute",
+        "Fintech and mobility-tech investments — B2B and marketplace-adjacent software bets",
+        "Industry-agnostic first-check mandate across tech and tech-enabled commerce"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Brandon Brooks",
+        "title": "General Partner & Co-Founder",
+        "focus": "First-check pre-seed across tech, tech-enabled and D2C commerce",
+        "why_this_partner": "Co-runs an industry-agnostic first-check fund that explicitly includes e-commerce/D2C; ReRoute fits the tech-enabled-commerce mandate.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Janine Sickmeyer (General Partner & Co-Founder)"],
+      "fit_score": 58,
+      "fit_rationale": "Active first-check pre-seed micro-VC with explicit D2C/e-commerce exposure and willingness to lead. Small check sizes and early/small portfolio keep expectations modest, but the commerce mandate fits ReRoute.",
+      "source": "https://www.prnewswire.com/news-releases/bank-of-america-commits-to-investing-in-overlooked-ventures-early-stage-startup-fund-301514709.html"
+    },
+    {
+      "firm": "Chai Ventures",
+      "type": "Micro-VC",
+      "website": "https://chai-ventures.com",
+      "hq": "New York, NY",
+      "category": "Retail",
+      "stages": "Pre-seed, Seed",
+      "check_size": "$100K–$500K",
+      "leads_rounds": false,
+      "thesis": "Pre-seed/seed fund (founded 2019) backing women-led companies in sectors where women drive spending — consumer, retail, health/wellness and future of work. Full-ecosystem support for women entrepreneurs.",
+      "relevant_portfolio": [
+        "Unfabled — commerce marketplace for women's health products, ReRoute-adjacent commerce software",
+        "Consumer and retail portfolio across the US and UK — brand-facing commerce companies"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "",
+        "title": "",
+        "focus": "Pre-seed/seed consumer, retail and commerce with a women-led lens",
+        "why_this_partner": "",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 56,
+      "fit_rationale": "Real, active pre-seed/seed micro-VC with a retail/commerce marketplace bet (Unfabled). Small fund, women-led mandate, and rarely leads make it a niche fit, but the commerce/retail focus is on-thesis.",
+      "source": "https://chai-ventures.com/; https://www.crunchbase.com/organization/chai-ventures"
+    },
+    {
+      "firm": "Sweater Ventures",
+      "type": "Micro-VC",
+      "website": "https://www.sweaterventures.com",
+      "hq": "Boulder, CO",
+      "category": "Consumer",
+      "stages": "Seed, Series A",
+      "check_size": "$100K–$1M",
+      "leads_rounds": false,
+      "thesis": "Retail-investor venture platform whose Cashmere fund (5,500+ investors, $14M) invests in seed/Series A companies across consumer goods, fintech, health tech and SaaS — 33 companies since 2022.",
+      "relevant_portfolio": [
+        "Feat Clothing — DTC apparel commerce brand (majority acquired 2024)",
+        "Beem — consumer fintech app",
+        "Accredible — B2B SaaS credentialing platform"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "",
+        "title": "",
+        "focus": "Seed/Series A consumer goods, SaaS and fintech",
+        "why_this_partner": "",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 56,
+      "fit_rationale": "Active seed/Series A micro-fund with consumer-commerce and SaaS portfolio (Feat, Accredible). Novel retail-investor structure and follow posture cap the fit, but consumer/commerce/SaaS scope overlaps ReRoute.",
+      "source": "https://www.sweaterventures.com/portfolio; https://www.builtincolorado.com/articles/sweater-raises-12m-venture-capital-investing-platform"
+    },
+    {
+      "firm": "Firsthand Alliance",
+      "type": "Micro-VC",
+      "website": "https://www.firsthand.vc",
+      "hq": "San Francisco, CA",
+      "category": "B2B SaaS",
+      "stages": "Pre-seed, Seed",
+      "check_size": "$100K–$5M (sweet spot $1.5M)",
+      "leads_rounds": true,
+      "thesis": "Inception-stage fund started by a group of Salesforce-acquired founders and 100+ operators, focused on enterprise applications and B2B agentic AI. 33 investments, ~50% at seed and 33% in AI.",
+      "relevant_portfolio": [
+        "Olto — enterprise/agentic-AI B2B software (recent pre-seed lead)",
+        "Enterprise-applications portfolio (13 companies) — B2B workflow software peers to ReRoute",
+        "100+ Salesforce-alumni operator network — enterprise commerce/SaaS distribution"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "",
+        "title": "",
+        "focus": "Inception-stage enterprise applications and B2B agentic AI",
+        "why_this_partner": "",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 62,
+      "fit_rationale": "Active inception-stage micro-VC concentrated in enterprise B2B applications and agentic AI — the software category ReRoute occupies — with a $1.5M sweet-spot check that fits a $2.5M seed. GP names not confidently verified.",
+      "source": "https://www.firsthand.vc/; https://www.cbinsights.com/investor/firsthand-ventures"
+    }
+  ]
+}

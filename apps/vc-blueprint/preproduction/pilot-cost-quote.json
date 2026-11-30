@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-11-16T19:45:46.827774+00:00",
+  "status": "cost_only_no_job_submitted",
+  "model": "cinematic_studio_video_4_0",
+  "settings": {
+    "mode": "omni_reference",
+    "duration": 10,
+    "resolution": "1080p",
+    "aspect_ratio": "16:9",
+    "generate_audio": false,
+    "count": 1,
+    "get_cost": true
+  },
+  "quote_credits": 160,
+  "quote_credits_exact": 160,
+  "confirmed_reference_inputs": [],
+  "generation_readiness": "not validated",
+  "approved_budget": null,
+  "full_film_quote": null,
+  "account_balance_prior_observation": {
+    "credits": 970,
+    "plan": "plus",
+    "source": "/home/sean/reroute-engineering-brain/research/internal-studio/readiness.json"
+  },
+  "limits": "Quote applies to these requested settings. Requote with final actual inputs. It does not guarantee a usable result or price the full film. No per-second extrapolation is a verified film quote."
+}

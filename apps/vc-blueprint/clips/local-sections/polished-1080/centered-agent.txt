@@ -1,0 +1,4 @@
+file '/home/sean/reroute-vc-blueprint/clips/local-sections/polished-1080/section-07-1080.mp4'
+duration 10
+file '/home/sean/reroute-vc-blueprint/clips/local-sections/polished-1080/section-08-1080.mp4'
+duration 10

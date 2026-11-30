@@ -1,0 +1,25 @@
+{
+  "status": "review_workflow_prepared_remote_access_restricted",
+  "upstream": {
+    "url": "https://github.com/robonuggets/gauntlet-loop",
+    "commit": "9b1975a1b8f01981f3f1e6b667ad3aaf907178ea",
+    "files": {
+      "upstream/LICENSE": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "upstream/SKILL.md": "6a345a43bf58966c83d50b6caf8be34a3fee725fb3c75778ed33fa206352b835"
+    }
+  },
+  "original_reference_sha256": "55adea3ae06befac7ed142713157e8920622712e1b47b2e39ec7fd3e8e40e27d",
+  "provider_calls": 0,
+  "remote_jobs_started": 0,
+  "new_artwork_produced": false,
+  "new_animation_produced": false,
+  "comparison": "independent unmatched stills; original preferred; motion unassessed",
+  "tests": "4 passed; shell syntax passed",
+  "latest_completed_review": {
+    "result": "hermes-filter-check/RESULT.md",
+    "scope": "three static images; reference preferred, untreated second, filtered third",
+    "provider_calls": 0,
+    "remote_jobs": 0,
+    "hermes_acknowledgment": "unverified; shared handoff file written"
+  }
+}

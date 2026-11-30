@@ -1,0 +1,25 @@
+{
+  "visual_source": {
+    "path": "/home/sean/Kurzgesagt-animation-style-dark-navy-ba.mp4",
+    "sha256": "55adea3ae06befac7ed142713157e8920622712e1b47b2e39ec7fd3e8e40e27d",
+    "role": "supplied visual and motion reference"
+  },
+  "model_benchmark": {
+    "input_role": "first-frame image conditioning from original video at 0.7 seconds",
+    "input_crop": "1280x704 centered crop; no restyling",
+    "storyboard_images_allowed": false,
+    "procedural_rig_images_allowed": false,
+    "source_video_sha256_required": true,
+    "purpose": "preservation and motion benchmark, not final narrative generation"
+  },
+  "procedural_revision": {
+    "purpose": "controllable narrative edit and reusable vector layers",
+    "status": "unapproved simplified illustration, not source-quality equivalence",
+    "must_not_be_used_as_final_generation_style_reference": true
+  },
+  "paid_generation": {
+    "submitted_in_this_revision": false,
+    "higgsfield_credits_used": 0,
+    "automatic_submissions_allowed": false
+  }
+}

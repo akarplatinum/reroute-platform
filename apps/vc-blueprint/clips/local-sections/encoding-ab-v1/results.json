@@ -1,0 +1,123 @@
+{
+  "status": "complete",
+  "source": "same freshly generated lossless RGB frames from motion-lab-v2",
+  "seconds": 10,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "frames": 240,
+  "audio": "omitted to isolate video",
+  "provider_calls": 0,
+  "cases": [
+    {
+      "case": "A_veryfast_crf18",
+      "options": [
+        "-preset",
+        "veryfast",
+        "-crf",
+        "18"
+      ],
+      "encode_seconds": 2.286,
+      "bytes": 233654,
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "24/1",
+            "bit_rate": "183964",
+            "nb_frames": "240"
+          }
+        ],
+        "format": {
+          "duration": "10.000000",
+          "size": "233654"
+        }
+      },
+      "ssim_after_matching_yuv420p_conversion": 0.997749,
+      "sha256": "290f7ce4fdede82244732eaf9ca210e489199fea155640ba22888fc64b84368c"
+    },
+    {
+      "case": "B_slow_8Mbps",
+      "options": [
+        "-preset",
+        "slow",
+        "-b:v",
+        "8M",
+        "-maxrate",
+        "10M",
+        "-bufsize",
+        "16M",
+        "-profile:v",
+        "high",
+        "-level",
+        "4.1"
+      ],
+      "encode_seconds": 4.437,
+      "bytes": 1367940,
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "24/1",
+            "bit_rate": "1091380",
+            "nb_frames": "240"
+          }
+        ],
+        "format": {
+          "duration": "10.000000",
+          "size": "1367940"
+        }
+      },
+      "ssim_after_matching_yuv420p_conversion": 0.998981,
+      "sha256": "cfcedd111ebebeaec925c353e7b1bd2eb298d90075ca390fca98c74bc9a53b88"
+    },
+    {
+      "case": "C_slow_crf18",
+      "options": [
+        "-preset",
+        "slow",
+        "-crf",
+        "18"
+      ],
+      "encode_seconds": 4.296,
+      "bytes": 277650,
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "24/1",
+            "bit_rate": "219160",
+            "nb_frames": "240"
+          }
+        ],
+        "format": {
+          "duration": "10.000000",
+          "size": "277650"
+        }
+      },
+      "ssim_after_matching_yuv420p_conversion": 0.998493,
+      "sha256": "0e90fcc1e52c06881a3abfdd5e0bfc7cd8bae94460bfcaa233ddfd15cf03de81"
+    }
+  ],
+  "master_bytes": 34572744,
+  "master_sha256": "165063e593ce7f92a51c10813876a2f40216d30ea1cff82d58f59a186b874947",
+  "source_sha256": "0bbfaee7efe4aae619c262ffd92a021556e12166ee8809ba98173cd3cdffa13b",
+  "elapsed_seconds": 43.19,
+  "limits": [
+    "SSIM measures encoding fidelity, not acting/art quality.",
+    "Metric matches both inputs to yuv420p; it does not measure RGB-to-YUV/chroma subsampling losses.",
+    "Global SSIM can hide localized banding.",
+    "Half-size side-by-side is for playback comparison, not pixel-level proof; inspect full-size originals.",
+    "8Mbps is a target with10Mbps ceiling, not strict CBR."
+  ],
+  "local_original_downloads_verified": true,
+  "visual_review_status": "not completed at full size; metrics do not establish perceptual/art quality"
+}

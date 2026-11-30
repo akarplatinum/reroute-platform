@@ -1,0 +1,843 @@
+{
+  "version": 2,
+  "kind": "Original SVG/PNG sketch assets, not generated photos.",
+  "frames": [
+    {
+      "id": "V01-S01",
+      "video": "V01",
+      "title": "ReRoute above the clouds",
+      "scene": "clouds",
+      "characters": [],
+      "svg": "assets/storyboard/V01-S01.svg",
+      "png": "assets/storyboard/V01-S01.png",
+      "subframes": []
+    },
+    {
+      "id": "V01-S02",
+      "video": "V01",
+      "title": "Outside the retail store",
+      "scene": "store-exterior",
+      "characters": [
+        "CH06"
+      ],
+      "svg": "assets/storyboard/V01-S02.svg",
+      "png": "assets/storyboard/V01-S02.png",
+      "subframes": []
+    },
+    {
+      "id": "V01-S03",
+      "video": "V01",
+      "title": "Inside: shoppers and checkout",
+      "scene": "store-interior",
+      "characters": [
+        "CH06"
+      ],
+      "svg": "assets/storyboard/V01-S03.svg",
+      "png": "assets/storyboard/V01-S03.png",
+      "subframes": []
+    },
+    {
+      "id": "V01-S04",
+      "video": "V01",
+      "title": "The confused brand boardroom",
+      "scene": "boardroom",
+      "characters": [
+        "CH06"
+      ],
+      "svg": "assets/storyboard/V01-S04.svg",
+      "png": "assets/storyboard/V01-S04.png",
+      "subframes": []
+    },
+    {
+      "id": "V01-S05",
+      "video": "V01",
+      "title": "Amazon. Walmart. eBay.",
+      "scene": "projector",
+      "characters": [
+        "CH06"
+      ],
+      "svg": "assets/storyboard/V01-S05.svg",
+      "png": "assets/storyboard/V01-S05.png",
+      "subframes": []
+    },
+    {
+      "id": "V01-S06",
+      "video": "V01",
+      "title": "Retail versus ecommerce",
+      "scene": "market-chart",
+      "characters": [
+        "CH06"
+      ],
+      "svg": "assets/storyboard/V01-S06.svg",
+      "png": "assets/storyboard/V01-S06.png",
+      "subframes": []
+    },
+    {
+      "id": "V01-S07",
+      "video": "V01",
+      "title": "Looking out for help",
+      "scene": "window",
+      "characters": [
+        "CH06"
+      ],
+      "svg": "assets/storyboard/V01-S07.svg",
+      "png": "assets/storyboard/V01-S07.png",
+      "subframes": []
+    },
+    {
+      "id": "V01-S08",
+      "video": "V01",
+      "title": "The helpful quail steps forward",
+      "scene": "helpful-reseller",
+      "characters": [
+        "CH01",
+        "CH06"
+      ],
+      "svg": "assets/storyboard/V01-S08.svg",
+      "png": "assets/storyboard/V01-S08.png",
+      "subframes": []
+    },
+    {
+      "id": "V01-S09",
+      "video": "V01",
+      "title": "The early operating foundation",
+      "scene": "operations",
+      "characters": [
+        "CH01",
+        "CH06"
+      ],
+      "svg": "assets/storyboard/V01-S09.svg",
+      "png": "assets/storyboard/V01-S09.png",
+      "subframes": []
+    },
+    {
+      "id": "V01-S10",
+      "video": "V01",
+      "title": "The model scales and the work standardizes",
+      "scene": "scale",
+      "characters": [
+        "CH01",
+        "CH02"
+      ],
+      "svg": "assets/storyboard/V01-S10.svg",
+      "png": "assets/storyboard/V01-S10.png",
+      "subframes": []
+    },
+    {
+      "id": "V01-S11",
+      "video": "V01",
+      "title": "The derpy gurus sell the playbook",
+      "scene": "classroom",
+      "characters": [
+        "CH02"
+      ],
+      "svg": "assets/storyboard/V01-S11.svg",
+      "png": "assets/storyboard/V01-S11.png",
+      "subframes": []
+    },
+    {
+      "id": "V01-S12",
+      "video": "V01",
+      "title": "Click signup. Teleport onto the listing.",
+      "scene": "signup",
+      "characters": [
+        "CH02",
+        "CH01"
+      ],
+      "svg": "assets/storyboard/V01-S12.svg",
+      "png": "assets/storyboard/V01-S12.png",
+      "subframes": [
+        {
+          "scene": "signup",
+          "png": "assets/storyboard/V01-S12-1.png"
+        },
+        {
+          "scene": "listing",
+          "png": "assets/storyboard/V01-S12-2.png"
+        }
+      ]
+    },
+    {
+      "id": "V01-S13",
+      "video": "V01",
+      "title": "Two different bad actors",
+      "scene": "theft",
+      "characters": [
+        "CH03A",
+        "CH03B"
+      ],
+      "svg": "assets/storyboard/V01-S13.svg",
+      "png": "assets/storyboard/V01-S13.png",
+      "subframes": [
+        {
+          "scene": "theft",
+          "png": "assets/storyboard/V01-S13-1.png"
+        },
+        {
+          "scene": "counterfeit",
+          "png": "assets/storyboard/V01-S13-2.png"
+        }
+      ]
+    },
+    {
+      "id": "V01-S14",
+      "video": "V01",
+      "title": "Quick glances across the flock",
+      "scene": "faceoff",
+      "characters": [
+        "CH01",
+        "CH02",
+        "CH03A",
+        "CH03B",
+        "CH05"
+      ],
+      "svg": "assets/storyboard/V01-S14.svg",
+      "png": "assets/storyboard/V01-S14.png",
+      "subframes": []
+    },
+    {
+      "id": "V01-S15",
+      "video": "V01",
+      "title": "The price war reaches the local shelf",
+      "scene": "retail-impact",
+      "characters": [
+        "CH02",
+        "CH06"
+      ],
+      "svg": "assets/storyboard/V01-S15.svg",
+      "png": "assets/storyboard/V01-S15.png",
+      "subframes": [
+        {
+          "scene": "pricewar",
+          "png": "assets/storyboard/V01-S15-1.png"
+        },
+        {
+          "scene": "retail-impact",
+          "png": "assets/storyboard/V01-S15-2.png"
+        }
+      ]
+    },
+    {
+      "id": "V01-S16",
+      "video": "V01",
+      "title": "The other operating models",
+      "scene": "alternatives",
+      "characters": [
+        "CH04",
+        "CH01",
+        "CH05",
+        "CH06"
+      ],
+      "svg": "assets/storyboard/V01-S16.svg",
+      "png": "assets/storyboard/V01-S16.png",
+      "subframes": [
+        {
+          "scene": "amazon",
+          "png": "assets/storyboard/V01-S16-1.png"
+        },
+        {
+          "scene": "exclusive",
+          "png": "assets/storyboard/V01-S16-2.png"
+        },
+        {
+          "scene": "agency",
+          "png": "assets/storyboard/V01-S16-3.png"
+        }
+      ]
+    },
+    {
+      "id": "V01-S17",
+      "video": "V01",
+      "title": "Confused humans. Enter the autopilot.",
+      "scene": "reroute",
+      "characters": [
+        "CH06",
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V01-S17.svg",
+      "png": "assets/storyboard/V01-S17.png",
+      "subframes": [
+        {
+          "scene": "boardroom",
+          "png": "assets/storyboard/V01-S17-1.png"
+        },
+        {
+          "scene": "reroute",
+          "png": "assets/storyboard/V01-S17-2.png"
+        }
+      ]
+    },
+    {
+      "id": "V01-S18",
+      "video": "V01",
+      "title": "Learn the economics. See the larger vision.",
+      "scene": "retail-network",
+      "characters": [
+        "CH06",
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V01-S18.svg",
+      "png": "assets/storyboard/V01-S18.png",
+      "subframes": [
+        {
+          "scene": "economics",
+          "png": "assets/storyboard/V01-S18-1.png"
+        },
+        {
+          "scene": "reroute",
+          "png": "assets/storyboard/V01-S18-2.png"
+        },
+        {
+          "scene": "retail-network",
+          "png": "assets/storyboard/V01-S18-3.png"
+        }
+      ]
+    },
+    {
+      "id": "V02-S01",
+      "video": "V02",
+      "title": "Place the brand on the spectrum",
+      "scene": "faceoff",
+      "characters": [
+        "CH06",
+        "CH01",
+        "CH02",
+        "CH04",
+        "CH05",
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V02-S01.svg",
+      "png": "assets/storyboard/V02-S01.png",
+      "subframes": []
+    },
+    {
+      "id": "V02-S02",
+      "video": "V02",
+      "title": "Unaware brand. Open marketplace.",
+      "scene": "listing",
+      "characters": [
+        "CH06",
+        "CH01",
+        "CH02"
+      ],
+      "svg": "assets/storyboard/V02-S02.svg",
+      "png": "assets/storyboard/V02-S02.png",
+      "subframes": []
+    },
+    {
+      "id": "V02-S03",
+      "video": "V02",
+      "title": "Aware brand. Exclusive reseller.",
+      "scene": "exclusive",
+      "characters": [
+        "CH06",
+        "CH01"
+      ],
+      "svg": "assets/storyboard/V02-S03.svg",
+      "png": "assets/storyboard/V02-S03.png",
+      "subframes": []
+    },
+    {
+      "id": "V02-S04",
+      "video": "V02",
+      "title": "Amazon becomes the retailer",
+      "scene": "amazon",
+      "characters": [
+        "CH06",
+        "CH04"
+      ],
+      "svg": "assets/storyboard/V02-S04.svg",
+      "png": "assets/storyboard/V02-S04.png",
+      "subframes": []
+    },
+    {
+      "id": "V02-S05",
+      "video": "V02",
+      "title": "The professional operating flock",
+      "scene": "agency",
+      "characters": [
+        "CH06",
+        "CH05"
+      ],
+      "svg": "assets/storyboard/V02-S05.svg",
+      "png": "assets/storyboard/V02-S05.png",
+      "subframes": []
+    },
+    {
+      "id": "V02-S06",
+      "video": "V02",
+      "title": "The brand takes the seller's seat",
+      "scene": "reroute",
+      "characters": [
+        "CH06",
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V02-S06.svg",
+      "png": "assets/storyboard/V02-S06.png",
+      "subframes": []
+    },
+    {
+      "id": "V03-S01",
+      "video": "V03",
+      "title": "The catalog layer",
+      "scene": "listing",
+      "characters": [
+        "CH06"
+      ],
+      "svg": "assets/storyboard/V03-S01.svg",
+      "png": "assets/storyboard/V03-S01.png",
+      "subframes": []
+    },
+    {
+      "id": "V03-S02",
+      "video": "V03",
+      "title": "The offer layer",
+      "scene": "listing",
+      "characters": [
+        "CH01",
+        "CH02",
+        "CH06"
+      ],
+      "svg": "assets/storyboard/V03-S02.svg",
+      "png": "assets/storyboard/V03-S02.png",
+      "subframes": []
+    },
+    {
+      "id": "V03-S03",
+      "video": "V03",
+      "title": "Make the seller visible",
+      "scene": "listing",
+      "characters": [
+        "CH01",
+        "CH02",
+        "CH06"
+      ],
+      "svg": "assets/storyboard/V03-S03.svg",
+      "png": "assets/storyboard/V03-S03.png",
+      "subframes": []
+    },
+    {
+      "id": "V03-S04",
+      "video": "V03",
+      "title": "Follow this specific order",
+      "scene": "listing",
+      "characters": [
+        "CH01",
+        "CH02"
+      ],
+      "svg": "assets/storyboard/V03-S04.svg",
+      "png": "assets/storyboard/V03-S04.png",
+      "subframes": []
+    },
+    {
+      "id": "V03-S05",
+      "video": "V03",
+      "title": "Competition sits beneath the product",
+      "scene": "signup",
+      "characters": [
+        "CH02"
+      ],
+      "svg": "assets/storyboard/V03-S05.svg",
+      "png": "assets/storyboard/V03-S05.png",
+      "subframes": []
+    },
+    {
+      "id": "V03-S06",
+      "video": "V03",
+      "title": "The order leads to the ledger",
+      "scene": "economics",
+      "characters": [
+        "CH01",
+        "CH06"
+      ],
+      "svg": "assets/storyboard/V03-S06.svg",
+      "png": "assets/storyboard/V03-S06.png",
+      "subframes": []
+    },
+    {
+      "id": "V04-S01",
+      "video": "V04",
+      "title": "The first payment happened earlier",
+      "scene": "economics",
+      "characters": [
+        "CH01",
+        "CH06"
+      ],
+      "svg": "assets/storyboard/V04-S01.svg",
+      "png": "assets/storyboard/V04-S01.png",
+      "subframes": []
+    },
+    {
+      "id": "V04-S02",
+      "video": "V04",
+      "title": "The later settlement is different",
+      "scene": "economics",
+      "characters": [
+        "CH01",
+        "CH06"
+      ],
+      "svg": "assets/storyboard/V04-S02.svg",
+      "png": "assets/storyboard/V04-S02.png",
+      "subframes": []
+    },
+    {
+      "id": "V04-S03",
+      "video": "V04",
+      "title": "A repeatable operating system",
+      "scene": "operations",
+      "characters": [
+        "CH01",
+        "CH02"
+      ],
+      "svg": "assets/storyboard/V04-S03.svg",
+      "png": "assets/storyboard/V04-S03.png",
+      "subframes": []
+    },
+    {
+      "id": "V04-S04",
+      "video": "V04",
+      "title": "Classes multiply the playbook",
+      "scene": "classroom",
+      "characters": [
+        "CH02"
+      ],
+      "svg": "assets/storyboard/V04-S04.svg",
+      "png": "assets/storyboard/V04-S04.png",
+      "subframes": []
+    },
+    {
+      "id": "V04-S05",
+      "video": "V04",
+      "title": "Compare a brand-operated model",
+      "scene": "economics",
+      "characters": [
+        "CH01",
+        "CH06"
+      ],
+      "svg": "assets/storyboard/V04-S05.svg",
+      "png": "assets/storyboard/V04-S05.png",
+      "subframes": []
+    },
+    {
+      "id": "V04-S06",
+      "video": "V04",
+      "title": "The decision is about responsibility",
+      "scene": "reroute",
+      "characters": [
+        "CH06",
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V04-S06.svg",
+      "png": "assets/storyboard/V04-S06.png",
+      "subframes": []
+    },
+    {
+      "id": "V05-S01",
+      "video": "V05",
+      "title": "Step behind the performance",
+      "scene": "operations",
+      "characters": [
+        "CH01",
+        "CH06"
+      ],
+      "svg": "assets/storyboard/V05-S01.svg",
+      "png": "assets/storyboard/V05-S01.png",
+      "subframes": []
+    },
+    {
+      "id": "V05-S02",
+      "video": "V05",
+      "title": "The brand asks for the controls",
+      "scene": "reroute",
+      "characters": [
+        "CH06",
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V05-S02.svg",
+      "png": "assets/storyboard/V05-S02.png",
+      "subframes": []
+    },
+    {
+      "id": "V05-S03",
+      "video": "V05",
+      "title": "Locate the opportunity",
+      "scene": "listing",
+      "characters": [
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V05-S03.svg",
+      "png": "assets/storyboard/V05-S03.png",
+      "subframes": []
+    },
+    {
+      "id": "V05-S04",
+      "video": "V05",
+      "title": "Prepare the sale",
+      "scene": "shipment",
+      "characters": [
+        "CH06",
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V05-S04.svg",
+      "png": "assets/storyboard/V05-S04.png",
+      "subframes": []
+    },
+    {
+      "id": "V05-S05",
+      "video": "V05",
+      "title": "Control the brand's own work",
+      "scene": "dashboard",
+      "characters": [
+        "CH06",
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V05-S05.svg",
+      "png": "assets/storyboard/V05-S05.png",
+      "subframes": []
+    },
+    {
+      "id": "V05-S06",
+      "video": "V05",
+      "title": "A visible chain of action",
+      "scene": "dashboard",
+      "characters": [
+        "CH06",
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V05-S06.svg",
+      "png": "assets/storyboard/V05-S06.png",
+      "subframes": []
+    },
+    {
+      "id": "V06-S01",
+      "video": "V06",
+      "title": "Ask what needs stock",
+      "scene": "dashboard",
+      "characters": [
+        "CH06",
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V06-S01.svg",
+      "png": "assets/storyboard/V06-S01.png",
+      "subframes": []
+    },
+    {
+      "id": "V06-S02",
+      "video": "V06",
+      "title": "Edit the supply-chain forecast",
+      "scene": "forecast",
+      "characters": [
+        "CH06",
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V06-S02.svg",
+      "png": "assets/storyboard/V06-S02.png",
+      "subframes": []
+    },
+    {
+      "id": "V06-S03",
+      "video": "V06",
+      "title": "Review and approve replenishment",
+      "scene": "forecast",
+      "characters": [
+        "CH06",
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V06-S03.svg",
+      "png": "assets/storyboard/V06-S03.png",
+      "subframes": []
+    },
+    {
+      "id": "V06-S04",
+      "video": "V06",
+      "title": "Create the shipment and its tasks",
+      "scene": "shipment",
+      "characters": [
+        "CH06",
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V06-S04.svg",
+      "png": "assets/storyboard/V06-S04.png",
+      "subframes": []
+    },
+    {
+      "id": "V06-S05",
+      "video": "V06",
+      "title": "Retrieve labels for the accepted shipment",
+      "scene": "labels",
+      "characters": [
+        "CH06",
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V06-S05.svg",
+      "png": "assets/storyboard/V06-S05.png",
+      "subframes": []
+    },
+    {
+      "id": "V06-S06",
+      "video": "V06",
+      "title": "Track the whole operating workflow",
+      "scene": "tasks",
+      "characters": [
+        "CH06",
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V06-S06.svg",
+      "png": "assets/storyboard/V06-S06.png",
+      "subframes": []
+    },
+    {
+      "id": "V07-S01",
+      "video": "V07",
+      "title": "Start with useful work",
+      "scene": "store-exterior",
+      "characters": [
+        "CH06",
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V07-S01.svg",
+      "png": "assets/storyboard/V07-S01.png",
+      "subframes": []
+    },
+    {
+      "id": "V07-S02",
+      "video": "V07",
+      "title": "Connect operational information",
+      "scene": "retail-network",
+      "characters": [
+        "CH06",
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V07-S02.svg",
+      "png": "assets/storyboard/V07-S02.png",
+      "subframes": []
+    },
+    {
+      "id": "V07-S03",
+      "video": "V07",
+      "title": "Eligibility comes before routing",
+      "scene": "retail-network",
+      "characters": [
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V07-S03.svg",
+      "png": "assets/storyboard/V07-S03.png",
+      "subframes": []
+    },
+    {
+      "id": "V07-S04",
+      "video": "V07",
+      "title": "Route one illustrative order",
+      "scene": "retail-network",
+      "characters": [
+        "CH06",
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V07-S04.svg",
+      "png": "assets/storyboard/V07-S04.png",
+      "subframes": []
+    },
+    {
+      "id": "V07-S05",
+      "video": "V07",
+      "title": "A network depends on real agreements",
+      "scene": "retail-network",
+      "characters": [
+        "CH06",
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V07-S05.svg",
+      "png": "assets/storyboard/V07-S05.png",
+      "subframes": []
+    },
+    {
+      "id": "V07-S06",
+      "video": "V07",
+      "title": "Connect the vision to milestones",
+      "scene": "evidence",
+      "characters": [
+        "CH06",
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V07-S06.svg",
+      "png": "assets/storyboard/V07-S06.png",
+      "subframes": []
+    },
+    {
+      "id": "V08-S01",
+      "video": "V08",
+      "title": "The thesis in one frame",
+      "scene": "reroute",
+      "characters": [
+        "CH06",
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V08-S01.svg",
+      "png": "assets/storyboard/V08-S01.png",
+      "subframes": []
+    },
+    {
+      "id": "V08-S02",
+      "video": "V08",
+      "title": "Show the product evidence",
+      "scene": "dashboard",
+      "characters": [
+        "CH06",
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V08-S02.svg",
+      "png": "assets/storyboard/V08-S02.png",
+      "subframes": []
+    },
+    {
+      "id": "V08-S03",
+      "video": "V08",
+      "title": "Let verified outcomes speak",
+      "scene": "evidence",
+      "characters": [
+        "CH06"
+      ],
+      "svg": "assets/storyboard/V08-S03.svg",
+      "png": "assets/storyboard/V08-S03.png",
+      "subframes": []
+    },
+    {
+      "id": "V08-S04",
+      "video": "V08",
+      "title": "What the raise is intended to advance",
+      "scene": "raise",
+      "characters": [
+        "CH06",
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V08-S04.svg",
+      "png": "assets/storyboard/V08-S04.png",
+      "subframes": []
+    },
+    {
+      "id": "V08-S05",
+      "video": "V08",
+      "title": "Make the team case with evidence",
+      "scene": "evidence",
+      "characters": [
+        "CH06"
+      ],
+      "svg": "assets/storyboard/V08-S05.svg",
+      "png": "assets/storyboard/V08-S05.png",
+      "subframes": []
+    },
+    {
+      "id": "V08-S06",
+      "video": "V08",
+      "title": "A concrete invitation",
+      "scene": "reroute",
+      "characters": [
+        "CH06",
+        "CH07"
+      ],
+      "svg": "assets/storyboard/V08-S06.svg",
+      "png": "assets/storyboard/V08-S06.png",
+      "subframes": []
+    }
+  ]
+}

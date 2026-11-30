@@ -1,0 +1,14 @@
+{
+  "duration": 6,
+  "fps": 24,
+  "native_size": [
+    1280,
+    720
+  ],
+  "frames": 144,
+  "method": "generated raster scene with corrected palette, independent clouds, eased camera push; no generative video",
+  "character_animation": false,
+  "audio": false,
+  "reference": "original navy animation; storyboard sketches excluded",
+  "status": "unapproved internal quality test"
+}

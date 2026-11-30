@@ -1,0 +1,868 @@
+[
+  {
+    "firm": "QED Investors",
+    "type": "VC",
+    "website": "https://www.qedinvestors.com/",
+    "hq": "Alexandria, VA",
+    "category": ["Fintech", "Payments", "Commerce", "Logistics", "B2B SaaS"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$1M-$5M",
+    "leads_rounds": true,
+    "thesis": "Operator-led, fintech-exclusive firm (founded by ex-Capital One operators Nigel Morris and Frank Rotman) applying data/unit-economics rigor. Invests seed to growth including embedded finance where a financial product wraps a non-financial company such as shipping/logistics; supports formation stage via Belay and Fontes vehicles. Predicts embedded finance will be a $320B revenue market by 2030.",
+    "relevant_portfolio": [
+      "Embedded finance / logistics-wrapped fintech — QED explicitly targets financial products embedded in non-financial commerce companies like shipping logistics",
+      "Payments / financial infrastructure companies across US, UK, LatAm and Asia"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Amias Gerety",
+      "title": "Partner, Head of U.S.",
+      "focus": "Payments, RegTech, back-office financial infrastructure; deploys $0-5M at seed / Series A",
+      "why_this_partner": "Explicitly covers payments and financial-infrastructure companies at the seed stage; former Acting Assistant Secretary for Financial Institutions at U.S. Treasury, giving payments/infra depth relevant to payments-for-commerce.",
+      "linkedin": "https://www.linkedin.com/in/amias-gerety",
+      "twitter_x": ""
+    },
+    "other_partners": ["Yusuf Ozdalga — Head of U.K. & Europe (lending, financial infrastructure, payments)", "Sandeep Patil — Head of Asia (SMB/B2B, lending, consumer fintech)"],
+    "fit_score": 72,
+    "fit_rationale": "Strong on payments and embedded finance (including logistics/commerce-wrapped finance) and invests at seed with lead capability. Slightly lower because QED's core DNA is credit/underwriting/regulated consumer finance rather than pure commerce/seller-tooling infrastructure.",
+    "source": "https://www.qedinvestors.com/team/amias-gerety, https://www.qedinvestors.com/, https://f4.fund/firms/qed-investors"
+  },
+  {
+    "firm": "Nyca Partners",
+    "type": "VC",
+    "website": "https://www.nyca.com/",
+    "hq": "New York, NY",
+    "category": ["Fintech", "Payments", "B2B SaaS"],
+    "stages": ["Seed"],
+    "check_size": "$1M-$5M",
+    "leads_rounds": true,
+    "thesis": "Fintech-focused firm founded in 2014 by Hans Morris (former President of Visa) with $870M+ AUM. Invests seed to Series B in payments, infrastructure, capital markets and embedded finance; deliberately concentrated (~10 deals/year) backing companies that re-architect underlying financial infrastructure rather than point solutions. Runs an LP-Advisor model of 90+ senior financial-services professionals.",
+    "relevant_portfolio": [
+      "Sardine — fraud/risk decisioning for payments and commerce",
+      "Forage — payments rails (SNAP/EBT) for commerce checkout",
+      "Truv — financial data infrastructure"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "David Sica",
+      "title": "Partner",
+      "focus": "Early-stage payments, embedded finance and insurtech; with Nyca since inception",
+      "why_this_partner": "Long-tenured early-stage partner covering payments and embedded finance, the segments most adjacent to payments-for-commerce.",
+      "linkedin": "",
+      "twitter_x": ""
+    },
+    "other_partners": ["Hans Morris — Managing Partner, former President of Visa (payments)", "Ravi Mohan — Partner & COO, 25 years at Citigroup/JPMorgan"],
+    "fit_score": 62,
+    "fit_rationale": "Real payments and embedded-finance focus with seed-stage entry and lead capability, and clear payments-infra portfolio (Sardine, Forage). Lower than others because Nyca skews toward institutional financial infrastructure and capital markets rather than consumer-brand commerce/seller tooling, and does fewer, more concentrated deals.",
+    "source": "https://www.nyca.com/team, https://www.nyca.com/portfolio/, https://f4.fund/firms/nyca-partners"
+  },
+  {
+    "firm": "Better Tomorrow Ventures",
+    "type": "Micro-VC",
+    "website": "https://www.btv.vc/",
+    "hq": "San Francisco, CA",
+    "category": ["Fintech", "Payments", "Commerce", "B2B SaaS"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$500K-$3M",
+    "leads_rounds": true,
+    "thesis": "Dedicated pre-seed/seed fintech fund with an 'everything is fintech' thesis; closed a $140M third fund in Oct 2025 and leads rounds in the earliest-stage fintech and fintech-adjacent commerce/infrastructure companies. Runs 'The Mint' program for pre-incorporation fintech founders.",
+    "relevant_portfolio": [
+      "Ramp — spend management / payments infrastructure for businesses",
+      "Mercury — banking/payments infrastructure for startups",
+      "Flexport — logistics + trade finance, commerce infrastructure adjacency"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Sheel Mohnot",
+      "title": "Co-Founder & General Partner",
+      "focus": "Pre-seed/seed fintech, payments, embedded finance; two-time fintech founder (FeeFighters to Groupon, Innovative Auctions)",
+      "why_this_partner": "Operator-turned-investor with two payments/commerce fintech exits; leads earliest-stage checks in the $500K-$3M range that match a $2.5M seed, and his 'everything is fintech' lens covers payments-for-commerce and seller tooling.",
+      "linkedin": "",
+      "twitter_x": "https://twitter.com/pitdesi"
+    },
+    "other_partners": ["Jake Gibson — Co-Founder & General Partner, NerdWallet co-founder"],
+    "fit_score": 78,
+    "fit_rationale": "Best stage and check-size fit for a $2.5M seed; leads rounds; broad fintech-plus-commerce thesis (Ramp, Mercury, Flexport) directly covers payments-for-commerce and seller/commerce infrastructure. Slightly lower than a pure-commerce-infra fund because their center of gravity is still fintech-first.",
+    "source": "https://www.btv.vc/, https://techcrunch.com/2025/10/01/better-tomorrow-ventures-closes-140m-remains-bullish-on-fintech/, https://www.vcsheet.com/who/sheel-mohnot"
+  },
+  {
+    "firm": "Fin Capital",
+    "type": "VC",
+    "website": "https://fin.capital",
+    "hq": "San Francisco, CA (offices in NYC, Miami, LA, London)",
+    "category": ["Fintech", "Payments", "B2B SaaS"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$1M-$5M",
+    "leads_rounds": true,
+    "thesis": "Specialist B2B fintech and enterprise-software fund investing pre-seed through pre-IPO across embedded finance, payments infrastructure, CFO tech stack, and enabling/infrastructure tech; operator-led with deep incumbent-FI distribution relationships.",
+    "relevant_portfolio": [
+      "SumUp — merchant/SMB payments and commerce hardware+software, closest analog to payments-for-commerce",
+      "Circle — payments/stablecoin settlement infrastructure",
+      "SoFi — consumer fintech (less relevant to marketplace-seller tooling)"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Logan Allin",
+      "title": "Founder & Managing Partner",
+      "focus": "B2B fintech, embedded finance, payments and financial infrastructure",
+      "why_this_partner": "Founder/MP who sets the firm's B2B fintech + embedded finance + infrastructure thesis; ex-SoFi Ventures and City National, directly oversees payments-infra deals like SumUp and Circle.",
+      "linkedin": "https://www.linkedin.com/in/loganallin",
+      "twitter_x": ""
+    },
+    "other_partners": [],
+    "fit_score": 60,
+    "fit_rationale": "Strong on payments and embedded-finance infrastructure and writes seed checks that fit a $2.5M raise, but the thesis is explicitly B2B/enterprise fintech selling into financial institutions rather than consumer-brand commerce or marketplace-seller tooling; SumUp is the main commerce-adjacent bet.",
+    "source": "https://nvca.org/member-spotlight-fin-capital/, https://www.vcsheet.com/fund/fin-capital, https://www.linkedin.com/in/loganallin"
+  },
+  {
+    "firm": "TTV Capital",
+    "type": "VC",
+    "website": "https://ttvcapital.com",
+    "hq": "Atlanta, GA",
+    "category": ["Fintech", "Payments", "Commerce", "B2B SaaS"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$2M-$7M",
+    "leads_rounds": true,
+    "thesis": "Early-stage fintech specialist (pre-seed to Series A) across digital payments, banking/embedded finance, commerce enablement, data, and B2B financial infrastructure; frequently leads and has seeded category-creators in payments and merchant commerce.",
+    "relevant_portfolio": [
+      "ShopKeep — POS/commerce operating system for merchants; direct seller-tooling + payments-for-commerce analog",
+      "Bill.com — B2B payments and financial-operations infrastructure for SMBs",
+      "Greenlight / Green Dot — payments and banking infrastructure (less commerce-specific)"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Neil Kapur",
+      "title": "Partner",
+      "focus": "Payments and commerce infrastructure; sourcing and deal flow",
+      "why_this_partner": "Before TTV he launched and scaled Google's consumer payments and commerce business, making him the partner most aligned with a payments-for-commerce / marketplace-seller-tooling deal.",
+      "linkedin": "https://www.linkedin.com/in/neilkapur/",
+      "twitter_x": ""
+    },
+    "other_partners": ["Gardiner Garrard — Co-Founder & Managing Partner", "Sean Banks — Partner", "Lizzie Guynn (Hartley) — Partner"],
+    "fit_score": 78,
+    "fit_rationale": "Best match of its group: explicit payments + commerce + embedded-finance thesis, a $2M-$7M seed check that fits a $2.5M round, a track record of leading, and merchant-commerce portfolio precedent (ShopKeep, Bill.com). A payments-focused partner with Google commerce operating experience further raises relevance.",
+    "source": "https://ttvcapital.com/team/, https://www.businesswire.com/news/home/20210322005024/en/Neil-Kapur-Joins-TTV-Capital-as-Newest-Partner, https://www.prnewswire.com/news-releases/ttv-capital-closes-fund-vi-at-250-million-to-invest-in-early-stage-fintech-companies-301775318.html"
+  },
+  {
+    "firm": "Restive Ventures",
+    "type": "VC",
+    "website": "https://www.restive.com",
+    "hq": "San Francisco, CA",
+    "category": ["Fintech", "Payments"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$50K-$2.5M",
+    "leads_rounds": true,
+    "thesis": "Seed-stage fintech specialist (formerly Financial Venture Studio; rebranded 2022) backing financial-services-native founders across payments, embedded finance, lending and, per 2026 Fund III, AI-native financial services and agentic payments; runs a structured founder cohort program with an 'invest in infrastructure, not apps' orientation.",
+    "relevant_portfolio": [
+      "Diesta — payments platform/infrastructure for insurers",
+      "Surus — onchain finance/payments infrastructure",
+      "Portfolio skews to financial-services infrastructure rather than consumer-brand marketplace commerce"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Ryan Falvey",
+      "title": "Co-Founder & Managing Partner",
+      "focus": "Early-stage fintech, payments, embedded finance and financial-services infrastructure",
+      "why_this_partner": "Founder/MP who drives the firm's fintech investing and check decisions ($50K-$2.5M range); deep payments and financial-services operating and investing background across 40+ fintech investments since 2015.",
+      "linkedin": "https://www.linkedin.com/in/ryan-falvey/",
+      "twitter_x": ""
+    },
+    "other_partners": ["Tyler Griffin — Co-Founder & Managing Partner", "Cameron Peake — Partner (ex-Azlo CEO; B2B, small-business, infrastructure)"],
+    "fit_score": 54,
+    "fit_rationale": "Invests exactly at the pre-seed/seed stage and check size ReRoute needs and covers payments/embedded finance, but the mandate is financial-services-native fintech (increasingly AI-native), with little consumer-brand commerce or marketplace-seller-tooling in the portfolio, making it a moderate rather than core fit. Note: same entity previously listed as Financial Venture Studio.",
+    "source": "https://www.restive.com/team/ryan-falvey, https://finance.yahoo.com/sectors/technology/articles/restive-ventures-announces-45m-fund-130000188.html, https://www.globenewswire.com/news-release/2026/05/06/3288860/0/en/restive-ventures-announces-45m-fund-iii-to-back-ai-native-financial-services-targets-1t-market-opportunity.html"
+  },
+  {
+    "firm": "Anthemis Group",
+    "type": "VC",
+    "website": "https://www.anthemis.com",
+    "hq": "London, UK (US presence in New York/Dallas)",
+    "category": ["Fintech", "Payments", "B2B SaaS", "Commerce"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$100K-$5M (sweet spot ~$1.5M)",
+    "leads_rounds": true,
+    "thesis": "Pioneer fintech VC investing in embedded finance, payments infrastructure and B2B 'financial plumbing' — finance embedded into products, services and operations, from pre-seed through growth. Also runs the Female Innovators Lab and a venture-studio platform.",
+    "relevant_portfolio": [
+      "Currencycloud — cross-border payments infrastructure via flexible APIs; Anthemis' first investment, shows deep payments-infra conviction",
+      "Tide — SMB business banking + payments platform, adjacent to seller-facing commerce tooling"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Iason Nikolakis",
+      "title": "Partner / Managing Director, Investments",
+      "focus": "Payments and fintech investing (Seed/Series A payments deals)",
+      "why_this_partner": "One of the few Anthemis investors with an explicit Payments focus and a currently-live team-page profile; leads discovery, evaluation and execution of investments — the natural owner for a payments-for-commerce seed deal.",
+      "linkedin": "https://www.linkedin.com/in/iason-nikolakis/",
+      "twitter_x": ""
+    },
+    "other_partners": ["Briana van Strijp — CEO (promoted from COO; founders Amy Nauiokas/Sean Park stepped back)", "Katie Palencsar — Managing Director, Global Head of Venture Studio", "Yann Ranchere — now Venture Partner (joined Ondorse), no longer a core active investing partner"],
+    "fit_score": 70,
+    "fit_rationale": "Strong thematic overlap: embedded-finance / payments-infrastructure specialist active at pre-seed/seed with a dedicated payments partner (Nikolakis) plus payments-infra portfolio (Currencycloud, Tide). Docked because Anthemis frames the world as financial-services infrastructure rather than commerce/marketplace seller tooling; recent leadership turnover adds uncertainty.",
+    "source": "https://www.anthemis.com/team/iason-nikolakis/, https://signal.nfx.com/firms/anthemis-group, https://ffnews.com/newsarticle/fintech-investor-anthemis-group-closes-multiple-funds/"
+  },
+  {
+    "firm": "Flourish Ventures",
+    "type": "VC",
+    "website": "https://flourishventures.com/",
+    "hq": "San Francisco, CA",
+    "category": ["Fintech", "Payments", "Commerce", "Consumer"],
+    "stages": ["Seed", "Series A"],
+    "check_size": "$2M-$7M",
+    "leads_rounds": true,
+    "thesis": "Evergreen fintech fund (backed by Pierre Omidyar) investing exclusively in companies advancing financial health for consumers and small businesses toward a 'fair financial system.' Heavy emphasis on emerging-markets financial inclusion (Africa, India, LatAm, SE Asia) plus a dedicated US early-stage team covering embedded finance, digital banking, and payments.",
+    "relevant_portfolio": [
+      "Unit — embedded finance / banking-as-a-service infrastructure powering fintech and commerce apps",
+      "Skipify — one-click checkout / commerce payments, closest analog to payments-for-commerce",
+      "Flutterwave — cross-border payments infrastructure for merchants"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Emmalyn Shaw",
+      "title": "Co-Founder & Managing Partner",
+      "focus": "Leads Flourish's U.S. investment team; embedded finance and payments (portfolio incl. Unit, Skipify, Chime, Mantl)",
+      "why_this_partner": "Runs the US fintech practice and personally backs embedded-finance (Unit) and commerce-payments (Skipify) companies, the sub-sectors closest to ReRoute's payments-for-commerce angle.",
+      "linkedin": "https://www.linkedin.com/in/emmalyn-shaw-a7a1418/",
+      "twitter_x": ""
+    },
+    "other_partners": ["Arjuna Costa — Managing Partner", "Tilman Ehrbeck — Managing Partner"],
+    "fit_score": 47,
+    "fit_rationale": "Right stage and check size ($2-7M vs a $2.5M seed) and leads rounds. But the core mandate is financial health / financial inclusion for underserved consumers and SMBs, largely in emerging markets — ReRoute's marketplace seller-tooling angle is not obviously a financial-inclusion thesis. US embedded-finance and commerce-payments bets (Unit, Skipify) create only partial overlap.",
+    "source": "https://flourishventures.com/, https://flourishventures.com/profile/emmalyn-shaw/, https://techcrunch.com/2023/10/25/flourish-ventures-a-fintech-venture-fund-with-a-purpose-secures-350m-in-new-capital/"
+  },
+  {
+    "firm": "Clocktower Technology Ventures",
+    "type": "VC",
+    "website": "https://www.clocktowerventures.com/",
+    "hq": "Santa Monica, CA",
+    "category": ["Fintech", "Payments", "B2B SaaS"],
+    "stages": ["Pre-seed", "Seed", "Series A"],
+    "check_size": "$1M-$5M",
+    "leads_rounds": false,
+    "thesis": "Fintech-specialist venture arm of Clocktower Group backing entrepreneurs reinventing financial services across payments, lending, insurance, credit, and asset management. Deliberately a 'non-lead' co-investor (100+ fintechs, avoids board seats) investing pre-seed to Series B across North America, Europe, and LatAm.",
+    "relevant_portfolio": [
+      "Mercury — business banking / financial infrastructure for startups and commerce businesses",
+      "Melio — B2B accounts-payable / SMB payments infrastructure",
+      "Chime — consumer digital banking (adjacent, less relevant to commerce infra)"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Ben Savage",
+      "title": "Partner",
+      "focus": "Leads Clocktower Ventures; fintech and payments investing",
+      "why_this_partner": "The lead partner of the fintech practice with direct payments/B2B-commerce-fintech coverage (Mercury, Melio), matching ReRoute's payments-for-commerce and seller-tooling profile.",
+      "linkedin": "https://www.linkedin.com/in/linksavage",
+      "twitter_x": ""
+    },
+    "other_partners": ["Steve Drobny — Founder & CEO, Clocktower Group", "Adriana Saman — Director"],
+    "fit_score": 63,
+    "fit_rationale": "Pure fintech/payments specialist investing at pre-seed/seed with a $1-5M check bracketing a $2.5M seed, and strong payments / B2B-commerce-fintech bets (Mercury, Melio). Main drag: they explicitly never lead rounds and take no board seats, so they cannot anchor the round, and lean pure financial-services fintech rather than commerce-infra/marketplace tooling.",
+    "source": "https://www.clocktowerventures.com/, https://www.vcsheet.com/who/ben-savage, https://www.businesswire.com/news/home/20210331005084/en/Clocktower-Launches-First-Latin-America-Financial-Technology-Fund"
+  },
+  {
+    "firm": "645 Ventures",
+    "type": "VC",
+    "website": "https://645ventures.com",
+    "hq": "New York, NY (with San Francisco office)",
+    "category": ["Marketplace", "Commerce", "E-Commerce", "Consumer", "B2B SaaS", "Fintech"],
+    "stages": ["Seed", "Series A"],
+    "check_size": "$1M-$5M",
+    "leads_rounds": true,
+    "thesis": "Early-stage firm ($550M+ AUM across five funds) backing exceptional founders across consumer marketplaces, vertical/horizontal SaaS, infrastructure software, fintech and AI. Uses proprietary software (Voyager) to systematically source and score companies, then a 'Success' team and Connected Network to drive founders from seed to growth. Explicitly lists online marketplaces and consumer commerce as core categories.",
+    "relevant_portfolio": [
+      "Goldbelly — nationwide gourmet-food marketplace, a direct consumer-commerce/marketplace investment (Aaron Holiday led)",
+      "Squire — vertical SaaS + payments platform for barbershops; commerce infrastructure + payments-for-commerce, closely analogous to ReRoute's seller-tooling+payments model",
+      "Lunchbox — restaurant e-commerce/ordering infrastructure, commerce-enablement software",
+      "Resident — DTC home-furnishings commerce brand that reached unicorn status (Aaron Holiday led)"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Aaron Holiday",
+      "title": "Co-Founder & Managing Partner",
+      "focus": "Consumer, Enterprise, AI Infra/DevTools, Health Tech",
+      "why_this_partner": "Leads the firm's Consumer practice and personally led its most relevant commerce/marketplace deals — Goldbelly (food marketplace) and Resident (consumer commerce). A software-engineer-turned-investor, he is the clearest fit at 645 for a consumer-commerce/marketplace-tooling seed deal.",
+      "linkedin": "https://www.linkedin.com/in/aholidayiii/",
+      "twitter_x": ""
+    },
+    "other_partners": ["Nnamdi Okike — Co-Founder & Managing Partner (Fintech and Enterprise; relevant to ReRoute's payments angle)", "Vardan Gattani — Principal"],
+    "fit_score": 84,
+    "fit_rationale": "Strong fit. 645 invests at Seed as a lead/co-lead with $1M-$5M checks, comfortably covering a $2.5M seed. Marketplaces and consumer commerce are named core categories, and portfolio companies Squire (vertical commerce SaaS + payments) and Lunchbox are close structural analogues to ReRoute's seller-tooling + payments-for-commerce model. Both halves of the thesis are covered by a consumer partner (Holiday) and a fintech partner (Okike).",
+    "source": "https://645ventures.com, https://645ventures.com/team/aaron-holiday, https://645ventures.com/team/nnamdi-okike, https://news.crunchbase.com/seed/645-ventures-software-ai-holiday-okike/"
+  },
+  {
+    "firm": "Primary Venture Partners",
+    "type": "VC",
+    "website": "https://www.primary.vc",
+    "hq": "New York, NY",
+    "category": ["E-Commerce", "Commerce", "Marketplace", "Consumer", "B2B SaaS", "Fintech"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$1M-$5M",
+    "leads_rounds": true,
+    "thesis": "One of NYC's largest and most active seed-only firms (founded 2015 by Ben Sun and Brad Svrluga; ~$1.65B AUM, Fund V closed 2026). Deploys ~20+ new seed investments per year across B2B SaaS, fintech, commerce/e-commerce, AI and the built world, and backs companies with a large post-investment 'Impact' talent/GTM team. E-commerce and the aggregation/operational scaling of independent brands is an explicit, long-standing partner-led vertical.",
+    "relevant_portfolio": [
+      "Jet.com — Ben Sun early e-commerce marketplace investment (acquired by Walmart)",
+      "Coupang — Ben Sun early investment; largest e-commerce company in South Korea (Fortune 200)",
+      "Slice — SMB commerce/ordering + merchant tooling platform for independent pizzerias, close analog to seller tooling",
+      "Pattern Brands — consumer-brand aggregator that acquires and operationally scales brands across sales channels, part of Sun's commerce thesis"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Ben Sun",
+      "title": "Co-Founder & General Partner",
+      "focus": "E-commerce, marketplaces, consumer commerce and brand aggregation",
+      "why_this_partner": "Current Co-Founder & GP who explicitly leads Primary's e-commerce portfolio; Forbes Midas List top-25 investor. Early backer of Jet.com and Coupang and author of the firm's thesis on brand aggregation (Pattern Brands). His marketplace/commerce mandate is the most direct match for ReRoute's commerce-infra + seller-tooling seed pitch.",
+      "linkedin": "https://www.linkedin.com/in/benjaminsun/",
+      "twitter_x": "https://twitter.com/bksun"
+    },
+    "other_partners": ["Brad Svrluga — Co-Founder & General Partner"],
+    "fit_score": 86,
+    "fit_rationale": "Dedicated seed-stage NYC firm that leads seed rounds, with a named GP whose explicit vertical is e-commerce/marketplaces/commerce and a track record in marketplaces (Jet, Coupang) and merchant/commerce tooling (Slice). Strong match for a commerce-infra/seller-tooling seed; only modest drag is that historically more of the commerce work is DTC/brand-aggregation than pure B2B infra.",
+    "source": "https://www.primary.vc/team/ben-sun, https://f4.fund/firms/primary-venture-partners, https://www.crunchbase.com/person/ben-sun"
+  },
+  {
+    "firm": "RRE Ventures",
+    "type": "VC",
+    "website": "https://rre.com",
+    "hq": "New York, NY",
+    "category": ["Commerce", "Consumer", "Fintech", "Payments", "Marketplace", "AI"],
+    "stages": ["Seed", "Pre-seed"],
+    "check_size": "$1M-$15M",
+    "leads_rounds": true,
+    "thesis": "One of NYC's oldest institutional early-stage firms (founded 1994; ~331 portfolio companies, 14 unicorns). Invests seed through Series B ($1M-$15M checks) across AI, fintech, consumer products, commerce, payments, robotics, web3 and enterprise software; has made 100+ seed-stage investments. Current headline theses lean toward 'Physical AI' and 'Decentralized AI,' with commerce/consumer as an established but no longer primary vertical.",
+    "relevant_portfolio": [
+      "Venmo — consumer payments-for-commerce (Stuart Ellman investment)",
+      "Bark (NYSE: BARK) — consumer commerce / DTC subscription brand (Stuart Ellman investment)",
+      "Olo (NYSE: OLO) — commerce infrastructure / ordering platform for restaurant brands, closest B2B commerce-infra analog",
+      "Paxos — payments/settlement infrastructure"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Stuart Ellman",
+      "title": "Co-Founder & General Partner",
+      "focus": "Consumer, commerce, payments, and enterprise/security investments",
+      "why_this_partner": "Current Co-Founder & GP and the RRE partner most associated with consumer/commerce/payments deals — backed both Venmo (payments-for-commerce) and Bark (consumer commerce), the two most ReRoute-adjacent names in RRE's portfolio.",
+      "linkedin": "",
+      "twitter_x": ""
+    },
+    "other_partners": ["James D. Robinson IV — Managing/General Partner (fintech, AI, web3)", "Will Porteous — General Partner & COO (consumer internet, media, space)", "Raju Rishi — General Partner", "Vic Singh — General Partner"],
+    "fit_score": 66,
+    "fit_rationale": "Established NYC early-stage firm that leads seed rounds and has real commerce/consumer/payments exposure (Venmo, Bark, Olo) plus a verifiable partner in that lane. Downgraded because RRE is a broad multi-stage generalist whose current flagship theses are Physical AI and Decentralized AI rather than commerce infrastructure, so ReRoute would be a secondary-thesis fit.",
+    "source": "https://rre.com/team/stuart-ellman, https://rre.com/portfolio, https://signal.nfx.com/firms/rre-ventures"
+  },
+  {
+    "firm": "Greycroft",
+    "type": "VC",
+    "website": "https://www.greycroft.com/",
+    "hq": "New York, NY (West Coast office in Los Angeles)",
+    "category": ["E-Commerce", "Marketplace", "Commerce", "Consumer", "Payments", "AI"],
+    "stages": ["Seed", "Series A"],
+    "check_size": "$500K-$10M",
+    "leads_rounds": true,
+    "thesis": "Multi-stage VC backing 'courageous founders' across AI, software, consumer, and commerce; runs a dedicated early-stage fund that writes ~$500K+ seed checks and frequently leads seed and Series A rounds, then follows on through growth. Long track record in commerce/payments/marketplaces (Venmo, The RealReal, Boxed) and increasingly in commerce infrastructure (Mesh).",
+    "relevant_portfolio": [
+      "The RealReal — luxury resale marketplace with proprietary authentication tech; core marketplace/commerce bet (Dana Settle-led)",
+      "Venmo — consumer payments; shows payments-for-commerce comfort",
+      "Boxed — e-commerce platform; direct e-commerce exposure",
+      "Mesh — business-identity/verification infra 'starting with Marketplaces, Ecommerce'; adjacent to commerce infrastructure/seller onboarding"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Dana Settle",
+      "title": "Co-Founder & Managing Partner (heads West Coast office)",
+      "focus": "Consumer, commerce, marketplaces, payments and consumer fintech",
+      "why_this_partner": "Led/backed The RealReal (marketplace), Venmo (payments), Bumble, Goop, and Merit — the closest active Greycroft partner to a commerce/marketplace/consumer-infra seed deal. Verified via Greycroft team page and 2025 profiles.",
+      "linkedin": "",
+      "twitter_x": ""
+    },
+    "other_partners": ["Ian Sigalow — Co-Founder & Managing Partner", "John Elton — Partner", "Alan Patricof — Co-Founder & Managing Director", "Brenton Spiner — Partner (promoted 2024)"],
+    "fit_score": 70,
+    "fit_rationale": "Strong thematic overlap with commerce, marketplaces, and payments-for-commerce (Venmo, The RealReal, Boxed, Mesh) and they do lead seed rounds with checks that cover a $2.5M seed. Discount because Greycroft's commerce DNA skews consumer/DTC brands and marketplaces rather than pure B2B seller-tooling, and the firm often prefers larger Series A entry points.",
+    "source": "https://www.greycroft.com/, https://www.greycroft.com/team/dana-settle/, https://www.greycroft.com/portfolio/"
+  },
+  {
+    "firm": "Two Sigma Ventures",
+    "type": "VC",
+    "website": "https://twosigmaventures.com",
+    "hq": "New York, NY",
+    "category": ["B2B SaaS", "AI", "Fintech", "Payments", "Consumer", "Commerce"],
+    "stages": ["Pre-seed", "Seed", "Series A"],
+    "check_size": "$1M-$5M",
+    "leads_rounds": true,
+    "thesis": "Data-science-driven early-stage firm (originally the VC arm of quant hedge fund Two Sigma) investing Seed to Series B, with emphasis on Seed/Series A, in transformative companies leveraging data, ML and computing across enterprise/consumer software, applied AI, infrastructure, fintech and techbio. NOTE: in May 2026 the investing team spun out into an independent firm, Deviation Capital (~$2B AUM); live outreach today likely routes through Deviation, though the legacy TSV brand/portfolio persists.",
+    "relevant_portfolio": [
+      "Treet — data-driven branded resale/recommerce platform; a commerce-infrastructure investment TSV led, closest analogue to marketplace/seller commerce tooling",
+      "Nelo — consumer BNPL / payments-for-commerce in Latin America (Frances Schwiep), relevant to ReRoute's payments angle",
+      "Radar — location/geofencing infrastructure used by commerce and retail apps"
+    ],
+    "conflicts": ["Firm-identity risk, not a portfolio conflict: the investing team spun out as Deviation Capital (May 2026), so 'Two Sigma Ventures' as an active check-writer is in transition — confirm current affiliation before outreach"],
+    "best_partner": {
+      "name": "Frances Schwiep",
+      "title": "Partner",
+      "focus": "B2B applications & infrastructure, applied AI/DataOps, FinTech & payments, vertical software / future of work",
+      "why_this_partner": "The partner whose mandate spans fintech/payments and B2B/vertical software; led consumer-fintech/payments deal Nelo (BNPL) — the closest match to ReRoute's payments-for-commerce + seller-tooling thesis. Note her team may have transitioned to Deviation Capital following the 2026 spinout.",
+      "linkedin": "https://www.linkedin.com/in/frances-schwiep-554832b/",
+      "twitter_x": ""
+    },
+    "other_partners": ["Colin Beirne — Managing/founding Partner (moved to found Deviation Capital, 2026)", "Dusan Perovic — Partner (moved to found Deviation Capital, 2026)"],
+    "fit_score": 56,
+    "fit_rationale": "Medium fit. TSV invests at Seed as a lead ($1M-$5M), so the check size and stage align, and its fintech/payments + B2B-infra angle (Schwiep) maps onto ReRoute's payments-for-commerce and seller-tooling pieces, with Treet showing genuine commerce-infra appetite. Discounted because the core thesis is data/ML/enterprise/techbio rather than marketplace-native, and the May 2026 spinout to Deviation Capital adds uncertainty about who is writing checks under the TSV name today.",
+    "source": "https://twosigmaventures.com/our-team/profile/frances-schwiep/, https://twosigmaventures.com/portfolio/, https://deviation.com/updates/introducing-deviation"
+  },
+  {
+    "firm": "Revolution Ventures",
+    "type": "VC",
+    "website": "https://www.revolution.com/",
+    "hq": "Washington, DC",
+    "category": ["Commerce", "Marketplace", "E-Commerce", "Retail", "Consumer", "Generalist"],
+    "stages": ["Seed", "Series A"],
+    "check_size": "$2M-$10M",
+    "leads_rounds": true,
+    "thesis": "Revolution's institutionally-backed early-stage fund (Fund III closed at $215M) backing technology-enabled companies attacking large, multi-billion-dollar categories, often outside coastal tech hubs. Leads seed and Series A rounds and has repeatedly backed commerce/marketplace models.",
+    "relevant_portfolio": [
+      "Good Buy Gear — recommerce marketplace for kids gear; Revolution Ventures LED the $6M Series A (marketplace + reverse-supply-chain, directly analogous to marketplace/commerce infra)",
+      "Framebridge — custom-framing e-commerce/commerce brand; Tige Savage led, exited to Graham Holdings",
+      "Oula — co-led $28M Series B (consumer/health commerce-adjacent)"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Tige Savage",
+      "title": "Co-Founder of Revolution & Managing Partner, Revolution Ventures",
+      "focus": "Early-stage across large categories; hands-on with commerce/marketplace and consumer-platform bets",
+      "why_this_partner": "Leads Revolution's early-stage investing as Managing Partner of Revolution Ventures, led the Framebridge (commerce) investment, and Revolution Ventures under him led Good Buy Gear's marketplace round. Best-matched active partner for a commerce/marketplace seed.",
+      "linkedin": "",
+      "twitter_x": ""
+    },
+    "other_partners": ["Steve Case — Co-Founder & Chairman", "David Golden — Managing Partner", "Clara Sieg — Operating Partner"],
+    "fit_score": 62,
+    "fit_rationale": "Real, verified appetite for commerce and marketplace deals (Good Buy Gear recommerce marketplace, Framebridge e-commerce) and they lead early rounds, which fits a $2.5M seed. Held back because their commerce exposure skews consumer/DTC and recommerce rather than B2B seller-tooling/payments-for-commerce, and their 'Rise of the Rest'-influenced thesis favors companies in overlooked non-coastal markets.",
+    "source": "https://www.revolution.com/press-release/revolution-ventures-announces-another-215-million-fund-to-invest-in-transformative-early-stage-companies, https://www.revolution.com/team-member/tige-savage, https://en.wikipedia.org/wiki/Tige_Savage"
+  },
+  {
+    "firm": "Human Ventures",
+    "type": "Studio",
+    "website": "https://human.vc/",
+    "hq": "New York, NY",
+    "category": ["Consumer", "Commerce", "Marketplace", "Fintech"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$250K-$1M",
+    "leads_rounds": true,
+    "thesis": "NYC early-stage venture studio + fund that backs and co-builds consumer technology companies. Founder-first / non-thematic ('bet on exceptional founding teams with a unique market vision') across consumer, health & wellness, future of work, community, fintech and commerce. Operates a build studio plus Entrepreneur-/Engineer-in-Residence programs; has invested in and co-built 40+ companies.",
+    "relevant_portfolio": [
+      "Reserve — restaurant reservations/payments marketplace (acquired), consumer commerce/marketplace",
+      "Current — consumer fintech / payments (relevant to payments-for-commerce angle)",
+      "Tiny Organics — DTC consumer commerce brand"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Heather Hartnett",
+      "title": "CEO & General Partner",
+      "focus": "Consumer tech, fintech/payments, marketplaces, founder-led company building",
+      "why_this_partner": "Co-founded and leads the firm and is the primary decision-maker on consumer/commerce/fintech investments, having led backing of consumer marketplace and payments companies (Reserve, Current). Best point of contact for a consumer-commerce/payments-adjacent deal.",
+      "linkedin": "https://www.linkedin.com/in/heatherhartnett",
+      "twitter_x": ""
+    },
+    "other_partners": ["Michael Letta — General Partner & COO", "Joe Marchese — Executive Chairman & Build Partner"],
+    "fit_score": 55,
+    "fit_rationale": "Medium fit. Invests at pre-seed/seed and has real exposure to marketplaces (Reserve) and consumer fintech/payments (Current), overlapping with ReRoute's payments-for-commerce and marketplace-tooling angle. However they lean consumer/DTC and studio-style company co-building rather than B2B commerce-infrastructure or Amazon seller tooling, so the thesis is only partially aligned.",
+    "source": "https://human.vc/our-team/, https://www.vcsheet.com/fund/human-ventures, https://www.linkedin.com/in/heatherhartnett"
+  },
+  {
+    "firm": "Coefficient Capital",
+    "type": "VC",
+    "website": "https://www.coefficientcap.com",
+    "hq": "New York, NY",
+    "category": ["Consumer", "Commerce", "E-Commerce", "Retail"],
+    "stages": ["Series A", "Series B", "Growth"],
+    "check_size": "",
+    "leads_rounds": null,
+    "thesis": "New York-based growth-equity firm (founded 2018) investing in 'transformational consumer shifts,' backing consumer brands and technology-driven consumer companies built for an omni-channel world where technology, data, and brand storytelling intertwine. ~$800M+ AUM across a Core Growth Fund (Fund II, $290M) targeting Series A/B/growth and an Apex Fund ($240M, 2024) for late-growth/pre-exit.",
+    "relevant_portfolio": [
+      "Magic Spoon — DTC/marketplace CPG brand, tech-driven consumer",
+      "Oatly — consumer brand scaled across commerce channels (IPO)",
+      "Nom Nom — DTC consumer commerce, acquired by Mars",
+      "Just Spices — omni-channel consumer brand, acquired by Kraft Heinz"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Franklin Isacson",
+      "title": "Managing Partner & Founding Partner",
+      "focus": "Consumer brands and technology-driven consumer/commerce companies; scaling consumer businesses and leading funding rounds",
+      "why_this_partner": "Co-leads the firm and is the more consumer/commerce-facing of the two founders. Caveat: his focus is consumer brands at growth stage, not early B2B commerce infrastructure.",
+      "linkedin": "",
+      "twitter_x": ""
+    },
+    "other_partners": ["Andrew Goletka — Managing Partner & Founding Partner (consumer investing, private-equity background)", "Arpon Ray — Partner"],
+    "fit_score": 30,
+    "fit_rationale": "Thematically close to commerce/consumer and even invests in 'technology-driven consumer companies,' which is more infra-friendly than a pure brand investor. But two hard mismatches for a $2.5M seed: (1) stage — their actual vehicles are growth equity (Series A/B and late-growth), not seed; and (2) focus — they back consumer brands/products rather than B2B seller-tooling/payments infrastructure. Good long-term follow-on target once ReRoute reaches Series A scale.",
+    "source": "https://www.coefficientcap.com/whos-on-the-team/, https://www.nosh.com/nosh-notables-2023/franklin-isacson-managing-partner-coefficient-capital/, https://pulse2.com/coefficient-capital-500-million-raised-across-funds-for-consumer-growth-investing/"
+  },
+  {
+    "firm": "Brand Foundry Ventures",
+    "type": "VC",
+    "website": "https://www.brandfoundryvc.com",
+    "hq": "New York, NY",
+    "category": ["E-Commerce", "Consumer", "Retail", "Commerce"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$500K-$1M",
+    "leads_rounds": true,
+    "thesis": "Consumer-product-only seed investor that backs 'things you can see, touch, feel, and interact with' rather than software, targeting sustainable $250M-$750M outcome brands. Focus areas: e-commerce, mobile commerce, consumer products and devices. Led early rounds for Warby Parker, Harry's, Peloton, Allbirds; portfolio includes OLIPOP (unicorn 2025).",
+    "relevant_portfolio": [
+      "Warby Parker — early consumer-commerce brand, DTC/omnichannel",
+      "Harry's — DTC consumer brand that scaled into retail",
+      "OLIPOP — CPG brand, 2025 unicorn, category creation",
+      "Peloton — connected consumer commerce/hardware"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Andrew Mitchell",
+      "title": "Founder & General Partner",
+      "focus": "Consumer products, e-commerce and mobile commerce brands at seed; former CPG founder-operator",
+      "why_this_partner": "Firm's sole decision-making GP who leads all consumer/commerce seed investments. Note: his mandate is physical consumer BRANDS, not B2B commerce software/tooling, which limits relevance to ReRoute.",
+      "linkedin": "https://www.linkedin.com/in/andrewcmitchell",
+      "twitter_x": ""
+    },
+    "other_partners": [],
+    "fit_score": 34,
+    "fit_rationale": "Right stage (seed, leads rounds) and adjacent surface area (e-commerce/marketplace-adjacent consumer commerce), but a fundamental thesis mismatch: Brand Foundry explicitly invests ONLY in physical consumer products and explicitly avoids software. ReRoute is B2B commerce infrastructure + seller tooling + payments software, outside their stated mandate. They understand the Amazon/marketplace ecosystem from the brand side, so there is thematic empathy.",
+    "source": "https://signal.nfx.com/investors/andrew-mitchell, https://www.vcsheet.com/who/andrew-mitchell, https://www.crunchbase.com/organization/brand-foundry-ventures"
+  },
+  {
+    "firm": "Fifth Wall",
+    "type": "VC",
+    "website": "https://www.fifthwall.com/",
+    "hq": "Los Angeles, CA (offices incl. New York)",
+    "category": ["Retail", "Consumer", "E-Commerce", "Commerce"],
+    "stages": ["Seed", "Series A", "Series B"],
+    "check_size": "$1M-$3M",
+    "leads_rounds": true,
+    "thesis": "Largest VC focused on technology for the 'Built World' (proptech / real estate tech), ~$3B AUM, backed by 110+ strategic real-estate LPs. A separate $100M Retail Fund invests in emerging DTC/omnichannel consumer BRANDS to help them expand from 'clicks to bricks' into physical stores owned by its real-estate LPs. Core 2024-2025 activity is heavily proptech.",
+    "relevant_portfolio": [
+      "Allbirds — DTC consumer brand backed via Retail Fund for physical-store expansion",
+      "Cotopaxi — DTC outdoor brand, omnichannel retail expansion play",
+      "Foxtrot — physical convenience retail concept tied to real-estate strategy"
+    ],
+    "conflicts": ["Only commerce exposure is a Retail Fund that backs consumer BRANDS (not infrastructure) to drive physical-store leasing for real-estate LPs; not a commerce-infra/seller-tooling practice"],
+    "best_partner": {
+      "name": "",
+      "title": "",
+      "focus": "",
+      "why_this_partner": "Could not verify a currently-employed Fifth Wall partner whose focus is commerce infrastructure, marketplaces, or seller tooling. Verified 2024-2025 leadership (CEO/CIO Brendan Wallace) is proptech/built-world focused, and the Retail Fund is a real-estate-driven DTC-brands vehicle. Left blank rather than inventing a partner.",
+      "linkedin": "",
+      "twitter_x": ""
+    },
+    "other_partners": [],
+    "fit_score": 20,
+    "fit_rationale": "Poor fit for a commerce-infra / seller-tooling SEED deal. Fifth Wall is fundamentally a proptech / real-estate-tech firm; its only commerce exposure is a Retail Fund that backs consumer BRANDS (not B2B infrastructure or marketplace/seller software) specifically to drive physical-store leasing for its real-estate LPs. No thesis overlap with marketplace payments/seller tooling. Real firm and real early-stage checks, hence not zero. Included for completeness; low priority.",
+    "source": "https://www.fifthwall.com/, https://www.prnewswire.com/news-releases/fifth-wall-closes-100m-retail-fund-as-brick-and-mortar-stores-have-a-renaissance-301011741.html, https://www.retaildive.com/news/vc-firm-fifth-wall-debuts-100m-fund-to-help-dtc-brands-enter-stores/573109/"
+  },
+  {
+    "firm": "Ludlow Ventures",
+    "type": "VC",
+    "website": "https://www.ludlowventures.com/",
+    "hq": "Detroit, MI (with NYC presence)",
+    "category": ["Commerce", "Marketplace", "Consumer", "B2B SaaS", "E-Commerce", "Fintech"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$250K-$1M",
+    "leads_rounds": true,
+    "thesis": "Sector-agnostic seed-stage firm built on 'VC without ego' — backs founders early on trust, storytelling, and founder quality rather than pure metrics. Invests nationally across consumer internet, commerce, marketplaces, fintech, and SaaS. Closed $50M Fund V in June 2024 (~$250M total AUM).",
+    "relevant_portfolio": [
+      "StockX — sneaker resale marketplace unicorn; core commerce/marketplace infra bet",
+      "Honey — e-commerce savings/coupon tool acquired by PayPal for ~$4B; consumer commerce",
+      "Product Hunt — product-discovery marketplace/community"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Jonathon Triest",
+      "title": "Managing Partner & Co-founder",
+      "focus": "Seed-stage consumer, commerce/marketplace, and software; founder-relationship-driven investing",
+      "why_this_partner": "Co-founder and lead decision-maker; personally drove Ludlow's marketplace/commerce bets (StockX, Honey), making him the most directly relevant partner for a commerce-infra/seller-tooling seed.",
+      "linkedin": "https://www.linkedin.com/in/jonathontriest",
+      "twitter_x": "https://twitter.com/jtriest"
+    },
+    "other_partners": ["Brett deMarrais — Managing Partner & Co-founder (joined 2012)", "Lindsay Daugherty — Associate (NYC)"],
+    "fit_score": 84,
+    "fit_rationale": "Very strong thematic fit: proven marketplace/commerce winners (StockX, Honey) and a genuine consumer-commerce lens at seed. Leads seed rounds and is comfortable being early. Check size can anchor but may need co-leads to fill a full $2.5M seed; national mandate (not geo-restricted) is a plus for ReRoute.",
+    "source": "https://www.ludlowventures.com/, https://signal.nfx.com/investors/jonathon-triest, https://www.vcsheet.com/fund/ludlow-ventures"
+  },
+  {
+    "firm": "Wonder Ventures",
+    "type": "VC",
+    "website": "https://wondervc.com/",
+    "hq": "Los Angeles, CA",
+    "category": ["Marketplace", "Commerce", "Consumer", "B2B SaaS", "Fintech", "E-Commerce", "AI"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$250K-$1.5M",
+    "leads_rounds": true,
+    "thesis": "LA's leading pre-seed/seed firm — aims to be the first institutional check for Southern California founders, then follow on via an opportunity fund. Multi-sector (consumer, marketplaces, B2B/enterprise, fintech, AI) with a strong marketplace/consumer-commerce track record. In Feb 2024 secured $102M across a $57M Fund 4 (pre-seed) and a $45M opportunity fund.",
+    "relevant_portfolio": [
+      "Whatnot — livestream shopping/auction marketplace, firm's largest holding (raised $220M+); directly relevant commerce/marketplace infra",
+      "Honey — e-commerce consumer savings tool (acquired by PayPal ~$4B)",
+      "Clutter — on-demand storage marketplace/logistics"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Dustin Rosen",
+      "title": "Founder & Managing Partner",
+      "focus": "Pre-seed/seed consumer and marketplace companies; leads first institutional rounds",
+      "why_this_partner": "Founder and lead check-writer; personally led the firm's marketplace/consumer-commerce bets (Whatnot, Honey), the closest analogues to ReRoute's commerce/seller-tooling thesis.",
+      "linkedin": "https://www.linkedin.com/in/dustinrosen/",
+      "twitter_x": "https://twitter.com/drosen"
+    },
+    "other_partners": ["Valentina Rodriguez — Partner", "Taylor Bolhack — team/platform"],
+    "fit_score": 80,
+    "fit_rationale": "Strong marketplace/commerce fit (Whatnot, Honey) and leads true pre-seed/seed rounds with checks that can anchor a $2.5M seed. Main caveat: heavy geographic focus on LA/SoCal founders — fit depends on ReRoute's location or ties to that ecosystem.",
+    "source": "https://wondervc.com/team/, https://techcrunch.com/2024/02/05/pre-seed-investor-wonder-ventures-102m/, https://www.vcsheet.com/fund/wonder-ventures"
+  },
+  {
+    "firm": "Vine Ventures",
+    "type": "VC",
+    "website": "https://vineventures.com/",
+    "hq": "New York, NY (with Tel Aviv and San Francisco presence)",
+    "category": ["Fintech", "Marketplace", "Commerce", "B2B SaaS", "AI"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$1M-$5M",
+    "leads_rounds": true,
+    "thesis": "One of the larger seed-focused firms in NYC (~$243M AUM) that leads seed rounds with hands-on operational support across an NYC/SF/Tel Aviv network. Core sectors: FinTech, Infrastructure, Marketplaces, Healthcare, AI, and Defense/Cybersecurity.",
+    "relevant_portfolio": [
+      "Public — consumer fintech / brokerage (payments-and-money for consumers)",
+      "Dutchie — commerce + payments infrastructure for a vertical marketplace",
+      "Habi — LatAm real-estate marketplace (marketplace infra)",
+      "Carta — cap-table / financial infrastructure SaaS"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Daniel Povitsky",
+      "title": "Co-Founder & Partner",
+      "focus": "Fintech, marketplaces, and infrastructure software at seed",
+      "why_this_partner": "Co-founder and investing Partner who leads seed rounds; his fintech/marketplaces/infrastructure focus maps directly onto commerce infra + payments-for-commerce. Ex-TA Associates and Credit Suisse.",
+      "linkedin": "https://www.linkedin.com/in/povitsky/",
+      "twitter_x": ""
+    },
+    "other_partners": ["Eric Reiner — Co-Founder & Partner"],
+    "fit_score": 74,
+    "fit_rationale": "Strong match: explicitly invests in Marketplaces + FinTech + Infrastructure at pre-seed/seed, typically leads rounds, and a $2.5M seed sits inside its $1M-$5M range. Portfolio shows real commerce/marketplace and payments-infra deals (Dutchie, Habi, Public, Carta). Not a pure Amazon-seller-tooling specialist, but thesis and check are a direct fit for commerce infra + payments-for-commerce.",
+    "source": "https://vineventures.com/, https://superscout.co/investor/vine-ventures-l-p, https://www.crunchbase.com/person/daniel-povitsky"
+  },
+  {
+    "firm": "Harlem Capital",
+    "type": "VC",
+    "website": "https://harlem.capital",
+    "hq": "New York, NY",
+    "category": ["E-Commerce", "Commerce", "B2B SaaS", "Fintech", "Marketplace", "AI"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$1M-$2.5M",
+    "leads_rounds": true,
+    "thesis": "Mission-driven early-stage firm (Fund II $134M) backing the next generation of winners with a focus on diverse (women, Black, Latino) founders. Invests $1M-$2.5M initial checks at Pre-seed/Seed for 10-15% ownership. Core areas: enterprise software, vertical software, ecommerce enablement, and fintech. Requires 1+ full-time founder, $1B+ TAM. Excludes biotech, consumer packaged products, and cannabis.",
+    "relevant_portfolio": [
+      "Propense.ai — led its $3M seed; AI/data SaaS for cross-selling, an example of their SaaS/enablement lead-round appetite",
+      "Fintary — fintech/finance-ops software, showing their fintech + operational-software focus adjacent to payments-for-commerce"
+    ],
+    "conflicts": ["Invests specifically in diverse founders (women/Black/Latino) — a mandate filter that applies to the ReRoute cap table/founder profile", "Excludes 'consumer products' — ReRoute qualifies as software/seller-tooling (ecommerce enablement), so should pass, but worth confirming"],
+    "best_partner": {
+      "name": "Gabby Cazeau",
+      "title": "Partner",
+      "focus": "Ecommerce, fintech, and software; deal sourcing, diligence, partnerships",
+      "why_this_partner": "Current Partner who explicitly focuses on ecommerce enablement, fintech, and software — the tightest single-partner match to ReRoute's commerce-infrastructure + seller-tooling + payments-for-commerce thesis, and she has led/championed SaaS seed deals.",
+      "linkedin": "https://www.linkedin.com/in/gabriellecazeau/",
+      "twitter_x": ""
+    },
+    "other_partners": ["Henri Pierre-Jacques — Co-Founder & Managing Partner", "Jarrid Tingle — Co-Founder & Managing Partner", "Brandon Bryant"],
+    "fit_score": 78,
+    "fit_rationale": "Strong on sector + stage + structure: 'ecommerce enablement' is a named core area, they lead Pre-seed/Seed rounds, check size ($1M-$2.5M) fits a $2.5M raise, and Partner Gabby Cazeau's ecommerce/fintech focus is a direct thesis match. Not higher because of the diverse-founder mandate (a hard filter depending on ReRoute's founding team) and the consumer-products exclusion needing confirmation that ReRoute reads as software.",
+    "source": "https://harlem.capital/team/gabby-cazeau/, https://harlem.capital/team/, https://www.fintechfutures.com/venture-capital-funding/harlem-capital-raises-134-million-for-its-second-fund"
+  },
+  {
+    "firm": "Wischoff Ventures",
+    "type": "Micro-VC",
+    "website": "https://www.wischoff.com/",
+    "hq": "Nashville, TN (US-only investing)",
+    "category": ["Commerce", "Marketplace", "Payments", "Fintech", "Logistics", "Supply Chain", "B2B SaaS"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$650K-$2M",
+    "leads_rounds": true,
+    "thesis": "Solo-GP fund led by Nichole Wischoff investing at pre-seed/seed in 'unsexy but essential' physical-world software across her 4 Ms — Money, Manufacturing, Movement (supply chain), and Marketplaces — bringing order management, documentation, expense tracking and payments online. Mostly B2B, North America only. Fund III closed at $50M in 2024.",
+    "relevant_portfolio": [
+      "Coast — fuel/fleet B2B payments infrastructure, directly adjacent to payments-for-commerce",
+      "Loop — transportation spend/expense management SaaS",
+      "Cargado — cross-border logistics marketplace",
+      "Freightmate AI — freight-forwarding automation (she led the $650K pre-seed)"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Nichole Wischoff",
+      "title": "Founder & General Partner (Solo GP)",
+      "focus": "Pre-seed/seed B2B in payments, marketplaces, logistics/supply chain and regulated fintech infrastructure",
+      "why_this_partner": "Sole decision-maker (solo GP) — the only person to pitch. Her thesis explicitly names 'Money' (payments) and 'Marketplaces' as two of her four target areas, and she has hands-on fintech operating experience (Blend, One, Bilt), mapping to ReRoute's payments-for-commerce + marketplace angle.",
+      "linkedin": "https://www.linkedin.com/in/nicholewischoff/",
+      "twitter_x": "https://x.com/NWischoff"
+    },
+    "other_partners": [],
+    "fit_score": 63,
+    "fit_rationale": "Strong thematic overlap: invests exactly at ReRoute's stage (pre-seed/seed), leads rounds, and her thesis explicitly spans payments AND marketplaces AND 'unsexy' commerce operations software. Downside: her marketplace/supply-chain bets skew B2B freight/logistics rather than consumer-brand Amazon seller tooling, so ReRoute's DTC-brand-on-marketplace angle is adjacent rather than core. Solo-GP means fast decisions but small checks.",
+    "source": "https://www.wischoff.com/, https://www.vcsheet.com/fund/wischoff-ventures, https://f4.fund/firms/wischoff-ventures"
+  },
+  {
+    "firm": "Interplay Ventures",
+    "type": "VC",
+    "website": "https://www.interplay.vc",
+    "hq": "New York, NY",
+    "category": ["Marketplace", "B2B SaaS", "AI", "E-Commerce", "Commerce", "Fintech", "Consumer"],
+    "stages": ["Seed", "Pre-seed"],
+    "check_size": "$500K-$2M",
+    "leads_rounds": false,
+    "thesis": "NYC firm and multi-line startup ecosystem (Ventures fund, Accelerator, Studio, Platform, Ascend family office) founded 2012 by Mark Peter Davis. Fund III ($45M, closed Nov 2023) concentrates on B2B marketplaces and vertical/application-layer AI software, backing companies that verticalize against legacy horizontal platforms in digitizing industries. Explicitly a conviction co-investor: 'We never lead. We only coinvest.'",
+    "relevant_portfolio": ["B2B-marketplace & vertical-software focus is directly adjacent to commerce infrastructure — ReRoute's marketplace/seller-tooling model sits squarely in their stated hunting ground"],
+    "conflicts": ["Never leads rounds — coinvest-only, so cannot anchor a $2.5M seed"],
+    "best_partner": {
+      "name": "Mark Peter Davis",
+      "title": "Managing Partner & Founder",
+      "focus": "B2B marketplaces, vertical software, application-layer AI; venture creation/studio",
+      "why_this_partner": "Founder/Managing Partner and author of the B2B-marketplace/vertical-software thesis that most closely matches ReRoute's commerce infrastructure positioning. Verified current via LinkedIn, The Org, and firm About page (2025-2026).",
+      "linkedin": "https://www.linkedin.com/in/markpeterdavis",
+      "twitter_x": ""
+    },
+    "other_partners": [],
+    "fit_score": 65,
+    "fit_rationale": "Thesis alignment is high (B2B marketplaces + commerce + vertical software + app-layer AI, check size overlaps a $2.5M seed). Two drags: (1) they never lead, so cannot anchor the round, and (2) Fund III's core focus skews toward Series A / marketplace dynamics, making a pure seed a coinvest rather than a lead conviction bet. Good name for follow-on/coinvest capital.",
+    "source": "https://www.interplay.vc/about, https://techcrunch.com/2023/11/13/interplay-fund-venture-capital-b2b-marketplaces-vertical-software/, https://www.linkedin.com/in/markpeterdavis"
+  },
+  {
+    "firm": "Baseline Ventures",
+    "type": "Micro-VC",
+    "website": "https://www.baselinev.com/",
+    "hq": "San Francisco, CA",
+    "category": ["Consumer", "Commerce", "E-Commerce", "Marketplace", "B2B SaaS", "AI", "Fintech"],
+    "stages": ["Seed"],
+    "check_size": "$100K-$1M (sweet spot ~$400K)",
+    "leads_rounds": true,
+    "thesis": "Pioneering solo 'micro-VC' — Steve Anderson sources, decides, and partners on every deal himself, writing concentrated first-check seed investments from small, founder-friendly funds. Designed around realistic $50M-$200M outcomes so founders keep more equity; fast conviction-driven decisions across consumer internet, commerce, marketplaces, fintech, and enterprise/AI.",
+    "relevant_portfolio": [
+      "Stitch Fix — personalized apparel commerce (IPO); direct consumer-commerce relevance",
+      "Instagram — first check; consumer social/commerce",
+      "TaskRabbit — on-demand services marketplace"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Steve Anderson",
+      "title": "Founder & Managing Partner",
+      "focus": "Seed-stage consumer, commerce, and marketplace companies; concentrated first-check investing",
+      "why_this_partner": "Sole partner and decision-maker at Baseline; personally led its landmark commerce/consumer bets (Stitch Fix, Instagram, TaskRabbit), making him the definitive and only relevant contact.",
+      "linkedin": "https://www.linkedin.com/in/steveatbaseline/",
+      "twitter_x": ""
+    },
+    "other_partners": [],
+    "fit_score": 72,
+    "fit_rationale": "Excellent thematic pedigree in consumer/commerce (Stitch Fix, TaskRabbit, Instagram) and willingness to be the first institutional check at seed. Downsides for a $2.5M seed: solo firm with limited bandwidth, smaller concentrated checks (~$400K sweet spot) that won't anchor the full round alone, and notoriously hard access. Great signal/logo if attainable.",
+    "source": "https://www.baselinev.com/founder/, https://www.baselinev.com/investments/, https://en.wikipedia.org/wiki/Baseline_Ventures"
+  },
+  {
+    "firm": "Notation Capital",
+    "type": "Micro-VC",
+    "website": "https://notation.vc",
+    "hq": "Brooklyn / New York, NY",
+    "category": ["Generalist", "Commerce", "Marketplace", "B2B SaaS", "Consumer", "Fintech"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$500K-$1M",
+    "leads_rounds": true,
+    "thesis": "One of NYC's original dedicated pre-seed firms (founded 2015). Stage-centric rather than sector-thesis-driven: backs founders uncomfortably early, pre-PMF and often pre-product, with strong founder-market fit. Takes product and go-to-market risk but not team risk. Generalist across infra, fintech, marketplaces, consumer, and B2B SaaS; runs a community/advisor network model.",
+    "relevant_portfolio": ["Generalist pre-seed NYC portfolio spanning marketplaces, fintech, and B2B software — sector-agnostic, so a commerce-infra/seller-tooling deal fits the mandate"],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Alex Lines",
+      "title": "Partner",
+      "focus": "Infrastructure, hard tech, and product; software engineer background (distributed systems/scalability)",
+      "why_this_partner": "Currently active Notation partner (co-founder Nicholas Chirls left to launch Asylum Ventures in Sept 2024, so Lines is the verified operating partner). His infra/product engineering lens maps to ReRoute's commerce-infrastructure and SP-API/data-moat technical story.",
+      "linkedin": "",
+      "twitter_x": ""
+    },
+    "other_partners": ["Nicholas Chirls (co-founder; now primarily at Asylum Ventures)", "Katherine Wu"],
+    "fit_score": 62,
+    "fit_rationale": "Strong stage fit (dedicated pre-seed/seed, leads rounds, NYC) and generalist mandate that welcomes commerce/marketplace and B2B SaaS. Downgraded because they have no explicit commerce-infra/seller-tooling thesis and lean toward pre-product experiments; a $2.5M seed with real SP-API revenue may be slightly later than their sweet spot.",
+    "source": "https://notation.vc/, https://www.vcsheet.com/who/alex-lines, https://f4.fund/firms/notation-capital"
+  },
+  {
+    "firm": "Moxxie Ventures",
+    "type": "VC",
+    "website": "https://www.moxxie.vc/",
+    "hq": "San Francisco, CA (Bay Area)",
+    "category": ["Fintech", "Consumer", "B2B SaaS", "AI"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$1.5M-$4M",
+    "leads_rounds": true,
+    "thesis": "Backs exceptional, contrarian founders at pre-seed/seed across enterprise/infrastructure software, fintech, consumer, AI/ML, healthcare, and climate. Operator-led firm that rolls up sleeves on go-to-market, brand, and hiring. Closed $95M Fund III in July 2024.",
+    "relevant_portfolio": [
+      "Calm — consumer subscription/app monetization at scale",
+      "August Health — vertical SaaS/EHR for senior living (B2B SaaS operating-system pattern relevant to seller tooling)"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Alex Roetter",
+      "title": "General Partner",
+      "focus": "Engineering-led infrastructure, monetization and revenue systems, AI",
+      "why_this_partner": "Former SVP Engineering at Twitter where he built the ads/revenue engine from $0 to $2.5B — directly relevant to a payments-for-commerce/monetization-infra and seller-tooling pitch. Engineer-turned-GP who invests in infrastructure software.",
+      "linkedin": "https://www.linkedin.com/in/alex-roetter/",
+      "twitter_x": ""
+    },
+    "other_partners": ["Katie Jacobs Stanton — Founder & General Partner (ex-Twitter VP Global Media, Google, Yahoo, Color)"],
+    "fit_score": 55,
+    "fit_rationale": "Right stage (pre-seed/seed), right check for a $2.5M seed, and can lead. Fintech + consumer + infrastructure-software theses are adjacent to commerce infra and payments-for-commerce, and Roetter's monetization-infra background is a real hook. But Moxxie has no explicit commerce/marketplace/seller-tooling focus and no obvious Amazon/marketplace-seller portfolio, so it is an adjacency rather than a bullseye.",
+    "source": "https://www.moxxie.vc/, https://www.venturecapitaljournal.com/moxxie-ventures-collects-95m-for-third-fund/"
+  },
+  {
+    "firm": "Long Journey Ventures",
+    "type": "VC",
+    "website": "https://www.longjourney.vc/",
+    "hq": "San Francisco, CA",
+    "category": ["Consumer", "Marketplace", "AI", "Generalist"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$500K-$2M",
+    "leads_rounds": true,
+    "thesis": "Early-stage, 'second-believer' firm backing weird/contrarian founders at concept-to-seed across consumer, marketplaces, AI, and frontier tech, run as a federation of angels/operators. Raised ~$181.8M for its latest fund (announced March 2025), ~$450M total.",
+    "relevant_portfolio": [
+      "Uber — marketplace/commerce (Cyan Banister early check)",
+      "Postmates — local commerce/delivery marketplace (Cyan Banister early check)",
+      "TrueMed — HSA/FSA payments-for-commerce (Venture Partner Justin Mares)"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Cyan Banister",
+      "title": "Co-Founder & General Partner",
+      "focus": "Consumer, marketplaces, and frontier tech at the earliest stage",
+      "why_this_partner": "Former Founders Fund Partner known for first checks into marketplace/commerce companies (Uber, Postmates, SpaceX). Her marketplace-and-commerce pattern is the closest thread at Long Journey to a marketplace/commerce-infra deal.",
+      "linkedin": "https://www.linkedin.com/in/cyanb/",
+      "twitter_x": "https://twitter.com/cyantist"
+    },
+    "other_partners": ["Lee Jacobs — Co-Founder & Managing Partner", "Arielle Zuckerberg — General Partner", "Justin Mares — Venture Partner (founder of Kettle & Fire and TrueMed; consumer commerce + payments)"],
+    "fit_score": 50,
+    "fit_rationale": "Right stage and leads early rounds, and there is genuine commerce/marketplace DNA (Cyan's Uber/Postmates history; Justin Mares' consumer-commerce and FSA/HSA payments work). But the firm skews consumer/AI/frontier and 'magical founder' bets rather than B2B seller-tooling / commerce infrastructure, and its $500K-$2M checks may under-fill a $2.5M seed unless co-leading. Adjacent and warm, not a thesis bullseye.",
+    "source": "https://www.longjourney.vc/team, https://www.caplight.com/investor/longjourney"
+  },
+  {
+    "firm": "Selva Ventures",
+    "type": "VC",
+    "website": "https://selvaventures.com/",
+    "hq": "San Francisco, CA",
+    "category": ["Consumer", "Retail", "E-Commerce"],
+    "stages": ["Seed"],
+    "check_size": "$500K-$3M",
+    "leads_rounds": true,
+    "thesis": "Consumer-focused fund investing in the next generation of health & wellness brands across three pillars — health, sustainability, inclusivity — spanning food/beverage, VMS (vitamins/supplements), beauty/personal care, and pet. Leads Seed and Series A rounds. $34M Fund II closed May 2023 (backed by Unilever Ventures and Mars' Companion Fund).",
+    "relevant_portfolio": [
+      "Perelel — women's health supplement brand",
+      "Gruns — gummy nutrition consumer brand",
+      "OneSkin — skin-longevity consumer brand"
+    ],
+    "conflicts": ["Backs consumer product BRANDS, not the software/infrastructure that serves them — a structural mismatch with ReRoute's picks-and-shovels model"],
+    "best_partner": {
+      "name": "Kiva Dickinson",
+      "title": "Founder & Managing Partner",
+      "focus": "Early-stage consumer brands in food, beverage, VMS and pet",
+      "why_this_partner": "Founds and leads the firm and drives investment decisions. Previously a Partner at CircleUp (led the Nutpods and Liquid I.V. deals) and at TPG — so he understands commerce/CPG deeply.",
+      "linkedin": "https://www.linkedin.com/in/kiva-dickinson/",
+      "twitter_x": ""
+    },
+    "other_partners": ["Madeline Kaplan — Partner (Beauty, Personal Care & Longevity)"],
+    "fit_score": 38,
+    "fit_rationale": "Selva is real and active at Seed with lead-check sizes matching a $2.5M round, but the mandate is a poor structural fit: they back consumer BRANDS themselves (products on shelves), not the infrastructure/seller-tooling/payments software that serves those brands. ReRoute is a picks-and-shovels commerce-infra company, which is not what Selva writes checks for.",
+    "source": "https://selvaventures.com/team, https://insider.fitt.co/investor-qa-selva-ventures-co-founder-kiva-dickinson/, https://techcrunch.com/2023/05/31/selva-ventures-34m-consumer-brands-vc/"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "duration_seconds": 10,
+  "fps": 24,
+  "native_resolution": [
+    1920,
+    1080
+  ],
+  "artwork": "original vector layers; reference video used for visual comparison only",
+  "reference": "/home/sean/Kurzgesagt-animation-style-dark-navy-ba.mp4",
+  "render": "CairoSVG at native 1080p; articulated body, wings, eyes, feet; deterministic cut timeline",
+  "sound": "locally synthesized original stereo effects; no voiceover",
+  "credits_used": {
+    "higgsfield": 0
+  },
+  "audio_peak_before_soft_limit": 0.10519698054265383,
+  "status": "unapproved revised motion proof; not the full opening film"
+}

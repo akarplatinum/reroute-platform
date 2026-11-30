@@ -1,0 +1,352 @@
+{
+  "deals": {
+    "1984": {
+      "stage": "submitted",
+      "notes": "",
+      "ts": 1784242830055,
+      "_noteonly": true,
+      "connections": [
+        {
+          "name": "Fatima ",
+          "relation": "",
+          "strength": "medium",
+          "note": ""
+        }
+      ]
+    },
+    "jessepujji": {
+      "stage": "submitted",
+      "notes": "Not 100% sure on this one this doesn't look like they invest \n",
+      "ts": 1784126624692,
+      "_noteonly": true
+    },
+    "tola": {
+      "stage": "submitted",
+      "notes": "https://www.linkedin.com/in/earnestsweat/\n\nEarnest Knows her",
+      "ts": 1784126844639,
+      "connections": [
+        {
+          "name": "Earnest Sweat",
+          "relation": "VC Introduction",
+          "strength": "medium",
+          "note": ""
+        }
+      ]
+    },
+    "interlace": {
+      "stage": "submitted",
+      "notes": "",
+      "ts": 1784168979925,
+      "connections": [
+        {
+          "name": "Earnest Sweat ",
+          "relation": "",
+          "strength": "medium",
+          "note": ""
+        }
+      ]
+    },
+    "fika": {
+      "stage": "submitted",
+      "notes": "",
+      "ts": 1784169469141,
+      "_noteonly": true,
+      "connections": [
+        {
+          "name": "Leonard Lee",
+          "relation": "500 Global",
+          "strength": "medium",
+          "note": ""
+        }
+      ]
+    },
+    "equal": {
+      "stage": "submitted",
+      "notes": "",
+      "ts": 1784169658783,
+      "connections": [
+        {
+          "name": "Willis Jacksons III",
+          "relation": "Founder",
+          "strength": "medium",
+          "note": ""
+        }
+      ]
+    },
+    "foundercollective": {
+      "stage": "submitted",
+      "notes": "",
+      "ts": 1784169761646,
+      "connections": [
+        {
+          "name": "Roy Bahat (Bloomberg Beta)",
+          "relation": "VC",
+          "strength": "medium",
+          "note": ""
+        }
+      ]
+    },
+    "sugar": {
+      "stage": "submitted",
+      "notes": "",
+      "ts": 1784169790087,
+      "connections": [
+        {
+          "name": "Zak Slayback(1517 Fund)",
+          "relation": "My investor",
+          "strength": "medium",
+          "note": ""
+        }
+      ]
+    },
+    "custom-bennettheyn": {
+      "stage": "termsheet",
+      "notes": "",
+      "ts": 1784173379808,
+      "prev": "diligence",
+      "value": "$3000.00",
+      "connections": [
+        {
+          "name": "Me",
+          "relation": "Personal",
+          "strength": "medium",
+          "note": ""
+        }
+      ]
+    },
+    "scotwingo": {
+      "stage": "submitted",
+      "notes": "",
+      "ts": 1784176581207,
+      "connections": [
+        {
+          "name": "Mario Ruiz (Infinity Ventures)",
+          "relation": "Investors",
+          "strength": "medium",
+          "note": ""
+        }
+      ]
+    },
+    "infinity": {
+      "stage": "submitted",
+      "notes": "",
+      "ts": 1784180134610,
+      "value": "$1,500,000",
+      "connections": [
+        {
+          "name": "Me",
+          "relation": "",
+          "strength": "medium",
+          "note": ""
+        }
+      ],
+      "needIntro": false
+    },
+    "alpaca": {
+      "stage": "submitted",
+      "notes": "",
+      "ts": 1784192756251,
+      "value": "$1,500,000",
+      "connections": [
+        {
+          "name": "Earnest Sweat",
+          "relation": "VC",
+          "strength": "medium",
+          "note": ""
+        }
+      ]
+    },
+    "interplay": {
+      "stage": "submitted",
+      "notes": "",
+      "ts": 1784192853039,
+      "connections": [
+        {
+          "name": "Danielle Strachman (1517 Fund) ",
+          "relation": "My VC",
+          "strength": "medium",
+          "note": ""
+        }
+      ]
+    },
+    "mucker": {
+      "stage": "submitted",
+      "notes": "",
+      "ts": 1784212610354,
+      "value": "$1,500,000",
+      "needIntro": false,
+      "connections": [
+        {
+          "name": "Me",
+          "relation": "vc",
+          "strength": "medium",
+          "note": ""
+        }
+      ]
+    },
+    "vinyl": {
+      "stage": "submitted",
+      "notes": "",
+      "ts": 1784212693581,
+      "value": "$1,500,000",
+      "connections": [
+        {
+          "name": "Earnest Sweat",
+          "relation": "VC",
+          "strength": "medium",
+          "note": ""
+        }
+      ]
+    },
+    "commerce": {
+      "stage": "submitted",
+      "notes": "",
+      "ts": 1784330871785,
+      "_noteonly": true,
+      "connections": [
+        {
+          "name": "",
+          "relation": "",
+          "strength": "medium",
+          "note": ""
+        }
+      ]
+    }
+  },
+  "log": [
+    {
+      "id": "tola",
+      "firm": "Tola Capital",
+      "type": "submitted",
+      "detail": "",
+      "ts": 1784126853186
+    },
+    {
+      "id": "interlace",
+      "firm": "Interlace Ventures",
+      "type": "submitted",
+      "detail": "",
+      "ts": 1784169571902
+    },
+    {
+      "id": "equal",
+      "firm": "Equal Ventures",
+      "type": "submitted",
+      "detail": "",
+      "ts": 1784169681823
+    },
+    {
+      "id": "foundercollective",
+      "firm": "Founder Collective",
+      "type": "submitted",
+      "detail": "",
+      "ts": 1784169782484
+    },
+    {
+      "id": "sugar",
+      "firm": "Sugar Capital",
+      "type": "submitted",
+      "detail": "",
+      "ts": 1784169808605
+    },
+    {
+      "id": "custom-bennettheyn",
+      "firm": "Bennett Heyn",
+      "type": "submitted",
+      "detail": "",
+      "ts": 1784173379808
+    },
+    {
+      "id": "custom-bennettheyn",
+      "firm": "Bennett Heyn",
+      "type": "advance",
+      "detail": "Intro sent",
+      "ts": 1784173381212
+    },
+    {
+      "id": "custom-bennettheyn",
+      "firm": "Bennett Heyn",
+      "type": "advance",
+      "detail": "Meeting accepted",
+      "ts": 1784173384521
+    },
+    {
+      "id": "custom-bennettheyn",
+      "firm": "Bennett Heyn",
+      "type": "advance",
+      "detail": "Meeting booked",
+      "ts": 1784173385889
+    },
+    {
+      "id": "custom-bennettheyn",
+      "firm": "Bennett Heyn",
+      "type": "advance",
+      "detail": "Follow-up",
+      "ts": 1784173386405
+    },
+    {
+      "id": "custom-bennettheyn",
+      "firm": "Bennett Heyn",
+      "type": "advance",
+      "detail": "Diligence",
+      "ts": 1784173387079
+    },
+    {
+      "id": "custom-bennettheyn",
+      "firm": "Bennett Heyn",
+      "type": "advance",
+      "detail": "Term sheet",
+      "ts": 1784173387714
+    },
+    {
+      "id": "scotwingo",
+      "firm": "Scot Wingo",
+      "type": "submitted",
+      "detail": "",
+      "ts": 1784176609984
+    },
+    {
+      "id": "infinity",
+      "firm": "Infinity Ventures",
+      "type": "submitted",
+      "detail": "",
+      "ts": 1784180134610
+    },
+    {
+      "id": "alpaca",
+      "firm": "Alpaca VC",
+      "type": "submitted",
+      "detail": "",
+      "ts": 1784192763971
+    },
+    {
+      "id": "interplay",
+      "firm": "Interplay",
+      "type": "submitted",
+      "detail": "",
+      "ts": 1784192872473
+    },
+    {
+      "id": "mucker",
+      "firm": "Mucker Capital",
+      "type": "submitted",
+      "detail": "",
+      "ts": 1784212637373
+    },
+    {
+      "id": "vinyl",
+      "firm": "Vinyl Capital",
+      "type": "submitted",
+      "detail": "",
+      "ts": 1784212719915
+    }
+  ],
+  "trash": [
+    "jamesthomson",
+    "lasolasventure",
+    "ryancraver",
+    "peterson",
+    "josephhansen",
+    "cherry"
+  ]
+}

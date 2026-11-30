@@ -1,0 +1,14 @@
+{
+  "duration_seconds": 24,
+  "fps": 24,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "higgsfield_calls": 0,
+  "network_calls": 0,
+  "audio": "local effects; no recorded narration",
+  "status": "local draft; creative review pending",
+  "sha256": "a160e3ae0b932d99ccbe190a36d02584e3729ef8ab7a601d873a288840568753",
+  "render_seconds": 280.21
+}

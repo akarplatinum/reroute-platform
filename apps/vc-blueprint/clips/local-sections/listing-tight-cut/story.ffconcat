@@ -1,0 +1,15 @@
+ffconcat version 1.0
+file '/home/sean/reroute-vc-blueprint/clips/local-sections/polished-1080/section-01-1080-sfx.mp4'
+duration 34
+file '/home/sean/reroute-vc-blueprint/clips/local-sections/polished-1080/section-02-1080-sfx.mp4'
+duration 24
+file '/home/sean/reroute-vc-blueprint/clips/local-sections/listing-tight-cut/theft-no-repeat.mp4'
+duration 19
+file '/home/sean/reroute-vc-blueprint/clips/local-sections/listing-tight-cut/shared-listing.mp4'
+duration 9
+file '/home/sean/reroute-vc-blueprint/clips/local-sections/listing-tight-cut/standoff.mp4'
+duration 4
+file '/home/sean/reroute-vc-blueprint/clips/local-sections/polished-1080/section-05-1080-sfx.mp4'
+duration 24
+file '/home/sean/reroute-vc-blueprint/clips/local-sections/ending-art/ending-rebuild.mp4'
+duration 50

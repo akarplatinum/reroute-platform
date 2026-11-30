@@ -1,0 +1,30 @@
+{
+  "qualityReference": "/home/sean/Kurzgesagt-animation-style-dark-navy-ba.mp4",
+  "qualityFrame": "sample-quality-reference.png",
+  "characterReferences": [
+    "../../assets/characters/CH01.png",
+    "../../assets/characters/CH02.png",
+    "../../assets/characters/CH03A.png",
+    "../../assets/characters/CH03B.png"
+  ],
+  "compositionFrames": [
+    "start-frame.png",
+    "mid-frame.png",
+    "end-frame.png",
+    "standoff-frame.png"
+  ],
+  "durationSeconds": 10,
+  "finalCharacterCount": 5,
+  "generationSubmitted": false,
+  "version": 2,
+  "finalCast": {
+    "CH01": 1,
+    "CH02": 2,
+    "CH03A": 1,
+    "CH03B": 1
+  },
+  "standoffSeconds": [
+    5.2,
+    8.2
+  ]
+}

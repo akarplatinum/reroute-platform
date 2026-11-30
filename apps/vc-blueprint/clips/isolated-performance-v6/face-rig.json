@@ -1,0 +1,51 @@
+{
+  "source": "actual supplied video at4.8s",
+  "source_video_sha256": "55adea3ae06befac7ed142713157e8920622712e1b47b2e39ec7fd3e8e40e27d",
+  "method": "original pixels inside a conservative hand-cleaned rotoscope; no redrawn character art",
+  "crop": [
+    445,
+    475,
+    835,
+    720
+  ],
+  "scale": 2.8,
+  "position": [
+    94,
+    18
+  ],
+  "eyes": [
+    {
+      "x": 507,
+      "y": 190,
+      "w": 121,
+      "h": 120,
+      "color": [
+        193,
+        173,
+        156
+      ],
+      "pupil": [
+        68.48717948717949,
+        59.18803418803419,
+        10.57008845991889
+      ]
+    },
+    {
+      "x": 666,
+      "y": 190,
+      "w": 122,
+      "h": 119,
+      "color": [
+        194,
+        174,
+        156
+      ],
+      "pupil": [
+        51.07449856733524,
+        59.5243553008596,
+        10.539931227391522
+      ]
+    }
+  ],
+  "status": "internal reference-derived performance test; not original ReRoute character art"
+}

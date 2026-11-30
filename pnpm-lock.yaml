@@ -43,6 +43,16 @@ importers:
         specifier: ^3.80.0
         version: 3.114.17(@cloudflare/workers-types@4.20260702.1)
 
+  apps/vc-blueprint: {}
+
+  apps/vc-crm:
+    dependencies:
+      '@reroute/types':
+        specifier: workspace:*
+        version: link:../../packages/types
+
+  apps/video-production: {}
+
   apps/web:
     dependencies:
       '@nuxt/ui':

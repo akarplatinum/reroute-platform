@@ -1,0 +1,1 @@
+Fictional sellers and stock. A masked seller offers genuine stolen products; a distinct seller offers counterfeits; both join legitimate offers under one shared catalog page. Source labels are educational story overlays, not public seller disclosures or accusations about any real seller.

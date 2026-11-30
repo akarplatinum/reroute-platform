@@ -1,0 +1,47 @@
+{
+  "installed": [
+    {
+      "name": "humanizer",
+      "frontmatter": "passed",
+      "source_hashes": "passed",
+      "link": "passed"
+    },
+    {
+      "name": "remotion-best-practices",
+      "frontmatter": "passed",
+      "source_hashes": "passed",
+      "link": "passed"
+    },
+    {
+      "name": "motion-direction",
+      "frontmatter": "passed",
+      "source_hashes": "passed",
+      "link": "passed"
+    },
+    {
+      "name": "storyboard",
+      "frontmatter": "passed",
+      "source_hashes": "passed",
+      "link": "passed"
+    },
+    {
+      "name": "sound",
+      "frontmatter": "passed",
+      "source_hashes": "passed",
+      "link": "passed"
+    }
+  ],
+  "synth_cue_smoke": {
+    "frames": 7938,
+    "sample_rate": 44100,
+    "channels": 1,
+    "duration": 0.18
+  },
+  "master_smoke": {
+    "passed": false,
+    "error": "Node helper returned EPERM; no audio delivery was changed",
+    "fallback": "Existing Python/FFmpeg path"
+  },
+  "global_install": false,
+  "provider_calls": 0
+}

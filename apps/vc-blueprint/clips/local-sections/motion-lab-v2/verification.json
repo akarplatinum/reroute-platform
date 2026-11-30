@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "seconds": 10,
+  "sha256": "c7469cd76a572c49874d23d3226b45a7a64ce0d2e8a474e6ef138e6b70971606",
+  "bytes": 295488,
+  "streams": [
+    {
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "10.000000",
+      "nb_read_frames": "240"
+    },
+    {
+      "codec_type": "audio",
+      "r_frame_rate": "0/0",
+      "duration": "10.000000",
+      "nb_read_frames": "469"
+    }
+  ],
+  "provider_calls": 0,
+  "training": false,
+  "full_decode": "passed",
+  "creative_approval": "pending Sean review",
+  "local_download_verified": true,
+  "archive_uri": "s3://reroute-brief-895576357705/work-archive/20261116/film-v5/reroute-motion-test-v2.mp4",
+  "revision": "two broad feathered wings integrated; catch follows fan edge"
+}

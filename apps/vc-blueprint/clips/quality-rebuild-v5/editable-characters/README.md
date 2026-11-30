@@ -1,0 +1,1 @@
+Unapproved original vector character studies for the revised listing clip. Independent parts and animation curves live in ../render.py. SVGs are editable output, not generation style references. Use the actual supplied video as the style reference. These are not .riv assets and were not created with Higgsfield.

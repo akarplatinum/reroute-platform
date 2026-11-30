@@ -1,0 +1,24 @@
+{
+  "name": "motion-direction",
+  "repo": "langchain-ai/design-agent",
+  "ref": "a389e53c6d16b8139c233d7c666cda1255e30cb1",
+  "bytes": 67386,
+  "files": 8,
+  "archive_sha256": "90d143a8e9b7ad567d75a1937bbc9a445680dd3b915b8ed34dd0ec475e8b98c2",
+  "installed_to": "/home/sean/reroute-vc-blueprint/.agents/skills/motion-direction",
+  "codex_link": "/home/sean/reroute-vc-blueprint/.codex/skills/motion-direction",
+  "file_hashes": {
+    "SKILL.md": "f3ff0ba0c0c2d76384deae824ab39ae50cda53c91a8e294739fff2762a0e5c3a",
+    "UPSTREAM-LICENSE": "21c74324584ca851e4ca58a53dda3936a18ec8799506f82c97b35898d16ff043",
+    "UPSTREAM-NOTICE.md": "329ea2eeb13cf08652db4087fd43c946c35cb23998ed0340e47f2ce449fdb496",
+    "references/brand-in-motion.md": "f235a0e8c047ebeaf891264172fd9f382a87ec350e3846ed53ff11d1f7c3f155",
+    "references/craft.md": "bb8b9b018a4756fae88c1141e08436562b3356f4e17762f20326e578b11e668b",
+    "references/directing.md": "ada4f1b088b1e90faf11920366d60deeaf6fd8aa4c6b936d127c633cb929382e",
+    "references/review.md": "9912477421d1b7cbafbae6eeb913c2d35abfbac138bb3d50dee327d03adfe9dd",
+    "references/sound.md": "9656a4dda29ade0418e17c601122581be886debaec7fd1a523351c3f06d18155",
+    "references/techniques.md": "ca3ec7202f3ae5550cb6243da101fe6685a8cd0dae2ff908365d86247eac297e",
+    "scripts/motion-presets.js": "5f4daa8588fa0dbbc07e99acfcc74077c9b8a590bb9094ab27d3bd4c70aacd98"
+  },
+  "install_method": "Pinned GitHub archive fetched via curl; official Codex installer safe extraction, validation and copy helpers",
+  "provider_runtime_installed": false
+}

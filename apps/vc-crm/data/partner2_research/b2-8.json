@@ -1,0 +1,62 @@
+{
+  "Rebel Fund": {
+    "second": {
+      "name": "Richard Sussman",
+      "title": "Founding Strategic Partner",
+      "focus": "Seed-stage Y Combinator startups; enterprise/B2B SaaS; data-driven investing",
+      "linkedin": "https://www.linkedin.com/in/richardsussman/",
+      "twitter_x": ""
+    },
+    "first": null
+  },
+  "Compound": {
+    "second": {
+      "name": "David Hirsch",
+      "title": "General Partner",
+      "focus": "AI/ML, social commerce, consumer internet, commercialization; ex-Google monetization",
+      "linkedin": "https://www.linkedin.com/in/davidhirsch2/",
+      "twitter_x": ""
+    },
+    "first": null
+  },
+  "Xoogler Ventures": {
+    "second": {
+      "name": "Christopher Fong",
+      "title": "Founder & Co-Founder, Xoogler Ventures",
+      "focus": "Early-stage startups with ex-Google (Xoogler) founders across SaaS and consumer",
+      "linkedin": "https://www.linkedin.com/in/cfong",
+      "twitter_x": ""
+    },
+    "first": null
+  },
+  "AI Fund": {
+    "second": {
+      "name": "Andrew Ng",
+      "title": "Managing General Partner",
+      "focus": "Applied AI venture studio; early-stage AI-native companies",
+      "linkedin": "https://www.linkedin.com/in/andrewyng/",
+      "twitter_x": ""
+    },
+    "first": null
+  },
+  "Coefficient Capital": {
+    "second": {
+      "name": "Andrew Goletka",
+      "title": "Founder & Managing Partner",
+      "focus": "Consumer brands, CPG, and commerce growth investing",
+      "linkedin": "",
+      "twitter_x": ""
+    },
+    "first": null
+  },
+  "Root Ventures": {
+    "second": {
+      "name": "Avidan Ross",
+      "title": "Founder & Managing Partner",
+      "focus": "Deep tech / hard tech seed; developer tools, robotics, infrastructure, industrial software",
+      "linkedin": "https://www.linkedin.com/in/avidanross",
+      "twitter_x": ""
+    },
+    "first": null
+  }
+}

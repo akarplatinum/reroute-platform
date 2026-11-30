@@ -1,0 +1,47 @@
+name = "reroute-vc-crm"
+compatibility_date = "2025-01-01"
+
+# Cloudflare Pages project. `node build.js` assembles .assets/ with the static UI,
+# read-only data, seeds, and a root _worker.js (advanced mode) that gates every
+# request behind Basic Auth before serving assets.
+pages_build_output_dir = ".assets"
+
+# Pipeline state + custom investors persist here (KV namespace created in a prior
+# session). Bound for both production and preview deploys.
+[[kv_namespaces]]
+binding = "CRM"
+id = "045541c1b8234b5ea914bcc36d9ef165"
+
+[[env.preview.kv_namespaces]]
+binding = "CRM"
+id = "045541c1b8234b5ea914bcc36d9ef165"
+
+# Pipeline state, activity log, trash and custom investors now live in D1 (per-row
+# writes, so two people editing at once no longer clobber each other). KV above is
+# kept as the pre-migration backup — safe to remove once D1 has been in use a while.
+[[d1_databases]]
+binding = "DB"
+database_name = "reroute-vc-crm-db"
+database_id = "8f5bc1e4-fdcb-4856-a4d4-fe0361efda3e"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "reroute-vc-crm-db"
+database_id = "8f5bc1e4-fdcb-4856-a4d4-fe0361efda3e"
+
+# Secrets (set with `wrangler pages secret put`, never committed):
+#   AWS_ACCESS_KEY_ID  — the reroute-vc-crm-bedrock IAM user, which can invoke
+#   AWS_SECRET_ACCESS_KEY  Claude on Bedrock and do nothing else. Created by
+#                        aws/bedrock-budget.sh. These replaced ANTHROPIC_API_KEY;
+#                        see "Bedrock and the spend cap" in README.md.
+#   AWS_REGION         — optional, defaults to us-east-1
+#   BEDROCK_MODEL_ID   — optional, defaults to the MODEL const in the Worker,
+#                        which is a bedrock-runtime inference profile because
+#                        bedrock-mantle serves this account no models at all.
+#                        The transport follows the id's shape; see MODEL.
+#   BEDROCK_MONTHLY_USD_CAP — optional, defaults to 100. The Worker refuses to
+#                        call once the month's model_spend reaches it.
+#   SESSION_SECRET     — HMAC key signing the session cookie
+#   SITE_PASSWORD      — legacy Basic Auth password. Still accepted as a fallback
+#                        so a bad deploy can't lock everyone out; per-user logins
+#                        in the D1 `users` table are the real auth.

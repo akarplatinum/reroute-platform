@@ -1,0 +1,9 @@
+{
+  "archive_files": 63,
+  "safe_relative_paths": true,
+  "required_worker_present": true,
+  "duplicate_aliases_resolve": true,
+  "completed_video_verified": false,
+  "remote_job_submitted": false,
+  "local_render_stopped": true
+}

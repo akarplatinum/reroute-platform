@@ -1,0 +1,1 @@
+All sellers share one product page. Offer ranking and payouts are illustrative, not a model of marketplace ranking rules. Inventory origins are narrative overlays. Close-up four-panel standoff is global102–106s, Part2 20–24s. No box is used as a seller character.

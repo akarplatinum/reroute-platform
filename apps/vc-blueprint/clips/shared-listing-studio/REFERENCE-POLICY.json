@@ -1,0 +1,22 @@
+{
+  "model": "cinematic_studio_video_4_0",
+  "duration_seconds": 10,
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "generate_audio": true,
+  "maximum_authorized_credits": 70,
+  "reference_media": [
+    {
+      "role": "video",
+      "path": "/home/sean/Kurzgesagt-animation-style-dark-navy-ba.mp4",
+      "sha256": "55adea3ae06befac7ed142713157e8920622712e1b47b2e39ec7fd3e8e40e27d"
+    }
+  ],
+  "image_references": [],
+  "forbidden_inputs": [
+    "creative.html sketch PNGs",
+    "storyboard composition frames",
+    "previous generated render"
+  ],
+  "status": "prepared; live request blocked before submission"
+}

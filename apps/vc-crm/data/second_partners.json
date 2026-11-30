@@ -1,0 +1,2921 @@
+{
+  "Sugar Capital": {
+    "name": "Will Hawthorne",
+    "title": "General Partner",
+    "focus": "commerce/consumer tech",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Mucker Capital": {
+    "name": "Erik Rannala",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "B2B SaaS/consumer",
+    "linkedin": "https://www.linkedin.com/in/erikrannala/",
+    "twitter_x": ""
+  },
+  "Peterson Ventures": {
+    "name": "Ilana Stern",
+    "title": "Partner",
+    "focus": "consumer/commerce",
+    "linkedin": "https://www.linkedin.com/in/ilanastern/",
+    "twitter_x": ""
+  },
+  "Vinyl Capital": {
+    "name": "Jake Cohen",
+    "title": "Venture Partner",
+    "focus": "fintech/B2B",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Fika Ventures": {
+    "name": "TX Zhuo",
+    "title": "General Partner",
+    "focus": "B2B SaaS/marketplaces",
+    "linkedin": "https://www.linkedin.com/in/tianxiangzhuo/",
+    "twitter_x": ""
+  },
+  "Hyde Park Venture Partners": {
+    "name": "Greg Barnes",
+    "title": "Managing Partner",
+    "focus": "B2B SaaS",
+    "linkedin": "https://www.linkedin.com/in/gregbarnes1/",
+    "twitter_x": ""
+  },
+  "Ludlow Ventures": {
+    "name": "Brett deMarrais",
+    "title": "Managing Partner",
+    "focus": "seed/consumer & software",
+    "linkedin": "https://www.linkedin.com/in/brettdemarrais/",
+    "twitter_x": ""
+  },
+  "1984 Ventures": {
+    "name": "Samit Kalra",
+    "title": "Partner",
+    "focus": "SaaS/marketplaces",
+    "linkedin": "https://www.linkedin.com/in/samitkalra/",
+    "twitter_x": ""
+  },
+  "XRC Ventures": {
+    "name": "Diana Melencio",
+    "title": "General Partner",
+    "focus": "retail/commerce/consumer brands",
+    "linkedin": "https://www.linkedin.com/in/dianamelencio/",
+    "twitter_x": ""
+  },
+  "SignalFire": {
+    "name": "Chris Farmer",
+    "title": "Founder, CEO & General Partner",
+    "focus": "B2B SaaS/enterprise",
+    "linkedin": "https://www.linkedin.com/in/chrisfarmer/",
+    "twitter_x": ""
+  },
+  "Flybridge Capital Partners": {
+    "name": "Jesse Middleton",
+    "title": "General Partner",
+    "focus": "commerce/vertical SaaS (Imperfect Foods, CarEdge)",
+    "linkedin": "https://www.linkedin.com/in/jessemiddleton/",
+    "twitter_x": ""
+  },
+  "Pear VC": {
+    "name": "Keith Bender",
+    "title": "Partner",
+    "focus": "marketplace/vertical software/platforms",
+    "linkedin": "https://www.linkedin.com/in/keithbender/",
+    "twitter_x": ""
+  },
+  "Primary Venture Partners": {
+    "name": "Brad Svrluga",
+    "title": "Co-Founder & General Partner",
+    "focus": "B2B SaaS/commerce",
+    "linkedin": "https://www.linkedin.com/in/bradsvrluga/",
+    "twitter_x": ""
+  },
+  "645 Ventures": {
+    "name": "Nnamdi Okike",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "B2B SaaS/commerce/marketplace",
+    "linkedin": "https://www.linkedin.com/in/nnamdiokike/",
+    "twitter_x": ""
+  },
+  "Wischoff Ventures": {
+    "name": "Neal Mintz",
+    "title": "Partner",
+    "focus": "fintech/B2B/commerce",
+    "linkedin": "https://www.linkedin.com/in/nealmintz/",
+    "twitter_x": ""
+  },
+  "Interplay": {
+    "name": "Kevin W. Tung",
+    "title": "Partner",
+    "focus": "B2B/tech-enabled/commerce",
+    "linkedin": "https://www.linkedin.com/in/kevinwtung/",
+    "twitter_x": ""
+  },
+  "ATX Venture Partners": {
+    "name": "Kevin Fiur",
+    "title": "Partner",
+    "focus": "B2B SaaS/consumer",
+    "linkedin": "https://www.linkedin.com/in/kevinfiur/",
+    "twitter_x": ""
+  },
+  "Project A Ventures": {
+    "name": "Florian Heinemann",
+    "title": "Founder & General Partner",
+    "focus": "commerce/marketplace/marketing",
+    "linkedin": "https://www.linkedin.com/in/florianheinemann/",
+    "twitter_x": ""
+  },
+  "Speedinvest": {
+    "name": "Mathias Ockenfels",
+    "title": "General Partner (Marketplaces & Consumer)",
+    "focus": "marketplaces/consumer/commerce",
+    "linkedin": "https://www.linkedin.com/in/mathiasockenfels/",
+    "twitter_x": ""
+  },
+  "Peak": {
+    "name": "Stefan Bary",
+    "title": "General Partner",
+    "focus": "SaaS/marketplaces",
+    "linkedin": "https://www.linkedin.com/in/stefanbary/",
+    "twitter_x": ""
+  },
+  "Silicon Road Ventures": {
+    "name": "Ross Kimbel",
+    "title": "General Partner",
+    "focus": "retail/commerce/CPG",
+    "linkedin": "https://www.linkedin.com/in/rosskimbel/",
+    "twitter_x": ""
+  },
+  "Sierra Ventures": {
+    "name": "Tim Guleri",
+    "title": "Managing Partner",
+    "focus": "enterprise/B2B SaaS",
+    "linkedin": "https://www.linkedin.com/in/timguleri/",
+    "twitter_x": ""
+  },
+  "Bonfire Ventures": {
+    "name": "Mark Mullen",
+    "title": "Co-Founder & Managing Director",
+    "focus": "B2B software",
+    "linkedin": "https://www.linkedin.com/in/markmullen1/",
+    "twitter_x": ""
+  },
+  "Motivate Venture Capital": {
+    "name": "Lauren DeLuca",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "pre-seed/seed B2B & commerce",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Visionaries Club": {
+    "name": "Judith Dada",
+    "title": "General Partner",
+    "focus": "B2B/enterprise SaaS",
+    "linkedin": "https://www.linkedin.com/in/judithdada/",
+    "twitter_x": ""
+  },
+  "Cherry Ventures": {
+    "name": "Christian Meermann",
+    "title": "Founding Partner",
+    "focus": "commerce/marketplace (ex-Zalando)",
+    "linkedin": "https://www.linkedin.com/in/christianmeermann/",
+    "twitter_x": ""
+  },
+  "Infinity Ventures": {
+    "name": "Jay Ganatra",
+    "title": "Co-Founder & Partner",
+    "focus": "fintech/commerce enablement",
+    "linkedin": "https://www.linkedin.com/in/jayganatra/",
+    "twitter_x": ""
+  },
+  "TenOneTen Ventures": {
+    "name": "David Waxman",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "B2B software/data",
+    "linkedin": "https://www.linkedin.com/in/davidwaxman/",
+    "twitter_x": ""
+  },
+  "Wonder Ventures": {
+    "name": "Valentina Rodriguez",
+    "title": "Partner",
+    "focus": "pre-seed/consumer & software",
+    "linkedin": "https://www.linkedin.com/in/valentinarodriguez/",
+    "twitter_x": ""
+  },
+  "Entrée Capital": {
+    "name": "Ran Achituv",
+    "title": "General Partner",
+    "focus": "Enterprise software, technology and consumer/marketplace startups",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Techstars": {
+    "name": "Andrew Cleland",
+    "title": "Chief Investment Officer",
+    "focus": "Leads global accelerator investment selection and capital deployment across consumer, commerce and enterprise",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Origin Ventures": {
+    "name": "Alex Meyer",
+    "title": "Managing Partner",
+    "focus": "Consumer, digital-native and marketplace software (millennial/Gen-Z economy)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Silverton Partners": {
+    "name": "Kip McClanahan",
+    "title": "General Partner",
+    "focus": "Enterprise SaaS, B2B software and consumer/marketplace seed deals",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Better Tomorrow Ventures": {
+    "name": "Jake Gibson",
+    "title": "General Partner (Co-Founder)",
+    "focus": "Fintech and B2B software at pre-seed/seed (NerdWallet co-founder)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "TTV Capital": {
+    "name": "Sean Banks",
+    "title": "Partner",
+    "focus": "Fintech, payments and commerce infrastructure B2B/B2C",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Vine Ventures": {
+    "name": "Eric Reiner",
+    "title": "Founder & Managing Partner",
+    "focus": "Cross-sector seed; software, marketplaces and consumer",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Sway Ventures": {
+    "name": "Bill Malloy",
+    "title": "Founding General Partner",
+    "focus": "Enterprise and consumer technology, early growth",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Gradient Ventures": {
+    "name": "Darian Shirazi",
+    "title": "General Partner",
+    "focus": "Applied AI, developer and enterprise software (Google-backed)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Slingshot Ventures": {
+    "name": "Tom Kist",
+    "title": "Founder & Managing Partner",
+    "focus": "Consumer, D2C brands and commerce",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Charge Ventures": {
+    "name": "Chris Habachy",
+    "title": "General Partner",
+    "focus": "Pre-seed/seed B2B software and applied technology",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Script Capital": {
+    "name": "AJ Solimine",
+    "title": "Founder & Managing Partner",
+    "focus": "Consumer internet, software and marketplaces",
+    "linkedin": "https://www.linkedin.com/in/ajsolimine/",
+    "twitter_x": ""
+  },
+  "Torch Capital": {
+    "name": "Sam Jones",
+    "title": "Partner",
+    "focus": "Consumer, commerce and consumer-enabling technology",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Gutter Capital": {
+    "name": "James Gettinger",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Seed-stage software and marketplaces (affordability/access thesis)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Boston Seed Capital": {
+    "name": "Peter Blacklow",
+    "title": "General Partner (Co-Founder)",
+    "focus": "Consumer, commerce, marketing and growth-stage seed",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Madrona Venture Group": {
+    "name": "Scott Jacobson",
+    "title": "Managing Director",
+    "focus": "Marketplaces, consumer and digital commerce (ex-Amazon Marketplace)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Mayfield Fund": {
+    "name": "Patrick Salyer",
+    "title": "Partner",
+    "focus": "Marketplaces, commerce, consumer and fintech software",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Unusual Ventures": {
+    "name": "Lars Albright",
+    "title": "General Partner",
+    "focus": "Enterprise and consumer software (backed Gusto, Robinhood)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Twelve Below": {
+    "name": "Taylor Greene",
+    "title": "Co-Founder & Partner",
+    "focus": "Consumer, commerce and B2B software at seed/pre-seed",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "M25": {
+    "name": "Mike Asem",
+    "title": "Partner",
+    "focus": "Midwest early-stage generalist; commerce, SaaS and marketplaces",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Willow Growth Partners": {
+    "name": "Amanda Schutzbank",
+    "title": "Co-Founder & General Partner",
+    "focus": "Consumer brands and commerce at seed (ex-Amplify, Primary)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Unlock Venture Partners": {
+    "name": "Sanjay Reddy",
+    "title": "Co-Founding Partner",
+    "focus": "Consumer, marketplace and software early-stage",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Act One Ventures": {
+    "name": "Michael Silton",
+    "title": "General Partner",
+    "focus": "Enterprise and applied-technology seed",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Nexus Venture Partners": {
+    "name": "Abhishek Sharma",
+    "title": "Managing Director",
+    "focus": "US enterprise SaaS and product-led/commerce software (ex-eBay)",
+    "linkedin": "https://www.linkedin.com/in/sharmaabhishek",
+    "twitter_x": ""
+  },
+  "Cavalry Ventures": {
+    "name": "Stefan Walter",
+    "title": "Founding Partner",
+    "focus": "B2B software, marketplaces and commerce (seed)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Elizabeth Street Ventures": {
+    "name": "Will McClelland",
+    "title": "Co-Founder & General Partner",
+    "focus": "Early-stage consumer and commerce",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "TMV": {
+    "name": "Marina Hadjipateras",
+    "title": "Co-Founder & General Partner",
+    "focus": "Early-stage companies reshaping legacy industries (commerce, consumer, health, climate)",
+    "linkedin": "https://www.linkedin.com/in/marina-hadjipateras-64614670",
+    "twitter_x": ""
+  },
+  "Lightbank": {
+    "name": "Bill Pescatello",
+    "title": "General Partner",
+    "focus": "B2B software, SaaS, and marketplaces",
+    "linkedin": "https://www.linkedin.com/in/wpescate",
+    "twitter_x": ""
+  },
+  "Bullish": {
+    "name": "Brent Vartan",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Early-stage consumer brands (invests $500K-$3M)",
+    "linkedin": "https://www.linkedin.com/in/brent-vartan-30b5831",
+    "twitter_x": ""
+  },
+  "Female Founders Fund": {
+    "name": "Zabreen Khan",
+    "title": "Principal",
+    "focus": "Early-stage female-founded companies; sources and executes investments",
+    "linkedin": "https://www.linkedin.com/in/zabreen",
+    "twitter_x": ""
+  },
+  "Theory Ventures": {
+    "name": "Andy Triedman",
+    "title": "Partner",
+    "focus": "Enterprise software, data, and AI",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Euclid Ventures": {
+    "name": "Omar El-Ayat",
+    "title": "Co-Founder & General Partner",
+    "focus": "Early-stage vertical/B2B software and marketplaces",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Footwork": {
+    "name": "Mike Smith",
+    "title": "Co-Founder & Partner",
+    "focus": "Consumer and commerce (former President/COO of Stitch Fix)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Supply Change Capital": {
+    "name": "Noramay Cadena",
+    "title": "Co-Founder & General Partner",
+    "focus": "Food, agtech, and commerce supply chain",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "New Stack Ventures": {
+    "name": "Luke Skertich",
+    "title": "Principal",
+    "focus": "Pre-seed and seed founders outside Silicon Valley",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Grand Ventures": {
+    "name": "Nathan Owen",
+    "title": "General Partner",
+    "focus": "Early-stage B2B SaaS, fintech, and enterprise software across the Midwest",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Abstract Ventures": {
+    "name": "David Kwon",
+    "title": "Partner",
+    "focus": "Enterprise software and B2B SaaS (previously led enterprise investments at Greycroft)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Motier Ventures": {
+    "name": "Clement Lamolinerie",
+    "title": "Managing Partner",
+    "focus": "Early-stage tech, AI, and software investments",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Seedcamp": {
+    "name": "Tom Wilson",
+    "title": "Managing Partner",
+    "focus": "Pre-seed/seed B2B SaaS, deep tech, and enterprise software across Europe",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "LocalGlobe (Phoenix Court)": {
+    "name": "Saul Klein",
+    "title": "Co-founder & Managing Partner",
+    "focus": "Seed-stage software, consumer and enterprise across UK/Europe",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Northzone": {
+    "name": "Jeppe Zink",
+    "title": "Partner",
+    "focus": "B2B software, enterprise SaaS, and marketplaces across Europe",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Connect Ventures": {
+    "name": "Sitar Teli",
+    "title": "Managing Partner",
+    "focus": "Product-led B2B SaaS and consumer software at seed",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "henQ": {
+    "name": "Coen van Duiven",
+    "title": "Partner (Co-founder)",
+    "focus": "Early-stage European B2B software; deal-making and strategy",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Partech": {
+    "name": "Réza Malekzadeh",
+    "title": "General Partner",
+    "focus": "San Francisco-based; B2B/enterprise SaaS, infrastructure, cybersecurity, data software (seed through growth)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Data Point Capital": {
+    "name": "Geoff Oblak",
+    "title": "Managing Partner",
+    "focus": "Early-stage consumer internet and B2B SaaS; seed/Series A",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Plug and Play Tech Center": {
+    "name": "Alireza Masrour",
+    "title": "General Partner",
+    "focus": "Leads Plug and Play Ventures; 200+ early-stage (pre-seed/seed) investments across B2B SaaS, fintech, commerce",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Battery Ventures": {
+    "name": "Roger Lee",
+    "title": "General Partner",
+    "focus": "Software and consumer internet; consumer-marketplace and commerce businesses",
+    "linkedin": "https://www.linkedin.com/in/rogerleevc",
+    "twitter_x": ""
+  },
+  "Nava Ventures": {
+    "name": "Freddie Martignetti",
+    "title": "Founder & General Partner",
+    "focus": "Early-stage consumer and commerce (backed Warby Parker, Drizly); prior Highland Capital Partners",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Slauson & Co.": {
+    "name": "Ajay Relan",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Seed-stage SMB tech, B2B SaaS, and culturally relevant consumer products/services",
+    "linkedin": "https://www.linkedin.com/in/ajay-relan-7518215/",
+    "twitter_x": ""
+  },
+  "Dundee Venture Capital": {
+    "name": "Greg Beaufait",
+    "title": "Partner",
+    "focus": "Early-stage Midwest B2B SaaS and commerce (led Pear Commerce, Omnia Fishing, Fulfilld)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Mighty Capital": {
+    "name": "Jennifer Vancini",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Seed to Series A B2B technology and SaaS",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Counterpart Ventures": {
+    "name": "Joe Saijo",
+    "title": "Founding General Partner",
+    "focus": "Seed and Series A B2B SaaS and marketplace startups",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "8-Bit Capital": {
+    "name": "Kent Lindstrom",
+    "title": "Co-Founder & General Partner",
+    "focus": "Early-stage startups connecting people and businesses; consumer/B2B (prior Friendster, Nuzzel)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Quiet Capital": {
+    "name": "Lee Linden",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Consumer tech, SaaS, fintech, marketplaces and commerce (ex-Head of eCommerce at Facebook)",
+    "linkedin": "https://www.linkedin.com/in/lclinden/",
+    "twitter_x": ""
+  },
+  "NOEMIS Ventures": {
+    "name": "Jaisa Gooden",
+    "title": "Venture Partner",
+    "focus": "Early-stage fintech, AI/ML and marketplaces",
+    "linkedin": "https://www.linkedin.com/in/jaisagooden/",
+    "twitter_x": ""
+  },
+  "2048 Ventures": {
+    "name": "Zann Ali",
+    "title": "Partner",
+    "focus": "Pre-seed vertical AI, software and deep tech",
+    "linkedin": "https://www.linkedin.com/in/zannali/",
+    "twitter_x": "https://x.com/thisiszann"
+  },
+  "Bee Partners": {
+    "name": "Kira Noodleman",
+    "title": "Partner",
+    "focus": "Pre-seed AI, robotics and human-machine convergence",
+    "linkedin": "https://www.linkedin.com/in/kiranoodleman",
+    "twitter_x": ""
+  },
+  "Character": {
+    "name": "John Zeratsky",
+    "title": "Co-Founder & General Partner",
+    "focus": "Pre-seed/seed software; product-market-fit sprint method",
+    "linkedin": "https://www.linkedin.com/in/johnzeratsky/",
+    "twitter_x": ""
+  },
+  "ff Venture Capital": {
+    "name": "Alex Katz",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Seed and early-stage tech; has led 30+ ffVC investments",
+    "linkedin": "https://www.linkedin.com/in/alex-katz-42551412/",
+    "twitter_x": ""
+  },
+  "Range Ventures": {
+    "name": "Chris Erickson",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Early-stage software and marketplaces (Colorado tech founders)",
+    "linkedin": "https://www.linkedin.com/in/chrislerickson/",
+    "twitter_x": ""
+  },
+  "Greycroft": {
+    "name": "Mark Terbeek",
+    "title": "Partner",
+    "focus": "Enterprise SaaS, AI platforms and cloud infrastructure",
+    "linkedin": "https://www.linkedin.com/in/markterbeek/",
+    "twitter_x": ""
+  },
+  "Fly Ventures": {
+    "name": "Gabriel Matuschka",
+    "title": "Co-Founder & General Partner",
+    "focus": "Early-stage deep tech and technical founders in Europe",
+    "linkedin": "https://www.linkedin.com/in/gabrielmatuschka",
+    "twitter_x": "https://x.com/gmatuschka"
+  },
+  "Notion Capital": {
+    "name": "Jos White",
+    "title": "General Partner",
+    "focus": "B2B SaaS and cloud (co-founder of MessageLabs)",
+    "linkedin": "https://www.linkedin.com/in/joscwhite",
+    "twitter_x": ""
+  },
+  "Balderton Capital": {
+    "name": "Rob Moffat",
+    "title": "Partner",
+    "focus": "Fintech, marketplaces, B2B SaaS and commerce (Carwow, Primer, Zego)",
+    "linkedin": "https://www.linkedin.com/in/robmoff",
+    "twitter_x": "https://x.com/robmoff"
+  },
+  "NOMO Ventures": {
+    "name": "Kate Rohacz",
+    "title": "General Partner",
+    "focus": "Pre-seed fintech, commerce enablement and consumer/SaaS",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Uncommon Capital": {
+    "name": "Jamie Quint",
+    "title": "General Partner",
+    "focus": "Pre-seed to Series A B2B SaaS, fintech, marketplaces, and developer tools; product growth",
+    "linkedin": "https://www.linkedin.com/in/jamiequint/",
+    "twitter_x": "https://x.com/jamiequint"
+  },
+  "Company Ventures": {
+    "name": "Nelson Schubart",
+    "title": "Managing Partner & Head of Investments",
+    "focus": "Pre-seed/seed/Series A enterprise software, data infrastructure, automation & AI",
+    "linkedin": "https://www.linkedin.com/in/nelsonboone/",
+    "twitter_x": ""
+  },
+  "Vela Partners": {
+    "name": "Fuat Alican",
+    "title": "Co-founder, General Partner & Chief Investment Officer",
+    "focus": "Product-led, AI-native software from angel to Series A",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Emergence Capital": {
+    "name": "Lotti Siniscalco",
+    "title": "General Partner",
+    "focus": "Early-stage B2B SaaS, enterprise cloud, future of work, and fintech",
+    "linkedin": "https://www.linkedin.com/in/carlottasiniscalco/",
+    "twitter_x": "https://x.com/Carlottasini"
+  },
+  "Jackson Square Ventures": {
+    "name": "Victor Echevarria",
+    "title": "Managing Director",
+    "focus": "Anti-hype B2B SaaS and marketplaces; labor marketplaces, health IT, fintech, enterprise SaaS",
+    "linkedin": "https://www.linkedin.com/in/etxeba/",
+    "twitter_x": "https://x.com/etxeba"
+  },
+  "Bullpen Capital": {
+    "name": "Duncan Davidson",
+    "title": "Co-Founder & General Partner",
+    "focus": "Post-seed SaaS, enterprise software, and IoT/technology",
+    "linkedin": "https://www.linkedin.com/in/duncandavi/",
+    "twitter_x": "https://x.com/duncandavi"
+  },
+  "Matchstick Ventures": {
+    "name": "Natty Zola",
+    "title": "Co-Founder & General Partner",
+    "focus": "Seed-stage software/B2B SaaS in the Rockies and North",
+    "linkedin": "https://www.linkedin.com/in/nattyzola/",
+    "twitter_x": "https://x.com/NattyZ"
+  },
+  "Chingona Ventures": {
+    "name": "Fernando Carranza",
+    "title": "Senior Principal",
+    "focus": "Early-stage investing across fintech, commerce, future of work, consumer and healthcare",
+    "linkedin": "https://www.linkedin.com/in/fernandorcarranza/",
+    "twitter_x": ""
+  },
+  "Next Coast Ventures": {
+    "name": "Mike Smerklo",
+    "title": "Co-Founder and Managing Director",
+    "focus": "Early-stage B2B SaaS, marketplaces and consumer; operator-led investing",
+    "linkedin": "https://www.linkedin.com/in/mikesmerklo/",
+    "twitter_x": "https://x.com/mikesmerklo"
+  },
+  "QED Investors": {
+    "name": "Nigel Morris",
+    "title": "Co-Founder and Managing Partner",
+    "focus": "Fintech and financial services, embedded finance, commerce enablement",
+    "linkedin": "https://www.linkedin.com/in/nigelwmorris",
+    "twitter_x": ""
+  },
+  "Chemistry": {
+    "name": "Kristina Shen",
+    "title": "Co-Founder and Managing Partner",
+    "focus": "Seed/Series A B2B and enterprise software (SaaS); led B2B practice at a16z",
+    "linkedin": "https://www.linkedin.com/in/kristina-shen/",
+    "twitter_x": ""
+  },
+  "20VC (The 20VC Fund)": {
+    "name": "Kieran Hill",
+    "title": "General Partner, Pre-Seed & Seed",
+    "focus": "First and second cheques into European and US seed-stage software and B2B startups",
+    "linkedin": "https://www.linkedin.com/in/kieranleehill",
+    "twitter_x": "https://x.com/Kieranleehill"
+  },
+  "Emblem": {
+    "name": "Guillaume Durao",
+    "title": "Co-Founder and General Partner",
+    "focus": "(Pre)seed European/Nordic founders across SaaS, fintech and enterprise applications",
+    "linkedin": "https://www.linkedin.com/in/guillaumedurao/",
+    "twitter_x": "https://x.com/Guillaume_Durao"
+  },
+  "Felix Capital": {
+    "name": "Antoine Nussenbaum",
+    "title": "Co-Founder and Partner",
+    "focus": "Digital lifestyle, consumer brands and commerce-enabling technology (e.g. Mirakl, Forter)",
+    "linkedin": "https://www.linkedin.com/in/antoinenussenbaum",
+    "twitter_x": "https://x.com/Nussenbaum"
+  },
+  "RiverPark Ventures": {
+    "name": "Spencer Krug",
+    "title": "Partner",
+    "focus": "Early-stage (pre-seed to Series B) marketplaces, commerce and disruptive tech; deal sourcing and diligence",
+    "linkedin": "https://www.linkedin.com/in/spencerkrug",
+    "twitter_x": ""
+  },
+  "High Alpha": {
+    "name": "Kristian Andersen",
+    "title": "Co-Founder & Partner",
+    "focus": "B2B SaaS company creation and seed investing; design, product and go-to-market for enterprise software",
+    "linkedin": "https://www.linkedin.com/in/kandersen1",
+    "twitter_x": ""
+  },
+  "Antler": {
+    "name": "Jeff Becker",
+    "title": "General Partner (US Fund)",
+    "focus": "Inception/pre-seed and seed across B2B SaaS, AI, consumer, fintech and digital health",
+    "linkedin": "https://www.linkedin.com/in/jeffreylbecker",
+    "twitter_x": "https://x.com/jeffbeckervc"
+  },
+  "Y Combinator": {
+    "name": "Harj Taggar",
+    "title": "Managing Partner / Group Partner",
+    "focus": "B2B and enterprise software, developer tools, applied AI at pre-seed/seed",
+    "linkedin": "https://www.linkedin.com/in/harjtaggar",
+    "twitter_x": ""
+  },
+  "Expa": {
+    "name": "Roberto Sanabria",
+    "title": "Managing Partner (Founding Partner)",
+    "focus": "Very early-stage studio investing ($250K-$2M), consumer and B2B software from idea through launch",
+    "linkedin": "https://www.linkedin.com/in/rsanabria/",
+    "twitter_x": ""
+  },
+  "January Ventures": {
+    "name": "Maren Bannon",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Pre-seed B2B software startups digitally transforming traditional industries",
+    "linkedin": "https://www.linkedin.com/in/marenbannon",
+    "twitter_x": ""
+  },
+  "Wildcat Venture Partners": {
+    "name": "Bryan Stolle",
+    "title": "Founding Partner & Managing Director",
+    "focus": "Enterprise SaaS, fintech, edtech and B2B/B2B2C platforms at seed/early stage",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Index Ventures": {
+    "name": "Shardul Shah",
+    "title": "Partner",
+    "focus": "Enterprise software, cybersecurity, AI and infrastructure across early and growth stages",
+    "linkedin": "https://www.linkedin.com/in/shardul-shah-3589062",
+    "twitter_x": ""
+  },
+  "CRV": {
+    "name": "Murat Bicer",
+    "title": "General Partner",
+    "focus": "Pre-seed through Series A in enterprise software, B2B SaaS, AI infrastructure, developer tools and cybersecurity",
+    "linkedin": "https://www.linkedin.com/in/mbicer",
+    "twitter_x": ""
+  },
+  "Untapped Capital": {
+    "name": "Jessica Jackley",
+    "title": "Co-Founder & General Partner",
+    "focus": "Pre-seed/seed generalist; under-networked founders",
+    "linkedin": "https://www.linkedin.com/in/jessicajackley",
+    "twitter_x": "https://twitter.com/jessicajackley"
+  },
+  "Beta Boom": {
+    "name": "Sergio Paluch",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Pre-seed/seed; SMB SaaS, fintech, AI/ML, future of work",
+    "linkedin": "https://www.linkedin.com/in/sergiopaluch",
+    "twitter_x": ""
+  },
+  "Turbo Ventures": {
+    "name": "Auren Hoffman",
+    "title": "Partner (Turbo Ventures / Flex Capital)",
+    "focus": "Seed & early-growth software; founders backing founders",
+    "linkedin": "https://www.linkedin.com/in/auren",
+    "twitter_x": "https://twitter.com/auren"
+  },
+  "Watchfire Ventures": {
+    "name": "Sean Koffel",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Formation-to-Series A; consumer products, commerce infrastructure software",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Differential Ventures": {
+    "name": "David Magerman",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "B2B, data-first and applied-AI seed / enterprise tech",
+    "linkedin": "https://www.linkedin.com/in/david-magerman-954b25174",
+    "twitter_x": ""
+  },
+  "GTMfund": {
+    "name": "Paul Irving",
+    "title": "General Partner & COO",
+    "focus": "Early-stage B2B SaaS; go-to-market",
+    "linkedin": "https://www.linkedin.com/in/paulsirving",
+    "twitter_x": ""
+  },
+  "Jump Capital": {
+    "name": "Yelena Shkolnik",
+    "title": "Partner",
+    "focus": "Early-stage enterprise software, fintech, media/commerce (Series A)",
+    "linkedin": "https://www.linkedin.com/in/yelenashkolnik/",
+    "twitter_x": ""
+  },
+  "Listen Ventures": {
+    "name": "Rick Desai",
+    "title": "Managing Partner",
+    "focus": "Consumer brands; leads sourcing, diligence, marketing & technology",
+    "linkedin": "https://www.linkedin.com/in/rickpdesai/",
+    "twitter_x": ""
+  },
+  "Science Inc.": {
+    "name": "Michael Jones",
+    "title": "Founding Partner / General Partner (CEO)",
+    "focus": "Consumer brands & consumer tech; incubation and early-stage venture",
+    "linkedin": "https://www.linkedin.com/in/mjones",
+    "twitter_x": ""
+  },
+  "Anthemis Group": {
+    "name": "Vica Manos",
+    "title": "Partner",
+    "focus": "Early-stage fintech, insurtech, healthtech; runs global early-stage vehicle",
+    "linkedin": "https://www.linkedin.com/in/vica-manos/",
+    "twitter_x": ""
+  },
+  "Ironspring Ventures": {
+    "name": "Peter J. Holt",
+    "title": "Co-Founder & General Partner",
+    "focus": "Digital industrial (construction, manufacturing, logistics, energy)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Concept Ventures": {
+    "name": "Oliver Kicks",
+    "title": "General Partner",
+    "focus": "Pre-seed marketplaces, AI, games and entertainment",
+    "linkedin": "https://www.linkedin.com/in/oliverkicks/",
+    "twitter_x": ""
+  },
+  "Watertower Ventures": {
+    "name": "Jeremy Milken",
+    "title": "General Partner",
+    "focus": "Early-stage SaaS and B2B software; pre-seed and seed",
+    "linkedin": "https://www.linkedin.com/in/jeremy-milken-6926472/",
+    "twitter_x": ""
+  },
+  "gener8tor": {
+    "name": "Joe Kirgues",
+    "title": "Co-Founder & Managing Director",
+    "focus": "Early-stage / accelerator investing across B2B SaaS and tech",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Entrepreneurs Roundtable Accelerator (ERA)": {
+    "name": "Murat Aktihanoglu",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Pre-seed/seed across B2B SaaS, applied AI, and commerce",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Atomic": {
+    "name": "Chester Ng",
+    "title": "General Partner",
+    "focus": "Company-building / seed across consumer and B2B software",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "500 Global": {
+    "name": "Courtney Powell",
+    "title": "COO & Managing Partner",
+    "focus": "Seed-stage B2B SaaS, commerce, and applied AI; global platform",
+    "linkedin": "https://www.linkedin.com/in/courtneyjpowell/",
+    "twitter_x": "https://x.com/CourtneyPowell"
+  },
+  "Halogen Ventures": {
+    "name": "Jennifer Mandelbaum",
+    "title": "Partner",
+    "focus": "Early-stage consumer tech and B2B led by female/co-ed teams",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Adjacent": {
+    "name": "Paul Michaux",
+    "title": "Venture Partner",
+    "focus": "Consumer subscription and mobile-first products; early stage",
+    "linkedin": "https://www.linkedin.com/in/paulmichaux/",
+    "twitter_x": ""
+  },
+  "Andreessen Horowitz (a16z)": {
+    "name": "Connie Chan",
+    "title": "General Partner",
+    "focus": "consumer, commerce",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Album VC": {
+    "name": "Diogo Myrrha",
+    "title": "Co-Founder & General Partner",
+    "focus": "early-stage B2B SaaS, fintech, and marketplaces",
+    "linkedin": "https://www.linkedin.com/in/diogomyrrha",
+    "twitter_x": ""
+  },
+  "York IE": {
+    "name": "Kyle York",
+    "title": "CEO, Managing Partner & Co-Founder",
+    "focus": "early-stage B2B SaaS, seed and Series A",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "LFX Venture Partners": {
+    "name": "Janie Yu",
+    "title": "General Partner (Founding Partner)",
+    "focus": "retail supply chain, logistics, and commerce tech",
+    "linkedin": "https://www.linkedin.com/in/janieyu",
+    "twitter_x": ""
+  },
+  "Progress Ventures": {
+    "name": "Adriaan Zur Muhlen",
+    "title": "Managing Partner",
+    "focus": "adtech, martech, and media B2B technology",
+    "linkedin": "https://www.linkedin.com/in/adriaan-zur-muhlen-4b6893",
+    "twitter_x": ""
+  },
+  "Active Capital": {
+    "name": "Chris Saum",
+    "title": "Partner & Investor",
+    "focus": "early-stage B2B software / cloud seed investing",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Link Ventures": {
+    "name": "Dave Blundin",
+    "title": "Founder & General Partner",
+    "focus": "early-stage AI and data-driven software",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Aperiam Ventures": {
+    "name": "Joe Zawadzki",
+    "title": "General Partner",
+    "focus": "commerce, adtech/martech, and data infrastructure (founder of MediaMath)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Golden Section": {
+    "name": "Adam Day",
+    "title": "Managing Director / Partner",
+    "focus": "capital-efficient B2B vertical SaaS",
+    "linkedin": "https://www.linkedin.com/in/adamdaymba",
+    "twitter_x": ""
+  },
+  "Venture Forward Capital": {
+    "name": "Ohad Tzur",
+    "title": "Managing Partner",
+    "focus": "GTM-focused SaaS & AI investing",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "640 Oxford": {
+    "name": "Adam Gartenberg",
+    "title": "General Partner",
+    "focus": "early-stage software transforming legacy/industrial sectors",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Florida Funders": {
+    "name": "Saxon Baum",
+    "title": "Managing Partner",
+    "focus": "early-stage tech and B2B SaaS seed/Series A",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Royal Street Ventures": {
+    "name": "Laura Brady",
+    "title": "Managing Partner",
+    "focus": "early-stage tech-enabled B2B and consumer seed",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "SWaN & Legend Venture Partners": {
+    "name": "Fredrick D. Schaufeld",
+    "title": "Co-founder & Partner",
+    "focus": "consumer brands, retail, and lifestyle/commerce",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Montage Ventures": {
+    "name": "Matt Murphy",
+    "title": "General Partner",
+    "focus": "fintech, commerce, future of retail, marketplaces at seed/Series A",
+    "linkedin": "https://www.linkedin.com/in/matthewjmurphy1",
+    "twitter_x": ""
+  },
+  "Ardent Venture Partners": {
+    "name": "Phil Herget",
+    "title": "Co-founder & General Partner",
+    "focus": "B2B fintech, vertical SaaS, and marketplaces",
+    "linkedin": "https://www.linkedin.com/in/phil-herget",
+    "twitter_x": ""
+  },
+  "Character (Character Capital)": {
+    "name": "John Zeratsky",
+    "title": "Co-Founder & General Partner",
+    "focus": "product/design-led pre-seed and seed; ex-Google Ventures partner and Design Sprint co-author",
+    "linkedin": "https://www.linkedin.com/in/johnzeratsky",
+    "twitter_x": ""
+  },
+  "Third Prime": {
+    "name": "Keith Hamlin",
+    "title": "Co-Founder & General Partner",
+    "focus": "early-stage fintech, proptech, and real-economy infrastructure",
+    "linkedin": "https://www.linkedin.com/in/keith-hamlin-thirdprime",
+    "twitter_x": ""
+  },
+  "EPIC Ventures": {
+    "name": "Jack Boren",
+    "title": "Managing Partner",
+    "focus": "early-stage enterprise SaaS, healthtech, and B2B software",
+    "linkedin": "https://www.linkedin.com/in/jackboren",
+    "twitter_x": ""
+  },
+  "Interlock Partners": {
+    "name": "Carl Sparks",
+    "title": "Managing Partner",
+    "focus": "seed/early-stage e-commerce, retail, marketplaces, and consumer internet (ex-CEO Travelocity, President Gilt Groupe, CMO Expedia)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Hyperplane Venture Capital": {
+    "name": "John Murphy",
+    "title": "Co-Founder & Partner",
+    "focus": "AI/ML and deep-tech startups at seed",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Kindred Ventures": {
+    "name": "Kanyi Maqubela",
+    "title": "Managing Partner",
+    "focus": "pre-seed/seed in e-commerce, consumer, fintech, supply chain",
+    "linkedin": "https://www.linkedin.com/in/kanyi",
+    "twitter_x": ""
+  },
+  "SciFi VC": {
+    "name": "Brooks Hosfield",
+    "title": "Partner",
+    "focus": "fintech, marketplaces, and operator-led early-stage deals",
+    "linkedin": "https://www.linkedin.com/in/brooks-hosfield-31102717",
+    "twitter_x": ""
+  },
+  "Melitas Ventures": {
+    "name": "Michael Steib",
+    "title": "Partner",
+    "focus": "early-stage consumer food & beverage brands",
+    "linkedin": "https://www.linkedin.com/in/michael-steib-60905634",
+    "twitter_x": ""
+  },
+  "Venture 53": {
+    "name": "John Larkin",
+    "title": "Senior Investment Partner",
+    "focus": "supply chain, logistics, and transportation tech",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Schematic Ventures": {
+    "name": "Alex Freed",
+    "title": "Partner",
+    "focus": "supply chain, e-commerce, and industrial/manufacturing tech",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "HubSpot Ventures": {
+    "name": "Nate Morgan",
+    "title": "Principal",
+    "focus": "Early- and growth-stage software; AI, fintech & B2B SaaS across US East Coast and Europe",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Alpha Edison": {
+    "name": "Britt Danneman",
+    "title": "Managing Partner",
+    "focus": "Consumer and enterprise tech; data-driven category-creating companies",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Haystack": {
+    "name": "Aashay Sanghvi",
+    "title": "Partner",
+    "focus": "Early-stage software, AI, fintech and enterprise SaaS",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Focal": {
+    "name": "Pascal Unger",
+    "title": "Managing Partner",
+    "focus": "Pre-seed and seed B2B software and applied AI",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "REMUS Capital": {
+    "name": "John Tincoff",
+    "title": "Partner",
+    "focus": "Enterprise and industrial AI; applied AI transforming traditional industries",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Better Food Ventures": {
+    "name": "Michael Rose",
+    "title": "Partner",
+    "focus": "Early-stage agrifoodtech; IT and software for agriculture and food supply chains",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "One Way Ventures": {
+    "name": "Eugene Malobrodsky",
+    "title": "Managing Partner",
+    "focus": "B2B SaaS and AI/ML startups",
+    "linkedin": "https://www.linkedin.com/in/afeugene/",
+    "twitter_x": "https://x.com/ibeugene"
+  },
+  "Geekdom Fund": {
+    "name": "Mike Troy",
+    "title": "Managing Director",
+    "focus": "Early-stage (pre-seed/seed) B2B tech and SaaS",
+    "linkedin": "https://www.linkedin.com/in/mitroy/",
+    "twitter_x": "https://twitter.com/michael_troy"
+  },
+  "E14 Fund": {
+    "name": "Calvin Chin",
+    "title": "Managing Partner (Co-founder)",
+    "focus": "Early-stage deep tech, commerce, and applied AI from the MIT/Media Lab community",
+    "linkedin": "https://www.linkedin.com/in/calvinwuchin",
+    "twitter_x": ""
+  },
+  "Broadhaven Ventures": {
+    "name": "Greg Phillips",
+    "title": "Co-Founder & Partner",
+    "focus": "Fintech / financial services technology, early-stage (seed / Series A)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Walkabout Ventures": {
+    "name": "Jordy Albert",
+    "title": "Co-Founder & General Partner",
+    "focus": "Pre-seed/seed fintech infrastructure and B2B SaaS",
+    "linkedin": "https://www.linkedin.com/in/jordyalbert/",
+    "twitter_x": "https://twitter.com/jordyalbert"
+  },
+  "Point72 Ventures": {
+    "name": "Tara Stokes",
+    "title": "Partner",
+    "focus": "Applied / vertical AI and enterprise software (seed-stage)",
+    "linkedin": "https://www.linkedin.com/in/tara-stokes-63793154",
+    "twitter_x": ""
+  },
+  "RyderVentures": {
+    "name": "Seth deVlugt",
+    "title": "Senior Director, RyderVentures & New Product Strategy",
+    "focus": "Logistics, supply-chain and commerce/fulfillment technology",
+    "linkedin": "https://www.linkedin.com/in/seth-devlugt-64091541/",
+    "twitter_x": ""
+  },
+  "WndrCo": {
+    "name": "ChenLi Wang",
+    "title": "General Partner",
+    "focus": "Enterprise/B2B SaaS and developer infrastructure",
+    "linkedin": "https://www.linkedin.com/in/chenliw/",
+    "twitter_x": ""
+  },
+  "Sentiero Ventures": {
+    "name": "Jon Eberly",
+    "title": "Partner",
+    "focus": "Early-stage AI-driven SaaS",
+    "linkedin": "https://www.linkedin.com/in/jon-eberly-88586b3/",
+    "twitter_x": ""
+  },
+  "Advancit Capital": {
+    "name": "Shari Redstone",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Early-stage media, entertainment, and technology",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Elephant": {
+    "name": "Peter Fallon",
+    "title": "General Partner",
+    "focus": "Enterprise software / B2B SaaS at seed to Series B",
+    "linkedin": "https://www.linkedin.com/in/peterfallon/",
+    "twitter_x": ""
+  },
+  "s28 Capital": {
+    "name": "Shvet Jain",
+    "title": "General Partner",
+    "focus": "Early-stage product-led B2B software: dev tools, data/security infra",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Caffeinated Capital": {
+    "name": "Varun Gupta",
+    "title": "Partner",
+    "focus": "Generalist seed / Series A: AI, fintech, consumer internet",
+    "linkedin": "https://www.linkedin.com/in/varun-gupta-1b131264",
+    "twitter_x": ""
+  },
+  "Benchstrength": {
+    "name": "John Monagle",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Pre-seed/seed enterprise, consumer, fintech, and B2B SaaS",
+    "linkedin": "https://www.linkedin.com/in/john-monagle-629a9721/",
+    "twitter_x": ""
+  },
+  "468 Capital": {
+    "name": "Florian Leibert",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Early-stage cloud infrastructure, applied AI, and enterprise/B2B software",
+    "linkedin": "https://www.linkedin.com/in/florianleibert",
+    "twitter_x": "https://x.com/flo"
+  },
+  "RevTech Ventures": {
+    "name": "Laura Baldwin",
+    "title": "Managing Director",
+    "focus": "Early-stage retail technology; operational strategy and female-founder investing",
+    "linkedin": "https://www.linkedin.com/in/laura-baldwin-98233615",
+    "twitter_x": ""
+  },
+  "Ada Ventures": {
+    "name": "Check Warner",
+    "title": "Founding Partner",
+    "focus": "Inclusive, impact-driven early-stage/seed investing",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Assembly Ventures": {
+    "name": "Jessica Robinson",
+    "title": "Co-Founder & Partner",
+    "focus": "Mobility, supply chain and industrial/commerce technology",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Loeb.nyc": {
+    "name": "Rich Vogel",
+    "title": "Partner",
+    "focus": "Early-stage startup studio investing across fintech, digital health, proptech and media",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Acadian Ventures": {
+    "name": "Thomas Otter",
+    "title": "General Partner",
+    "focus": "Future-of-work and HR/enterprise SaaS",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Redpoint Ventures": {
+    "name": "Annie Kadavy",
+    "title": "General Partner",
+    "focus": "Consumer, commerce, marketplaces and logistics (DoorDash, Warby Parker)",
+    "linkedin": "https://www.linkedin.com/in/anniekadavy/",
+    "twitter_x": ""
+  },
+  "Norwest Venture Partners": {
+    "name": "Lisa Wu",
+    "title": "Partner",
+    "focus": "Consumer internet, digital commerce, ecommerce and next-gen marketplaces (Jet.com, Grove Collaborative)",
+    "linkedin": "https://www.linkedin.com/in/lisa-wu-5190314",
+    "twitter_x": ""
+  },
+  "Laconia": {
+    "name": "Jeffrey Silverman",
+    "title": "Co-Founder & Partner",
+    "focus": "B2B software and enterprise seed investing",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Victress Capital": {
+    "name": "Lori Cashman",
+    "title": "Co-Founder & Managing General Partner",
+    "focus": "Early-stage consumer, consumer tech, food & beverage, SaaS and marketplaces",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "True Ventures": {
+    "name": "Tony Conrad",
+    "title": "Partner",
+    "focus": "Consumer, commerce and DTC brands (sweetgreen, Blue Bottle Coffee)",
+    "linkedin": "https://www.linkedin.com/in/tonyconrad",
+    "twitter_x": ""
+  },
+  "Allos Ventures": {
+    "name": "John McIlwraith",
+    "title": "Co-Founder & Managing Director",
+    "focus": "Early-stage B2B SaaS and software-enabled services in the Midwest",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Outlander VC": {
+    "name": "Paige Craig",
+    "title": "Founder & Managing Partner",
+    "focus": "Pre-seed/seed across SaaS, AI/ML, fintech and consumer tech",
+    "linkedin": "https://www.linkedin.com/in/paigecraig",
+    "twitter_x": ""
+  },
+  "Signal Peak Ventures": {
+    "name": "Brandon Tidwell",
+    "title": "Co-Founder & Managing Director / General Partner",
+    "focus": "Early-stage enterprise software and technology",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "OSS Capital": {
+    "name": "Heather Meeker",
+    "title": "Co-Founder & General Partner",
+    "focus": "Commercial open-source software (COSS) and enterprise infrastructure; licensing/governance",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Pelion Venture Partners": {
+    "name": "Ben Lambert",
+    "title": "General Partner",
+    "focus": "Early-stage B2B software, marketplaces, fintech and AI/ML",
+    "linkedin": "https://www.linkedin.com/in/benclambert",
+    "twitter_x": ""
+  },
+  "Two Sigma Ventures": {
+    "name": "Dan Abelon",
+    "title": "Partner",
+    "focus": "Data-driven enterprise and consumer startups; AI in commerce and online marketplaces",
+    "linkedin": "https://www.linkedin.com/in/danabelon",
+    "twitter_x": ""
+  },
+  "Bread & Butter Ventures": {
+    "name": "Mary Grove",
+    "title": "Managing Partner",
+    "focus": "Leads investments in SaaS and digital health; former founding director of Google for Startups",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Upfront Ventures": {
+    "name": "Kevin Zhang",
+    "title": "General Partner",
+    "focus": "Enterprise software, applied AI, and frontier tech at seed/early stage",
+    "linkedin": "https://www.linkedin.com/in/kevinyzhang",
+    "twitter_x": ""
+  },
+  "Long Journey Ventures": {
+    "name": "Lee Jacobs",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Early-stage generalist; consumer, marketplaces, and B2B software",
+    "linkedin": "https://www.linkedin.com/in/lee-jacobs/",
+    "twitter_x": ""
+  },
+  "Eclipse Ventures": {
+    "name": "Seth Winterroth",
+    "title": "Partner",
+    "focus": "Supply chain, logistics, industrial and energy technology, and full-stack software modernizing physical industries",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Pareto Holdings": {
+    "name": "Annie Wasserman",
+    "title": "Partner",
+    "focus": "Early-stage / pre-seed and seed investing, founder relationships (West Coast)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Amex Ventures": {
+    "name": "Anirudh Singh",
+    "title": "Investment Director",
+    "focus": "Early-stage opportunities in fintech, commerce, and emerging technologies",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Vertex Ventures US": {
+    "name": "Sandeep Bhadra",
+    "title": "General Partner",
+    "focus": "Enterprise software, data infrastructure, AI/ML, and security at seed and early stage",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Drive Capital": {
+    "name": "Nick Solaro",
+    "title": "General Partner",
+    "focus": "Software, fintech, commerce, robotics and AI-driven B2B companies",
+    "linkedin": "https://www.linkedin.com/in/solaro/",
+    "twitter_x": ""
+  },
+  "MissionOG": {
+    "name": "Andy Newcomb",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "FinTech, data, and AI-driven B2B software at the acceleration stage",
+    "linkedin": "https://www.linkedin.com/in/andy-newcomb-a37454",
+    "twitter_x": ""
+  },
+  "Decibel Partners": {
+    "name": "Dan Nguyen-Huu",
+    "title": "Partner",
+    "focus": "Early-stage enterprise/infrastructure software, B2B SaaS and applied AI",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Heavybit": {
+    "name": "Joseph Ruscio",
+    "title": "General Partner",
+    "focus": "Seed-stage enterprise infrastructure, developer tools, and B2B SaaS go-to-market",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "True Beauty Ventures": {
+    "name": "Rich Gersten",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Consumer beauty, health and wellness brands; commerce/retail growth investing",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Base Ventures": {
+    "name": "Ryan Diew",
+    "title": "Principal, EIR",
+    "focus": "Consumer trends and commerce; sources and diligences investments",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Roble Ventures": {
+    "name": "David Pérez-Hernández",
+    "title": "Partner",
+    "focus": "Pre-seed B2B/SaaS investments; Harvard MBA/MPP, ex-Endeavor",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Convoi Ventures": {
+    "name": "Scott Paul",
+    "title": "Partner / Co-Founder",
+    "focus": "Pre-seed B2B SaaS and consumer; check size $50K-$250K",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Argon Ventures": {
+    "name": "Andy Feinberg",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Early-stage software and technical teams",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Hannah Grey VC": {
+    "name": "Kate Beardsley",
+    "title": "Founding Partner",
+    "focus": "Seed/pre-seed consumer experience and commerce; ex-Lerer Hippeau founding team",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Vamos Ventures": {
+    "name": "Ashley Ryder",
+    "title": "Partner",
+    "focus": "Commerce, consumer tech, health & wellness, fintech at seed; ex-Brand Foundry Ventures, Founders Factory, Dorm Room Fund",
+    "linkedin": "https://www.linkedin.com/in/ashryd/",
+    "twitter_x": ""
+  },
+  "Cybernetix Ventures": {
+    "name": "Mark Martin",
+    "title": "Co-Founder & General Partner",
+    "focus": "Early-stage robotics, automation, AI, SaaS, IoT and sensor tech; ex-VP Analog Devices",
+    "linkedin": "https://www.linkedin.com/in/mark85martin",
+    "twitter_x": ""
+  },
+  "1745 Ventures": {
+    "name": "Urs Cete",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Media, commerce and SaaS; led investments in Skimlinks, CrowdTwist, Zephr, Boostr; ex-Managing Partner BDMI (Bertelsmann)",
+    "linkedin": "https://www.linkedin.com/in/urscete/",
+    "twitter_x": ""
+  },
+  "ScOp Venture Capital": {
+    "name": "Kevin O'Connor",
+    "title": "General Partner",
+    "focus": "Pre-seed/seed/Series A B2B, adtech and enterprise; co-founder & CEO of DoubleClick (acq. Google) and Graphiq (acq. Amazon)",
+    "linkedin": "https://www.linkedin.com/in/kevinoconnorsb",
+    "twitter_x": ""
+  },
+  "SaaS Ventures": {
+    "name": "Seth Shuldiner",
+    "title": "Co-Founder & General Partner",
+    "focus": "Early-stage B2B SaaS; works directly on the SaaS Ventures deal team; ex-Momentum Fund Principal, Dingman Angels",
+    "linkedin": "https://www.linkedin.com/in/sethshuldiner",
+    "twitter_x": ""
+  },
+  "IA Ventures": {
+    "name": "Jesse Beyroutey",
+    "title": "Managing Partner",
+    "focus": "Leads seed/early-stage; AI, data infrastructure, developer tools, fintech, enterprise software (B2B SaaS)",
+    "linkedin": "https://www.linkedin.com/in/beyroutey",
+    "twitter_x": ""
+  },
+  "LiveOak Venture Partners": {
+    "name": "Venu Shamapant",
+    "title": "Founding Partner",
+    "focus": "Early-stage B2B SaaS and enterprise software; Texas-based companies",
+    "linkedin": "https://www.linkedin.com/in/venu-shamapant-7987007",
+    "twitter_x": "https://x.com/vshamapant"
+  },
+  "Revolution Ventures": {
+    "name": "David Golden",
+    "title": "Managing Partner",
+    "focus": "Early-stage consumer, commerce, fintech, healthcare and SaaS; leads Series A investments",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Harlem Capital": {
+    "name": "Henri Pierre-Jacques",
+    "title": "Managing Partner",
+    "focus": "Seed-stage enterprise software, fintech and AI",
+    "linkedin": "https://www.linkedin.com/in/hpierrejacques",
+    "twitter_x": ""
+  },
+  "Rackhouse Venture Capital": {
+    "name": "Brendan Baker",
+    "title": "Partner",
+    "focus": "Applied AI / software for underexplored industries (ERP, supply chain, returns management)",
+    "linkedin": "https://www.linkedin.com/in/brendanbaker",
+    "twitter_x": ""
+  },
+  "Wittington Ventures": {
+    "name": "Qasim Mohammad",
+    "title": "Partner",
+    "focus": "Commerce, Consumer",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Kima Ventures": {
+    "name": "Alexis Robert",
+    "title": "General Partner",
+    "focus": "Early-stage / seed across sectors",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Alante Capital": {
+    "name": "Leslie Harwell",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Early-stage retail tech, commerce, enterprise software",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Prehype": {
+    "name": "Nicholas Thorne",
+    "title": "Partner",
+    "focus": "Seed-stage AI, SaaS, Consumer Internet",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Alchemist Accelerator": {
+    "name": "Ian Bergman",
+    "title": "Partner & CEO (Head of AlchemistX)",
+    "focus": "Enterprise software, applied AI, B2B seed",
+    "linkedin": "https://www.linkedin.com/in/ianbergman/",
+    "twitter_x": ""
+  },
+  "Kearny Jackson": {
+    "name": "Sriram Krishnan",
+    "title": "Co-Founder & General Partner",
+    "focus": "Early-stage, product-first B2B SaaS and consumer; ex-SVP Product/Marketing/Partnerships at HeadSpin",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Adverb Ventures": {
+    "name": "April Underwood",
+    "title": "Co-Founder & Managing Director",
+    "focus": "Early-stage product-led B2B SaaS and applied AI; former Chief Product Officer at Slack, ex-Twitter product/BD",
+    "linkedin": "",
+    "twitter_x": "https://x.com/aunder"
+  },
+  "Visa Ventures": {
+    "name": "Angela Kadon",
+    "title": "Senior Director, Visa Ventures",
+    "focus": "Commerce, fintech and generative AI; led Visa's $100M Generative AI Ventures initiative; leads seed–Series C deals",
+    "linkedin": "https://www.linkedin.com/in/akadon",
+    "twitter_x": ""
+  },
+  "Signia Venture Partners": {
+    "name": "Ed Cluss",
+    "title": "Partner",
+    "focus": "Early-stage consumer, SaaS and marketplaces",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "FUSE": {
+    "name": "Cameron Borumand",
+    "title": "General Partner (Founding Partner)",
+    "focus": "Enterprise software, vertical SaaS and applied AI at seed/Series A; ex-Principal at Ignition Partners",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Zigg Capital": {
+    "name": "Ryan Orley",
+    "title": "Managing Partner (Co-Founder)",
+    "focus": "Proptech and real estate technology; seed to Series B; former Blackstone tech investor",
+    "linkedin": "https://www.linkedin.com/in/ryan-orley-9b63b854/",
+    "twitter_x": ""
+  },
+  "L'Attitude Ventures": {
+    "name": "Laura Moreno Lucas",
+    "title": "General Partner",
+    "focus": "U.S. Latino-led early-stage across tech, media and CPG; capital-markets and IPO advisory (ex-Nasdaq MD)",
+    "linkedin": "https://www.linkedin.com/in/lauraemoreno",
+    "twitter_x": ""
+  },
+  "Imaginary Ventures": {
+    "name": "Kelly Dill",
+    "title": "Partner",
+    "focus": "Early-stage consumer, DTC brands, e-commerce, commerce technology and future of retail; pre-seed to Series B",
+    "linkedin": "https://www.linkedin.com/in/kelly-dill/",
+    "twitter_x": ""
+  },
+  "Founders' Co-op": {
+    "name": "Aviel Ginzburg",
+    "title": "General Partner",
+    "focus": "Pacific Northwest pre-seed/seed technology and B2B SaaS; former Simply Measured co-founder and Amazon Alexa Accelerator MD",
+    "linkedin": "https://www.linkedin.com/in/avielginzburg",
+    "twitter_x": ""
+  },
+  "Overlooked Ventures": {
+    "name": "Janine Sickmeyer",
+    "title": "Co-Founder & General Partner",
+    "focus": "Industry-agnostic pre-seed/seed backing historically overlooked founders; SaaS, social commerce, fintech, D2C",
+    "linkedin": "https://www.linkedin.com/in/janinesickmeyer",
+    "twitter_x": ""
+  },
+  "Bull City Venture Partners": {
+    "name": "David Jones",
+    "title": "Co-Founder & General Partner",
+    "focus": "Early-stage B2B software and tech-enabled businesses in the Southeast/Research Triangle",
+    "linkedin": "https://www.linkedin.com/in/davidsjones",
+    "twitter_x": ""
+  },
+  "Elevate Ventures": {
+    "name": "Matt Tyner",
+    "title": "Managing Partner",
+    "focus": "Indiana-based cross-sector innovation at pre-seed, seed and Series A; operator/finance background",
+    "linkedin": "https://www.linkedin.com/in/matttynerjr/",
+    "twitter_x": ""
+  },
+  "Foothill Ventures": {
+    "name": "Xuhui Shao",
+    "title": "Managing Partner & Co-Founder",
+    "focus": "Early-stage deep tech and software; enterprise/AI software, semiconductors, energy, digital health, sensor/data/automation stacks",
+    "linkedin": "https://www.linkedin.com/in/xuhuishao/",
+    "twitter_x": ""
+  },
+  "Origins Fund": {
+    "name": "Ilan Abehassera",
+    "title": "Co-Founder & Venture Partner",
+    "focus": "Consumer technology and software; serial SaaS/hardware founder (Producteev, Willo) backing early-stage consumer and tech startups",
+    "linkedin": "https://www.linkedin.com/in/ilanabehassera",
+    "twitter_x": ""
+  },
+  "Alumni Ventures": {
+    "name": "Ron Levin",
+    "title": "Managing Partner, AV Seed Fund",
+    "focus": "Seed-stage investing across SaaS, fintech, AI, digital health and consumer; ex-SaaS founder/CEO",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Duke Capital Partners": {
+    "name": "Dave Neal",
+    "title": "Venture Partner",
+    "focus": "Early-stage sourcing, deal screening and diligence; veteran startup CEO/CFO/GC across tech ventures",
+    "linkedin": "https://www.linkedin.com/in/davenealvc/",
+    "twitter_x": ""
+  },
+  "Zeal Capital Partners": {
+    "name": "Stefanie Thomas-Martin",
+    "title": "Partner (Investment Committee)",
+    "focus": "Inclusive investing across fintech, future of learning & work, and health equity; leads Barclays Black Formation pre-seed platform",
+    "linkedin": "https://www.linkedin.com/in/stefanie-a-thomas/",
+    "twitter_x": ""
+  },
+  "TitletownTech": {
+    "name": "Jill Enos",
+    "title": "Managing Partner",
+    "focus": "Pre-revenue to Series A across supply chain tech, manufacturing/construction, digital health, sports/media, ag/water/environment",
+    "linkedin": "https://www.linkedin.com/in/jillenos/",
+    "twitter_x": ""
+  },
+  "UP.Partners": {
+    "name": "Ben Marcus",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Early-stage investing in the future of multi-dimensional mobility, logistics and movement technology",
+    "linkedin": "https://www.linkedin.com/in/benjamindmarcus/",
+    "twitter_x": ""
+  },
+  "Maven Ventures": {
+    "name": "Sara Deshpande",
+    "title": "General Partner",
+    "focus": "Seed-stage consumer software: digital health, consumer applications of AI, family tech, consumer climate",
+    "linkedin": "https://www.linkedin.com/in/saradeshpande/",
+    "twitter_x": "https://x.com/sara_desh"
+  },
+  "LDV Capital": {
+    "name": "Abby Hunter-Syed",
+    "title": "Partner",
+    "focus": "Early/seed-stage startups in visual technology and AI; operations and portfolio",
+    "linkedin": "https://www.linkedin.com/in/abigailhunter/",
+    "twitter_x": ""
+  },
+  "Meridian Ventures": {
+    "name": "Karlton Haney",
+    "title": "Managing Partner & Co-Founder",
+    "focus": "Pre-seed and seed-stage B2B software companies",
+    "linkedin": "https://www.linkedin.com/in/kevinkarltonhaney/",
+    "twitter_x": ""
+  },
+  "Groove Capital": {
+    "name": "Mickayla Zinsli Rosard",
+    "title": "Partner",
+    "focus": "Pre-seed generalist investing in Minnesota/Upper Midwest startups; leads MN Women's Investment Collective",
+    "linkedin": "https://www.linkedin.com/in/mickayla-rosard/",
+    "twitter_x": ""
+  },
+  "Social Leverage": {
+    "name": "Tom Peterson",
+    "title": "Managing Partner & Co-Founder",
+    "focus": "Early-stage seed investing in software, consumer, and fintech",
+    "linkedin": "https://www.linkedin.com/in/tom-peterson-78693715/",
+    "twitter_x": ""
+  },
+  "Lewis & Clark Ventures": {
+    "name": "Tim Spihlman",
+    "title": "Managing Director",
+    "focus": "Early/growth-stage investing in founder-led businesses under $100M revenue across technology and services",
+    "linkedin": "https://www.linkedin.com/in/tim-spihlman/",
+    "twitter_x": ""
+  },
+  "Innovation Endeavors": {
+    "name": "Davis Treybig",
+    "title": "General Partner",
+    "focus": "Software and computing infrastructure, machine intelligence/applied AI, and developer tools",
+    "linkedin": "https://www.linkedin.com/in/davistreybig/",
+    "twitter_x": ""
+  },
+  "Wavemaker Partners": {
+    "name": "B. Paul Santos",
+    "title": "Co-Founder & Managing Partner (Southeast Asia)",
+    "focus": "Early-stage B2B enterprise software, deep tech, applied AI, and sustainability",
+    "linkedin": "https://www.linkedin.com/in/b-paul-santos-b18a052",
+    "twitter_x": ""
+  },
+  "Pioneer Square Labs (PSL Ventures)": {
+    "name": "Vivek Ladsariya",
+    "title": "Managing Director, PSL / General Partner, PSL Ventures",
+    "focus": "Pre-seed and seed AI-enabled enterprise software, infrastructure, automation, cybersecurity, devops, and industrial tech",
+    "linkedin": "https://www.linkedin.com/in/vivek-ladsariya-8a828535/",
+    "twitter_x": ""
+  },
+  "Flying Fish Partners": {
+    "name": "Geoff Harris",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Early-stage applied AI/ML startups plus supporting tools and infrastructure",
+    "linkedin": "https://www.linkedin.com/in/geoffhar/",
+    "twitter_x": ""
+  },
+  "Maersk Growth": {
+    "name": "Alex Smout",
+    "title": "Investment Director",
+    "focus": "Energy transition, maritime decarbonisation, supply-chain and mobility tech",
+    "linkedin": "https://www.linkedin.com/in/adsmout/",
+    "twitter_x": ""
+  },
+  "Motion Ventures": {
+    "name": "Cliff Tan",
+    "title": "Investment Principal",
+    "focus": "Maritime and supply-chain tech, digitalisation and decarbonisation, early-stage",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Betaworks": {
+    "name": "Jordan Crook",
+    "title": "Partner",
+    "focus": "Pre-seed/seed AI, agent systems, consumer and AI-native applications",
+    "linkedin": "https://www.linkedin.com/in/jordanrcrook/",
+    "twitter_x": "https://x.com/jordanrcrook"
+  },
+  "Chaotic Capital": {
+    "name": "Julie Fredrickson",
+    "title": "Managing Partner",
+    "focus": "Retail, e-commerce, and consumer; serial founder with multiple exits investing at pre-seed/seed",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Lombardstreet Ventures": {
+    "name": "Massimo Sgrelli",
+    "title": "Founder & Managing Partner",
+    "focus": "Pre-seed/seed B2B SaaS, dev tools, infrastructure and open-source software (early backer of Sysdig, Kong)",
+    "linkedin": "https://www.linkedin.com/in/massimosgrelli/",
+    "twitter_x": ""
+  },
+  "PayPal Ventures": {
+    "name": "Amman Bhasin",
+    "title": "Partner",
+    "focus": "Fintech, crypto, commerce enablement, and enterprise SaaS",
+    "linkedin": "https://www.linkedin.com/in/ammanbhasin/",
+    "twitter_x": ""
+  },
+  "Salesforce Ventures": {
+    "name": "Rob Keith",
+    "title": "Partner",
+    "focus": "Early- to growth-stage vertical SaaS, security, and AI/ML (Forter, Drata, DocuSign, Airwallex)",
+    "linkedin": "https://www.linkedin.com/in/robert-keith-01a7712a/",
+    "twitter_x": ""
+  },
+  "Cota Capital": {
+    "name": "Babak Poushanchi",
+    "title": "Founder & Managing Partner",
+    "focus": "Modern enterprise technology: infrastructure, enterprise automation, fintech, healthtech",
+    "linkedin": "https://www.linkedin.com/in/babak-poushanchi-a5a3a238/",
+    "twitter_x": ""
+  },
+  "Scale Venture Partners": {
+    "name": "Stacey Bishop",
+    "title": "Partner",
+    "focus": "Early-stage SaaS, GTM tech, CFO stack, AI applications, social commerce (BILL, Demandbase, Motion)",
+    "linkedin": "https://www.linkedin.com/in/staceycurrybishop/",
+    "twitter_x": ""
+  },
+  "Osage Venture Partners": {
+    "name": "Sean Dowling",
+    "title": "Managing Partner",
+    "focus": "Early-stage B2B software, data, and tech-enabled services (post-revenue seed/Series A)",
+    "linkedin": "https://www.linkedin.com/in/seandowling1/",
+    "twitter_x": ""
+  },
+  "Threshold Ventures": {
+    "name": "Heidi Roizen",
+    "title": "Partner",
+    "focus": "Early-stage enterprise SaaS and application software (Talkdesk, Front, LaunchDarkly)",
+    "linkedin": "https://www.linkedin.com/in/heidiroizen",
+    "twitter_x": "https://x.com/heidiroizen"
+  },
+  "Leonis Capital": {
+    "name": "Jay Zhao",
+    "title": "Founder & General Partner",
+    "focus": "Applied and infrastructure AI, enterprise, fintech; 13+ years as a venture investor",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Deciens Capital": {
+    "name": "Ishan Sachdev",
+    "title": "General Partner",
+    "focus": "Early-stage fintech and financial infrastructure",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Propel Venture Partners": {
+    "name": "David Mort",
+    "title": "General Partner & Co-Founder",
+    "focus": "Early-stage fintech, payments, and financial infrastructure",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "BFG Partners": {
+    "name": "Dayton Miller",
+    "title": "Managing Partner",
+    "focus": "Early-stage consumer brands: food & beverage, personal care, pet",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Neotribe Ventures": {
+    "name": "Neeraj Hablani",
+    "title": "Partner",
+    "focus": "Early-stage breakthrough technology, enterprise SaaS and AI",
+    "linkedin": "https://www.linkedin.com/in/neeraj-hablani/",
+    "twitter_x": ""
+  },
+  "Animal Capital": {
+    "name": "Michael Gruen",
+    "title": "General Partner & Co-Founder",
+    "focus": "Consumer, fintech, media, Gen Z brands",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Verity Venture Partners": {
+    "name": "Matt Levin",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Early-stage consumer and retail brands",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Cosmic Venture Partners": {
+    "name": "Alexandra Tynion",
+    "title": "Founder & Managing Partner",
+    "focus": "Early-stage fintech, payments and commerce infrastructure",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Berkeley SkyDeck Fund": {
+    "name": "Brian Bordley",
+    "title": "Partner",
+    "focus": "Early-stage AI/ML, enterprise SaaS, deep tech",
+    "linkedin": "https://www.linkedin.com/in/brian-bordley-26282136/",
+    "twitter_x": ""
+  },
+  "Mendoza Ventures": {
+    "name": "Adrian Mendoza",
+    "title": "Founder & General Partner",
+    "focus": "Early-stage AI, fintech, and cybersecurity",
+    "linkedin": "https://www.linkedin.com/in/adrianmendozavc",
+    "twitter_x": ""
+  },
+  "Kiara Capital": {
+    "name": "Daniel Arippol",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Fintech and innovation across emerging markets (Latin America); private equity and venture capital",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Distributed Ventures": {
+    "name": "Adam Blumencranz",
+    "title": "Partner",
+    "focus": "Early-stage insurtech, fintech, and healthtech in the risk ecosystem",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Comma Capital": {
+    "name": "Adarsh Bhatt",
+    "title": "Co-Founder & General Partner",
+    "focus": "Pre-seed/seed across SaaS, fintech, AI, and developer tools (Forbes 30 Under 30)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Pebblebed": {
+    "name": "Keith Adams",
+    "title": "Founding Partner",
+    "focus": "Foundational infrastructure, developer platforms, and AI systems (former Facebook AI Research, ex-Chief Architect at Slack)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Ripple Ventures": {
+    "name": "Dominic Lau",
+    "title": "Partner",
+    "focus": "Early-stage/inception-stage B2B SaaS and technology",
+    "linkedin": "https://www.linkedin.com/in/dominicyclau",
+    "twitter_x": ""
+  },
+  "BAM Ventures": {
+    "name": "Shamin Rostami Walsh",
+    "title": "Managing Director",
+    "focus": "Early-stage consumer brands, commerce, and consumer technology",
+    "linkedin": "https://www.linkedin.com/in/shamin-walsh-a21a867/",
+    "twitter_x": ""
+  },
+  "Crosscut Ventures": {
+    "name": "Rick Smith",
+    "title": "Co-Founder & Managing Director",
+    "focus": "Seed-stage technology investing in Los Angeles across consumer and enterprise",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Fin Capital": {
+    "name": "Ren Riley",
+    "title": "General Partner",
+    "focus": "B2B fintech software from pre-seed to pre-IPO",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Human Ventures": {
+    "name": "Michael Letta",
+    "title": "General Partner & COO",
+    "focus": "Finance and operations; NYC consumer/B2B startup studio investments",
+    "linkedin": "https://www.linkedin.com/in/michael-letta",
+    "twitter_x": ""
+  },
+  "TinySeed": {
+    "name": "Einar Vollset",
+    "title": "Co-Founder & General Partner",
+    "focus": "B2B SaaS seed investing; capital-efficient bootstrapped SaaS",
+    "linkedin": "https://www.linkedin.com/in/einarvollset/",
+    "twitter_x": ""
+  },
+  "Citi Ventures": {
+    "name": "Andrew Murray",
+    "title": "Managing Director, Venture Investing",
+    "focus": "Fintech, market infrastructure, institutional and digital platforms",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Operator Partners": {
+    "name": "Nat Turner",
+    "title": "General Partner & Co-Founder",
+    "focus": "Operator-led seed/early-stage; commerce, healthcare, B2B software",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Tuesday Capital": {
+    "name": "Ethan Imboden",
+    "title": "Partner",
+    "focus": "Seed-stage; product, design-driven and enterprise/hardware startups",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Firstminute Capital": {
+    "name": "Brent Hoberman",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Seed-stage consumer, commerce and B2B; ex-Lastminute.com founder",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Voyager Capital": {
+    "name": "Diane Fraiman",
+    "title": "Managing Director",
+    "focus": "Enterprise B2B SaaS and cloud software; Pacific Northwest",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "MetaProp": {
+    "name": "Zak Schwarzman",
+    "title": "General Partner",
+    "focus": "Early-stage PropTech / real estate technology; B2B software",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Fusion Fund": {
+    "name": "David Gerster",
+    "title": "Investment Partner",
+    "focus": "Enterprise AI, machine learning and data-driven B2B software",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Cofounders Capital": {
+    "name": "Tim McLoughlin",
+    "title": "Managing Partner",
+    "focus": "Seed-stage B2B software companies in the Southeast",
+    "linkedin": "https://www.linkedin.com/in/mcloughlintimothy/",
+    "twitter_x": ""
+  },
+  "Rev1 Ventures": {
+    "name": "Melinda Gloriosa",
+    "title": "Managing Director, Investment Funds",
+    "focus": "Pre-seed/seed/early-stage enterprise SaaS and AI; sources, negotiates and executes deals",
+    "linkedin": "https://www.linkedin.com/in/melindagloriosa/",
+    "twitter_x": ""
+  },
+  "Kleiner Perkins": {
+    "name": "Mamoon Hamid",
+    "title": "Partner",
+    "focus": "Enterprise software, consumer, fintech; early-stage",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Green Meadow Ventures": {
+    "name": "Daniel Broukhim",
+    "title": "General Partner & Co-Founder",
+    "focus": "Early-stage consumer and commerce (Co-Founder/Co-CEO of FabFitFun)",
+    "linkedin": "https://www.linkedin.com/in/danielbroukhim",
+    "twitter_x": ""
+  },
+  "Capital Factory": {
+    "name": "Lawton Cummings",
+    "title": "General Partner",
+    "focus": "Early-stage Texas tech startups; runs the Fellowship Fund",
+    "linkedin": "https://www.linkedin.com/in/lawtoncummings/",
+    "twitter_x": ""
+  },
+  "Race Capital": {
+    "name": "Chris McCann",
+    "title": "General Partner",
+    "focus": "Seed-stage infrastructure, enterprise and community-driven startups",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Stout Street Capital": {
+    "name": "John Francis",
+    "title": "Co-Founder & General Partner",
+    "focus": "IT/enterprise software, cleantech, HR, healthcare, cloud, deep tech",
+    "linkedin": "https://www.linkedin.com/in/john-francis-stoutstreet/",
+    "twitter_x": ""
+  },
+  "ID Ventures": {
+    "name": "Martin Dober",
+    "title": "SVP, Invest Detroit & Managing Director, ID Ventures",
+    "focus": "Early-stage tech, pre-seed to Series A, B2B software, Great Lakes region",
+    "linkedin": "https://www.linkedin.com/in/dober/",
+    "twitter_x": ""
+  },
+  "Hustle Fund": {
+    "name": "Eric Bahn",
+    "title": "Co-Founder & General Partner",
+    "focus": "Pre-seed/seed software, B2B SaaS, marketplaces, high-velocity founders",
+    "linkedin": "https://www.linkedin.com/in/ericbahn",
+    "twitter_x": "https://twitter.com/ericbahn"
+  },
+  "Chapter One": {
+    "name": "Jamesin Seidel",
+    "title": "General Partner",
+    "focus": "AI, ML, data, infrastructure at pre-seed/seed",
+    "linkedin": "https://www.linkedin.com/in/jamesin-seidel-5325b147/",
+    "twitter_x": "https://x.com/seidtweets"
+  },
+  "AIX Ventures": {
+    "name": "Anthony Goldbloom",
+    "title": "General Partner",
+    "focus": "Early-stage AI/ML; founder of Kaggle",
+    "linkedin": "",
+    "twitter_x": "https://x.com/antgoldbloom"
+  },
+  "Acrew Capital": {
+    "name": "Theresia Gouw",
+    "title": "Co-Founding Managing Partner",
+    "focus": "Enterprise software, security, fintech",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Selva Ventures": {
+    "name": "Madeline Kaplan",
+    "title": "Partner",
+    "focus": "Consumer, beauty, personal care, longevity",
+    "linkedin": "https://www.linkedin.com/in/madeline-kaplan-24605ba4/",
+    "twitter_x": ""
+  },
+  "Nyca Partners": {
+    "name": "Hans Morris",
+    "title": "Founder & Managing Partner",
+    "focus": "Fintech, payments, embedded finance, infrastructure",
+    "linkedin": "https://www.linkedin.com/in/hansmorris",
+    "twitter_x": ""
+  },
+  "Crosslink Capital": {
+    "name": "Eric Chin",
+    "title": "General Partner",
+    "focus": "internet, software, cloud infrastructure, AI, frontier tech, consumer",
+    "linkedin": "https://www.linkedin.com/in/ericchin1/",
+    "twitter_x": ""
+  },
+  "Ulu Ventures": {
+    "name": "Miriam Rivera",
+    "title": "Co-Founder & Managing Director (CEO)",
+    "focus": "enterprise IT, fintech, consumer, health, diverse founders",
+    "linkedin": "https://www.linkedin.com/in/miriamrivera/",
+    "twitter_x": ""
+  },
+  "FinTech Collective": {
+    "name": "Gareth Jones",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "fintech, capital markets, payments, wealth/asset management",
+    "linkedin": "https://www.linkedin.com/in/nycgareth/",
+    "twitter_x": ""
+  },
+  "Core Innovation Capital": {
+    "name": "David Roos",
+    "title": "Partner",
+    "focus": "fintech, healthtech, financial inclusion, payments, lending, regulated markets",
+    "linkedin": "https://www.linkedin.com/in/david-roos-24632457/",
+    "twitter_x": ""
+  },
+  "Fuel Venture Capital": {
+    "name": "Jeff Ransdell",
+    "title": "Founding Partner & Managing Director",
+    "focus": "Fintech, enterprise SaaS, consumer tech, sports/entertainment tech",
+    "linkedin": "https://www.linkedin.com/in/jeffransdell/",
+    "twitter_x": ""
+  },
+  "GingerBread Capital": {
+    "name": "Ita Ekpoudom",
+    "title": "Partner",
+    "focus": "Women-founded high-growth companies, consumer, commerce",
+    "linkedin": "https://www.linkedin.com/in/itaekpoudom/",
+    "twitter_x": ""
+  },
+  "Debut Capital": {
+    "name": "Pilar Johnson",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Early-stage, diverse founders, consumer/commerce, hands-on founder support",
+    "linkedin": "https://www.linkedin.com/in/pilarcjohnson/",
+    "twitter_x": ""
+  },
+  "The House Fund": {
+    "name": "Zachary Hargreaves",
+    "title": "Managing Partner",
+    "focus": "AI, enterprise software, Berkeley-affiliated seed startups",
+    "linkedin": "https://www.linkedin.com/in/zachary-hargreaves-50bb0177/",
+    "twitter_x": ""
+  },
+  "SpringTime Ventures": {
+    "name": "Matt Blomstedt",
+    "title": "Founding & Managing Partner",
+    "focus": "Seed-stage fintech/insurtech, healthcare, logistics/supply chain",
+    "linkedin": "https://www.linkedin.com/in/matt-blomstedt-b2120036/",
+    "twitter_x": ""
+  },
+  "BIP Ventures": {
+    "name": "Paul Iaffaldano",
+    "title": "General Partner",
+    "focus": "B2B software, media tech, tech-enabled marketplaces, healthcare IT",
+    "linkedin": "https://www.linkedin.com/in/pauliaffaldano/",
+    "twitter_x": ""
+  },
+  "Great North Ventures": {
+    "name": "Ryan Weber",
+    "title": "Founding Managing Partner",
+    "focus": "Applied AI, HR/human capital tech, transportation tech, consumer internet, enterprise SaaS",
+    "linkedin": "https://www.linkedin.com/in/ryweber/",
+    "twitter_x": ""
+  },
+  "Able Partners": {
+    "name": "Lisa Blau",
+    "title": "Founding Partner",
+    "focus": "Early-stage consumer, health & wellness, positive-living brands",
+    "linkedin": "https://www.linkedin.com/in/lisa-jacobs-blau-8284133/",
+    "twitter_x": ""
+  },
+  "Vocap Partners": {
+    "name": "Mike Becker",
+    "title": "Managing Partner",
+    "focus": "Early growth-equity B2B software, SaaS, supply chain, healthcare IT",
+    "linkedin": "https://www.linkedin.com/in/mike-becker-8a742a13/",
+    "twitter_x": ""
+  },
+  "Dorm Room Fund": {
+    "name": "Madi Jacox",
+    "title": "Principal",
+    "focus": "Student/pre-seed startups across sectors; early-stage venture",
+    "linkedin": "https://www.linkedin.com/in/madison-jacox/",
+    "twitter_x": ""
+  },
+  "GoAhead Ventures": {
+    "name": "Clancey Stahr",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Early-stage/pre-seed generalist; fast-decision video-pitch model, pre-PMF to growth",
+    "linkedin": "https://www.linkedin.com/in/clanceystahr/",
+    "twitter_x": ""
+  },
+  "Cultivation Capital": {
+    "name": "Brian Matthews",
+    "title": "Co-Founder & General Partner",
+    "focus": "SaaS, sales & CRM, marketing tech, fintech, consumer internet; seed to Series A",
+    "linkedin": "https://www.linkedin.com/in/brian-l-matthews840/",
+    "twitter_x": "https://x.com/bmatthews840"
+  },
+  "Struck Capital": {
+    "name": "Michael Montero",
+    "title": "General Partner & CTO",
+    "focus": "Commerce/consumer tech, marketplaces, applied AI; founder of Resy and CrowdTwist",
+    "linkedin": "https://www.linkedin.com/in/michaelmontero",
+    "twitter_x": ""
+  },
+  "Clocktower Technology Ventures": {
+    "name": "Tyler Hathaway",
+    "title": "Partner",
+    "focus": "Fintech/financial-services innovation venture; Investment Committee member",
+    "linkedin": "https://www.linkedin.com/in/tylerhathaway/",
+    "twitter_x": ""
+  },
+  "Vitalize Ventures": {
+    "name": "Caroline Casson",
+    "title": "Partner",
+    "focus": "Enterprise software, future of work, pre-seed to Series B",
+    "linkedin": "https://www.linkedin.com/in/carolinecasson",
+    "twitter_x": ""
+  },
+  "Notable Capital": {
+    "name": "Jeff Richards",
+    "title": "Managing Partner",
+    "focus": "AI-driven business applications, vertical SaaS, enterprise software, fintech",
+    "linkedin": "https://www.linkedin.com/in/jeffrichards",
+    "twitter_x": ""
+  },
+  "Defy.vc": {
+    "name": "Medha Agarwal",
+    "title": "General Partner",
+    "focus": "Vertical SaaS, fintech, marketplaces, healthcare; inception through Series A",
+    "linkedin": "https://www.linkedin.com/in/medhakagarwal",
+    "twitter_x": ""
+  },
+  "Fintech Ventures Fund": {
+    "name": "Serguei Kouzmine",
+    "title": "Co-Founder & General Partner",
+    "focus": "Fintech, insurtech, financial services technology",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Canapi Ventures": {
+    "name": "Tom Davis",
+    "title": "General Partner",
+    "focus": "Fintech and financial services, growth-stage equity investments",
+    "linkedin": "https://www.linkedin.com/in/tom-davis-14954b3a/",
+    "twitter_x": ""
+  },
+  "Collab Capital": {
+    "name": "Barry Givens",
+    "title": "Managing Partner",
+    "focus": "Early-stage tech, Black-founded companies, shared prosperity",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Amplify LA": {
+    "name": "Oded Noy",
+    "title": "Managing Partner",
+    "focus": "AI, enterprise and consumer tech, pre-seed/seed",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Mercury Fund": {
+    "name": "Aziz Gilani",
+    "title": "Managing Director",
+    "focus": "Enterprise SaaS, cloud, data science",
+    "linkedin": "https://www.linkedin.com/in/texasvc",
+    "twitter_x": ""
+  },
+  "Atlanta Ventures": {
+    "name": "A.T. Gimbel",
+    "title": "Partner",
+    "focus": "B2B SaaS, enterprise software, Southeast seed-stage",
+    "linkedin": "https://www.linkedin.com/in/atgimbel/",
+    "twitter_x": ""
+  },
+  "Flyover Capital": {
+    "name": "Keith Molzer",
+    "title": "Founding Managing Partner",
+    "focus": "B2B SaaS and tech startups outside Silicon Valley",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Story Ventures": {
+    "name": "Brian Yormak",
+    "title": "Co-Founder & General Partner",
+    "focus": "Data, hardware-software integration, mobility, applied AI",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Kitchen Fund": {
+    "name": "Dan Rowe",
+    "title": "Managing Partner",
+    "focus": "Emerging restaurant and food & beverage brands",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Visible Hands": {
+    "name": "Yasmin Cruz Ferrine",
+    "title": "General Partner",
+    "focus": "Pre-seed, overlooked/underrepresented founders",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Red Bear Angels": {
+    "name": "Evan Cagner",
+    "title": "Co-Chairman",
+    "focus": "Cornell-affiliated early-stage angel investing",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Poplar Ventures": {
+    "name": "Christian Miller",
+    "title": "Principal",
+    "focus": "B2B SaaS in Middle America",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Cortical Ventures": {
+    "name": "Igor Taber",
+    "title": "General Partner",
+    "focus": "Applied AI companies",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Companyon Ventures": {
+    "name": "Tom Lazay",
+    "title": "Co-Founder & General Partner",
+    "focus": "B2B SaaS / enterprise software seed",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Ascend.vc": {
+    "name": "Jen Haller",
+    "title": "Partner & Chief of Staff",
+    "focus": "Pre-seed technology investing",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Graham & Walker": {
+    "name": "David Grampa",
+    "title": "Venture Partner",
+    "focus": "Seed-stage startups; founder-turned-angel investor",
+    "linkedin": "https://www.linkedin.com/in/davidgrampa/",
+    "twitter_x": ""
+  },
+  "Maple VC": {
+    "name": "John Edgar",
+    "title": "Partner",
+    "focus": "Early-stage; ex-DigitalOcean founding team, NYC operator/investor",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Cocoa": {
+    "name": "Anthony Danon",
+    "title": "Co-Founder & General Partner",
+    "focus": "Pre-seed/seed; fintech, SaaS, future of work",
+    "linkedin": "https://www.linkedin.com/in/anthony-danon-3409099b/",
+    "twitter_x": ""
+  },
+  "Firebolt Ventures": {
+    "name": "Vineet Buch",
+    "title": "Partner",
+    "focus": "Seed-stage B2B and consumer software; ex-Google/BlueRun Ventures",
+    "linkedin": "https://www.linkedin.com/in/vineetbuch/",
+    "twitter_x": ""
+  },
+  "Financial Venture Studio": {
+    "name": "Cameron Peake",
+    "title": "Partner",
+    "focus": "Pre-seed/seed fintech; ex-founder/CEO of Azlo (now Restive Ventures)",
+    "linkedin": "https://www.linkedin.com/in/cameronpeake/",
+    "twitter_x": ""
+  },
+  "Fiat Ventures": {
+    "name": "Drew Glover",
+    "title": "General Partner",
+    "focus": "Early-stage fintech; growth/GTM, financial access & inclusion",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Collaborative Fund": {
+    "name": "Sophie Bakalar",
+    "title": "Partner",
+    "focus": "Consumer brands (OLIPOP, Daily Harvest), commerce, climate, AI",
+    "linkedin": "https://www.linkedin.com/in/sophiebakalar/",
+    "twitter_x": ""
+  },
+  "Kickstart Fund": {
+    "name": "Dalton Wright",
+    "title": "General Partner",
+    "focus": "Early-stage B2B/SaaS founders in Utah & Mountain West",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Refinery Ventures": {
+    "name": "Peter Schmidt",
+    "title": "Principal",
+    "focus": "Early-scale B2B software investing",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "TechSquare Labs": {
+    "name": "Allen Nance",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Technology startups, SaaS, martech",
+    "linkedin": "https://www.linkedin.com/in/allennance",
+    "twitter_x": ""
+  },
+  "Rocana Venture Partners": {
+    "name": "Gurdeep Prewal",
+    "title": "Co-founder & General Partner",
+    "focus": "Early-stage consumer / CPG (food & beverage, wellness)",
+    "linkedin": "https://www.linkedin.com/in/gurdeepprewal",
+    "twitter_x": ""
+  },
+  "The Council Fund": {
+    "name": "Rachel Tsui",
+    "title": "Partner",
+    "focus": "Healthcare, B2B vertical software",
+    "linkedin": "https://www.linkedin.com/in/racheltsui/",
+    "twitter_x": ""
+  },
+  "RareBreed Ventures": {
+    "name": "Jonathan Kroll",
+    "title": "Venture Partner",
+    "focus": "Pre-seed generalist",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Colle Capital": {
+    "name": "Alessandro Arlotti",
+    "title": "Investor",
+    "focus": "Early-stage tech, generalist",
+    "linkedin": "https://www.linkedin.com/in/alessandro-arlotti/",
+    "twitter_x": ""
+  },
+  "Remarkable Ventures": {
+    "name": "Murat Aktihanoglu",
+    "title": "Co-founder & Managing Partner",
+    "focus": "Early-stage companies transforming large industries",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Outset Capital": {
+    "name": "Kanjun Qiu",
+    "title": "General Partner",
+    "focus": "Early-stage, AI/technical founders",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "1517 Fund": {
+    "name": "Michael Gibson",
+    "title": "Co-Founder & General Partner",
+    "focus": "Pre-seed, hard tech, young/technical founders",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Moxxie Ventures": {
+    "name": "Katie Jacobs Stanton",
+    "title": "Founder & General Partner",
+    "focus": "Early-stage, generalist",
+    "linkedin": "",
+    "twitter_x": "https://x.com/katiestanton"
+  },
+  "Blackhorn Ventures": {
+    "name": "Philip O'Connor",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Industrial resource efficiency, climate/supply chain tech",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Toba Capital": {
+    "name": "Patrick Mathieson",
+    "title": "Partner",
+    "focus": "B2B software, vertical SaaS, SMB/commerce platforms, digital & physical retail",
+    "linkedin": "https://www.linkedin.com/in/patrickmathieson/",
+    "twitter_x": ""
+  },
+  "Tribe Capital": {
+    "name": "Jonathan Hsu",
+    "title": "Co-Founder & Managing Director",
+    "focus": "Data-driven early-stage enterprise software and SaaS investing",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "TQ Ventures": {
+    "name": "Schuster Tanger",
+    "title": "Co-Founder & Partner",
+    "focus": "Seed and Series A investing across enterprise software and consumer",
+    "linkedin": "https://www.linkedin.com/in/schuster-tanger-9a44173a6/",
+    "twitter_x": ""
+  },
+  "Amino Capital": {
+    "name": "Sue Xu",
+    "title": "Managing Partner",
+    "focus": "Early-stage data, AI, and deep-tech investing",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "GreatPoint Ventures": {
+    "name": "Andrew Perlman",
+    "title": "Managing Partner",
+    "focus": "Early-stage enterprise/technology and applied-science investing",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Cleveland Avenue": {
+    "name": "Mingu Lee",
+    "title": "Managing Partner (Cleveland Avenue Technology Investments)",
+    "focus": "AI, digital experience, and disruptive tech platforms across lifestyle industries",
+    "linkedin": "https://www.linkedin.com/in/mingulee",
+    "twitter_x": ""
+  },
+  "Serena Ventures": {
+    "name": "Beth Ferreira",
+    "title": "General Partner",
+    "focus": "Early-stage consumer, commerce, and B2B software (ex-FirstMark, WeWork, Etsy)",
+    "linkedin": "https://www.linkedin.com/in/bethmferreira/",
+    "twitter_x": ""
+  },
+  "Next Frontier Capital": {
+    "name": "Les Craig",
+    "title": "General Partner",
+    "focus": "Enterprise software, deep tech, and applied technology investing",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Operator Collective": {
+    "name": "Haley Brannan",
+    "title": "Partner",
+    "focus": "Early-stage B2B software founders",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Flourish Ventures": {
+    "name": "Arjuna Costa",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Fintech and financial-health investing (emerging markets lead)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Neo": {
+    "name": "Suzanne Xie",
+    "title": "Partner",
+    "focus": "Consumer, fintech, payments (former Stripe payments lead and serial founder)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Moderne Ventures": {
+    "name": "Liza Benson",
+    "title": "Partner",
+    "focus": "Growth-stage B2B software, fintech, real estate/insurance tech",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Supply Chain Ventures": {
+    "name": "Dan Dershem",
+    "title": "Partner",
+    "focus": "Supply chain / logistics software (founder of LeanLogistics, ex-Global CSCO Brambles)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Team8": {
+    "name": "Sarit Firon",
+    "title": "Managing Partner",
+    "focus": "Enterprise/B2B SaaS, data, fintech (leads Team8 Capital)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Coalition Operators": {
+    "name": "Jaclyn Rice Nelson",
+    "title": "Co-Founder & General Partner",
+    "focus": "Applied AI, B2B SaaS (Co-Founder & CEO of Tribe AI)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Fearless Fund": {
+    "name": "William Duckworth",
+    "title": "Principal",
+    "focus": "Deal flow, sourcing, consumer/DTC brands and investor relations",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Cintrifuse Capital": {
+    "name": "Ilana Habib",
+    "title": "Principal, Direct Investments",
+    "focus": "Early-stage VC; former operator/founder, B2B software direct investments",
+    "linkedin": "https://www.linkedin.com/in/ilanahabib/",
+    "twitter_x": ""
+  },
+  "Cortado Ventures": {
+    "name": "Mike Moradi",
+    "title": "General Partner",
+    "focus": "Deep tech, life sciences/nanotech founder-operator; generalist early-stage GP",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Gilgamesh Ventures": {
+    "name": "Miguel Armaza",
+    "title": "Co-Founder & General Partner",
+    "focus": "Seed-stage fintech across the Americas; B2B/financial software",
+    "linkedin": "https://www.linkedin.com/in/armaza",
+    "twitter_x": ""
+  },
+  "Moonfire Ventures": {
+    "name": "Akshat Goenka",
+    "title": "Partner",
+    "focus": "Pre-seed/seed B2B SaaS and applied AI; ex-YC healthtech founder, B2B sales thesis",
+    "linkedin": "https://www.linkedin.com/in/akshat-goenka-44367a17",
+    "twitter_x": ""
+  },
+  "Supernode Ventures": {
+    "name": "Jessica Federer",
+    "title": "Managing Partner",
+    "focus": "Seed-stage; digital health and women's health, ex-Bayer Chief Digital Officer",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Prologis Ventures": {
+    "name": "Charlie Walker",
+    "title": "Vice President, Investments",
+    "focus": "Supply chain / logistics tech, commerce and sustainability; leads NYC investing (ex-SVB)",
+    "linkedin": "https://www.linkedin.com/in/cchwalker/",
+    "twitter_x": ""
+  },
+  "Springbank Collective": {
+    "name": "Courtney Leimkuhler",
+    "title": "Founding/Managing Partner",
+    "focus": "Fintech, future of work, B2B software; ex-CFO of Marsh, ex-NYSE M&A",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Moonshots Capital": {
+    "name": "Craig Cummings",
+    "title": "Co-Founder & General Partner",
+    "focus": "Enterprise/B2B SaaS, cybersecurity, applied AI; veteran-led startups",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Redbud VC": {
+    "name": "Willy Schlacks",
+    "title": "General Partner",
+    "focus": "B2B SaaS and marketplaces; outsider founders (co-founder of EquipmentShare)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Tensility Venture Partners": {
+    "name": "Armando Pauker",
+    "title": "Co-Founder & Managing Director",
+    "focus": "Enterprise B2B SaaS, applied AI, data-driven software",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Serra Ventures": {
+    "name": "Tim Hoerr",
+    "title": "Managing Partner & CEO",
+    "focus": "Early-stage B2B tech, information technology, healthcare/ag-food tech",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Restive Ventures": {
+    "name": "Tyler Griffin",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Fintech and B2B financial software; early-stage founders/operators",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Muse Capital": {
+    "name": "Assia Grazioli-Venier",
+    "title": "Founding Partner",
+    "focus": "Consumer tech, commerce, media/entertainment, women's health",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "PepsiCo Ventures Group": {
+    "name": "Jason Stamm",
+    "title": "Principal, Global Venturing & Investments",
+    "focus": "Consumer/CPG, commerce, emerging brands, early-stage innovation",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Brand Foundry Ventures": {
+    "name": "Brian Spaly",
+    "title": "General Partner",
+    "focus": "Consumer brands, fashion, retail, food & beverage, e-commerce at seed stage; founder of Bonobos and Trunk Club",
+    "linkedin": "",
+    "twitter_x": "https://x.com/brianspaly"
+  },
+  "G2 Venture Partners": {
+    "name": "Brook Porter",
+    "title": "Founding Partner",
+    "focus": "Sustainability, climate and deep tech transforming traditional industries; ex-Kleiner Perkins Green Growth Fund",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Intuit Ventures": {
+    "name": "Selina Troesch",
+    "title": "Principal",
+    "focus": "Fintech, SMB software and B2B SaaS investing",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "CAVU Consumer Partners": {
+    "name": "Brett Thomas",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Better-for-you consumer brands across food & beverage, personal care, and consumer lifestyle",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Westbound Equity Partners": {
+    "name": "Will Bumpus",
+    "title": "Partner",
+    "focus": "Early-stage consumer and tech companies led by underrepresented founders; leads rounds",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Sputnik ATX VC": {
+    "name": "Joe Merrill",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Pre-seed/seed investing in maker-founders with early product and revenue traction",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Sound Ventures": {
+    "name": "Ashton Kutcher",
+    "title": "Co-Founder & General Partner",
+    "focus": "Applied AI, consumer tech, and growth-stage tech (OpenAI, Anthropic, Airbnb, Uber)",
+    "linkedin": "",
+    "twitter_x": "https://x.com/aplusk"
+  },
+  "Firebrand Ventures": {
+    "name": "Chris Marks",
+    "title": "Managing Partner",
+    "focus": "Early-stage B2B SaaS and software; founder of Blue Note Ventures (merged into Firebrand)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Autotech Ventures": {
+    "name": "Quin Garcia",
+    "title": "Founder & Managing Director",
+    "focus": "Mobility, transportation tech, supply chain, marketplaces; leads/sources deals",
+    "linkedin": "https://www.linkedin.com/in/quingarcia",
+    "twitter_x": ""
+  },
+  "Springdale Ventures": {
+    "name": "Dan Graham",
+    "title": "Co-Founder & General Partner",
+    "focus": "Early-stage consumer brands, CPG, e-commerce (BuildASign founder/operator)",
+    "linkedin": "https://www.linkedin.com/in/maharg",
+    "twitter_x": ""
+  },
+  "CircleUp Growth Partners": {
+    "name": "Ben Lee",
+    "title": "Managing Director & General Partner",
+    "focus": "Early-stage consumer brands, data-driven consumer investing (food/bev, personal care, e-commerce)",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "SoGal Ventures": {
+    "name": "Elizabeth Galbut",
+    "title": "Co-Founder & Managing Partner",
+    "focus": "Early-stage consumer, healthcare, future of work; sources/leads deals",
+    "linkedin": "https://www.linkedin.com/in/elizabethgalbut",
+    "twitter_x": ""
+  },
+  "AF Ventures": {
+    "name": "Andrew Fuselier",
+    "title": "Partner",
+    "focus": "Consumer/CPG venture investing — food & beverage, wellness, personal care, e-commerce brands",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Correlation Ventures": {
+    "name": "Trevor Kienzle",
+    "title": "Managing Director & Co-Founder",
+    "focus": "Data-driven co-investment across sectors incl. B2B SaaS, software, consumer",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Rebel Fund": {
+    "name": "Richard Sussman",
+    "title": "Founding Strategic Partner",
+    "focus": "Seed-stage Y Combinator startups; enterprise/B2B SaaS; data-driven investing",
+    "linkedin": "https://www.linkedin.com/in/richardsussman/",
+    "twitter_x": ""
+  },
+  "Compound": {
+    "name": "David Hirsch",
+    "title": "General Partner",
+    "focus": "AI/ML, social commerce, consumer internet, commercialization; ex-Google monetization",
+    "linkedin": "https://www.linkedin.com/in/davidhirsch2/",
+    "twitter_x": ""
+  },
+  "Xoogler Ventures": {
+    "name": "Christopher Fong",
+    "title": "Founder & Co-Founder, Xoogler Ventures",
+    "focus": "Early-stage startups with ex-Google (Xoogler) founders across SaaS and consumer",
+    "linkedin": "https://www.linkedin.com/in/cfong",
+    "twitter_x": ""
+  },
+  "AI Fund": {
+    "name": "Andrew Ng",
+    "title": "Managing General Partner",
+    "focus": "Applied AI venture studio; early-stage AI-native companies",
+    "linkedin": "https://www.linkedin.com/in/andrewyng/",
+    "twitter_x": ""
+  },
+  "Coefficient Capital": {
+    "name": "Andrew Goletka",
+    "title": "Founder & Managing Partner",
+    "focus": "Consumer brands, CPG, and commerce growth investing",
+    "linkedin": "",
+    "twitter_x": ""
+  },
+  "Root Ventures": {
+    "name": "Avidan Ross",
+    "title": "Founder & Managing Partner",
+    "focus": "Deep tech / hard tech seed; developer tools, robotics, infrastructure, industrial software",
+    "linkedin": "https://www.linkedin.com/in/avidanross",
+    "twitter_x": ""
+  }
+}

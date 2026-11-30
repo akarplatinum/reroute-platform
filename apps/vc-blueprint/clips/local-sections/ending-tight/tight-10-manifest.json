@@ -1,0 +1,15 @@
+{
+  "file": "tight-10.mp4",
+  "start_in_ending": 10,
+  "duration_seconds": 10,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "render_seconds": 57.21,
+  "sha256": "10e198d1c45f6890ae8caf777bfb21b345142a75a7c3aaf1db621127bd6a6691",
+  "source": "Original local assets and animation; no provider calls",
+  "voiceover": false,
+  "creative_approval": "pending"
+}

@@ -1,0 +1,11 @@
+[Unit]
+Description=Drain the ReRoute CRM outbox every minute
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=1min
+AccuracySec=15s
+Unit=reroute-mailer.service
+
+[Install]
+WantedBy=timers.target

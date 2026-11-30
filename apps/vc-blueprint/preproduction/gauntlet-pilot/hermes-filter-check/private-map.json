@@ -1,0 +1,28 @@
+{
+  "observed_at": "2026-11-17T07:09:24.452890+00:00",
+  "scope": "static images only; no new video rendered",
+  "sources": {
+    "/tmp/gauntlet-frames/kurzgesagt_frame60.png": "380948faa37d1fa0d41e390d5e2cdadce67a84a1857748820c94d34defd22d57",
+    "/tmp/gauntlet-frames/yours_frame60.png": "89c60c0cdaffe84a453bf5d78e053c5d9bf273ff75f3b3ed7e0e528c70b9aee7"
+  },
+  "settings": {
+    "color": 0.827,
+    "brightness": 1.179,
+    "sharpness": 1.5,
+    "edge_filter": "PIL EDGE_ENHANCE"
+  },
+  "labels": {
+    "A": {
+      "role": "hermes_filter_recipe",
+      "sha256": "9d851f3e47ead9db18266d8e3deb094b269c89f395883ee56a885e4a0ee1e7af"
+    },
+    "B": {
+      "role": "untreated",
+      "sha256": "4f28e0bb0743f08d6688ed0d76ed63e0edad26aaf5f5fd8c01d4a0833d8f1fc1"
+    },
+    "C": {
+      "role": "reference",
+      "sha256": "88974494f72e9ec5fd59fe8cdebe7bc6ef35cde970d16e5fb3814504e28344dd"
+    }
+  }
+}

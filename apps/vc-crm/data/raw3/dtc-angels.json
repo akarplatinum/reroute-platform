@@ -1,0 +1,585 @@
+{
+  "investors": [
+    {
+      "firm": "Andrew Bialecki",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/bialecki",
+      "hq": "Boston, USA",
+      "category": ["Commerce", "E-Commerce", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$25K-$100K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and CEO of Klaviyo, the category-defining email/SMS marketing and customer-data platform for e-commerce brands (IPO'd 2023). Angel-invests in the commerce infrastructure stack he knows intimately, writing $5K-$50K checks into tools that help DTC merchants own their customer relationship. Deeply understands the tension between owned channels and marketplaces — exactly the wedge ReRoute exploits.",
+      "relevant_portfolio": [
+        "Postscript — SMS marketing for Shopify brands, core DTC retention infra",
+        "Nacelle — headless commerce data platform for merchants",
+        "Rally (CartHook) — headless checkout giving merchants control off-marketplace"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Andrew Bialecki",
+        "title": "Co-founder & CEO, Klaviyo",
+        "focus": "E-commerce marketing & data infrastructure",
+        "why_this_partner": "Built the retention layer every DTC brand runs on; understands multichannel revenue capture at a technical level",
+        "linkedin": "https://www.linkedin.com/in/bialecki",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 88,
+      "fit_rationale": "Founder of the most important DTC marketing-data platform; angel portfolio is squarely commerce-infra for merchants. Understands owned-vs-marketplace revenue better than almost any operator.",
+      "source": [
+        "https://signal.nfx.com/investors/andrew-bialecki",
+        "https://startupintros.com/people/andrew-bialecki",
+        "https://www.crunchbase.com/person/andrew-bialecki"
+      ]
+    },
+    {
+      "firm": "Brian Long",
+      "type": "Angel",
+      "website": "https://www.crunchbase.com/person/brian-long-2",
+      "hq": "New York, USA",
+      "category": ["Commerce", "E-Commerce", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$25K-$100K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and CEO of Attentive, the leading SMS marketing platform for consumer brands, and previously founder of TapCommerce (acquired by Twitter for ~$100M). Two-time commerce/retail-tech exit founder who angel-invests in retail and enterprise applications. Fluent in the DTC brand tech stack and marketplace dynamics ReRoute sits inside.",
+      "relevant_portfolio": [
+        "Alloy Automation — e-commerce workflow/automation infrastructure for brands",
+        "RentCheck — proptech, shows breadth beyond commerce"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Brian Long",
+        "title": "Co-founder & CEO, Attentive",
+        "focus": "Retail/commerce marketing infrastructure",
+        "why_this_partner": "Repeat commerce-tech founder who sells B2B SaaS to the exact consumer brands ReRoute targets",
+        "linkedin": "https://www.linkedin.com/in/brianclong/",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 87,
+      "fit_rationale": "Founder of Attentive plus a prior commerce-tech exit; angel checks land in retail/e-commerce automation. Ideal profile for a B2B-SaaS-for-brands seed.",
+      "source": [
+        "https://tracxn.com/d/people/brian-long/__KkNxuadFlONNvEJbUNAQuk4eCqsnlEFBmMBjD-aeMY0",
+        "https://najafi.capital/individual-investor/investment-partner-individual-angel-brian-long-2/",
+        "https://www.crunchbase.com/person/brian-long-2"
+      ]
+    },
+    {
+      "firm": "Satish Kanwar",
+      "type": "Angel",
+      "website": "https://www.goodfuture.com/",
+      "hq": "Toronto, Canada",
+      "category": ["Commerce", "E-Commerce", "Marketplace", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$25K-$250K",
+      "leads_rounds": false,
+      "thesis": "Spent 10 years at Shopify as VP of Product Acceleration, heading strategic acquisitions, investments and partnerships (after Shopify acquired his design studio Jet Cooper). Now invests via family office Good Future with wife Arati Sharma. As deep an understanding of merchant tooling, marketplace dynamics and commerce partnerships as exists — directly relevant to ReRoute's thesis of reclaiming marketplace revenue for brands.",
+      "relevant_portfolio": [
+        "Arrae — DTC wellness/supplements brand",
+        "Formula Fig — consumer beauty/retail brand",
+        "Ada — customer-service automation for commerce",
+        "1Password — enterprise SaaS breadth"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Satish Kanwar",
+        "title": "Co-founder, Good Future (ex-VP Product, Shopify)",
+        "focus": "Commerce platforms, merchant tooling, consumer brands",
+        "why_this_partner": "Ex-Shopify M&A/partnerships leader who understands marketplace-vs-owned commerce and backs consumer brands directly",
+        "linkedin": "https://www.linkedin.com/in/satishkanwar",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 86,
+      "fit_rationale": "Former senior Shopify product/M&A exec now actively angel investing in commerce and consumer brands. Unusually precise fit for marketplace-orchestration software sold to brands.",
+      "source": [
+        "https://betakit.com/long-time-vp-and-product-leader-satish-kanwar-departs-shopify/",
+        "https://pitchbook.com/profiles/investor/110204-47",
+        "https://www.goodfuture.com/"
+      ]
+    },
+    {
+      "firm": "Dave Gilboa",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/davegilboa",
+      "hq": "New York, USA",
+      "category": ["E-Commerce", "Retail", "Consumer"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$25K-$150K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and co-CEO of Warby Parker, one of the defining omnichannel DTC brands (online + 250+ stores + wholesale). Active pre-seed/seed/Series A angel and GP of Good Friends. Has personally lived the challenge of managing a brand across owned, retail and third-party channels — the exact pain ReRoute addresses.",
+      "relevant_portfolio": [
+        "Archive — resale/recommerce platform for brands, adjacent to marketplace revenue capture",
+        "Ten Thousand — performance-apparel DTC brand",
+        "Blank Street — consumer retail",
+        "Arch — commerce tooling"
+      ],
+      "conflicts": ["GP of Good Friends, whose principals Neil Blumenthal & Jeff Raider are separately in the DB"],
+      "best_partner": {
+        "name": "Dave Gilboa",
+        "title": "Co-founder & Co-CEO, Warby Parker",
+        "focus": "Omnichannel consumer brands & commerce",
+        "why_this_partner": "Built and runs a public omnichannel DTC brand; angel-invests across commerce including recommerce",
+        "linkedin": "https://www.linkedin.com/in/davegilboa",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 85,
+      "fit_rationale": "Iconic omnichannel DTC operator and prolific consumer/commerce angel. Archive investment shows appetite for marketplace-revenue-adjacent tooling.",
+      "source": [
+        "https://pitchbook.com/profiles/investor/106443-37",
+        "https://askforfunding.com/investor/dave-gilboa-angel-investor",
+        "https://www.crunchbase.com/person/david-gilboa"
+      ]
+    },
+    {
+      "firm": "Tomer Tagrin",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/tagrin/",
+      "hq": "New York, USA",
+      "category": ["Commerce", "E-Commerce", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$25K-$100K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and CEO of Yotpo, the ~$1.4B e-commerce marketing platform (reviews, loyalty, SMS, UGC) used by tens of thousands of consumer brands. Angel-invests in early-stage software. Runs a business whose customers ARE ReRoute's ICP, giving him both distribution insight and a strong feel for merchant multichannel pain.",
+      "relevant_portfolio": [
+        "Demostack — B2B SaaS demo/GTM tooling",
+        "Early-stage Israeli commerce and SaaS startups"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Tomer Tagrin",
+        "title": "Co-founder & CEO, Yotpo",
+        "focus": "E-commerce marketing infrastructure",
+        "why_this_partner": "Sells B2B SaaS to the same consumer brands ReRoute targets; understands the merchant tech stack end-to-end",
+        "linkedin": "https://www.linkedin.com/in/tagrin/",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 85,
+      "fit_rationale": "Founder of a major e-commerce marketing platform whose customer base overlaps ReRoute's exactly; active early-stage angel.",
+      "source": [
+        "https://www.crunchbase.com/person/tomer-tagrin",
+        "https://www.startuphub.ai/investors/tomer-tagrin/",
+        "https://hanacovc.com/founders/tomer-tagrin/"
+      ]
+    },
+    {
+      "firm": "Nate Checketts",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/natechecketts",
+      "hq": "New Canaan, USA",
+      "category": ["E-Commerce", "Retail", "Consumer"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$10K-$100K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and CEO of Rhone, the performance men's apparel brand selling across DTC, its own retail, Amazon and wholesale. Describes himself as an angel investor in 30+ consumer brands. A hands-on multichannel operator who knows firsthand how third-party channels erode brand economics — a natural believer in ReRoute's pitch.",
+      "relevant_portfolio": [
+        "30+ consumer brands (per public statements)",
+        "Clean Simple Eats — consumer nutrition brand (board member)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Nate Checketts",
+        "title": "Co-founder & CEO, Rhone",
+        "focus": "Consumer/DTC apparel brands",
+        "why_this_partner": "Runs a genuinely omnichannel apparel brand and actively angels dozens of consumer companies",
+        "linkedin": "https://www.linkedin.com/in/natechecketts",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 84,
+      "fit_rationale": "Operating multichannel DTC founder who self-identifies as a 30+ consumer-brand angel; lives the exact Amazon/wholesale channel pain ReRoute solves.",
+      "source": [
+        "https://www.av.vc/blog/entrepreneur-in-the-spotlight-rhone-co-founder-and-ceo-nate-checketts",
+        "https://www.crunchbase.com/person/nate-checketts",
+        "https://natfluence.com/interview/nate-checketts-founder-ceo-rhone/"
+      ]
+    },
+    {
+      "firm": "Romain Lapeyre",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/romainlapeyre/",
+      "hq": "San Francisco, USA",
+      "category": ["Commerce", "E-Commerce", "B2B SaaS", "AI"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$25K-$100K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and CEO of Gorgias, the leading customer-experience/helpdesk platform for e-commerce brands (Series C, $100M+ raised). Angel investor in early-stage companies. Builds and sells B2B SaaS to consumer brands across Shopify and marketplaces — a peer and potential channel partner for ReRoute.",
+      "relevant_portfolio": [
+        "3 early-stage startups (per Crunchbase)",
+        "E-commerce and SaaS founders in his network"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Romain Lapeyre",
+        "title": "Co-founder & CEO, Gorgias",
+        "focus": "E-commerce SaaS, customer experience",
+        "why_this_partner": "Runs a leading commerce-SaaS platform for the same brands ReRoute serves; understands merchant GTM",
+        "linkedin": "https://www.linkedin.com/in/romainlapeyre/",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 83,
+      "fit_rationale": "Founder of a major e-commerce SaaS platform selling to ReRoute's ICP; active early-stage angel with commerce fluency.",
+      "source": [
+        "https://www.crunchbase.com/person/romain-lapeyre",
+        "https://www.linkedin.com/in/romainlapeyre/",
+        "https://golden.com/wiki/Romain_Lapeyre-ZXX4WWP"
+      ]
+    },
+    {
+      "firm": "Craig Miller",
+      "type": "Angel",
+      "website": "https://ca.linkedin.com/in/craigmillertoronto",
+      "hq": "Toronto, Canada",
+      "category": ["Commerce", "E-Commerce", "B2B SaaS", "Marketplace"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$25K-$150K",
+      "leads_rounds": false,
+      "thesis": "Former Chief Product Officer and Chief Marketing Officer of Shopify, where he grew the merchant base from ~15K to over 1M and helped build the modern commerce platform. Post-Shopify he invests his own money and time in early-stage companies, advising via Staircase Ventures. A commerce-platform insider who understands merchant needs and marketplace mechanics.",
+      "relevant_portfolio": [
+        "Early-stage SaaS and small-business tooling companies",
+        "Advisor, Staircase Ventures"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Craig Miller",
+        "title": "Ex-CPO/CMO, Shopify",
+        "focus": "Commerce platforms & merchant tooling",
+        "why_this_partner": "Built Shopify's product and growth engine; unrivaled feel for what merchants and the ecosystem need",
+        "linkedin": "https://www.linkedin.com/in/craigmillertoronto",
+        "twitter_x": "https://x.com/craigmillr"
+      },
+      "other_partners": [],
+      "fit_score": 82,
+      "fit_rationale": "Ex-Shopify CPO/CMO who angel-invests in commerce and merchant tooling; among the most credible commerce-platform operators for a brands-focused seed.",
+      "source": [
+        "https://staircaseventures.com/team/craigmiller/",
+        "https://techcrunch.com/2021/05/13/shopify-helps-customers-build-online-shops-but-its-minting-tech-founders-and-investors-too/",
+        "https://www.crunchbase.com/person/craig-miller"
+      ]
+    },
+    {
+      "firm": "Jordan Gal",
+      "type": "Angel",
+      "website": "https://www.crunchbase.com/person/jordan-gal",
+      "hq": "New York, USA",
+      "category": ["Commerce", "E-Commerce", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$10K-$50K",
+      "leads_rounds": false,
+      "thesis": "Founder of Rally (headless e-commerce checkout) and previously CartHook, a Shopify checkout app that processed nearly $3B in sales before Shopify restricted third-party checkout. Angel investor in e-commerce startups. Uniquely scarred by the platform-vs-merchant control dynamic — precisely the strategic fault line ReRoute operates on.",
+      "relevant_portfolio": [
+        "E-commerce infrastructure and checkout-adjacent startups",
+        "Rally cap table peers in the Shopify ecosystem"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Jordan Gal",
+        "title": "Founder & CEO, Rally (ex-CartHook)",
+        "focus": "E-commerce checkout & merchant control infrastructure",
+        "why_this_partner": "Built two checkout businesses and understands the merchant-vs-platform-vs-marketplace power struggle better than anyone",
+        "linkedin": "https://www.linkedin.com/in/jordangal",
+        "twitter_x": "https://x.com/jordangal"
+      },
+      "other_partners": [],
+      "fit_score": 82,
+      "fit_rationale": "Two-time commerce-checkout founder whose entire worldview centers on merchants reclaiming control from platforms/marketplaces — deeply aligned with ReRoute.",
+      "source": [
+        "https://www.crunchbase.com/person/jordan-gal",
+        "https://sacra.com/research/jordan-gal-rally-switzerland-checkout/",
+        "https://www.prweb.com/releases/rally_raises_6m_in_seed_funding_to_modernize_the_e_commerce_checkout_experience/prweb18287761.htm"
+      ]
+    },
+    {
+      "firm": "Ben Francis",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/ben-francis-gymshark",
+      "hq": "Birmingham, UK",
+      "category": ["E-Commerce", "Retail", "Consumer"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$50K-$500K",
+      "leads_rounds": false,
+      "thesis": "Founder and CEO of Gymshark, the ~$1.4B fitness-apparel brand he bootstrapped and scaled globally across Shopify DTC, Amazon and wholesale. Reported ~$50M personal angel portfolio focused on tech, fitness and lifestyle. A textbook example of a brand that grew across owned and marketplace channels — the operator profile ReRoute wants at the table.",
+      "relevant_portfolio": [
+        "Tech, fitness and lifestyle startups (aggregate ~$50M portfolio)",
+        "UK consumer-brand and commerce founders"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Ben Francis",
+        "title": "Founder & CEO, Gymshark",
+        "focus": "Consumer brands, DTC, fitness/lifestyle",
+        "why_this_partner": "Bootstrapped a $1B+ brand across Shopify, Amazon and wholesale; understands multichannel brand economics firsthand",
+        "linkedin": "https://www.linkedin.com/in/ben-francis-gymshark",
+        "twitter_x": "https://x.com/BenFrancisGS"
+      },
+      "other_partners": [],
+      "fit_score": 81,
+      "fit_rationale": "Bootstrapped omnichannel DTC founder with a large active angel portfolio; embodies the multichannel-brand journey ReRoute serves. Larger checks and UK base slightly lower fit.",
+      "source": [
+        "https://en.wikipedia.org/wiki/Ben_Francis",
+        "https://birminghamjournal.co.uk/ben-francis-net-worth/",
+        "https://www.forbes.com/profile/ben-francis-1/"
+      ]
+    },
+    {
+      "firm": "Ariel Kaye",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/arielkaye",
+      "hq": "Los Angeles, USA",
+      "category": ["E-Commerce", "Retail", "Consumer"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$10K-$50K",
+      "leads_rounds": false,
+      "thesis": "Founder and CEO of Parachute, the DTC home-essentials brand she scaled from Shopify into 20+ retail stores and wholesale. Angel investor in a handful of startups and a frequent voice for female founders. A hands-on omnichannel brand operator who understands how growth across channels complicates brand control.",
+      "relevant_portfolio": [
+        "3 early-stage startups (per Crunchbase/Foundersuite)",
+        "Consumer and DTC founders, often women-led"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Ariel Kaye",
+        "title": "Founder & CEO, Parachute Home",
+        "focus": "DTC consumer & home brands",
+        "why_this_partner": "Scaled a DTC brand into omnichannel retail; understands the operational reality ReRoute's customers face",
+        "linkedin": "https://www.linkedin.com/in/arielkaye",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 80,
+      "fit_rationale": "Omnichannel DTC brand founder and active early-stage angel; strong operator credibility, smaller check size.",
+      "source": [
+        "https://www.crunchbase.com/person/ariel-kaye",
+        "https://foundersuite.com/investors/ariel-kaye",
+        "https://www.linkedin.com/in/arielkaye"
+      ]
+    },
+    {
+      "firm": "Jen Rubio",
+      "type": "Angel",
+      "website": "https://www.crunchbase.com/person/jen-rubio",
+      "hq": "New York, USA",
+      "category": ["E-Commerce", "Retail", "Consumer"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$25K-$100K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and executive chair of Away, the DTC travel brand, and a former Warby Parker and AllSaints leader. Angel investor in ~7 companies with an explicit focus on e-commerce, DTC and consumer internet, and now a GP at Forerunner Ventures. Combines brand-building and investing fluency directly on ReRoute's wavelength.",
+      "relevant_portfolio": [
+        "~7 startups across e-commerce, DTC and consumer internet",
+        "Consumer/DTC founders in the Forerunner and Away network"
+      ],
+      "conflicts": ["GP at Forerunner Ventures, which is separately listed in the DB as a firm"],
+      "best_partner": {
+        "name": "Jen Rubio",
+        "title": "Co-founder & Exec Chair, Away",
+        "focus": "DTC, e-commerce, consumer internet",
+        "why_this_partner": "Built a leading DTC brand and angels specifically in commerce/DTC; also a Forerunner GP for later follow-on",
+        "linkedin": "https://www.linkedin.com/in/jenrubio",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 80,
+      "fit_rationale": "DTC brand founder whose personal angel thesis is explicitly e-commerce/DTC. Forerunner affiliation is a mild overlap but she invests as an individual too.",
+      "source": [
+        "https://www.crunchbase.com/person/jen-rubio",
+        "https://startupintros.com/people/jen-rubio-butterfield",
+        "https://pitchbook.com/profiles/investor/234384-49"
+      ]
+    },
+    {
+      "firm": "Gregg Renfrew",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/greggrenfrew/",
+      "hq": "Los Angeles, USA",
+      "category": ["E-Commerce", "Retail", "Consumer"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$25K-$100K",
+      "leads_rounds": false,
+      "thesis": "Founder and CEO of Beautycounter (built to a $1B valuation, sold to Carlyle, then bought back), pioneering community-commerce and DTC clean beauty. Retail veteran (J.Crew, Bergdorf, Best & Co.) and early investor in consumer/e-commerce startups. Understands multichannel brand distribution and the economics of who captures margin.",
+      "relevant_portfolio": [
+        "Thirteen Lune — e-commerce marketplace for BIPOC-owned beauty brands",
+        "Consumer/beauty and community-commerce startups"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Gregg Renfrew",
+        "title": "Founder & CEO, Beautycounter/Counter",
+        "focus": "DTC consumer brands, community commerce",
+        "why_this_partner": "Built a billion-dollar DTC brand and invests in commerce marketplaces; understands margin capture across channels",
+        "linkedin": "https://www.linkedin.com/in/greggrenfrew/",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 79,
+      "fit_rationale": "Billion-dollar DTC brand founder and consumer/e-commerce angel; Thirteen Lune investment shows marketplace appetite. Beauty-centric focus slightly narrows fit.",
+      "source": [
+        "https://en.wikipedia.org/wiki/Gregg_Renfrew",
+        "https://www.cnbc.com/2024/01/31/beautycounter-founder-sold-the-1-billion-business-and-lost-her-job.html",
+        "https://www.linkedin.com/in/greggrenfrew/"
+      ]
+    },
+    {
+      "firm": "Emily Weiss",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/emily-weiss-49014571/",
+      "hq": "New York, USA",
+      "category": ["E-Commerce", "Retail", "Consumer"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$25K-$100K",
+      "leads_rounds": false,
+      "thesis": "Founder and executive chairwoman of Glossier, the DTC beauty brand she scaled from the Into the Gloss blog to a $1.8B valuation across e-commerce, its own retail and Sephora wholesale. Angel investor in consumer-goods startups, often women-led. A definitive DTC-brand operator who has navigated the owned-vs-wholesale channel trade-off.",
+      "relevant_portfolio": [
+        "Sundays — consumer/wellness brand",
+        "Destree — consumer/fashion brand"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Emily Weiss",
+        "title": "Founder & Exec Chair, Glossier",
+        "focus": "DTC consumer & beauty brands",
+        "why_this_partner": "Built an iconic DTC brand and expanded into retail/wholesale; understands channel strategy and brand equity",
+        "linkedin": "https://www.linkedin.com/in/emily-weiss-49014571/",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 79,
+      "fit_rationale": "Iconic DTC brand founder who angels in consumer goods; strong brand credibility, though portfolio leans consumer-product over commerce-infra.",
+      "source": [
+        "https://en.wikipedia.org/wiki/Emily_Weiss",
+        "https://tracxn.com/d/people/emily-weiss/__e4blfI3yB3cjujzjjMNJUvqDQ8SJOi87CtnMHAQIncE",
+        "https://www.linkedin.com/in/emily-weiss-49014571/"
+      ]
+    },
+    {
+      "firm": "Guillaume Cabane",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/cabane",
+      "hq": "Paris, France",
+      "category": ["E-Commerce", "B2B SaaS", "AI", "Commerce"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$10K-$50K",
+      "leads_rounds": false,
+      "thesis": "Renowned growth operator (ex-VP Growth at Segment, Drift and Gorgias) and co-founder/GP of HyperGrowth Partners, which advises and invests in B2B SaaS including e-commerce tech. Angel investor with a specialty in MarTech and Ecom-Tech GTM. Can meaningfully accelerate ReRoute's growth engine while writing a check.",
+      "relevant_portfolio": [
+        "Gorgias — e-commerce customer experience (advisor/investor)",
+        "Ramp, G2, Airbyte — B2B SaaS GTM breadth"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Guillaume Cabane",
+        "title": "Co-founder & GP, HyperGrowth Partners",
+        "focus": "B2B SaaS & ecom-tech growth",
+        "why_this_partner": "Legendary growth advisor who invests in and scales ecom-tech GTM — value beyond the check for ReRoute",
+        "linkedin": "https://www.linkedin.com/in/cabane",
+        "twitter_x": "https://x.com/guillaumecabane"
+      },
+      "other_partners": [],
+      "fit_score": 79,
+      "fit_rationale": "Ecom-tech growth specialist and active angel whose operating help is directly useful to a B2B-SaaS-for-brands seed. Smaller checks, Europe-based.",
+      "source": [
+        "https://www.hypergrowthpartners.com/partners/guillaume-cabane",
+        "https://www.saastr.com/scalable-low-cost-saas-growth-tactics/",
+        "https://www.linkedin.com/in/cabane"
+      ]
+    },
+    {
+      "firm": "Ryan Breslow",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/ryanbreslow",
+      "hq": "Miami, USA",
+      "category": ["Commerce", "Payments", "E-Commerce", "Fintech"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$25K-$250K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and chairman of Bolt, the one-click checkout company for e-commerce merchants, and a serial founder (Eco, Love, Family fund). Angel investor in fintech and commerce infrastructure. Understands the checkout/payments layer and merchant-vs-platform economics that ReRoute's marketplace-orchestration thesis touches.",
+      "relevant_portfolio": [
+        "Terzo — payment orchestration platform",
+        "Commerce and fintech infrastructure startups"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Ryan Breslow",
+        "title": "Co-founder & Chairman, Bolt",
+        "focus": "Checkout, payments & commerce infrastructure",
+        "why_this_partner": "Built merchant checkout at scale; understands the commerce-infra and merchant-economics landscape",
+        "linkedin": "https://www.linkedin.com/in/ryanbreslow",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 78,
+      "fit_rationale": "Commerce-checkout founder with relevant merchant-economics perspective; angel activity is real but fintech-leaning and lighter, so mid-range fit.",
+      "source": [
+        "https://en.wikipedia.org/wiki/Ryan_Breslow",
+        "https://pitchbook.com/profiles/investor/513415-54",
+        "https://www.crunchbase.com/person/ryan-breslow"
+      ]
+    },
+    {
+      "firm": "Tina Sharkey",
+      "type": "Angel",
+      "website": "https://www.crunchbase.com/person/tina-sharkey",
+      "hq": "San Francisco, USA",
+      "category": ["E-Commerce", "Consumer", "Retail", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$25K-$100K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and former CEO of Brandless (DTC consumer-products company) and former Venture Partner at Sherpa Capital (now Acme). Decades of building consumer brands and communities (iVillage, BabyCenter, AOL) plus active investing in technology-enabled consumer and enterprise startups. Bridges consumer-brand and SaaS worlds relevant to ReRoute.",
+      "relevant_portfolio": [
+        "Technology-enabled consumer and enterprise startups",
+        "Heyday (board), consumer-commerce ventures"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Tina Sharkey",
+        "title": "Co-founder, Brandless (ex-Venture Partner, Sherpa)",
+        "focus": "Consumer brands & tech-enabled commerce",
+        "why_this_partner": "Built DTC consumer businesses and invests across consumer + enterprise; understands brand-meets-software",
+        "linkedin": "https://www.linkedin.com/in/tinasharkey",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 78,
+      "fit_rationale": "Serial DTC/consumer founder and experienced investor spanning consumer and enterprise SaaS; solid operator-angel fit for a brands-focused B2B SaaS.",
+      "source": [
+        "https://en.wikipedia.org/wiki/Tina_Sharkey",
+        "https://www.crunchbase.com/person/tina-sharkey",
+        "https://medium.com/redpoint-ventures/a-conversation-with-tina-sharkey-co-founder-and-ceo-of-brandless-88efdb0abe2b"
+      ]
+    },
+    {
+      "firm": "Payal Kadakia",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/payalkadakia",
+      "hq": "New York, USA",
+      "category": ["Marketplace", "Consumer", "E-Commerce"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$25K-$100K",
+      "leads_rounds": false,
+      "thesis": "Founder and executive chair of ClassPass, the fitness marketplace she built to a $1B valuation (acquired by Mindbody). Angel investor and advisor at Remus Capital. Deep marketplace-dynamics expertise — how supply, demand and take-rates interact — which maps onto ReRoute's core insight about marketplace revenue capture.",
+      "relevant_portfolio": [
+        "Kindred — home-swapping consumer marketplace",
+        "Consumer and marketplace startups (advisor, Remus Capital)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Payal Kadakia",
+        "title": "Founder & Exec Chair, ClassPass",
+        "focus": "Consumer marketplaces",
+        "why_this_partner": "Built a billion-dollar marketplace; understands take-rate and channel economics central to ReRoute",
+        "linkedin": "https://www.linkedin.com/in/payalkadakia",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 74,
+      "fit_rationale": "Marketplace-unicorn founder and active angel with strong marketplace-economics intuition, though her operating background is consumer marketplaces rather than DTC brand ops.",
+      "source": [
+        "https://remuscap.com/team-member/payal-kadakia/",
+        "https://pitchbook.com/profiles/investor/327115-81",
+        "https://www.linkedin.com/in/payalkadakia"
+      ]
+    }
+  ]
+}

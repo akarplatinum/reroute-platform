@@ -1,0 +1,661 @@
+[
+ {
+  "firm": "Frontline Ventures",
+  "type": "VC",
+  "website": "https://frontline.vc",
+  "hq": "Dublin, IE",
+  "category": [
+   "B2B SaaS",
+   "AI",
+   "Generalist"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "Frontline Seed II ~\u20ac70M (2023); first checks \u20ac1.5\u20133M; $200M across seed + growth funds",
+  "leads_rounds": true,
+  "thesis": "Backs European B2B software and AI companies at pre-seed/seed that intend to expand across the Atlantic to the US.",
+  "relevant_portfolio": [
+   "Tines \u2014 B2B security/workflow automation SaaS",
+   "Workvivo \u2014 employee-experience SaaS (acquired by Zoom)",
+   "Evervault \u2014 developer/data-infra SaaS"
+  ],
+  "best_partner": {
+   "name": "Will Prendergast",
+   "title": "Partner (Seed fund)",
+   "focus": "early-stage B2B software",
+   "why_this_partner": "Leads Frontline's seed practice with 25+ B2B software investments; ReRoute's US-facing B2B SaaS-for-brands motion matches his transatlantic thesis",
+   "linkedin": "https://www.linkedin.com/in/willprendergast"
+  },
+  "fit_score": 85,
+  "fit_rationale": "Dedicated B2B-SaaS/AI seed lead whose thesis is helping software companies win the US market ReRoute sells into.",
+  "source": "https://frontline.vc/frontline-seed/"
+ },
+ {
+  "firm": "Floodgate",
+  "type": "VC",
+  "website": "https://www.floodgate.com",
+  "hq": "Menlo Park, CA",
+  "category": [
+   "Generalist",
+   "B2B SaaS",
+   "AI"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "Leads seed; ~$1\u20134M first checks; historically ~$200M+ funds",
+  "leads_rounds": true,
+  "thesis": "Classic 'prime mover' seed fund (Mike Maples Jr., Ann Miura-Ko) backing category-defining startups across enterprise software, marketplaces and applied AI.",
+  "relevant_portfolio": [
+   "Okta \u2014 enterprise identity SaaS (early investor)",
+   "Outreach \u2014 sales-engagement SaaS",
+   "Applied Intuition \u2014 applied-AI software"
+  ],
+  "best_partner": {
+   "name": "Ann Miura-Ko",
+   "title": "Co-Founding Partner",
+   "focus": "enterprise software and applied AI",
+   "why_this_partner": "The firm's enterprise/B2B-leaning founding partner; ReRoute's data-moat + applied-AI-for-brands story fits her prime-mover framework"
+  },
+  "fit_score": 82,
+  "fit_rationale": "Tier-1 generalist seed lead with deep enterprise-SaaS track record and applied-AI appetite.",
+  "source": "https://www.floodgate.com/team"
+ },
+ {
+  "firm": "DNX Ventures",
+  "type": "VC",
+  "website": "https://www.dnx.vc",
+  "hq": "San Mateo, CA",
+  "category": [
+   "B2B SaaS",
+   "Commerce",
+   "AI"
+  ],
+  "stages": [
+   "Seed",
+   "Pre-seed"
+  ],
+  "check_size": "US Fund IV $150M across Core + Seed vehicles (2025); leads ~28% of its rounds",
+  "leads_rounds": true,
+  "thesis": "US\u2013Japan early-stage firm funding category-defining B2B startups explicitly across Enterprise SaaS/Cloud and Retail Tech, plus cybersecurity and deep tech.",
+  "relevant_portfolio": [
+   "Retail Tech + Enterprise SaaS thesis \u2014 DNX names retail technology as a core vertical",
+   "Z\u016bm \u2014 logistics/operations platform"
+  ],
+  "best_partner": {
+   "name": "Q Motiwala",
+   "title": "Managing Partner",
+   "focus": "enterprise SaaS, retail tech, deep tech",
+   "why_this_partner": "Leads DNX's US enterprise/retail-tech investing and has led 77+ rounds; ReRoute's B2B software for retail/marketplace revenue sits in his retail-tech mandate",
+   "linkedin": "https://www.linkedin.com/in/qmotiwala"
+  },
+  "fit_score": 80,
+  "fit_rationale": "One of the few seed funds that names 'Retail Tech' and 'Enterprise SaaS' together as core theses.",
+  "source": "https://www.dnx.vc/usfund/portfolio"
+ },
+ {
+  "firm": "Creandum",
+  "type": "VC",
+  "website": "https://creandum.com",
+  "hq": "Stockholm, SE",
+  "category": [
+   "B2B SaaS",
+   "AI",
+   "Generalist",
+   "Commerce"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "Fund VII \u20ac500M (2024, oversubscribed); seed and Series A checks; SF office for US deals",
+  "leads_rounds": true,
+  "thesis": "Generalist early-stage firm across SaaS, infrastructure, fintech, consumer and commerce, emphasizing AI-powered B2B SaaS; one of few European seed funds with a hands-on SF presence.",
+  "relevant_portfolio": [
+   "Depict.ai \u2014 AI product recommendations for e-commerce brands",
+   "Pleo \u2014 B2B spend-management SaaS",
+   "Lovable \u2014 applied-AI software"
+  ],
+  "best_partner": {
+   "name": "Beata Klein",
+   "title": "Partner",
+   "focus": "AI in B2B SaaS",
+   "why_this_partner": "Vocal on AI-native B2B SaaS; ReRoute's applied-AI software for brand revenue recovery aligns with her efficiency-through-AI focus"
+  },
+  "fit_score": 80,
+  "fit_rationale": "Tier-1 European seed lead explicitly hunting AI-powered B2B SaaS and actively investing in the US.",
+  "source": "https://www.eu.vc/p/firm-of-the-year-finalist-beata-klein"
+ },
+ {
+  "firm": "Tapestry VC",
+  "type": "Micro-VC",
+  "website": "https://tapestry.vc",
+  "hq": "London, UK",
+  "category": [
+   "AI",
+   "B2B SaaS",
+   "Generalist"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "Fund III $80M / \u20ac70M (2026); pre-seed & seed",
+  "leads_rounds": true,
+  "thesis": "Sector-agnostic pre-seed/seed firm (software, AI, cybersecurity, fintech, autonomy) known for backing repeat founders across Europe and North America.",
+  "relevant_portfolio": [
+   "Crossbeam \u2014 B2B partner-ecosystem SaaS",
+   "Fin AI \u2014 applied-AI software",
+   "Relay \u2014 B2B software"
+  ],
+  "best_partner": {
+   "name": "Patrick Murphy",
+   "title": "Founder & General Partner",
+   "focus": "software, AI, repeat founders (US + Europe)",
+   "why_this_partner": "Invested on both sides of the Atlantic for a decade; ReRoute (US B2B SaaS/AI) fits his software+AI transatlantic remit"
+  },
+  "fit_score": 78,
+  "fit_rationale": "Software/AI-focused seed lead that actively backs US B2B SaaS founders.",
+  "source": "https://news.crunchbase.com/venture/80m-repeat-founders-fund-europe-na-tapestry/"
+ },
+ {
+  "firm": "Aleph",
+  "type": "VC",
+  "website": "https://www.aleph.vc",
+  "hq": "Tel Aviv, IL",
+  "category": [
+   "B2B SaaS",
+   "Generalist",
+   "Commerce"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "$850M+ AUM; early-stage (seed/Series A) lead checks",
+  "leads_rounds": true,
+  "thesis": "Early-stage Israeli firm partnering with founders building global software and internet companies, with a strong SMB/vertical SaaS and B2B-payments track record.",
+  "relevant_portfolio": [
+   "Melio \u2014 B2B payments SaaS for SMBs",
+   "HoneyBook \u2014 SMB CRM/ops SaaS",
+   "Bringg \u2014 delivery & fulfillment orchestration SaaS for retailers"
+  ],
+  "best_partner": {
+   "name": "Michael Eisenberg",
+   "title": "Co-Founder & General Partner",
+   "focus": "SMB software, commerce, fintech",
+   "why_this_partner": "Backed SMB/commerce-ops SaaS like Melio, HoneyBook and Bringg \u2014 the 'software that runs a brand's operations' pattern ReRoute embodies"
+  },
+  "fit_score": 77,
+  "fit_rationale": "Seed lead with repeated wins in SMB/commerce-operations SaaS, ReRoute's exact neighborhood.",
+  "source": "https://www.aleph.vc/"
+ },
+ {
+  "firm": "Harrison Metal",
+  "type": "Micro-VC",
+  "website": "https://www.harrisonmetal.com",
+  "hq": "San Francisco, CA",
+  "category": [
+   "B2B SaaS",
+   "Generalist"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "Solo-GP seed fund; small early checks; 100+ investments, ~68 B2B/enterprise",
+  "leads_rounds": true,
+  "thesis": "Michael Dearing's disciplined solo-GP seed fund bringing operating 'management craft' to early B2B and software companies; heavily enterprise-weighted.",
+  "relevant_portfolio": [
+   "AdRoll \u2014 marketing/retargeting SaaS for commerce",
+   "Crowdbotics \u2014 low-code app-development SaaS",
+   "Guidebook \u2014 B2B SaaS platform"
+  ],
+  "best_partner": {
+   "name": "Michael Dearing",
+   "title": "Founder / Solo GP",
+   "focus": "B2B software, operating discipline",
+   "why_this_partner": "Ex-eBay senior exec and Stanford instructor who backs operationally rigorous B2B software founders \u2014 ReRoute's metrics-driven, Seller-Central-grounded pitch suits his lens"
+  },
+  "fit_score": 76,
+  "fit_rationale": "Enterprise-weighted seed lead with an operator's eye for B2B software fundamentals.",
+  "source": "https://signal.nfx.com/investors/michael-dearing"
+ },
+ {
+  "firm": "TLV Partners",
+  "type": "VC",
+  "website": "https://www.tlv.partners",
+  "hq": "Tel Aviv, IL",
+  "category": [
+   "B2B SaaS",
+   "AI",
+   "Generalist"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "$1B+ AUM; Fund IV $220M; leads seed (~$6.5M avg round) and Series A",
+  "leads_rounds": true,
+  "thesis": "Early-stage Israeli/US firm backing seed and Series A B2B software across data, AI, dev tools, cybersecurity and fintech, frequently leading rounds.",
+  "relevant_portfolio": [
+   "Unit \u2014 embedded-finance/banking-as-a-service SaaS",
+   "Firebolt \u2014 cloud data-warehouse SaaS",
+   "Gelt \u2014 AI-driven B2B software"
+  ],
+  "best_partner": {
+   "name": "Rona Segev",
+   "title": "Co-Founder & Managing Partner",
+   "focus": "B2B software, AI, data, dev tools",
+   "why_this_partner": "Leads early-stage B2B software bets and regularly leads rounds; ReRoute's data-moat + applied-AI B2B software fits her wheelhouse",
+   "linkedin": "https://www.linkedin.com/in/ronasegev"
+  },
+  "fit_score": 76,
+  "fit_rationale": "Conviction B2B-SaaS/AI seed lead with $1B+ to deploy and a US footprint.",
+  "source": "https://www.tlv.partners/team/rona-segev/"
+ },
+ {
+  "firm": "BootstrapLabs",
+  "type": "VC",
+  "website": "https://bootstraplabs.com",
+  "hq": "San Francisco, CA",
+  "category": [
+   "AI",
+   "Productivity",
+   "B2B SaaS"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "Applied AI Fund III ~$115M (now an Ares company); seed/early-stage",
+  "leads_rounds": true,
+  "thesis": "One of the first AI-first VC firms, investing exclusively in Applied AI with a core 'Future of Work / Productivity' thesis plus mobility, fintech and infrastructure.",
+  "relevant_portfolio": [
+   "Pryon \u2014 enterprise AI knowledge/productivity SaaS",
+   "Hayden AI \u2014 applied computer-vision platform",
+   "Looq.ai \u2014 applied-AI software"
+  ],
+  "best_partner": {
+   "name": "Benjamin Levy",
+   "title": "Co-Founder & General Partner",
+   "focus": "Applied AI, future of work/productivity",
+   "why_this_partner": "Co-runs an applied-AI-only fund with a productivity thesis; ReRoute is applied AI that recovers revenue/productivity for brands"
+  },
+  "fit_score": 74,
+  "fit_rationale": "Applied-AI-only seed fund whose future-of-work/productivity thesis maps to ReRoute's AI-for-brand-operations product.",
+  "source": "https://bootstraplabs.com/investment-thesis/"
+ },
+ {
+  "firm": "EQT Ventures",
+  "type": "VC",
+  "website": "https://eqtventures.com",
+  "hq": "Stockholm, SE",
+  "category": [
+   "B2B SaaS",
+   "AI",
+   "Commerce",
+   "Generalist"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "Fund III \u20ac1.1B; seed to Series B, \u20ac2\u201350M; SF office",
+  "leads_rounds": true,
+  "thesis": "Large pan-European/US early-stage platform investing across AI, SaaS, fintech, consumer and commerce, with an in-house data engine (Motherbrain).",
+  "relevant_portfolio": [
+   "Standard Cognition \u2014 autonomous/AI retail technology",
+   "Netlify \u2014 developer/web platform SaaS",
+   "Peakon \u2014 B2B people-analytics SaaS"
+  ],
+  "best_partner": {
+   "name": "Alastair Mitchell",
+   "title": "Partner (SF)",
+   "focus": "B2B SaaS, go-to-market",
+   "why_this_partner": "Huddle co-founder turned EQT's SF-based B2B SaaS partner; ReRoute's B2B software scaling motion is his specialty",
+   "linkedin": "https://www.linkedin.com/in/alimitchell"
+  },
+  "fit_score": 73,
+  "fit_rationale": "Well-capitalized early-stage fund with a dedicated SF B2B-SaaS partner and commerce/AI portfolio.",
+  "source": "https://stories.eqtventures.com/articles/2025-in-review"
+ },
+ {
+  "firm": "Foundamental",
+  "type": "VC",
+  "website": "https://www.foundamental.com",
+  "hq": "Berlin, DE",
+  "category": [
+   "Vertical SaaS",
+   "B2B SaaS",
+   "Commerce"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "~$300M+ across funds; leads pre-seed/seed/Series A with $500K\u2013$5M checks; primarily backs US startups",
+  "leads_rounds": true,
+  "thesis": "Global specialist leading pre-seed/seed rounds in vertical SaaS, marketplaces and B2B software for AEC/construction and adjacent physical-industry supply chains.",
+  "relevant_portfolio": [
+   "Kojo \u2014 materials-procurement vertical SaaS",
+   "Graneet \u2014 vertical SaaS for construction",
+   "Sch\u00fcttflix \u2014 B2B marketplace & logistics platform"
+  ],
+  "best_partner": {
+   "name": "Patric Hellermann",
+   "title": "Managing Partner",
+   "focus": "vertical SaaS, B2B marketplaces, supply-chain software",
+   "why_this_partner": "Leads US vertical-SaaS/marketplace deals with $500K\u2013$5M checks; ReRoute is vertical software orchestrating a brand's marketplace supply"
+  },
+  "fit_score": 70,
+  "fit_rationale": "Seed lead specialized in vertical SaaS + marketplaces for physical-goods industries, adjacent to ReRoute's model.",
+  "source": "https://www.foundamental.com/philosophy"
+ },
+ {
+  "firm": "AV8 Ventures",
+  "type": "VC",
+  "website": "https://av8.vc",
+  "hq": "Palo Alto, CA",
+  "category": [
+   "B2B SaaS",
+   "AI",
+   "Generalist"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "~$360M AUM (Allianz-backed); Fund II \u20ac150M; pre-seed to Series A",
+  "leads_rounds": true,
+  "thesis": "Allianz-backed early-stage firm investing in technical-moat companies across enterprise SaaS, data infrastructure, enterprise automation, fintech/insurtech and healthcare.",
+  "relevant_portfolio": [
+   "Cerby \u2014 SaaS identity & access management",
+   "OneModel \u2014 people-analytics data SaaS",
+   "Hydrolix \u2014 enterprise data-platform SaaS"
+  ],
+  "best_partner": {
+   "name": "Shawn Kung",
+   "title": "Partner",
+   "focus": "enterprise software / B2B SaaS scaling",
+   "why_this_partner": "AV8's enterprise-software partner with experience scaling SaaS companies; ReRoute's enterprise B2B software fits his mandate"
+  },
+  "fit_score": 70,
+  "fit_rationale": "Enterprise-SaaS-focused seed/Series A investor that leads and prioritizes technical moats (ReRoute's offer-snapshot data moat).",
+  "source": "https://av8.vc/our-portfolio/"
+ },
+ {
+  "firm": "Union Square Ventures",
+  "type": "VC",
+  "website": "https://www.usv.com",
+  "hq": "New York, NY",
+  "category": [
+   "Generalist",
+   "B2B SaaS",
+   "Commerce"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "Thesis-driven small partnership; leads seed & Series A",
+  "leads_rounds": true,
+  "thesis": "Small, thesis-driven NYC partnership investing in companies that 'invent new forms of opportunity,' with a deep enterprise-software and commerce history (an early Shopify backer).",
+  "relevant_portfolio": [
+   "Shopify \u2014 commerce platform (early investor; ReRoute serves Shopify-scale brands)",
+   "Twilio \u2014 communications API/SaaS",
+   "MongoDB \u2014 enterprise data platform"
+  ],
+  "best_partner": {
+   "name": "Rebecca Kaden",
+   "title": "Managing Partner",
+   "focus": "consumer, commerce enablement, marketplaces",
+   "why_this_partner": "Leads USV's consumer/commerce practice; ReRoute's recover-revenue-from-resellers story fits her commerce-enablement lens and USV's Shopify heritage"
+  },
+  "fit_score": 70,
+  "fit_rationale": "Tier-1 generalist seed lead with landmark commerce (Shopify) and enterprise-SaaS wins.",
+  "source": "https://www.usv.com/about/"
+ },
+ {
+  "firm": "Playfair Capital",
+  "type": "Micro-VC",
+  "website": "https://playfair.vc",
+  "hq": "London, UK",
+  "category": [
+   "B2B SaaS",
+   "AI",
+   "Generalist"
+  ],
+  "stages": [
+   "Pre-seed"
+  ],
+  "check_size": "Fund III \u00a357M; high-conviction pre-seed, \u00a3100k\u2013\u00a31.5M (avg ~\u00a3750k), ~6 deals/yr",
+  "leads_rounds": true,
+  "thesis": "High-conviction, low-volume generalist pre-seed fund explicitly covering B2B SaaS and applied AI (plus healthtech and marketplaces).",
+  "relevant_portfolio": [
+   "StackOne \u2014 B2B SaaS integrations/API platform",
+   "Thought Machine \u2014 enterprise banking software",
+   "Orca AI \u2014 applied-AI software"
+  ],
+  "best_partner": {
+   "name": "Henrik Wetter Sanchez",
+   "title": "Partner",
+   "focus": "B2B SaaS and applied AI at pre-seed",
+   "why_this_partner": "Leads Playfair's B2B SaaS/applied-AI investing; ReRoute matches the fund's pre-seed sweet spot"
+  },
+  "fit_score": 68,
+  "fit_rationale": "Names B2B SaaS + applied AI as core, leads pre-seed \u2014 a clean thesis fit, though checks skew early.",
+  "source": "https://playfair.vc/"
+ },
+ {
+  "firm": "MMC Ventures",
+  "type": "VC",
+  "website": "https://mmc.vc",
+  "hq": "London, UK",
+  "category": [
+   "AI",
+   "B2B SaaS",
+   "Vertical SaaS"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "Research-led AI/data fund; seed and Series A; first cheques up to \u00a310M",
+  "leads_rounds": true,
+  "thesis": "Research-led venture firm concentrating on early-stage enterprise AI and data companies, and a prolific publisher on agentic AI in the enterprise.",
+  "relevant_portfolio": [
+   "Peak \u2014 AI decision-intelligence software for retailers/consumer brands",
+   "Signal AI \u2014 AI media/market-intelligence SaaS",
+   "Cloudsmith \u2014 software pipeline-management SaaS"
+  ],
+  "best_partner": {
+   "name": "Simon Menashy",
+   "title": "General Partner",
+   "focus": "enterprise AI and B2B SaaS",
+   "why_this_partner": "Backs enterprise AI/SaaS applications; ReRoute's applied-AI software for brand revenue fits MMC's enterprise-AI thesis (echoing their Peak-for-retail bet)"
+  },
+  "fit_score": 68,
+  "fit_rationale": "Enterprise-AI seed lead with a direct precedent (Peak) of AI decision-software for consumer brands/retail.",
+  "source": "https://mmc.vc/about-us/"
+ },
+ {
+  "firm": "Amplo",
+  "type": "VC",
+  "website": "https://www.amplovc.com",
+  "hq": "New York, NY",
+  "category": [
+   "AI",
+   "B2B SaaS",
+   "Generalist"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "$500K\u2013$5M seed/early checks; venture arm of Collective Global (~$1B+ AUM platform)",
+  "leads_rounds": true,
+  "thesis": "Global early-stage firm (founded by ex-NEA partner Sheel Tyle) investing in AI, fintech, software and mission-driven companies at seed.",
+  "relevant_portfolio": [
+   "Intercom \u2014 customer-engagement B2B SaaS",
+   "Robinhood \u2014 consumer fintech",
+   "BharatPe \u2014 commerce/fintech infrastructure"
+  ],
+  "best_partner": {
+   "name": "Sheel Tyle",
+   "title": "Founder & CEO",
+   "focus": "AI and software at seed/early stage",
+   "why_this_partner": "Ex-NEA partner who leads Amplo's AI/software investing; ReRoute's applied-AI B2B software matches his seed AI/SaaS focus"
+  },
+  "fit_score": 68,
+  "fit_rationale": "Seed-stage AI/software investor (with B2B SaaS wins like Intercom) that leads early rounds.",
+  "source": "https://www.amplovc.com/"
+ },
+ {
+  "firm": "PivotNorth Capital",
+  "type": "Micro-VC",
+  "website": "https://pivotnorth.com",
+  "hq": "Palo Alto, CA",
+  "category": [
+   "B2B SaaS",
+   "Generalist"
+  ],
+  "stages": [
+   "Pre-seed",
+   "Seed"
+  ],
+  "check_size": "Solo-GP fund; leads seed & Series A with $100K\u2013$3M checks",
+  "leads_rounds": true,
+  "thesis": "Tim Connors' (ex-Sequoia, ex-USVP) generalist seed fund leading rounds in computer-science-driven and 'enabling technology' startups.",
+  "relevant_portfolio": [
+   "Looker \u2014 BI/analytics enterprise SaaS",
+   "Chime \u2014 consumer fintech",
+   "Zipline \u2014 logistics/operations technology"
+  ],
+  "best_partner": {
+   "name": "Tim Connors",
+   "title": "Founder & Managing Partner",
+   "focus": "enterprise software / enabling technologies",
+   "why_this_partner": "Ex-Sequoia/USVP seed investor who leads rounds in software companies solving enabling-technology problems \u2014 a match for ReRoute's brand-revenue infrastructure"
+  },
+  "fit_score": 67,
+  "fit_rationale": "Experienced generalist seed lead with a solid enterprise-software track record.",
+  "source": "https://pivotnorth.com/"
+ },
+ {
+  "firm": "Earlybird Venture Capital",
+  "type": "VC",
+  "website": "https://earlybird.com",
+  "hq": "Berlin, DE",
+  "category": [
+   "B2B SaaS",
+   "AI",
+   "Generalist"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "\u20ac2B+ AUM; Digital West fund leads seed and Series A in enterprise software/AI",
+  "leads_rounds": true,
+  "thesis": "Long-established European firm whose Digital West fund targets enterprise software, B2B SaaS and AI at seed/Series A.",
+  "relevant_portfolio": [
+   "UiPath \u2014 enterprise automation/RPA SaaS (early investor)",
+   "Snyk \u2014 developer-security SaaS",
+   "Aircall \u2014 B2B communications SaaS"
+  ],
+  "best_partner": {
+   "name": "Andre Retterath",
+   "title": "Partner",
+   "focus": "data/AI-driven B2B software",
+   "why_this_partner": "Thesis-driven, data-native partner; ReRoute's data-moat + applied-AI B2B software aligns with his enterprise-software focus"
+  },
+  "fit_score": 66,
+  "fit_rationale": "Enterprise-software/AI seed lead, though its center of gravity is European companies.",
+  "source": "https://earlybird.com"
+ },
+ {
+  "firm": "HV Capital",
+  "type": "VC",
+  "website": "https://www.hvcapital.com",
+  "hq": "Munich, DE",
+  "category": [
+   "Generalist",
+   "B2B SaaS",
+   "Commerce"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "\u20ac2.8B AUM; leads seed & Series A with \u20ac500K\u2013\u20ac10M checks",
+  "leads_rounds": true,
+  "thesis": "Large German generalist firm leading seed and Series A across software, SaaS, commerce, logistics and AI.",
+  "relevant_portfolio": [
+   "Choco \u2014 B2B supply-chain/ordering SaaS for food commerce",
+   "SumUp \u2014 commerce payments platform",
+   "Enpal \u2014 vertical operations platform"
+  ],
+  "best_partner": {
+   "name": "Barbod Namini",
+   "title": "Partner",
+   "focus": "software, commerce and consumer platforms",
+   "why_this_partner": "Covers software/commerce; ReRoute's commerce-operations B2B SaaS fits HV's SaaS/commerce mandate"
+  },
+  "fit_score": 66,
+  "fit_rationale": "Well-capitalized generalist seed lead with commerce/B2B-SaaS depth, though Europe-weighted.",
+  "source": "https://www.hvcapital.com/approach"
+ },
+ {
+  "firm": "Hetz Ventures",
+  "type": "VC",
+  "website": "https://www.hetz.vc",
+  "hq": "Tel Aviv, IL",
+  "category": [
+   "AI",
+   "B2B SaaS",
+   "Generalist"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "Fund IV $140M (2026); leads seed rounds in Israeli B2B/AI startups",
+  "leads_rounds": true,
+  "thesis": "High-conviction Israeli seed fund leading early rounds in B2B software, AI/data and cybersecurity.",
+  "relevant_portfolio": [
+   "Data/AI B2B portfolio \u2014 34+ enterprise companies with a data & AI concentration",
+   "Snowflake/Databricks partner programs signaling a data-platform-native B2B thesis"
+  ],
+  "best_partner": {
+   "name": "Judah Taub",
+   "title": "Managing Partner & Co-Founder",
+   "focus": "AI, data and enterprise software",
+   "why_this_partner": "Leads Hetz's AI/data B2B investing; ReRoute's data-moat + applied-AI positioning fits his lens"
+  },
+  "fit_score": 65,
+  "fit_rationale": "Data/AI-native B2B seed lead; strong on applied AI, lighter on commerce.",
+  "source": "https://www.hetz.vc/news/a-look-back-at-2025-with-hetz-ventures"
+ },
+ {
+  "firm": "DCVC",
+  "type": "VC",
+  "website": "https://www.dcvc.com",
+  "hq": "Palo Alto, CA",
+  "category": [
+   "AI",
+   "B2B SaaS",
+   "Generalist"
+  ],
+  "stages": [
+   "Seed"
+  ],
+  "check_size": "~$1B raised recently; leads seed and Series A",
+  "leads_rounds": true,
+  "thesis": "Palo Alto firm (formerly Data Collective) backing companies that use AI, deep compute and data to transform large industries; data-moat orientation.",
+  "relevant_portfolio": [
+   "AI-and-data thesis \u2014 funds companies whose defensibility is a proprietary data advantage, matching ReRoute's offer-snapshot data moat",
+   "Enterprise/industrial AI software portfolio across large legacy sectors"
+  ],
+  "best_partner": {
+   "name": "Matt Ocko",
+   "title": "Co-Managing Partner",
+   "focus": "AI/data-driven enterprise software",
+   "why_this_partner": "Long-time enterprise/AI investor focused on data-advantaged companies transforming big industries \u2014 ReRoute applies AI + a data moat to the marketplace reselling problem"
+  },
+  "fit_score": 66,
+  "fit_rationale": "Applied-AI/data seed lead whose 'AI-to-transform-industries + data moat' thesis loosely fits ReRoute, though it leans deep tech.",
+  "source": "https://www.dcvc.com/about/"
+ }
+]

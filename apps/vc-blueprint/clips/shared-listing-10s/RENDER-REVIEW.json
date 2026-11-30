@@ -1,0 +1,33 @@
+{
+  "status": "first_render_ready",
+  "reviewed_at": "2026-11-14T04:42:50.726729+00:00",
+  "model": "seedance_2_5",
+  "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Eas6bSh0MEyVFxknDmqpBOgKLJ/hf_20261114_043533_958b21be-fb7d-4ff9-9800-dc3cfb947fe7.mp4",
+  "source_duration_seconds": 10.041667,
+  "delivery_file": "render-final.mp4",
+  "delivery_duration_seconds": 10,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "audio": "none",
+  "verified_media_inputs": {
+    "images": 4,
+    "actual_video_reference": true
+  },
+  "quoted_credits": 160,
+  "observed": [
+    "five final sellers",
+    "single product-page setting",
+    "eye closeups",
+    "split-panel standoff",
+    "opposed eye directions",
+    "return wide"
+  ],
+  "limitations": [
+    "Silent production plate; narration and sound design not added.",
+    "First generative pass; exact individual cut timing is not asserted as frame-for-frame storyboard fidelity."
+  ],
+  "delivery_note": "Stream-copy trim preserves original encoded frames."
+}

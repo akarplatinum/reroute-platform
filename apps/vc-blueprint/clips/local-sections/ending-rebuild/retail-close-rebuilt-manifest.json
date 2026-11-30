@@ -1,0 +1,15 @@
+{
+  "file": "retail-close-rebuilt.mp4",
+  "start_in_ending": 30,
+  "duration_seconds": 20,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "render_seconds": 59.0,
+  "sha256": "fe167681f784bc48e4984066a00ee9a116842f29a49fa71a0209fee3c2c26b2b",
+  "source": "Original local assets and animation; no provider calls",
+  "voiceover": false,
+  "creative_approval": "pending"
+}

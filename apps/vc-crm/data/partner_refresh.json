@@ -1,0 +1,31 @@
+{
+ "ran_at": "2026-08-11T02:11:45.215Z",
+ "moved": [],
+ "failed": [
+  {
+   "firm": "Primary Venture Partners",
+   "name": "Ben Sun",
+   "why": "blocked (999)"
+  },
+  {
+   "firm": "Precursor Ventures",
+   "name": "Charles Hudson",
+   "why": "blocked (999)"
+  },
+  {
+   "firm": "Sophia Amoruso",
+   "name": "Sophia Amoruso",
+   "why": "blocked (999)"
+  },
+  {
+   "firm": "Work-Bench",
+   "name": "Jessica Lin",
+   "why": "blocked (999)"
+  },
+  {
+   "firm": "Base10 Partners",
+   "name": "Adeyemi Ajao",
+   "why": "blocked (999)"
+  }
+ ]
+}

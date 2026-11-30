@@ -1,0 +1,736 @@
+[
+  {
+    "firm": "Founder Collective",
+    "type": "VC",
+    "website": "https://foundercollective.com",
+    "hq": "Cambridge, MA / New York, NY",
+    "category": ["Generalist", "Marketplace", "E-Commerce", "B2B SaaS", "Commerce"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$250K-$2M initial, sweet spot ~$1M; can anchor a $2.5M round",
+    "leads_rounds": true,
+    "thesis": "Anti-thematic seed/pre-seed fund backing capital-efficient founders from idea to IPO, keeping funds small to stay founder-aligned.",
+    "relevant_portfolio": [
+      "Coupang — e-commerce/marketplace giant, Frankel's flagship marketplace win",
+      "Riskified — B2B commerce SaaS protecting merchant revenue on sales channels, close analog to a software layer that protects brand revenue",
+      "PillPack — seed-to-Amazon exit, direct Amazon-ecosystem pedigree"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "David Frankel",
+      "title": "Managing Partner",
+      "focus": "Marketplaces, e-commerce, commerce infrastructure",
+      "why_this_partner": "Led Coupang, PillPack (Amazon exit), Riskified and SeatGeek — near-perfect overlap with marketplace/commerce-for-brands; #2 on Forbes 2025 Midas Seed List.",
+      "linkedin": "https://www.linkedin.com/in/davidafrankel1/",
+      "twitter_x": ""
+    },
+    "other_partners": [
+      {"name": "Micah Rosenbloom", "title": "Managing Partner", "focus": "B2B SaaS / enterprise (Verkada, Tropic); leads NYC"},
+      {"name": "Amanda Herson", "title": "General Partner", "focus": "Generalist seed, Boston"}
+    ],
+    "fit_score": 91,
+    "fit_rationale": "Strongest thematic match of the set: a managing partner with a direct marketplace/commerce operator track record, active pre-seed/seed leads, comfortable anchoring a $2.5M round, no conflicts.",
+    "source": "foundercollective.com; Forbes 2025 Midas Seed List; portfolio pages"
+  },
+  {
+    "firm": "First Round Capital",
+    "type": "VC",
+    "website": "https://firstround.com",
+    "hq": "San Francisco, CA",
+    "category": ["Generalist", "B2B SaaS", "Commerce", "Logistics", "Supply Chain"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "~$500K-$10M, avg initial ~$3.5M (third-party figures)",
+    "leads_rounds": true,
+    "thesis": "Back founders at the very first stage who have a contrarian insight into a large market, with hands-on company building.",
+    "relevant_portfolio": [
+      "Flexport — B2B logistics/supply-chain infrastructure",
+      "Anvyl — supply-chain/production SaaS for consumer brands, directly adjacent buyer to ReRoute",
+      "Caper (acq. Instacart) — commerce tech between brands and point of sale"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Hayley Barna",
+      "title": "Partner",
+      "focus": "Consumer + B2B commerce / supply-chain founders",
+      "why_this_partner": "Co-founded and scaled Birchbox (operator empathy for the brand side) and led Anvyl and Caper — exactly ReRoute's brand-commerce/supply-chain wedge; runs the NY office.",
+      "linkedin": "https://www.linkedin.com/in/hbarna/",
+      "twitter_x": "https://x.com/hayleybay"
+    },
+    "other_partners": [
+      {"name": "Bill Trenchard", "title": "Partner", "focus": "B2B/marketplace/infra (Flexport, Looker, Verkada)"},
+      {"name": "Todd Jackson", "title": "Partner", "focus": "Product-led B2B SaaS"}
+    ],
+    "fit_score": 90,
+    "fit_rationale": "Tier-1 seed lead that can fill the full $2.5M round; Barna offers rare brand-commerce operator empathy plus supply-chain portfolio adjacency.",
+    "source": "firstround.com; portfolio pages; third-party check-size aggregators"
+  },
+  {
+    "firm": "NFX",
+    "type": "VC",
+    "website": "https://www.nfx.com",
+    "hq": "San Francisco / Palo Alto, CA",
+    "category": ["Generalist", "Marketplace", "E-Commerce", "B2B SaaS", "Fintech"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "~$1M-$2M pre-seed, ~$2M-$5M seed (approximate)",
+    "leads_rounds": true,
+    "thesis": "Network effects are tech's most durable moat; NFX backs founders who engineer them early to build category-defining companies.",
+    "relevant_portfolio": [
+      "Global-e — cross-border DTC enablement for brands, closest neighbor to ReRoute's thesis",
+      "DoorDash — marketplace/logistics network-effects flagship",
+      "Poshmark — social commerce marketplace"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "James Currier",
+      "title": "Managing Partner",
+      "focus": "Marketplaces, network effects, GenAI, fintech",
+      "why_this_partner": "NFX's marketplace thought leader (authored the Marketplace Scorecard and '24 Ways B2B Marketplaces Win'); early angel in DoorDash/Lyft/Poshmark — the exact lens for a marketplace-orchestration pitch.",
+      "linkedin": "https://www.linkedin.com/in/jamescurrier",
+      "twitter_x": "https://x.com/jamescurrier"
+    },
+    "other_partners": [
+      {"name": "Pete Flint", "title": "General Partner", "focus": "Consumer, marketplaces, proptech (Trulia founder)"},
+      {"name": "Gigi Levy-Weiss", "title": "General Partner", "focus": "Consumer, gaming, marketplaces (Israel)"}
+    ],
+    "fit_score": 88,
+    "fit_rationale": "Strongest thematic fit for a marketplace-orchestration framing; leads seed, Global-e is a direct portfolio adjacency. Confirm current active fund size before outreach.",
+    "source": "nfx.com; portfolio pages"
+  },
+  {
+    "firm": "Bain Capital Ventures",
+    "type": "VC",
+    "website": "https://baincapitalventures.com",
+    "hq": "New York, NY",
+    "category": ["Generalist", "Commerce", "E-Commerce", "B2B SaaS", "AI", "Fintech"],
+    "stages": ["Seed"],
+    "check_size": "~$1M-$5M initial at seed (reserves ~50%)",
+    "leads_rounds": true,
+    "thesis": "Multi-stage platform investing seed-to-growth across AI Apps, AI Infra, Commerce, Fintech, Healthcare, Industrials and Security, with hands-on operator support.",
+    "relevant_portfolio": [
+      "Mirakl — marketplace-OS software letting brands/retailers run third-party marketplaces (adjacent, not competitor)",
+      "Attentive — martech for e-commerce brands",
+      "ShipBob — e-commerce fulfillment/logistics"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Scott Friend",
+      "title": "Partner",
+      "focus": "Commerce & AI Apps; retail, martech, application software",
+      "why_this_partner": "BCV's clearest commerce lead and an ex-commerce-tech founder (ProfitLogic to Oracle); does seed commerce deals and sits on Mirakl/Attentive/FERMAT/Archive boards.",
+      "linkedin": "https://www.linkedin.com/in/scottcfriend",
+      "twitter_x": "https://x.com/sfriend37"
+    },
+    "other_partners": [
+      {"name": "Christina Melas-Kyriazi", "title": "Partner", "focus": "Early-stage commerce & AI apps (Bay Area)"},
+      {"name": "Ajay Agarwal", "title": "Partner", "focus": "Early B2B SaaS, modern sales/marketing stack, PLG"}
+    ],
+    "fit_score": 88,
+    "fit_rationale": "Explicit Commerce practice with a dedicated commerce partner who leads seed rounds; Mirakl/Attentive show deep marketplace-and-brand fluency.",
+    "source": "baincapitalventures.com; portfolio pages"
+  },
+  {
+    "firm": "Lerer Hippeau",
+    "type": "VC",
+    "website": "https://www.lererhippeau.com",
+    "hq": "New York, NY",
+    "category": ["Generalist", "E-Commerce", "Commerce", "Consumer", "B2B SaaS", "Retail"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "~$300K-$1M, can stretch to ~$3M (third-party figures)",
+    "leads_rounds": true,
+    "thesis": "Finding founders before they're famous — NYC generalist backing early-stage consumer and enterprise roughly 50/50, with deep commerce/marketplace/DTC history.",
+    "relevant_portfolio": [
+      "Augmodo — AI platform for retail/commerce",
+      "Warby Parker / Allbirds / Casper — DTC brands with marketplace exposure (LH published 'Why every new consumer brand needs an Amazon strategy')",
+      "ZenBusiness — B2B SaaS for SMBs"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Isabelle Phelps",
+      "title": "Partner",
+      "focus": "E-commerce, enterprise/B2B, media, consumer internet at seed/Series A",
+      "why_this_partner": "Her stated focus spans exactly ReRoute's e-commerce-meets-B2B-SaaS intersection; seed sweet spot ~$2M.",
+      "linkedin": "https://www.linkedin.com/in/isabellephelps",
+      "twitter_x": "https://x.com/isabellevop"
+    },
+    "other_partners": [
+      {"name": "Graham Brown", "title": "Managing Partner", "focus": "Early-stage generalist"},
+      {"name": "Andrea Hippeau", "title": "Partner", "focus": "Early-stage generalist"}
+    ],
+    "fit_score": 85,
+    "fit_rationale": "NYC seed lead with published Amazon-for-brands POV and a partner focused on e-commerce plus B2B; verify @isabellevop before outreach.",
+    "source": "lererhippeau.com; portfolio pages; LH blog"
+  },
+  {
+    "firm": "Greylock",
+    "type": "VC",
+    "website": "https://greylock.com",
+    "hq": "Menlo Park, CA",
+    "category": ["Generalist", "Commerce", "E-Commerce", "Marketplace", "B2B SaaS", "AI"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$2M-$20M day-one checks, median ~$3.5M; a $2.5M seed is in range",
+    "leads_rounds": true,
+    "thesis": "Backs exceptional founders from day one as the first institutional partner to AI-first consumer and enterprise companies.",
+    "relevant_portfolio": [
+      "Postscript — e-commerce SMS marketing for Shopify brands, B2B SaaS sold to consumer brands",
+      "Novi / Inventa — B2B marketplaces connecting brands with suppliers/retailers",
+      "Highstock — platform for brands to move unsold inventory to vetted wholesale buyers, brand-side channel tooling"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Mike Duboe",
+      "title": "General Partner",
+      "focus": "Commerce infrastructure (Shopify ecosystem), verticalized B2B marketplaces, consumer/SaaS/fintech",
+      "why_this_partner": "Greylock's designated commerce lead and ex-head of growth at Stitch Fix; clearest thesis fit for 'marketplace orchestration for brands', invests at seed.",
+      "linkedin": "https://www.linkedin.com/in/mikeduboe",
+      "twitter_x": "https://x.com/mduboe"
+    },
+    "other_partners": [
+      {"name": "Saam Motamedi", "title": "General Partner", "focus": "Enterprise software, AI, data infra, security at seed"},
+      {"name": "Seth Rosenberg", "title": "General Partner", "focus": "Fintech/AI SaaS, seed-Series B (NY)"}
+    ],
+    "fit_score": 87,
+    "fit_rationale": "Tier-1 day-one seed lead with a dedicated commerce GP whose Shopify-ecosystem and brand-channel portfolio maps directly onto ReRoute. Do not route to Sarah Guo (departed 2022).",
+    "source": "greylock.com; vcsheet/Crunchbase; portfolio via aggregators"
+  },
+  {
+    "firm": "Bessemer Venture Partners",
+    "type": "VC",
+    "website": "https://www.bvp.com",
+    "hq": "San Francisco, CA",
+    "category": ["Generalist", "B2B SaaS", "Marketplace", "Commerce", "Supply Chain", "Logistics"],
+    "stages": ["Seed"],
+    "check_size": "Not published; est. ~$1M-$5M lead at seed",
+    "leads_rounds": true,
+    "thesis": "Backs conviction-driven, roadmap-thesis founders building category-defining companies, with deep strength in vertical/B2B SaaS and digitizing large offline commerce industries.",
+    "relevant_portfolio": [
+      "Tackle.io — helps software vendors sell/manage presence across cloud marketplaces, closest structural analog to orchestrating third-party marketplace channels",
+      "Shopify — multi-channel commerce platform for brands/merchants",
+      "ACV Auctions — B2B marketplace digitizing an offline transaction category"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Mike Droesch",
+      "title": "Partner",
+      "focus": "B2B marketplaces, supply-chain/logistics software, cloud infra",
+      "why_this_partner": "Leads BVP's supply-chain roadmap; portfolio (Tackle.io, Curri, Cargo.one, Raft, ACV) maps directly to 'marketplace orchestration for brands' and he leads seed checks.",
+      "linkedin": "https://www.linkedin.com/in/michaeldroesch",
+      "twitter_x": ""
+    },
+    "other_partners": [
+      {"name": "Jeremy Levine", "title": "Partner", "focus": "Software/consumer internet, early Shopify/Pinterest/Yelp (NY, skews later)"}
+    ],
+    "fit_score": 84,
+    "fit_rationale": "Decentralized firm where a supply-chain/marketplace partner can lead seed; Tackle.io is a strong structural analog. Do not route to Jeff Blackburn (departed) or Jacob Bukhsbaum (compliance, not investor).",
+    "source": "bvp.com; portfolio pages"
+  },
+  {
+    "firm": "BoxGroup",
+    "type": "VC",
+    "website": "https://www.boxgroup.com",
+    "hq": "New York, NY",
+    "category": ["Generalist", "Commerce", "Marketplace", "Consumer", "B2B SaaS", "Fintech"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "~$250K-$2M; site says up to ~$1M per investment (would co-lead/anchor a $2.5M round)",
+    "leads_rounds": true,
+    "thesis": "Backs dreams at the earliest stage — high-conviction pre-seed/seed bets on founder-market-fit teams, aiming to be a founder's first conversation.",
+    "relevant_portfolio": [
+      "Flexport — freight/logistics platform adjacent to e-commerce supply chain",
+      "Warby Parker / Glossier / Spring — deep DTC/marketplace track record (Tisch co-founded Spring, a multi-brand marketplace)",
+      "Ramp — B2B spend/finance SaaS"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "David Tisch",
+      "title": "Founder & Managing Partner",
+      "focus": "Consumer, commerce, fintech, SaaS, marketplaces",
+      "why_this_partner": "Deepest commerce DNA in the firm — co-founded Spring and wrote early checks into Warby Parker, Glossier, Flexport and Ramp.",
+      "linkedin": "https://www.linkedin.com/in/davetisch",
+      "twitter_x": "https://x.com/davidtisch"
+    },
+    "other_partners": [
+      {"name": "Nimi Katragadda", "title": "Partner", "focus": "Consumer, healthcare, marketplaces"},
+      {"name": "Adam Rothenberg", "title": "Partner", "focus": "Broad early-stage: consumer, SaaS, fintech"}
+    ],
+    "fit_score": 83,
+    "fit_rationale": "Highly active NYC pre-seed/seed lead with a founder whose commerce/marketplace track record is a natural fit; check size means co-lead/anchor rather than filling the full $2.5M.",
+    "source": "boxgroup.com; portfolio pages"
+  },
+  {
+    "firm": "Menlo Ventures",
+    "type": "VC",
+    "website": "https://menlovc.com",
+    "hq": "San Francisco, CA",
+    "category": ["Generalist", "Commerce", "Supply Chain", "Logistics", "B2B SaaS", "AI"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "Menlo seed check not published; Anthology (pre-seed) starts at $100K",
+    "leads_rounds": true,
+    "thesis": "Early-stage firm backing category-defining companies — now AI-centered — across B2B SaaS, infra, fintech, consumer, security and supply chain/automation.",
+    "relevant_portfolio": [
+      "ShipBob — tech 3PL/fulfillment, Menlo's explicit 'unbundling Amazon' thesis, directly adjacent to brands reclaiming control from Amazon",
+      "Enable — B2B SaaS for rebate/deal management across manufacturers/distributors/retailers (channel-economics software)",
+      "Poshmark — social commerce marketplace"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Steve Sloane",
+      "title": "Partner",
+      "focus": "AI, supply chain + automation, SaaS",
+      "why_this_partner": "Backed ShipBob (the 'unbundling Amazon' thesis) plus 6 River Systems, CloudTrucks, Parade and Enable — e-commerce-brand-infra plus B2B SaaS maps onto ReRoute.",
+      "linkedin": "https://www.linkedin.com/in/steve-sloane-7a00ba30/",
+      "twitter_x": "https://x.com/Bad2theSloane"
+    },
+    "other_partners": [
+      {"name": "Naomi Pilosof Ionita", "title": "Partner", "focus": "Early B2B SaaS, PLG/bottom-up meets enterprise"},
+      {"name": "Croom Beatty", "title": "Partner", "focus": "AI, fintech, healthcare/enterprise SaaS"}
+    ],
+    "fit_score": 80,
+    "fit_rationale": "Sloane's 'unbundling Amazon' ShipBob thesis is an ideal narrative match, but Menlo's current heavy AI concentration is a headwind for a non-AI commerce seed — lead with the applied-AI/autopilot angle.",
+    "source": "menlovc.com; portfolio pages"
+  },
+  {
+    "firm": "Craft Ventures",
+    "type": "VC",
+    "website": "https://www.craftventures.com",
+    "hq": "San Francisco, CA",
+    "category": ["Generalist", "B2B SaaS", "E-Commerce", "Marketplace", "Commerce"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "~$450K average early check; comfortably in range for a $2.5M seed (third-party figures)",
+    "leads_rounds": true,
+    "thesis": "Backs exceptional B2B SaaS and marketplace founders, applying PayPal-mafia operator playbooks rather than investing thematically.",
+    "relevant_portfolio": [
+      "Vendr — B2B SaaS-buying platform, recapture-spend logic",
+      "Sendoso — B2B commerce/sending platform tied to brand GTM",
+      "Instawork / Shef / Snackpass — operationally complex vertical marketplaces"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Bryan Rosenblatt",
+      "title": "Venture Partner",
+      "focus": "Consumer internet, e-commerce, sales & CRM",
+      "why_this_partner": "Explicitly covers e-commerce and sales/CRM SaaS and built Reddit's NY revenue team — closest fit to ReRoute's GTM-heavy commerce software.",
+      "linkedin": "https://www.linkedin.com/in/bryanrosenblatt",
+      "twitter_x": "https://x.com/BRosenblatt4"
+    },
+    "other_partners": [
+      {"name": "Michael Robinson", "title": "Partner, Head of Investment Team", "focus": "B2B SaaS"},
+      {"name": "Mike Marg", "title": "Partner", "focus": "B2B SaaS"}
+    ],
+    "fit_score": 82,
+    "fit_rationale": "Strong B2B-SaaS/marketplace lead with a partner focused on e-commerce and sales tooling; verify @BRosenblatt4 before outreach.",
+    "source": "craftventures.com; portfolio pages; third-party check aggregators"
+  },
+  {
+    "firm": "Susa Ventures",
+    "type": "Micro-VC",
+    "website": "https://susaventures.com",
+    "hq": "San Francisco, CA",
+    "category": ["Generalist", "Logistics", "Supply Chain", "Marketplace", "B2B SaaS", "Commerce"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "~$1M-$2M initial; a $2.5M round sits at the upper edge (lead plus co-investor)",
+    "leads_rounds": true,
+    "thesis": "Backs spiky founders building data-centric, moat-driven companies with network effects or proprietary-data advantages across the real economy.",
+    "relevant_portfolio": [
+      "Stord — full-stack fulfillment/warehousing/freight software for brands, closest analog to ReRoute's brand-channel wedge",
+      "Flexport — software-powered global logistics",
+      "Thrive Market — membership commerce/marketplace"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Chad Byers",
+      "title": "Co-Founder & General Partner",
+      "focus": "Marketplaces, fintech, healthcare",
+      "why_this_partner": "Led Stord (brand commerce ops) and favors data-network-effect/scale moats over thin software layers — aligns with ReRoute's offer_snapshot proprietary-data moat.",
+      "linkedin": "https://www.linkedin.com/in/chadabyers",
+      "twitter_x": "https://x.com/chadbyers"
+    },
+    "other_partners": [
+      {"name": "Seth Berman", "title": "Co-Founder & General Partner", "focus": "Frontier/logistics/marketplaces/consumer (led Flexport, ex-Net-A-Porter)"},
+      {"name": "Pratyush Buddiga", "title": "Partner", "focus": "Frontier/deep tech (weaker commerce fit)"}
+    ],
+    "fit_score": 81,
+    "fit_rationale": "Data-moat thesis directly matches ReRoute's offer_snapshot advantage; Byers' Stord experience is a strong brand-commerce analog. Route commerce outreach to Byers, then Berman.",
+    "source": "susaventures.com; portfolio pages"
+  },
+  {
+    "firm": "Felicis",
+    "type": "VC",
+    "website": "https://www.felicis.com",
+    "hq": "Menlo Park, CA",
+    "category": ["Generalist", "E-Commerce", "Commerce", "B2B SaaS", "Fintech", "AI"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "~$1.5M typical (third-party sourced)",
+    "leads_rounds": true,
+    "thesis": "Conviction-driven generalist backing founders who rewrite the rules, taking high early ownership before ideas become consensus.",
+    "relevant_portfolio": [
+      "Shopify — flagship commerce-infra bet empowering independent brands (ReRoute's buyer base)",
+      "Disco — network unifying independent DTC merchants versus big platforms (Felicis led its $20M Series A)",
+      "Adyen — global commerce payments infra"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Viviana Faga",
+      "title": "General Partner",
+      "focus": "Enterprise/vertical SaaS, GTM, fintech, data/AI",
+      "why_this_partner": "20+ years SaaS GTM (Salesforce, Yammer, Zenefits; ex-Emergence operating partner); ReRoute is GTM-heavy B2B SaaS to brand e-commerce teams, her exact wheelhouse.",
+      "linkedin": "https://www.linkedin.com/in/vivianafaga/",
+      "twitter_x": "https://x.com/vivfaga"
+    },
+    "other_partners": [
+      {"name": "Victoria Treyger", "title": "Senior Venture Partner", "focus": "Fintech, commerce/GTM operator (ex-Amazon GM, ex-Kabbage CRO)"},
+      {"name": "Astasia Myers", "title": "General Partner", "focus": "Infra, dev tools, data"}
+    ],
+    "fit_score": 80,
+    "fit_rationale": "Generalist lead with commerce-infra portfolio (Shopify, Disco) and a GTM-SaaS partner; Treyger adds ex-Amazon commerce depth as a secondary sponsor.",
+    "source": "felicis.com; portfolio pages"
+  },
+  {
+    "firm": "Uncork Capital",
+    "type": "VC",
+    "website": "https://uncorkcapital.com",
+    "hq": "San Francisco, CA",
+    "category": ["Generalist", "B2B SaaS", "E-Commerce", "Marketplace", "Commerce"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "~$3M-$5M when leading, targeting ~10-12% ownership; prefers to anchor",
+    "leads_rounds": true,
+    "thesis": "Invests in founder potential long before it's obvious as the first major check on the cap table; ~45% B2B SaaS, 30% dev tools/infra, 15% consumer & marketplaces.",
+    "relevant_portfolio": [
+      "Numeral — sales-tax compliance automation for e-commerce brands, closest analog (back-office SaaS sold to online-selling brands)",
+      "Postmates — marketplace/logistics pedigree",
+      "Eventbrite — marketplace pedigree"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Susan Liu",
+      "title": "General Partner",
+      "focus": "E-commerce, fashion, sales/CRM, enterprise apps",
+      "why_this_partner": "Named e-commerce focus with an 'AI to modernize legacy industries' thesis; led Numeral, the closest portfolio analog to ReRoute.",
+      "linkedin": "https://www.linkedin.com/in/susanwliu",
+      "twitter_x": ""
+    },
+    "other_partners": [
+      {"name": "Amy Saper", "title": "General Partner", "focus": "AI-enabled/API-first B2B SaaS, fintech (ex-Accel/Stripe)"},
+      {"name": "Andy McLoughlin", "title": "Managing Partner", "focus": "Generalist B2B/SaaS"}
+    ],
+    "fit_score": 79,
+    "fit_rationale": "Institutional seed lead with an e-commerce-focused GP (Numeral) and B2B-SaaS core; larger ownership target means they'd want to anchor and likely upsize the round.",
+    "source": "uncorkcapital.com; portfolio pages"
+  },
+  {
+    "firm": "Slow Ventures",
+    "type": "VC",
+    "website": "https://slow.co",
+    "hq": "San Francisco, CA",
+    "category": ["Generalist", "Commerce", "Logistics", "B2B SaaS", "Marketplace"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "~$500K-$3M, averaging ~$1.5-1.75M, targeting ~10-12% ownership",
+    "leads_rounds": true,
+    "thesis": "Generalist early-stage firm backing experienced, domain-expert founders at genuine venture moments, deliberately small and concentrated.",
+    "relevant_portfolio": [
+      "Shippo — multi-carrier shipping API for e-commerce merchants, direct commerce-infra analog (Slow unicorn)",
+      "Metropolis — real-world commerce/checkout infrastructure",
+      "Gusto / Airtable / OpenPhone — core B2B-SaaS outcomes"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Will Quist",
+      "title": "General Partner",
+      "focus": "Commerce, marketplaces, logistics, B2B software",
+      "why_this_partner": "The Slow GP most associated with commerce/logistics infra (Shippo-type) and a check-writing GP who can lead; focus inferred from deal history since Slow doesn't assign verticals.",
+      "linkedin": "https://www.linkedin.com/in/will-quist-b4b4974",
+      "twitter_x": "https://x.com/wquist"
+    },
+    "other_partners": [
+      {"name": "Sam Lessin", "title": "General Partner", "focus": "Consumer/software/contrarian (ex-Facebook VP Product)"},
+      {"name": "Kevin Colleran", "title": "Managing Director & Co-founder", "focus": "Generalist, consumer/fintech (early Facebook)"}
+    ],
+    "fit_score": 78,
+    "fit_rationale": "Founder-first seed lead with a commerce/logistics-leaning GP and a $2.5M-appropriate check; Shippo shows commerce-infra appetite.",
+    "source": "slow.co; portfolio pages"
+  },
+  {
+    "firm": "Initialized Capital",
+    "type": "VC",
+    "website": "https://initialized.com",
+    "hq": "San Francisco, CA",
+    "category": ["Generalist", "Marketplace", "Logistics", "B2B SaaS", "Fintech", "Commerce"],
+    "stages": ["Seed"],
+    "check_size": "~$500K-$4M initial; partner sweet spots ~$2.5M-$3M — a $2.5M round is squarely in range",
+    "leads_rounds": true,
+    "thesis": "Anti-thematic; backs strong 0-to-1 founding teams with grit and unique market vision, acting as an operator-heavy extended founding team.",
+    "relevant_portfolio": [
+      "Instacart — grocery marketplace/e-commerce at scale",
+      "Flexport — freight/logistics B2B SaaS",
+      "Goat Group — sneaker/apparel resale marketplace"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Abdul Ly",
+      "title": "Partner",
+      "focus": "Early-stage fintech, SaaS, app-layer AI",
+      "why_this_partner": "Stated SaaS+fintech focus with a ~$2.5M sweet spot that exactly matches the raise; prior B2B-SaaS/revenue-ops deals (Gong, Vesta, Monograph).",
+      "linkedin": "https://www.linkedin.com/in/abdully/",
+      "twitter_x": ""
+    },
+    "other_partners": [
+      {"name": "Brett Gibson", "title": "Managing Partner", "focus": "Sector-agnostic seed; dev tools, SaaS, AI, fintech"},
+      {"name": "Kim-Mai Cutler", "title": "Partner", "focus": "Tech-meets-physical-world; proptech, vertical AI, marketplaces"}
+    ],
+    "fit_score": 78,
+    "fit_rationale": "Seed specialist whose check sweet spot matches $2.5M exactly and whose B2B-SaaS/revenue-ops interest fits ReRoute; anti-thematic so the founder story carries weight.",
+    "source": "initialized.com; portfolio pages"
+  },
+  {
+    "firm": "Cowboy Ventures",
+    "type": "VC",
+    "website": "https://www.cowboy.vc",
+    "hq": "Palo Alto, CA",
+    "category": ["Generalist", "Supply Chain", "Logistics", "B2B SaaS", "AI"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "Initial $500K-$4M, targeting $1M-$5M total rounds; $2.5M is squarely in range",
+    "leads_rounds": true,
+    "thesis": "Founder-obsessed seed fund that leads/co-leads rounds for exceptional, often pre-product teams across enterprise/B2B, AI-native, fintech, vertical SaaS and consumer.",
+    "relevant_portfolio": [
+      "Drata — B2B compliance SaaS, workflow-heavy operator software",
+      "Homebase — SMB workforce/ops SaaS (similar non-technical operator buyer)",
+      "Vic.ai — AI finance/accounting automation"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Caroline Duffy",
+      "title": "Partner",
+      "focus": "B2B software & AI for supply chain, logistics, manufacturing, critical infrastructure",
+      "why_this_partner": "Mandate to modernize overlooked, unglamorous industries; ex-Construct Capital sourcing early-stage traditional-industry startups — strongest thematic match at the firm.",
+      "linkedin": "https://www.linkedin.com/in/caroline-duffy-vc",
+      "twitter_x": "https://x.com/C_lineinthecity"
+    },
+    "other_partners": [
+      {"name": "Aileen Lee", "title": "Founder & Managing Partner", "focus": "Early-stage enterprise/consumer (coined 'unicorn')"},
+      {"name": "Rohan Puranik", "title": "Principal & Chief of Staff", "focus": "Early-stage"}
+    ],
+    "fit_score": 76,
+    "fit_rationale": "Clean $2.5M seed-lead fit with a partner focused on modernizing supply-chain/unglamorous industries; frame ReRoute as B2B workflow modernization, not e-commerce.",
+    "source": "cowboy.vc; portfolio pages"
+  },
+  {
+    "firm": "Bloomberg Beta",
+    "type": "VC",
+    "website": "https://www.bloombergbeta.com",
+    "hq": "San Francisco, CA",
+    "category": ["Generalist", "B2B SaaS", "Productivity", "AI", "Logistics"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "~$500K-$1M+ initial, with a $75M opportunity fund for follow-on",
+    "leads_rounds": true,
+    "thesis": "Invest at early stages in companies that make business work better — future-of-work plus machine intelligence; technology arrives at work before it arrives at home.",
+    "relevant_portfolio": [
+      "Flexport — commerce-adjacent logistics/supply-chain software",
+      "Baton Market — marketplace for buying/selling small businesses",
+      "Channel99 — B2B performance-marketing measurement, adjacent to ReRoute's channel-visibility framing"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Roy Bahat",
+      "title": "Head of Bloomberg Beta",
+      "focus": "Future of work, enterprise/business software, AI",
+      "why_this_partner": "Runs the fund and authors the 'make business work better' thesis (maps to making brand marketplace ops work better); any single partner can unilaterally approve, so it's a fast path.",
+      "linkedin": "https://www.linkedin.com/in/roybahat/",
+      "twitter_x": "https://x.com/roybahat"
+    },
+    "other_partners": [
+      {"name": "James Cham", "title": "Partner", "focus": "Machine intelligence/AI-ML, data, dev tools"},
+      {"name": "Karin Klein", "title": "Founding Partner", "focus": "Early-stage enterprise (anchors NY)"}
+    ],
+    "fit_score": 74,
+    "fit_rationale": "Fast, business-software-focused seed fund whose 'make business work better' thesis fits ReRoute's autopilot; checks skew smaller so likely a strong participant or co-lead.",
+    "source": "bloombergbeta.com; portfolio pages"
+  },
+  {
+    "firm": "Precursor Ventures",
+    "type": "Micro-VC",
+    "website": "https://precursorvc.com",
+    "hq": "San Francisco, CA",
+    "category": ["Generalist", "B2B SaaS", "Marketplace", "Fintech", "Commerce"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "~$250K-$1M, core sweet spot $250K-$500K; anchors as first money, won't fill $2.5M",
+    "leads_rounds": true,
+    "thesis": "Institutional friends & family — writes the first institutional check into software/hardware founders, investing in people before product or traction.",
+    "relevant_portfolio": [
+      "Bravado — B2B sales community/marketplace (GTM-adjacent SaaS)",
+      "Buildstock — B2B materials marketplace + fintech",
+      "Heymarket / TrustLayer — B2B workflow/SaaS tools"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Charles Hudson",
+      "title": "Managing Partner & Founder",
+      "focus": "Generalist pre-seed/seed across B2B and B2C",
+      "why_this_partner": "Solo-GP primary decision-maker, thesis-agnostic and founder-first — fastest path to a 'yes' for a strong-founder-story deal like ReRoute.",
+      "linkedin": "https://www.linkedin.com/in/chudson/",
+      "twitter_x": "https://x.com/chudson"
+    },
+    "other_partners": [
+      {"name": "Marina Girgis", "title": "Principal", "focus": "Pre-seed (ex-Bloomberg equity research)"},
+      {"name": "Ashtan Jordan", "title": "Principal", "focus": "Early-stage"}
+    ],
+    "fit_score": 72,
+    "fit_rationale": "Founder-first pre-seed lead that fits the founder-story angle and can anchor as first institutional money, but check size means participant/co-anchor on a $2.5M round.",
+    "source": "precursorvc.com; portfolio pages"
+  },
+  {
+    "firm": "Costanoa Ventures",
+    "type": "VC",
+    "website": "https://costanoa.vc",
+    "hq": "San Francisco, CA",
+    "category": ["Generalist", "B2B SaaS", "AI", "Fintech", "Commerce"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$2M-$5M, concentrated 10-15%+ ownership; $2.5M at low end (would lead/anchor)",
+    "leads_rounds": true,
+    "thesis": "Backs founders solving big, hard B2B problems — applied AI/AI-enabled SaaS, fintech, data infra, cybersecurity — with hands-on BuilderOps support.",
+    "relevant_portfolio": [
+      "Highnote — embedded finance/card-issuing for commerce & marketplace platforms",
+      "Numa — applied-AI vertical SaaS for a seller category",
+      "PayNearMe — payments/transaction infra"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Amy Cheetham",
+      "title": "Partner",
+      "focus": "Fintech + AI / modern SaaS",
+      "why_this_partner": "Most commerce-fluent GTM investor at the firm (sourced Podium at Summit) and leads seed checks; frame ReRoute as B2B-SaaS-with-data/AI-moat.",
+      "linkedin": "https://www.linkedin.com/in/amy-cheetham-61835127",
+      "twitter_x": ""
+    },
+    "other_partners": [
+      {"name": "John Cowgill", "title": "Partner", "focus": "Applied AI / GTM B2B SaaS"},
+      {"name": "David Cheng", "title": "General Partner", "focus": "AI/fintech/healthcare"}
+    ],
+    "fit_score": 73,
+    "fit_rationale": "Concentrated B2B-SaaS seed lead whose $2.5M fits at the low end; portfolio skews enterprise/fintech so pitch the applied-AI/data-moat angle rather than e-commerce.",
+    "source": "costanoa.vc; portfolio pages"
+  },
+  {
+    "firm": "General Catalyst",
+    "type": "VC",
+    "website": "https://www.generalcatalyst.com",
+    "hq": "Cambridge, MA",
+    "category": ["Generalist", "B2B SaaS", "Commerce", "AI", "Fintech"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "Not published; third-party avg seed round ~$7.9M, floor ~$500K",
+    "leads_rounds": true,
+    "thesis": "Backs ambitious founders venturing beyond to drive global resilience and applied-AI transformation, treating seed as its own distinct craft; leads seed but not follow-on rounds.",
+    "relevant_portfolio": [
+      "BigCommerce — multi-channel e-commerce platform syncing brands across Amazon/eBay/Walmart/Meta, closest marketplace-surface adjacency",
+      "Stripe — commerce/payments infra for online brands",
+      "Deel — B2B SaaS scaled from early stage"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Yuri Sagalov",
+      "title": "Managing Director",
+      "focus": "US Seed platform lead; B2B SaaS, commerce, marketplaces",
+      "why_this_partner": "Leads GC's US Seed platform (ex-YC partner, former founder/CEO); track record includes Flexport, Vetcove, Supabase and Browserbase — strong B2B-SaaS/commerce fit and the current seed decision-maker.",
+      "linkedin": "https://www.linkedin.com/in/yurisagalov/",
+      "twitter_x": "https://x.com/yuris"
+    },
+    "other_partners": [
+      {"name": "Neeraj Arora", "title": "Managing Director", "focus": "Consumer/fintech, cross-border (co-leads seed)"},
+      {"name": "Jeannette zu Furstenberg", "title": "President & Managing Director", "focus": "Consumer/enterprise, European access (co-leads seed)"}
+    ],
+    "fit_score": 75,
+    "fit_rationale": "Dedicated seed platform at a tier-1 firm with a seed MD who has commerce/B2B-SaaS pedigree and BigCommerce adjacency. Route to Sagalov, NOT Niko Bonatsos/Adam Valkin (departed Jan 2026).",
+    "source": "generalcatalyst.com; GC team page; portfolio pages"
+  },
+  {
+    "firm": "Work-Bench",
+    "type": "VC",
+    "website": "https://www.work-bench.com",
+    "hq": "New York, NY",
+    "category": ["B2B SaaS", "Generalist", "Productivity", "AI"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$2M-$4M lead checks, sweet spot ~$3-4M; fits a $2.5M seed",
+    "leads_rounds": true,
+    "thesis": "Backs gritty early-stage founders building next-gen enterprise/SaaS software on the conviction that GTM is your moat, helping navigate Fortune 500 procurement from day one.",
+    "relevant_portfolio": [
+      "Leapfin — automated revenue/finance data platform for consumer/commerce companies, adjacent to ReRoute's revenue-recapture angle",
+      "Courier Health — vertical enterprise SaaS",
+      "GovWell — vertical workflow SaaS"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Jessica Lin",
+      "title": "Co-Founder & General Partner",
+      "focus": "Applications / vertical SaaS, 0-to-1 GTM",
+      "why_this_partner": "Owns the vertical-SaaS thesis (Courier Health, GovWell, Leapfin, Catalyst) — the exact bucket ReRoute lives in — and leads on 0-to-1 GTM, matching the 'GTM is the moat' pitch.",
+      "linkedin": "https://www.linkedin.com/in/jessicalin8",
+      "twitter_x": "https://x.com/jerseejess"
+    },
+    "other_partners": [
+      {"name": "Jonathan Lehr", "title": "Co-Founder & General Partner", "focus": "AI/ML, dev tools, infra"},
+      {"name": "Kelley Mak", "title": "General Partner", "focus": "Security, cloud-native infra"}
+    ],
+    "fit_score": 74,
+    "fit_rationale": "Enterprise/vertical-SaaS seed lead with a $2.5M-appropriate check and a GTM-thesis partner; pitch as vertical B2B SaaS/GTM orchestration rather than e-commerce.",
+    "source": "work-bench.com; portfolio pages"
+  },
+  {
+    "firm": "Village Global",
+    "type": "VC",
+    "website": "https://www.villageglobal.vc",
+    "hq": "San Francisco, CA",
+    "category": ["Generalist", "Commerce", "Logistics", "Marketplace", "B2B SaaS"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$500K-$3M first checks",
+    "leads_rounds": true,
+    "thesis": "Founder-first, network-driven firm (Reid Hoffman chairman; 400+ operator LPs) that rejects thematic investing and bets on Day-0 teams across all sectors.",
+    "relevant_portfolio": [
+      "Saltbox — co-warehousing + fulfillment for e-commerce sellers",
+      "Crossbeam — B2B SaaS partner-ecosystem/account-mapping platform",
+      "Pogo — consumer commerce/data play"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Max Kilberg",
+      "title": "Investment Partner",
+      "focus": "Pre-seed/seed across categories",
+      "why_this_partner": "Front-line check-writing partner whose publicly-stated mandate (Oct 2025) is to lead pre-seed/seed across categories; ex-AngelList Venture and former marketplace-startup co-founder.",
+      "linkedin": "https://www.linkedin.com/in/max-kilberg/",
+      "twitter_x": "https://x.com/maxkilberg"
+    },
+    "other_partners": [
+      {"name": "Jacob Mullins", "title": "Venture Partner", "focus": "SaaS/AI/marketplaces, e-commerce operator (founded Exitround)"},
+      {"name": "Ben Casnocha", "title": "General Partner & Co-founder", "focus": "Firm strategy, founder community"}
+    ],
+    "fit_score": 71,
+    "fit_rationale": "Network-driven generalist that leads pre-seed/seed with commerce-adjacent portfolio (Saltbox); Mullins adds e-commerce operator depth. Typically no board seats.",
+    "source": "villageglobal.vc; portfolio pages"
+  },
+  {
+    "firm": "Homebrew",
+    "type": "Micro-VC",
+    "website": "https://homebrew.co",
+    "hq": "San Francisco Bay Area, CA",
+    "category": ["Generalist", "B2B SaaS", "Fintech", "Commerce", "Marketplace"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$100K-$500K initial (participant, not a $2.5M lead)",
+    "leads_rounds": true,
+    "thesis": "Backs mission-driven founders on Large/Urgent/Valuable problems in the Bottom-Up Economy — tools helping SMBs, makers and brands compete with the biggest incumbents.",
+    "relevant_portfolio": [
+      "Gusto — archetypal SMB-vs-incumbent B2B SaaS",
+      "Finix — payments infra for platforms/commerce",
+      "Plaid — API-first B2B fintech infra"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Satya Patel",
+      "title": "Partner & Co-founder",
+      "focus": "B2B SaaS, fintech/payments, SMB/bottom-up software",
+      "why_this_partner": "The more B2B-SaaS-leaning of the two partners (ex-Battery, ex-Twitter product); Homebrew's 'bottom-up economy / brands vs incumbents' thesis maps cleanly onto ReRoute.",
+      "linkedin": "https://www.linkedin.com/in/satyapatel/",
+      "twitter_x": "https://x.com/satyap"
+    },
+    "other_partners": [
+      {"name": "Hunter Walk", "title": "Partner & Co-founder", "focus": "Consumer, marketplaces, future-of-work, DTC/SMB (ex-YouTube/Google)"}
+    ],
+    "fit_score": 68,
+    "fit_rationale": "Thesis ('brands vs incumbents' bottom-up economy) is a clean narrative fit and either partner can champion, but the self-funded evergreen model writes $100K-$500K participant checks — pair with a lead. Confirm current-year activity on outreach.",
+    "source": "homebrew.co; portfolio pages"
+  }
+]

@@ -1,0 +1,584 @@
+{
+  "investors": [
+    {
+      "firm": "Gutter Capital",
+      "type": "Micro-VC",
+      "website": "https://www.gutter.cc",
+      "hq": "New York, NY",
+      "category": ["Marketplace", "Commerce", "Fintech"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$1M–$3M (avg ~$1.5M)",
+      "leads_rounds": true,
+      "thesis": "Pure pre-seed/seed fund backing mission-driven founders working on affordability, economic mobility and sustainability. Frequently the first institutional check into marketplaces and commerce-data businesses; closed Fund III at $75M anchored by its Elbow Grease accelerator.",
+      "relevant_portfolio": [
+        "Bikky — restaurant customer-data and commerce platform, a B2B system-of-record play adjacent to ReRoute's data moat",
+        "RetailPath — retail/commerce tooling for merchants",
+        "Besample — consumer research/sampling marketplace"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Dan Teran",
+        "title": "Co-Founder & General Partner",
+        "focus": "Commerce, marketplaces, economic-mobility software",
+        "why_this_partner": "Former operator (sold Managed by Q to WeWork for ~$220M) who now leads pre-seed marketplace and commerce-infrastructure deals and prefers to lead first rounds.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["James Gettinger (Co-Founder & General Partner)"],
+      "fit_score": 76,
+      "fit_rationale": "Genuine marketplace/commerce-infrastructure thesis at pre-seed with lead capacity; ReRoute's B2B marketplace-orchestration angle maps to their Bikky/RetailPath pattern. Slight discount because their mission lens skews toward affordability/mobility rather than brand-side SaaS.",
+      "source": "https://f4.fund/firms/gutter-capital ; https://techcrunch.com/2023/03/29/gutter-capital-venture-capital-first-fund/"
+    },
+    {
+      "firm": "Boston Seed Capital",
+      "type": "Micro-VC",
+      "website": "https://bostonseed.com",
+      "hq": "Wellesley Hills, MA",
+      "category": ["E-Commerce", "Marketplace", "Consumer"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$250K–$1M (avg ~$500K)",
+      "leads_rounds": true,
+      "thesis": "Seed-stage fund investing since 2011 in consumer e-commerce, data/ML, and network/marketplace businesses. Backs companies at the earliest institutional stage; notable exits include DraftKings and Flywire.",
+      "relevant_portfolio": [
+        "DraftKings — two-sided marketplace, IPO exit",
+        "Flywire — cross-border payments/commerce infrastructure, IPO exit",
+        "Focus on consumer e-commerce and network/marketplace startups mirrors ReRoute's category"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Nicole Stata",
+        "title": "Founder & General Partner",
+        "focus": "Consumer e-commerce, marketplaces, SaaS",
+        "why_this_partner": "Founder/GP and former SaaS operator (built and sold Deploy Solutions) who leads the firm's e-commerce and marketplace investing.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Peter Blacklow (Co-Founder & General Partner)", "David Balter (Co-Founder)"],
+      "fit_score": 78,
+      "fit_rationale": "Explicit consumer e-commerce + marketplace thesis at seed with lead capacity and a track record of scaled commerce/marketplace exits — one of the cleanest fits in this batch for a marketplace-orchestration SaaS.",
+      "source": "https://bostonseed.com/team/ ; https://superscout.co/investor/boston-seed-capital"
+    },
+    {
+      "firm": "Food Retail Ventures",
+      "type": "VC",
+      "website": "https://foodretailventures.com",
+      "hq": "Miami, FL",
+      "category": ["Retail", "Commerce", "AI", "Supply Chain"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$250K–$2M (avg ~$1M)",
+      "leads_rounds": true,
+      "thesis": "Early-stage fund investing exclusively in food and retail technology, led by a former global grocery CEO. Backs software that modernizes grocery/retail operations, merchandising and fulfillment.",
+      "relevant_portfolio": [
+        "Afresh — AI platform for grocery ordering/merchandising, retail-operations SaaS",
+        "Flashfood — surplus-grocery marketplace recovering lost retail revenue (thematically close to ReRoute's revenue-recapture pitch)",
+        "Weee! — ethnic grocery e-commerce marketplace"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "James McCann",
+        "title": "Founder & CEO",
+        "focus": "Grocery/retail technology, commerce operations",
+        "why_this_partner": "Ran Tesco Europe/Asia, Carrefour France and Ahold USA before founding the fund; deep retail-operator network and sits on boards including Afresh and Flashfood.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 80,
+      "fit_rationale": "Dedicated retail/commerce-tech thesis with an operator who understands channel economics and revenue leakage; Flashfood-style revenue-recovery framing is directly analogous to ReRoute. Highest-fit net-new firm in this set.",
+      "source": "https://foodretailventures.com/portfolio-companies ; https://www.grocerydive.com/news/weee-taps-former-ahold-usa-ceo-james-mccann-for-its-board/618980/"
+    },
+    {
+      "firm": "Better Food Ventures",
+      "type": "VC",
+      "website": "https://betterfoodventures.com",
+      "hq": "Menlo Park, CA",
+      "category": ["Retail", "Supply Chain", "AI", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$250K–$1.5M (avg ~$750K)",
+      "leads_rounds": false,
+      "thesis": "Early-stage firm (est. 2013) investing exclusively in scalable technology for the food and agriculture value chain — retail tech, supply-chain software, data and AI applied to how food is merchandised and sold.",
+      "relevant_portfolio": [
+        "Afresh — AI-driven grocery retail operations software",
+        "Local Line — local-food commerce/ordering marketplace for producers and buyers",
+        "Innit — retail/CPG data and digital commerce platform"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Rob Trice",
+        "title": "Founding Partner",
+        "focus": "Foodtech, retail tech, supply-chain software",
+        "why_this_partner": "Silicon Valley veteran who founded the firm and leads its retail/commerce-tech investments across grocery and supply chain.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Michael Rose (Co-Founder)", "Brita Rosenheim (Partner)"],
+      "fit_score": 76,
+      "fit_rationale": "Strong retail/commerce-tech and supply-chain software thesis with real grocery-retail portfolio (Afresh, Local Line). Discounted slightly because focus is food/ag-specific and they typically co-invest rather than lead.",
+      "source": "https://betterfoodventures.com/portfolio ; https://www.agtechnavigator.com/Article/2026/02/16/better-food-ventures-silicon-valleys-playbook-can-work-for-ag/"
+    },
+    {
+      "firm": "Supply Change Capital",
+      "type": "VC",
+      "website": "https://supplychange.fund",
+      "hq": "Chicago, IL",
+      "category": ["Commerce", "Supply Chain", "Consumer", "AI"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$250K–$1M (avg ~$750K)",
+      "leads_rounds": true,
+      "thesis": "Early-stage fund (debut $40M, 2023) investing at the intersection of food, culture and technology — ~75% into technology (supply-chain software, enterprise, data) and ~25% into consumer brands. Diverse-founder mandate.",
+      "relevant_portfolio": [
+        "Cargologik — supply-chain/logistics collaboration software for freight and commerce operations",
+        "99 Counties — direct-to-consumer regenerative-meat commerce platform",
+        "Partake Foods — allergy-friendly CPG brand scaling into retail channels"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Shayna Harris",
+        "title": "Co-Founder & Managing Partner",
+        "focus": "Food/commerce supply-chain technology and enterprise software",
+        "why_this_partner": "Built supply chains at Mars and scaled foodtech company Farmer's Fridge; leads the fund's technology/supply-chain investments most relevant to ReRoute.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Noramay Cadena (Co-Founder & Managing Partner)"],
+      "fit_score": 74,
+      "fit_rationale": "Majority-tech mandate spanning commerce supply-chain and enterprise software with lead capacity; Cargologik shows appetite for commerce-operations SaaS. Vertical is food-centric, so a modest discount for a horizontal marketplace-orchestration tool.",
+      "source": "https://techcrunch.com/2023/07/24/supply-change-capital-vc-fund-foodtech/ ; https://superscout.co/investor/supply-change-capital"
+    },
+    {
+      "firm": "SuperAngel.Fund",
+      "type": "Micro-VC",
+      "website": "https://www.superangel.vc",
+      "hq": "New York, NY",
+      "category": ["Consumer", "E-Commerce", "Commerce"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$100K–$500K (avg ~$250K)",
+      "leads_rounds": false,
+      "thesis": "Solo-GP early-stage fund (~$20M, 125+ companies) investing in Consumer, PropTech and Future of Work, with a signature of writing the very first check into DTC/commerce brands before they have a name.",
+      "relevant_portfolio": [
+        "Caraway — DTC cookware brand (first check)",
+        "quip — DTC oral-care brand (founding advisor/first investor)",
+        "Arber — DTC plant-care brand"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Ben Zises",
+        "title": "Founder & Managing Partner",
+        "focus": "Pre-seed consumer and DTC commerce",
+        "why_this_partner": "First investor/founding advisor to breakout DTC brands (quip, Caraway); deeply networked into the consumer-brand founders who are ReRoute's end customers.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 72,
+      "fit_rationale": "Pre-seed consumer/DTC specialist with unusually relevant brand relationships (the exact brands that suffer reseller leakage). Fit is high on network/customer-empathy; slightly lower because he backs brands more than commerce SaaS and rarely leads.",
+      "source": "https://www.superangel.vc ; https://sacra.com/p/ben-zises-superangel-interview/"
+    },
+    {
+      "firm": "Consumer Ventures",
+      "type": "Micro-VC",
+      "website": "http://consumer.vc",
+      "hq": "Chicago, IL",
+      "category": ["Consumer", "Commerce"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$250K–$1M (avg ~$750K)",
+      "leads_rounds": false,
+      "thesis": "Operator-led fund investing up to $1M in post-traction emerging consumer brands ($0.5M–$10M revenue) across food, beverage, personal care, apparel, kids and pet, with a formalized CPG advisory bench for go-to-market and distribution.",
+      "relevant_portfolio": [
+        "Aura Bora — better-for-you sparkling-water brand scaling omnichannel",
+        "Mavericks Snacks — emerging CPG snack brand",
+        "Betr Remedies — consumer health/OTC brand"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Jason Starr",
+        "title": "Founder & Managing Partner",
+        "focus": "Emerging consumer brands, retail distribution",
+        "why_this_partner": "Ex-CircleUp fund manager and Winona Capital investor; hands-on with brand founders' retail/channel strategy, the layer ReRoute optimizes.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 66,
+      "fit_rationale": "Deep consumer-brand and retail-channel expertise, and their portfolio brands are ReRoute's target customers — but they invest in brand equity rather than commerce software, so fit is moderate.",
+      "source": "http://consumer.vc/team-post/jason-starr/ ; https://www.vcsheet.com/fund/consumer-ventures"
+    },
+    {
+      "firm": "Able Partners",
+      "type": "Micro-VC",
+      "website": "https://ablepartners.nyc",
+      "hq": "New York, NY",
+      "category": ["Consumer", "E-Commerce"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$250K–$1M (avg ~$500K)",
+      "leads_rounds": false,
+      "thesis": "Early-stage consumer fund (est. 2016) focused on health & wellness and the 'wellness gap', backing brands and consumer platforms that improve daily life, including stigmatized categories other funds avoid.",
+      "relevant_portfolio": [
+        "Daily Harvest — DTC food-delivery/e-commerce brand",
+        "Blueland — DTC sustainable home/cleaning commerce brand",
+        "Necessaire — DTC body-care brand"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Amanda Eilian",
+        "title": "Founding Partner",
+        "focus": "Consumer, wellness, DTC commerce",
+        "why_this_partner": "Repeat founder (Videolicious, acquired by Squarespace) turned investor with a full startup-to-exit lens across consumer/DTC brands.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Lisa Blau (Founding Partner)", "Alison Ryu (Partner)"],
+      "fit_score": 63,
+      "fit_rationale": "Active DTC/consumer investor with relevant e-commerce brand portfolio, but thesis is wellness brand-equity rather than commerce infrastructure; moderate fit and typically not a lead.",
+      "source": "https://ablepartners.nyc/ ; https://www.blog.technyc.org/news/vc-spotlight-amanda-eilian"
+    },
+    {
+      "firm": "Animal Capital",
+      "type": "Micro-VC",
+      "website": "https://www.animalcap.co",
+      "hq": "Los Angeles, CA",
+      "category": ["Consumer", "E-Commerce", "Commerce"],
+      "stages": ["Pre-seed", "Seed", "Series A"],
+      "check_size": "$100K–$1M (avg ~$500K)",
+      "leads_rounds": false,
+      "thesis": "Gen-Z-focused fund (~$15M) that pairs capital with large-scale creator distribution, aiming to understand and serve Gen-Z consumers rather than just market to them; invests across consumer, commerce and creator-economy startups.",
+      "relevant_portfolio": [
+        "Super Coffee — DTC/CPG beverage brand",
+        "Step — teen fintech/consumer commerce",
+        "Breakr — creator-commerce marketplace connecting brands and creators"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Marshall Sandman",
+        "title": "Co-Founder & Managing Partner",
+        "focus": "Gen-Z consumer, creator commerce",
+        "why_this_partner": "Institutional-VC-trained GP who runs the fund's diligence and moves creators from endorsements into equity; strong on consumer-commerce distribution.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Josh Richards (Co-Founder)", "Griffin Johnson (Co-Founder)"],
+      "fit_score": 64,
+      "fit_rationale": "Genuine consumer/creator-commerce thesis with distribution edge for brands, but skews toward consumer-facing brands and creator marketplaces rather than B2B commerce SaaS; moderate fit.",
+      "source": "https://www.forbes.com/sites/tomward/2022/11/10/marshall-sandman-is-bringing-influencers-into-the-venture-capital-world/ ; https://f4.fund/firms/animal-capital"
+    },
+    {
+      "firm": "Verity Venture Partners",
+      "type": "Micro-VC",
+      "website": "https://www.verityventurepartners.com",
+      "hq": "San Francisco, CA",
+      "category": ["Consumer", "E-Commerce", "Commerce"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$500K–$2M (avg ~$1M)",
+      "leads_rounds": false,
+      "thesis": "Early-stage consumer fund (est. 2021) backing brands and enabling technology across beauty, food, beverage, wellness, personal care, pet and e-commerce, led by veteran consumer-products/retail investors.",
+      "relevant_portfolio": [
+        "Vividly — trade-promotion-management software for CPG brands (a commerce-ops SaaS analogous to ReRoute's category)",
+        "ARRAE — DTC wellness brand",
+        "DAE — DTC hair-care brand"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Tina Bou-Saba",
+        "title": "Co-Founder & Managing Partner",
+        "focus": "Consumer brands and commerce-enablement technology",
+        "why_this_partner": "Consumer-products/retail investor who backs both brands and the software that helps them sell (e.g., Vividly), overlapping ReRoute's enablement thesis.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Matt Levin (Co-Founder & Managing Partner)"],
+      "fit_score": 68,
+      "fit_rationale": "Invests in both consumer brands and commerce-enablement SaaS (Vividly), which is closer to ReRoute than pure brand funds; still consumer-vertical-weighted and not a typical lead, so mid-range fit.",
+      "source": "https://www.verityventurepartners.com/ ; https://f4.fund/firms/verity-venture-partners"
+    },
+    {
+      "firm": "Rocana Venture Partners",
+      "type": "Micro-VC",
+      "website": "https://rocanaventures.com",
+      "hq": "Miami, FL",
+      "category": ["Consumer", "Commerce"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$500K–$2M (avg ~$1M)",
+      "leads_rounds": false,
+      "thesis": "Early-stage fund (est. 2018) investing in purpose-driven health & wellness consumer brands across food & beverage, beauty & personal care and mind-body wellness, with hands-on retail go-to-market and distribution support.",
+      "relevant_portfolio": [
+        "OLIPOP — better-for-you soda brand scaling omnichannel retail",
+        "Poppi — prebiotic-soda DTC/retail brand",
+        "Cure Hydration — DTC/retail wellness beverage brand"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Sumesh Sachar",
+        "title": "Co-Founder & Managing Partner",
+        "focus": "Consumer brands, retail scaling",
+        "why_this_partner": "Finance/operator background (CFO/COO/CEO roles) leading the fund's consumer-brand investments and retail-channel support.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Gurdeep Singh (Co-Founder)"],
+      "fit_score": 62,
+      "fit_rationale": "Their portfolio brands are exactly the omnichannel consumer brands ReRoute serves, but they invest in brand equity, not commerce software — so a moderate, honest fit as a network/customer-adjacent investor.",
+      "source": "https://rocanaventures.com/team ; https://www.vcsheet.com/fund/rocana-venture-partners"
+    },
+    {
+      "firm": "Baroda Ventures",
+      "type": "Micro-VC",
+      "website": "https://www.barodaventures.com",
+      "hq": "Los Angeles, CA",
+      "category": ["E-Commerce", "Consumer", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$250K–$1M (avg ~$500K)",
+      "leads_rounds": true,
+      "thesis": "Long-running LA pre-seed/seed firm (founded by GeoCities' David Bohnett) investing in consumer internet, e-commerce, mobile, SaaS and digital media, with a bias toward LA-based founders.",
+      "relevant_portfolio": [
+        "ID90 Travel — travel commerce marketplace/booking platform",
+        "Policygenius — online insurance marketplace",
+        "Fluence — consumer/e-commerce technology"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Peter Lee",
+        "title": "Managing Partner",
+        "focus": "Consumer internet, e-commerce, SaaS",
+        "why_this_partner": "Leads the day-to-day investment team across e-commerce and SaaS at pre-seed/seed and can write first, leading checks.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["David C. Bohnett (Founder)"],
+      "fit_score": 66,
+      "fit_rationale": "Genuine e-commerce/consumer-internet and SaaS mandate at pre-seed with lead capacity; portfolio leans marketplace/consumer-internet more than brand-side commerce ops, so a solid moderate fit.",
+      "source": "https://www.barodaventures.com/aboutus ; https://www.barodaventures.com/companies"
+    },
+    {
+      "firm": "One Way Ventures",
+      "type": "VC",
+      "website": "https://www.onewayvc.com",
+      "hq": "Boston, MA",
+      "category": ["Generalist", "Marketplace", "Logistics", "Consumer"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$500K–$1.5M (avg ~$1M)",
+      "leads_rounds": true,
+      "thesis": "Seed-stage fund investing exclusively in exceptional immigrant founders across logistics, marketplaces, mobility, fintech, consumer and AI; often the first institutional check.",
+      "relevant_portfolio": [
+        "Brex — B2B fintech/spend platform (unicorn)",
+        "Chipper Cash — cross-border payments platform",
+        "Portfolio spans logistics and marketplace startups aligned with ReRoute's category"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Semyon Dukach",
+        "title": "Managing Partner",
+        "focus": "Marketplaces, logistics, fintech at seed",
+        "why_this_partner": "Ex-Techstars Boston MD and active seed lead across marketplace/logistics/commerce startups founded by immigrants.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Eveline Buchatskiy (Co-Founder & Partner)"],
+      "fit_score": 68,
+      "fit_rationale": "Seed lead with real marketplace/logistics/fintech commerce exposure; generalist mandate and immigrant-founder screen mean it's a fit only if ReRoute's team qualifies, hence mid-range.",
+      "source": "https://www.onewayvc.com/about ; https://www.crunchbase.com/organization/one-way-ventures"
+    },
+    {
+      "firm": "Cosmic Venture Partners",
+      "type": "Micro-VC",
+      "website": "https://www.cosmicvp.com",
+      "hq": "Austin, TX",
+      "category": ["Consumer", "E-Commerce", "Commerce"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$100K–$750K (avg ~$400K)",
+      "leads_rounds": false,
+      "thesis": "Early-stage fund (est. 2021) investing in consumer tech, physical consumer goods and the consumer/creator economy, with a distributed team across Austin, LA and NYC providing on-the-ground brand support.",
+      "relevant_portfolio": [
+        "Popchew — creator-driven food commerce/ghost-brand platform",
+        "Goodles — DTC/retail CPG food brand",
+        "12 Tides — DTC organic snack brand"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Matthew Rutler",
+        "title": "Partner",
+        "focus": "Consumer/creator commerce and CPG",
+        "why_this_partner": "Genius (RapGenius) co-founder now investing in consumer-commerce and creator-economy startups; strong distribution network for consumer brands.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Alexandra Tynion (Partner)", "Brian McNamara (Partner)"],
+      "fit_score": 64,
+      "fit_rationale": "Consumer/creator-commerce thesis touching commerce platforms (Popchew) as well as brands; small pre-seed checks and consumer-goods weighting keep this at a moderate fit.",
+      "source": "https://www.cosmicvp.com/portfolio ; https://f4.fund/firms/cosmic-venture-partners"
+    },
+    {
+      "firm": "Origins Fund",
+      "type": "Micro-VC",
+      "website": "https://www.origins.fund",
+      "hq": "New York, NY",
+      "category": ["Consumer", "Marketplace", "Commerce"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$100K–$500K (avg ~$300K)",
+      "leads_rounds": false,
+      "thesis": "Consumer-focused fund (est. 2021) backing founders from pre-seed to Series A across consumer AI, social, marketplaces, gaming and health, plugging them into a large athlete/celebrity LP distribution network.",
+      "relevant_portfolio": [
+        "Upway — refurbished e-bike recommerce marketplace",
+        "Ugami — consumer/gaming commerce and rewards",
+        "Stadium Live — Gen-Z sports/consumer platform"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Salomon Aiach",
+        "title": "Co-Founder & General Partner",
+        "focus": "Consumer, marketplaces, commerce",
+        "why_this_partner": "Former Head of Startups & VC at Facebook France; runs the fund's consumer/marketplace investing and the distribution playbook.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Blaise Matuidi (Co-Founder)"],
+      "fit_score": 66,
+      "fit_rationale": "Explicit consumer + marketplace mandate (Upway recommerce is directly relevant), but small pre-seed checks, non-lead posture and a partly-European focus place it in the moderate band.",
+      "source": "https://www.origins.fund/portfolio ; https://f4.fund/firms/origins-fund"
+    },
+    {
+      "firm": "Kitchen Fund",
+      "type": "Micro-VC",
+      "website": "https://kitchenfund.com",
+      "hq": "New York, NY",
+      "category": ["Consumer", "Retail", "Commerce"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$500K–$2M (avg ~$1M)",
+      "leads_rounds": false,
+      "thesis": "Fund (est. 2016) investing exclusively in emerging, purpose-driven restaurant and food brands, pairing capital with hands-on franchise/multi-unit scaling expertise.",
+      "relevant_portfolio": [
+        "Sweetgreen — fast-casual brand, IPO (multichannel/digital commerce)",
+        "CAVA — fast-casual brand, IPO",
+        "Portfolio centers on omnichannel food/retail brands"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Greg Golkin",
+        "title": "Co-Founder & Managing Partner",
+        "focus": "Food/retail brands, multichannel commerce",
+        "why_this_partner": "Ex-Goldman/Maverick investor and early Sweetgreen/CAVA backer who leads the fund's brand-scaling investments.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Dan Rowe (Co-Founder & Managing Partner)"],
+      "fit_score": 62,
+      "fit_rationale": "Real, active food/retail-brand fund whose companies rely heavily on digital and multichannel commerce, but it invests in restaurant brands rather than commerce software — an honest moderate fit.",
+      "source": "https://kitchenfund.com/the-team ; https://www.vcsheet.com/fund/kitchen-fund"
+    },
+    {
+      "firm": "Green Meadow Ventures",
+      "type": "Micro-VC",
+      "website": "https://www.greenmeadow.co",
+      "hq": "West Hollywood, CA",
+      "category": ["Consumer", "E-Commerce", "B2B SaaS"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$500K–$2M (avg ~$1M)",
+      "leads_rounds": false,
+      "thesis": "Permanent-capital family fund led by the FabFitFun co-founders, investing seed to growth across consumer, e-commerce, SaaS and fashion with a strong operator lens on subscription/e-commerce economics.",
+      "relevant_portfolio": [
+        "Fernish — furniture rental/e-commerce marketplace",
+        "Particle — consumer product/e-commerce",
+        "FabFitFun operator DNA in subscription commerce informs their thesis"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Michael Broukhim",
+        "title": "Co-Founder & Partner",
+        "focus": "Consumer, e-commerce, subscription commerce",
+        "why_this_partner": "Co-founded and scaled FabFitFun, a large subscription-commerce business; brings direct operating insight into e-commerce/retail economics.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Daniel Broukhim (Co-Founder & Partner)", "Aaron Isaac (Partner)", "Collin Rice (Partner)"],
+      "fit_score": 66,
+      "fit_rationale": "Operator-investors with deep e-commerce/subscription-commerce experience and a consumer+SaaS mandate; permanent-capital flexibility is a plus, but they rarely lead and span many sectors, so moderate.",
+      "source": "https://www.greenmeadow.co/ ; https://www.vcsheet.com/fund/green-meadow-ventures"
+    },
+    {
+      "firm": "True Beauty Ventures",
+      "type": "Micro-VC",
+      "website": "https://www.truebeautyventures.com",
+      "hq": "New York, NY",
+      "category": ["Consumer", "E-Commerce", "Retail"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$5M (avg ~$2M)",
+      "leads_rounds": true,
+      "thesis": "Specialist beauty & wellness fund (Fund I $42M, Fund II $75M) backing emerging brands with proven traction and an omnichannel growth strategy across DTC and retail; led K18 to a Unilever exit.",
+      "relevant_portfolio": [
+        "K18 — hair-care brand, acquired by Unilever (omnichannel commerce)",
+        "Crown Affair — DTC/retail hair-care brand",
+        "Vacation — DTC/retail sunscreen brand"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Cristina Nuñez",
+        "title": "Co-Founder & General Partner",
+        "focus": "Beauty/wellness brands, omnichannel commerce",
+        "why_this_partner": "Consumer PE investor (Tengram, L Catterton) and beauty operator who diligences the omnichannel/retail distribution ReRoute optimizes.",
+        "linkedin": "https://www.linkedin.com/in/cristinamnunez",
+        "twitter_x": ""
+      },
+      "other_partners": ["Rich Gersten (Co-Founder & General Partner)"],
+      "fit_score": 64,
+      "fit_rationale": "Leads rounds and explicitly underwrites omnichannel (DTC + retail + marketplace) distribution, which is ReRoute-adjacent; but they buy brand equity in a single vertical, so an honest moderate fit.",
+      "source": "https://www.truebeautyventures.com/ ; https://news.crunchbase.com/venture/beauty-focused-fund-true-beauty-ventures-talks-42m-new-fund/"
+    },
+    {
+      "firm": "SKU'd Ventures",
+      "type": "Micro-VC",
+      "website": "https://www.skudventures.com",
+      "hq": "New York, NY",
+      "category": ["Consumer", "E-Commerce", "Retail"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$100K–$1M (avg ~$500K)",
+      "leads_rounds": false,
+      "thesis": "Pre-seed-only fund dedicated to consumer packaged goods and consumer-brand startups, writing first institutional checks across food & beverage, beauty, apparel, footwear, baby and pet before larger consumer funds engage.",
+      "relevant_portfolio": [
+        "Partake Foods — allergy-friendly CPG brand in national retail",
+        "Golde — DTC/retail superfood wellness brand",
+        "Rebundle — plant-based hair extensions and recommerce-minded beauty brand"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "",
+        "title": "",
+        "focus": "",
+        "why_this_partner": "",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 63,
+      "fit_rationale": "Real, active pre-seed CPG fund whose brands are ReRoute's target customers, giving strong customer-network value; it backs brand equity rather than commerce software, and the firm does not publicly name its GPs, so an honest moderate fit.",
+      "source": "https://www.skudventures.com/ ; https://hub.waveup.com/funds/sku-d-ventures"
+    },
+    {
+      "firm": "Karman Ventures",
+      "type": "Micro-VC",
+      "website": "https://www.karman.vc",
+      "hq": "Austin, TX",
+      "category": ["Marketplace", "Consumer", "Generalist"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$100K–$500K (avg ~$300K)",
+      "leads_rounds": false,
+      "thesis": "Seed fund (fka Moving Capital) built around a network of early Uber and decacorn operators, investing $100K–$500K first checks across marketplaces, consumer services, fintech and transportation, leveraging deep marketplace-operations expertise.",
+      "relevant_portfolio": [
+        "JOKR — instant-commerce/grocery delivery marketplace",
+        "Omio — global transportation-booking marketplace",
+        "Unit — embedded-fintech/banking-as-a-service platform"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "",
+        "title": "",
+        "focus": "",
+        "why_this_partner": "",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 66,
+      "fit_rationale": "Marketplace-operator DNA (ex-Uber) and real marketplace/commerce portfolio (JOKR, Omio) fit ReRoute's category well; the network-fund structure with 10+ rotating GPs makes a single named partner unclear and they don't lead, so moderate.",
+      "source": "https://www.karman.vc ; https://hub.waveup.com/funds/karman-ventures-fka-moving-capital"
+    }
+  ]
+}

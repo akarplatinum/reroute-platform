@@ -1,0 +1,433 @@
+{
+  "investors": [
+    {
+      "firm": "Wildcat Venture Partners",
+      "type": "VC",
+      "website": "https://wildcat.vc",
+      "hq": "San Mateo, CA",
+      "category": ["B2B SaaS", "Productivity", "AI"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$5M",
+      "leads_rounds": true,
+      "thesis": "Early-stage B2B/B2B2C software firm built around its proprietary 'Traction Gap' framework — the go-to-market and revenue milestones a startup must hit between initial product release and minimum viable traction. Explicitly focused on helping vertical SaaS and enterprise software companies cross the GTM chasm to scalable growth.",
+      "relevant_portfolio": [
+        "Vlocity — industry-specific vertical SaaS built on Salesforce (acquired by Salesforce), proof of their vertical-software thesis",
+        "Coupa — spend/procurement SaaS, a revenue-and-ops workflow tool for enterprises",
+        "Aceable — vertical SaaS for a specific regulated industry (driver/professional education)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Bruce Cleveland",
+        "title": "Founding General Partner",
+        "focus": "Go-to-market strategy, vertical SaaS scaling",
+        "why_this_partner": "Author of the Traction Gap framework and 'Traqtion'; his entire investing lens is GTM/revenue-ops execution, directly matching ReRoute's revenue-recovery workflow story for consumer brands.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Bryan Stolle", "Bill Ericson", "Katherine Barr"],
+      "fit_score": 76,
+      "fit_rationale": "Vertical-SaaS + explicit GTM/traction thesis; a revenue-recapture workflow tool for consumer brands sits squarely inside their Traction Gap lens. High fit but no direct commerce specialization.",
+      "source": "https://wildcat.vc / Crunchbase / Tracxn"
+    },
+    {
+      "firm": "Verissimo Ventures",
+      "type": "VC",
+      "website": "https://verissimo.vc",
+      "hq": "Menlo Park, CA / Tel Aviv",
+      "category": ["B2B SaaS", "Productivity", "Supply Chain"],
+      "stages": ["Pre-seed", "Seed", "Series A"],
+      "check_size": "$1M–$4M",
+      "leads_rounds": true,
+      "thesis": "Pre-seed/seed fund with an explicit thesis in operational software — the office of the CFO, CRO and COO stacks — plus vertical software in logistics, manufacturing and other unsexy industries. Invests across US, Israel and Europe.",
+      "relevant_portfolio": [
+        "Rossum — AI document/workflow automation for back-office operations",
+        "monday.com — work-management SaaS (early exposure), workflow automation at scale",
+        "Trullion — AI revenue/accounting operations software for the office of the CFO"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "",
+        "title": "",
+        "focus": "",
+        "why_this_partner": "",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 78,
+      "fit_rationale": "The clearest revops fit in this segment: their stated focus is CRO/CFO/COO operational software and vertical SaaS in unsexy industries — exactly what a marketplace-revenue-recovery tool for consumer brands is.",
+      "source": "https://verissimo.vc / Tracxn / Superscout"
+    },
+    {
+      "firm": "HubSpot Ventures",
+      "type": "VC",
+      "website": "https://www.hubspot.com/ventures",
+      "hq": "Cambridge, MA",
+      "category": ["B2B SaaS", "Productivity", "AI"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$5M",
+      "leads_rounds": false,
+      "thesis": "Corporate venture arm of HubSpot investing in early- and growth-stage software across marketing, sales, customer service and revenue operations — GTM tooling that complements the HubSpot ecosystem. Does Seed-plus alongside strong leads.",
+      "relevant_portfolio": [
+        "Clari — revenue operations / forecasting platform, core revops category",
+        "Clay — outbound GTM automation and data enrichment, workflow automation for revenue teams",
+        "Aircall — cloud calling that automates sales/support workflows inside CRMs"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "",
+        "title": "",
+        "focus": "",
+        "why_this_partner": "",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 74,
+      "fit_rationale": "Thesis is literally GTM/revops/customer-facing SaaS. A brand-side revenue-recapture workflow tool is adjacent to their marketing/sales/ops focus; they co-invest rather than lead, but strong strategic fit.",
+      "source": "https://www.hubspot.com/ventures-portfolio / Crunchbase"
+    },
+    {
+      "firm": "Vertex Ventures US",
+      "type": "VC",
+      "website": "https://vvus.com",
+      "hq": "San Francisco, CA",
+      "category": ["B2B SaaS", "AI", "Supply Chain"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$500K–$10M",
+      "leads_rounds": true,
+      "thesis": "Founder/operator-led early-stage firm (part of Temasek-backed Vertex network) investing in B2B software — infrastructure, dev tools, data, security and vertical SaaS. Leads seed and Series A for technical founders and helps with market execution.",
+      "relevant_portfolio": [
+        "Tulip Interfaces — vertical SaaS for manufacturing operations (frontline ops workflow), reached $1.3B valuation",
+        "Orkes — workflow orchestration platform, automation infrastructure",
+        "Cleric — AI agent for on-call operations, led their seed"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "In Sik Rhee",
+        "title": "General Partner & Co-Founder",
+        "focus": "B2B software, vertical SaaS, market execution for technical founders",
+        "why_this_partner": "Co-founder who leads B2B/vertical-SaaS bets and coaches founders on go-to-market — relevant to a vertical workflow tool for consumer brands.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Sandeep Bhadra", "Noah Carr"],
+      "fit_score": 71,
+      "fit_rationale": "Explicitly names vertical SaaS and workflow/ops software as core categories and leads seeds. Less commerce-specific but strong operational-software alignment.",
+      "source": "https://vvus.com/portfolio / Crunchbase"
+    },
+    {
+      "firm": "Uncommon Capital",
+      "type": "Micro-VC",
+      "website": "https://uncommoncapital.vc",
+      "hq": "San Francisco, CA",
+      "category": ["B2B SaaS", "Marketplace", "Fintech"],
+      "stages": ["Pre-seed", "Seed", "Series A"],
+      "check_size": "$500K–$2M",
+      "leads_rounds": true,
+      "thesis": "Founder-led fund investing pre-seed to Series A in software, with an explicit taste for 'B2B SaaS especially in unique verticals,' bottoms-up SaaS, marketplaces and dev tools. Leads pre-seed rounds.",
+      "relevant_portfolio": [
+        "Talkdesk — vertical contact-center SaaS scaled to unicorn, an operations workflow platform",
+        "Razorpay — payments/commerce operations infrastructure",
+        "Function of Beauty — internet-first consumer brand (understands the brand-side buyer)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Tikhon Bernstam",
+        "title": "Co-Founder & Managing Partner",
+        "focus": "B2B SaaS in unique verticals, bottoms-up software",
+        "why_this_partner": "Repeat founder (Scribd, Parse) whose stated sweet spot is vertical B2B SaaS — a natural match for ReRoute's category.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Jamie Quint"],
+      "fit_score": 71,
+      "fit_rationale": "Directly states a preference for B2B SaaS in unique verticals and leads pre-seed; has commerce/consumer-brand exposure (Function of Beauty). Small fund but on-thesis.",
+      "source": "https://uncommoncapital.vc / Superscout / PitchBook"
+    },
+    {
+      "firm": "Salesforce Ventures",
+      "type": "VC",
+      "website": "https://salesforceventures.com",
+      "hq": "San Francisco, CA",
+      "category": ["B2B SaaS", "AI", "Productivity"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$5M (seed)",
+      "leads_rounds": false,
+      "thesis": "Strategic venture arm backing enterprise founders from seed through growth across horizontal SaaS, industry verticals, data/infrastructure and applied AI, with enterprise GTM and distribution as the core value-add. Early-stage arm has deployed ~$180M into 120 startups.",
+      "relevant_portfolio": [
+        "Hightouch — data activation / revops tooling that syncs data into GTM tools",
+        "Lattice — people-ops vertical SaaS scaled from seed",
+        "Loom — bottoms-up B2B SaaS, seed-stage bet that scaled"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "",
+        "title": "",
+        "focus": "",
+        "why_this_partner": "",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 70,
+      "fit_rationale": "GTM-expertise-as-value-add and an 'industry verticals' thesis fit ReVenue-ops SaaS. Strategic CVC that co-invests rather than leads at seed, but distribution edge is real.",
+      "source": "https://salesforceventures.com/about / Crunchbase"
+    },
+    {
+      "firm": "Acadian Ventures",
+      "type": "Micro-VC",
+      "website": "https://www.acadianventures.com",
+      "hq": "New Haven, CT",
+      "category": ["B2B SaaS", "Productivity", "AI"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$250K–$1.5M",
+      "leads_rounds": true,
+      "thesis": "Early-stage fund (Fund II, ~$30M) investing exclusively in the future of work and work technology — infrastructure, intelligence, automation, experience and compliance. LP base of HR/work-tech strategics (Workday, SAP, ADP, Oracle) provides enterprise distribution.",
+      "relevant_portfolio": [
+        "Oyster — global HR/employment vertical SaaS scaled to unicorn",
+        "SmartRecruiters — talent-acquisition workflow SaaS (exit)",
+        "Origin — AI benefits-intelligence platform, ops software for a specific back-office function"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Jason Corsello",
+        "title": "Founder & General Partner",
+        "focus": "Future-of-work SaaS, automation and ops software",
+        "why_this_partner": "Long-time work-tech operator (Cornerstone) who backs vertical automation/ops SaaS; ReRoute's workflow-automation-for-brands angle maps to his automation thesis.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Thomas Otter"],
+      "fit_score": 68,
+      "fit_rationale": "Vertical-SaaS + workflow-automation thesis, but narrowly scoped to future-of-work; ReRoute is commerce-ops rather than work-tech, so partial thematic overlap.",
+      "source": "https://www.acadianventures.com/companies / VentureBeat"
+    },
+    {
+      "firm": "Operator Partners",
+      "type": "Micro-VC",
+      "website": "https://www.operatorpartners.com",
+      "hq": "New York, NY",
+      "category": ["B2B SaaS", "Fintech", "Productivity"],
+      "stages": ["Pre-seed", "Seed", "Series A"],
+      "check_size": "$250K–$1M",
+      "leads_rounds": false,
+      "thesis": "Self-funded fund run on the partners' own capital (Flatiron Health founders), investing inception through Series B with heavy enterprise-applications and vertical-SaaS exposure. Deliberately does not lead or take board seats; offers on-demand operator support.",
+      "relevant_portfolio": [
+        "Spring Health — vertical SaaS/services for a specific industry (mental health benefits)",
+        "Serval — AI IT-operations automation, a workflow/ops tool",
+        "TRM Labs — vertical compliance/analytics SaaS"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Zach Weinberg",
+        "title": "General Partner",
+        "focus": "Operator-led company building, vertical B2B SaaS",
+        "why_this_partner": "Built and sold Flatiron Health and Invite Media; operator's-eye view on scaling a vertical B2B tool, and a strong ad-tech/commerce-adjacent pattern-match.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Nat Turner", "Amit Avner", "Gil Shklarski"],
+      "fit_score": 67,
+      "fit_rationale": "Deep vertical-SaaS and enterprise-apps portfolio plus operator support; writes small non-lead checks, so useful as a co-investor rather than a round leader.",
+      "source": "https://www.operatorpartners.com/team / Forbes / Tracxn"
+    },
+    {
+      "firm": "Cota Capital",
+      "type": "VC",
+      "website": "https://www.cotacapital.com",
+      "hq": "San Francisco, CA",
+      "category": ["B2B SaaS", "AI", "Productivity"],
+      "stages": ["Pre-seed", "Seed", "Series A"],
+      "check_size": "$1M–$15M",
+      "leads_rounds": true,
+      "thesis": "Multi-stage firm (founded by ex-Quest Software CEO Bobby Yazdani) focused on modern enterprise technology — SaaS, IT infrastructure and applied AI — across seed to growth. Principle-guided investing in software that modernizes enterprise operations.",
+      "relevant_portfolio": [
+        "Alteryx — analytics/automation software for business operations (IPO)",
+        "Perimeter 81 — enterprise security SaaS (acquired by Check Point)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Bobby Yazdani",
+        "title": "Founder & Managing Partner",
+        "focus": "Enterprise SaaS and operations software",
+        "why_this_partner": "Enterprise-software founder-investor; leads seed/Series A in operational SaaS, relevant to a revenue-ops tool though not commerce-specialized.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Murat Kilicoglu", "Adit Singh", "Pete Williams"],
+      "fit_score": 66,
+      "fit_rationale": "Enterprise-SaaS generalist that leads early rounds; solid operational-software fit but no commerce/marketplace focus.",
+      "source": "https://www.cotacapital.com / Tracxn / Crunchbase"
+    },
+    {
+      "firm": "Toba Capital",
+      "type": "VC",
+      "website": "https://tobacapital.com",
+      "hq": "Newport Beach, CA",
+      "category": ["B2B SaaS", "AI", "Productivity"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$10M",
+      "leads_rounds": true,
+      "thesis": "Early-stage firm founded by ex-Quest Software CEO Vinny Smith, focused on long-term SaaS and IT-infrastructure company building (plus some climate). Leads seed and Series A with hands-on operating support.",
+      "relevant_portfolio": [
+        "Alteryx — analytics/operations automation software (IPO)",
+        "Perimeter 81 — enterprise SaaS (acquired by Check Point)"
+      ],
+      "conflicts": ["Shares SaaS/enterprise deal patterns with Cota Capital (both Quest-Software lineage)"],
+      "best_partner": {
+        "name": "Brinkley Morse",
+        "title": "Partner & Co-Founder",
+        "focus": "Enterprise SaaS company building",
+        "why_this_partner": "Co-founder leading SaaS investments; Toba leads early rounds and adds operating help for software founders.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Vinny Smith", "Wilder Ramsey", "Patrick Mathieson", "Susan Su"],
+      "fit_score": 66,
+      "fit_rationale": "SaaS-focused fund that leads early rounds; strong software conviction but generalist enterprise rather than commerce/revops-specific.",
+      "source": "https://tobacapital.com/portfolio / Tracxn"
+    },
+    {
+      "firm": "Firebolt Ventures",
+      "type": "VC",
+      "website": "https://www.fireboltventures.com",
+      "hq": "Menlo Park, CA",
+      "category": ["B2B SaaS", "AI", "Fintech"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$250K–$2M",
+      "leads_rounds": false,
+      "thesis": "Seed and Series A firm focused on enterprise/B2B SaaS, fintech, AI and cloud infrastructure. Active early-stage check-writer alongside strong leads across the enterprise-software stack.",
+      "relevant_portfolio": [
+        "Mesh — fintech/payments operations platform (unicorn)",
+        "Factory — AI software-development automation (Series A led by Khosla)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Cherian Mathew",
+        "title": "Founder & Partner",
+        "focus": "Enterprise/B2B SaaS at seed",
+        "why_this_partner": "Founder-partner who writes early enterprise-SaaS checks; a useful non-lead seed participant for a B2B tool.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Vineet Buch", "Devanshu Dhawan"],
+      "fit_score": 68,
+      "fit_rationale": "Broad enterprise-SaaS seed thesis; not commerce-specialized and typically co-invests, but a plausible early check for vertical B2B software.",
+      "source": "https://www.fireboltventures.com / Tracxn / Crunchbase"
+    },
+    {
+      "firm": "Signia Venture Partners",
+      "type": "VC",
+      "website": "https://www.signiavp.com",
+      "hq": "Redwood City, CA",
+      "category": ["B2B SaaS", "Consumer", "AI"],
+      "stages": ["Pre-seed", "Seed", "Series A"],
+      "check_size": "$500K–$3M",
+      "leads_rounds": true,
+      "thesis": "Operator-founded early-stage fund investing pre-seed to Series A across AI, SaaS, commerce and consumer, with founder-friendly terms and board participation. Backs software at the intersection of B2B tooling and consumer/commerce markets.",
+      "relevant_portfolio": [
+        "Bazaarvoice — commerce/retail SaaS (ratings & reviews) for consumer brands, direct category adjacency",
+        "Cruise — deep-tech early bet (shows willingness to lead early)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Rick Thompson",
+        "title": "Co-Founder & Managing Director",
+        "focus": "Early-stage SaaS and commerce software",
+        "why_this_partner": "Serial founder/operator investing where B2B SaaS meets commerce/consumer — a good match for a revenue tool aimed at consumer brands.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 68,
+      "fit_rationale": "Invests across SaaS and commerce and leads early rounds; Bazaarvoice shows genuine consumer-brand-software exposure, though it is a broad early-stage fund.",
+      "source": "https://www.crunchbase.com/organization/signia-venture-partners / Tracxn"
+    },
+    {
+      "firm": "Tuesday Capital",
+      "type": "VC",
+      "website": "https://www.tuesday.vc",
+      "hq": "San Francisco, CA",
+      "category": ["Generalist", "B2B SaaS", "Marketplace"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$250K–$500K",
+      "leads_rounds": false,
+      "thesis": "Seed-stage firm (formerly CrunchFund) backing strong founding teams with unique market visions rather than fixed themes; deep pattern across marketplaces, SaaS and workflow tools. 350+ startups since 2011.",
+      "relevant_portfolio": [
+        "Airtable — no-code workflow/automation platform used across ops teams",
+        "Wonolo — labor marketplace with heavy ops/workflow component",
+        "Human Interest — vertical fintech SaaS (401k for SMBs)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Patrick Gallagher",
+        "title": "General Partner",
+        "focus": "Seed-stage software and marketplaces",
+        "why_this_partner": "Two decades of seed investing across SaaS/marketplaces; team-first thesis means a strong founder story (Sean's) carries weight.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Michael Arrington", "Ethan Imboden"],
+      "fit_score": 64,
+      "fit_rationale": "Team-first seed generalist with relevant workflow/marketplace pattern (Airtable, Wonolo) but no explicit vertical-SaaS or revops thesis; small non-lead checks.",
+      "source": "https://www.tuesday.vc / Crunchbase / PitchBook"
+    },
+    {
+      "firm": "Antler",
+      "type": "VC",
+      "website": "https://www.antler.co",
+      "hq": "New York, NY",
+      "category": ["Generalist", "B2B SaaS", "AI"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$100K–$600K",
+      "leads_rounds": true,
+      "thesis": "Global day-zero investor running structured residencies that back founders at inception, heavily weighted to B2B/enterprise software (957+ B2B companies). Leads first checks and follows on into seed.",
+      "relevant_portfolio": [
+        "Lovable — AI software-building tool (unicorn), B2B/productivity",
+        "Airalo — vertical software/marketplace (eSIM), scaled to unicorn"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Tyler Norwood",
+        "title": "Managing Partner, Antler US",
+        "focus": "US pre-seed/inception B2B software",
+        "why_this_partner": "Runs Antler's US inception program with a strong B2B-software tilt; relevant for the earliest pre-seed check, though ReRoute is already past day-zero.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 64,
+      "fit_rationale": "Enterprise/B2B-heavy inception investor that leads first checks; generalist and very-early, so fit is thematic breadth rather than a vertical-SaaS/revops thesis match.",
+      "source": "https://www.antler.co / Tracxn / OpenVC"
+    },
+    {
+      "firm": "Firstminute Capital",
+      "type": "VC",
+      "website": "https://www.firstminute.capital",
+      "hq": "London, UK",
+      "category": ["B2B SaaS", "AI", "Generalist"],
+      "stages": ["Pre-seed", "Seed", "Series A"],
+      "check_size": "$1M–$3M",
+      "leads_rounds": true,
+      "thesis": "One of Europe's most active seed funds (backed by 130+ unicorn founders), leading first checks across AI, SaaS and deep tech in the UK, Europe and US. Founder-network-driven with a global software lens.",
+      "relevant_portfolio": [
+        "Storyblok — headless CMS SaaS for commerce/content teams, brand-side software adjacency",
+        "Mistral AI — foundational AI (flagship), signals conviction and follow-on firepower"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Spencer Crawley",
+        "title": "Co-Founder & General Partner",
+        "focus": "Seed-stage SaaS and AI, transatlantic",
+        "why_this_partner": "Co-founder who leads seed software bets on both sides of the Atlantic; Storyblok shows commerce-adjacent SaaS appetite.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Brent Hoberman"],
+      "fit_score": 64,
+      "fit_rationale": "Active seed lead with SaaS and commerce-adjacent exposure (Storyblok) and a strong founder network, but broadly AI/deep-tech oriented rather than revops-specific; international.",
+      "source": "https://www.firstminute.capital / Tracxn / Crunchbase"
+    }
+  ]
+}

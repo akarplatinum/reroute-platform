@@ -1,0 +1,17 @@
+{
+  "duration_seconds": 24,
+  "frames": 576,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "fps": 24,
+  "audio_present": true,
+  "full_decode": "passed",
+  "links": "passed",
+  "js_syntax": "passed",
+  "browser_interaction": "not tested",
+  "creative_approval": "pending",
+  "sha256": "97bdcdf29329692a3cb9ec95466643a1658064b502a5baa21261ffe9467d2237",
+  "revision": "shared-listing inventory and cinematic standoff correction"
+}

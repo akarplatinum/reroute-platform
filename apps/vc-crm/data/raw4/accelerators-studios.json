@@ -1,0 +1,440 @@
+{
+  "investors": [
+    {
+      "firm": "Techstars",
+      "type": "Studio",
+      "website": "https://www.techstars.com",
+      "hq": "Boulder, USA",
+      "category": ["Retail", "Commerce", "B2B SaaS", "Supply Chain", "Marketplace"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$220K ($200K MFN SAFE + $20K convertible)",
+      "leads_rounds": true,
+      "thesis": "The world's most active pre-seed accelerator, running 3-month mentorship-driven programs globally. Has operated retail/commerce-focused verticals (Techstars Target Retail in Minneapolis, plus supply-chain and CPG programs) that pair founders with major retailer mentors, pilots and distribution — the exact 'capital + retailer relationships' package ReRoute wants.",
+      "relevant_portfolio": [
+        "SendGrid — early Techstars company, commerce/dev infrastructure (IPO, acq. Twilio)",
+        "Inspectorio — retail supply-chain quality platform (Techstars Target Retail alum)",
+        "ClassPass — consumer marketplace (Techstars alum, acq. Mindbody)",
+        "DigitalOcean — infrastructure (Techstars alum, IPO)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "David Cohen",
+        "title": "Co-Founder & Chairman",
+        "focus": "Early-stage software, marketplaces, accelerator strategy",
+        "why_this_partner": "Founded Techstars and remains its most senior investment voice; sets the accelerator investment thesis that a retail-tech applicant like ReRoute would be evaluated against.",
+        "linkedin": "https://www.linkedin.com/in/davidgcohen",
+        "twitter_x": "https://twitter.com/davidcohen"
+      },
+      "other_partners": [],
+      "fit_score": 76,
+      "fit_rationale": "Dedicated retail/commerce verticals plus supply-chain programs, a standardized $220K check, and unmatched retailer/mentor distribution make Techstars a strong pre-seed fit for marketplace-orchestration software.",
+      "source": "techstars.com/about, help.techstars.com investment FAQ, cbinsights.com Techstars Target Retail program"
+    },
+    {
+      "firm": "gener8tor",
+      "type": "Studio",
+      "website": "https://www.gener8tor.com",
+      "hq": "Madison, USA",
+      "category": ["B2B SaaS", "Commerce", "Consumer", "Generalist"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$100K (7.5% SAFE)",
+      "leads_rounds": true,
+      "thesis": "Nationally-scaled 12-week concierge accelerator running vertical and regional cohorts across US hubs, with strong hands-on GTM/sales support. Industry-agnostic but has repeatedly backed consumer-commerce and DTC startups; a practical option for a seed-stage commerce SaaS looking for capital plus a Midwest/national investor network.",
+      "relevant_portfolio": [
+        "Fetch Rewards — consumer shopping-rewards app in the gener8tor/Wisconsin ecosystem (unicorn)",
+        "Bright Cellars — DTC wine subscription commerce (gener8tor/gBETA alum)",
+        "Exit Games — consumer/experiential (gener8tor alum)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Troy Vosseller",
+        "title": "Co-Founder",
+        "focus": "Consumer, commerce and B2B early-stage across gener8tor programs",
+        "why_this_partner": "Co-founded gener8tor and helps steer cohort selection; consumer/commerce founders are within his and the firm's investing lane.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Joe Kirgues (Co-Founder)"],
+      "fit_score": 65,
+      "fit_rationale": "Real $100K cash checks and heavy GTM support at pre-seed; generalist but commerce-friendly, so a solid general seed program fit rather than a dedicated retail-tech thesis.",
+      "source": "gener8tor.com/investment-accelerators, crunchbase.com/organization/gener8tor"
+    },
+    {
+      "firm": "Alchemist Accelerator",
+      "type": "Studio",
+      "website": "https://www.alchemistaccelerator.com",
+      "hq": "San Francisco, USA",
+      "category": ["B2B SaaS", "AI", "Supply Chain", "Generalist"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$50K–$500K (program + follow-on vehicles)",
+      "leads_rounds": true,
+      "thesis": "The longest-standing accelerator focused specifically on enterprise/B2B startups that monetize from other businesses — exactly ReRoute's revenue model. Six-month program with deep enterprise-sales mentorship and a strong demo-day investor network; relevant for B2B commerce-enablement software selling into brands.",
+      "relevant_portfolio": [
+        "MightyHive — marketing/commerce services for enterprises (Alchemist alum, acq. by S4 Capital)",
+        "drchrono — vertical B2B SaaS (Alchemist alum, acq. by EverCommerce)",
+        "Rigetti Computing — enterprise deep tech (Alchemist alum, public)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Ravi Belani",
+        "title": "Managing Director & Founder",
+        "focus": "Enterprise/B2B SaaS, go-to-market for company-selling startups",
+        "why_this_partner": "Runs Alchemist and personally leads its B2B thesis; ReRoute's 'sell to brands' motion is squarely his enterprise-sales focus.",
+        "linkedin": "https://www.linkedin.com/in/ravibelani",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 65,
+      "fit_rationale": "Pure B2B/enterprise focus matches ReRoute's model and it deploys real cash, but no explicit retail/commerce vertical, so mid-range general B2B seed fit.",
+      "source": "alchemistaccelerator.com/programs, alchemistaccelerator.com/investors"
+    },
+    {
+      "firm": "Comcast NBCUniversal LIFT Labs Accelerator",
+      "type": "Studio",
+      "website": "https://lift.comcast.com",
+      "hq": "Philadelphia, USA",
+      "category": ["B2B SaaS", "AI", "Consumer", "Commerce"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$120K–$220K (Techstars-powered terms)",
+      "leads_rounds": true,
+      "thesis": "13-week corporate accelerator run with Techstars at Comcast NBCUniversal HQ, investing in connectivity, media, experiences and 'smart, sustainable enterprise' startups. Value is corporate pilots and commercial deals with Comcast/NBCU/Sky — more media/connectivity than pure retail, but a real capital + enterprise-distribution program for applied-AI SaaS.",
+      "relevant_portfolio": [
+        "Bevy — enterprise community software (LIFT Labs alum)",
+        "IRIS.TV — video/CTV data infrastructure (LIFT Labs alum)",
+        "Rendever — immersive experiences (LIFT Labs alum)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "",
+        "title": "",
+        "focus": "",
+        "why_this_partner": "",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 60,
+      "fit_rationale": "Deploys Techstars-style cash and offers strong enterprise distribution, but focus skews media/connectivity rather than retail/commerce — a general corporate seed program fit.",
+      "source": "corporate.comcast.com press releases on LIFT Labs Accelerator, lift.comcast.com"
+    },
+    {
+      "firm": "Plug and Play Tech Center",
+      "type": "Studio",
+      "website": "https://www.plugandplaytechcenter.com",
+      "hq": "Sunnyvale, USA",
+      "category": ["Retail", "Commerce", "Supply Chain", "Logistics", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$25K–$500K (Plug and Play Ventures)",
+      "leads_rounds": false,
+      "thesis": "The world's largest startup accelerator platform, with dedicated Brand & Retail and Supply Chain & Logistics verticals built around co-creation with major retailers and CPG corporates. Runs 3-month programs that funnel startups toward pilots and investment from a huge corporate-partner base — a near-ideal retail-tech distribution engine for ReRoute.",
+      "relevant_portfolio": [
+        "Rappi — LatAm delivery/commerce super-app (Plug and Play alum)",
+        "Dropbox — early Plug and Play company (IPO)",
+        "PayPal — early Plug and Play / Amidi building company (public)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Saeed Amidi",
+        "title": "Founder & CEO",
+        "focus": "Retail, commerce and supply-chain corporate innovation and early-stage investing",
+        "why_this_partner": "Built Plug and Play's retail and supply-chain verticals and its retailer corporate-partner network — the distribution ReRoute needs into brands and marketplaces.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 80,
+      "fit_rationale": "Dedicated Brand & Retail and Supply Chain verticals, active cash investing, and unmatched retailer corporate partnerships make this one of the strongest dedicated retail-tech program fits.",
+      "source": "plugandplaytechcenter.com industries/supply-chain and brand-retail, openvc.app Plug & Play Ventures, prnewswire.com 2025 batch announcement"
+    },
+    {
+      "firm": "Entrepreneurs Roundtable Accelerator (ERA)",
+      "type": "Studio",
+      "website": "https://www.eranyc.com",
+      "hq": "New York, USA",
+      "category": ["B2B SaaS", "Commerce", "Marketplace", "Consumer", "Generalist"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$150K (6% post-money SAFE) + follow-on",
+      "leads_rounds": true,
+      "thesis": "New York City's largest accelerator, running two 4-month cohorts a year with 1,000+ mentors and a dense NYC investor network. Generalist but has a long track record backing commerce, subscription and adtech startups — a strong East-Coast seed on-ramp for a marketplace/commerce SaaS.",
+      "relevant_portfolio": [
+        "Ordergroove — subscription-commerce platform for brands/retailers (ERA alum)",
+        "TripleLift — programmatic commerce/adtech (ERA alum)",
+        "Vengo — retail/point-of-purchase tech (ERA alum)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Jonathan Axelrod",
+        "title": "General Partner",
+        "focus": "Early-stage B2B, commerce and marketplace startups in NYC",
+        "why_this_partner": "Leads ERA investment decisions and its NYC founder network; commerce-infrastructure companies like ReRoute sit in ERA's core deal flow.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 66,
+      "fit_rationale": "Real $150K checks and proven commerce/subscription alumni (Ordergroove) make ERA a solid NYC seed program fit, though it is generalist rather than retail-dedicated.",
+      "source": "eranyc.com, en.wikipedia.org/wiki/Entrepreneurs_Roundtable_Accelerator, crunchbase.com/organization/er-accelerator"
+    },
+    {
+      "firm": "Atomic",
+      "type": "Studio",
+      "website": "https://www.atomic.vc",
+      "hq": "Miami, USA",
+      "category": ["Consumer", "Commerce", "E-Commerce", "AI", "Marketplace"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "Co-founds and seeds ($1M–$5M+ into studio companies)",
+      "leads_rounds": true,
+      "thesis": "One of the most successful venture studios, co-founding and funding consumer and commerce companies from scratch (raised a $320M fourth fund). Deep operator DNA in DTC/commerce — its breakout OpenStore is a Shopify-brand acquirer, directly adjacent to ReRoute's marketplace-orchestration space.",
+      "relevant_portfolio": [
+        "OpenStore — Shopify/e-commerce brand rollup and commerce operations (Atomic co-founded)",
+        "Hims & Hers — DTC telehealth commerce (Atomic co-founded, public)",
+        "Bungalow — housing marketplace (Atomic co-founded)"
+      ],
+      "conflicts": [
+        "OpenStore operates in Shopify/e-commerce brand operations — adjacent enough that Atomic may view marketplace-orchestration as related to a portfolio bet."
+      ],
+      "best_partner": {
+        "name": "Jack Abraham",
+        "title": "Founder & Managing Partner",
+        "focus": "Consumer, commerce and DTC company creation",
+        "why_this_partner": "Built Atomic and co-founded OpenStore and Hims; his commerce/DTC operating thesis maps directly onto ReRoute's marketplace revenue-recapture problem.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 74,
+      "fit_rationale": "Deep consumer/commerce studio DNA (OpenStore, Hims) and real capital make it a strong fit; only caveat is a potential adjacency/conflict with its own Shopify-commerce bet.",
+      "source": "atomic.vc, techcrunch.com Atomic studio coverage, refreshmiami.com Atomic $320M fund"
+    },
+    {
+      "firm": "High Alpha",
+      "type": "Studio",
+      "website": "https://www.highalpha.com",
+      "hq": "Indianapolis, USA",
+      "category": ["B2B SaaS", "Commerce", "AI"],
+      "stages": ["Seed"],
+      "check_size": "Builds + funds studio cos; also $500K–$2M seed checks (Fund III ~$110M)",
+      "leads_rounds": true,
+      "thesis": "A hybrid B2B SaaS venture studio that both creates companies and invests in outside seed-stage SaaS, named to TIME's 2025 top-VC list. Its portfolio includes commerce-adjacent marketing SaaS (Attentive), so a marketplace-orchestration SaaS selling to brands fits its enterprise-software thesis well.",
+      "relevant_portfolio": [
+        "Attentive — SMS marketing platform for e-commerce brands (High Alpha portfolio, unicorn)",
+        "SalesLoft — sales-engagement SaaS (High Alpha, acq.)",
+        "Zylo — SaaS management platform (High Alpha studio company)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Scott Dorsey",
+        "title": "Co-Founder & Managing Partner",
+        "focus": "B2B SaaS company building and seed investing",
+        "why_this_partner": "Founded ExactTarget and leads High Alpha's B2B SaaS thesis; commerce-marketing SaaS like Attentive is in his lane, and ReRoute's brand-facing SaaS fits alongside it.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Kristian Andersen (Co-Founder)", "Eric Tobias (Co-Founder)"],
+      "fit_score": 72,
+      "fit_rationale": "Focused B2B SaaS studio with a commerce-marketing track record (Attentive) and real seed capital — a strong fit for ReRoute's brand-facing software model.",
+      "source": "highalpha.com, highalpha.com/news Capital III, news.crunchbase.com High Alpha fund coverage"
+    },
+    {
+      "firm": "Antler",
+      "type": "VC",
+      "website": "https://www.antler.co",
+      "hq": "New York, USA",
+      "category": ["Generalist", "Commerce", "Marketplace", "B2B SaaS", "AI"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$100K–$300K at day zero (10–12% equity)",
+      "leads_rounds": true,
+      "thesis": "A global day-zero investor running structured residencies in 30+ cities, investing at inception and following on. Sector-agnostic across commerce, marketplace, logistics and B2B SaaS, with a large marketplace/commerce portfolio — useful for a founder wanting a formal pre-seed program plus global network.",
+      "relevant_portfolio": [
+        "Airalo — global eSIM marketplace (Antler day-zero investment)",
+        "Reebelo — refurbished-electronics recommerce marketplace (Antler-backed)",
+        "Sleek — B2B SaaS for SMBs (Antler portfolio)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Magnus Grimeland",
+        "title": "Founder & CEO",
+        "focus": "Global pre-seed company formation across commerce, marketplace and B2B",
+        "why_this_partner": "Founded Antler and sets its cross-market thesis; marketplace/commerce founders such as ReRoute fit its residency and follow-on model.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 62,
+      "fit_rationale": "Real inception-stage cash and a commerce/marketplace portfolio, but very generalist and day-zero-oriented — a general pre-seed program fit for a company already at $2.5M seed.",
+      "source": "antler.co, en.wikipedia.org/wiki/Antler_(venture_capital_firm), tracxn.com Antler profile"
+    },
+    {
+      "firm": "Betaworks",
+      "type": "Studio",
+      "website": "https://www.betaworks.com",
+      "hq": "New York, USA",
+      "category": ["AI", "Consumer", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$500K–$1M (Camp + direct); Fund III ~$66M",
+      "leads_rounds": true,
+      "thesis": "A NYC studio-plus-fund running the thematic 13-week Camp program, now focused on early-stage AI (agents, native AI interfaces, applied-AI apps). Fund III backs ~25 direct and ~50 Camp companies. Best fit for ReRoute's applied-AI angle rather than its retail vertical.",
+      "relevant_portfolio": [
+        "Hugging Face — AI platform (Betaworks early investor)",
+        "Giphy — consumer media built at Betaworks (acq.)",
+        "Bitly — link/commerce infrastructure built at Betaworks"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "John Borthwick",
+        "title": "Founder & CEO",
+        "focus": "Applied AI, consumer software and interfaces",
+        "why_this_partner": "Runs Betaworks and its AI-first Camp thesis; ReRoute's applied-AI marketplace tooling is the kind of AI-application company he funds.",
+        "linkedin": "",
+        "twitter_x": "https://twitter.com/borthwick"
+      },
+      "other_partners": [],
+      "fit_score": 62,
+      "fit_rationale": "Deploys real capital via Camp and Fund III, but the current thesis is AI-interfaces rather than commerce — fits ReRoute's applied-AI framing, not its retail vertical.",
+      "source": "betaworks.com/camp, techcrunch.com Betaworks Fund III $66M, techcrunch.com Camp cohort coverage"
+    },
+    {
+      "firm": "500 Global",
+      "type": "VC",
+      "website": "https://500.co",
+      "hq": "San Francisco, USA",
+      "category": ["Commerce", "E-Commerce", "Marketplace", "B2B SaaS", "Fintech"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$150K flagship accelerator (6%); up to $1M+ via funds",
+      "leads_rounds": true,
+      "thesis": "A global seed platform ($2.7B AUM, 2,600+ companies) built on a high-volume seed strategy, with a deep commerce and marketplace portfolio. Runs a flagship accelerator plus larger funds — a well-trodden path for commerce/marketplace SaaS wanting a large global network.",
+      "relevant_portfolio": [
+        "The RealReal — luxury resale marketplace (500 portfolio, IPO)",
+        "Canva — commerce/design platform (500 portfolio, decacorn)",
+        "Grab — Southeast Asia commerce/delivery super-app (500 portfolio, public)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Christine Tsai",
+        "title": "CEO & Founding Partner",
+        "focus": "Global seed-stage commerce, marketplace and SaaS",
+        "why_this_partner": "Co-founded and leads 500 Global and its commerce/marketplace-heavy portfolio (The RealReal, Grab); ReRoute's marketplace software is in her wheelhouse.",
+        "linkedin": "",
+        "twitter_x": "https://twitter.com/christine_tsai"
+      },
+      "other_partners": [],
+      "fit_score": 66,
+      "fit_rationale": "Strong commerce/marketplace portfolio and real accelerator + fund capital, but very high-volume and generalist — a solid general seed platform fit.",
+      "source": "vcsheet.com/fund/500-global, superscout.co/investor/500-global, crunchbase.com/person/christine-tsai"
+    },
+    {
+      "firm": "Chaotic Capital",
+      "type": "Micro-VC",
+      "website": "https://chaotic.capital",
+      "hq": "New York, USA",
+      "category": ["Commerce", "E-Commerce", "Retail", "Consumer"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$25K–$250K (syndicate / rolling fund)",
+      "leads_rounds": false,
+      "thesis": "An early-stage micro-fund and AngelList syndicate led by a serial retail/e-commerce founder, investing in companies adapting to market complexity and 'systemic chaos.' Its retail/commerce operator lens makes marketplace-orchestration a natural thesis fit for a smaller, fast-moving check.",
+      "relevant_portfolio": [
+        "Portfolio deployed via AngelList rolling fund / syndicate across early-stage commerce and consumer startups (Stowaway Cosmetics founder's network)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Jacob Brody",
+        "title": "Founder & General Partner",
+        "focus": "Retail, e-commerce and consumer early-stage investing",
+        "why_this_partner": "A retail/e-commerce operator (Coutorture, Stowaway Cosmetics) turned investor; ReRoute's marketplace revenue-recapture is directly in his operating and investing focus.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 74,
+      "fit_rationale": "A commerce/retail-native micro-fund led by an e-commerce operator — high thesis alignment, though small checks and syndicate structure mean it follows rather than leads.",
+      "source": "chaotic.capital, venture.angellist.com/chaotic-capital/syndicate, startupintros.com/orgs/chaotic-capital"
+    },
+    {
+      "firm": "Y Combinator",
+      "type": "Studio",
+      "website": "https://www.ycombinator.com",
+      "hq": "San Francisco, USA",
+      "category": ["B2B SaaS", "Marketplace", "Commerce", "AI", "Generalist"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$500K standard deal ($125K/7% + $375K uncapped SAFE)",
+      "leads_rounds": true,
+      "thesis": "The most influential accelerator in the world, funding thousands of B2B SaaS, marketplace and commerce startups with a standardized $500K deal and unrivaled follow-on investor access. A marketplace-orchestration SaaS is exactly the kind of B2B/marketplace company YC backs at scale.",
+      "relevant_portfolio": [
+        "Peeba — B2B wholesale marketplace for independent retailers (YC)",
+        "Faire — wholesale commerce marketplace (YC, decacorn)",
+        "Flexport — logistics/supply-chain platform (YC, later corp)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Garry Tan",
+        "title": "President & CEO",
+        "focus": "Early-stage software, marketplaces and consumer/commerce",
+        "why_this_partner": "Leads YC and its B2B/marketplace investing; ReRoute's commerce-infrastructure profile is core to YC's deal flow.",
+        "linkedin": "",
+        "twitter_x": "https://twitter.com/garrytan"
+      },
+      "other_partners": [],
+      "fit_score": 68,
+      "fit_rationale": "Standardized $500K deal, huge commerce/marketplace track record (Faire, Flexport) and best-in-class follow-on network make YC a strong general seed program fit.",
+      "source": "ycombinator.com/deal, ycombinator.com/companies/industry/marketplace, ycombinator.com/blog YC standard deal"
+    },
+    {
+      "firm": "SOSV",
+      "type": "VC",
+      "website": "https://sosv.com",
+      "hq": "Princeton, USA",
+      "category": ["Consumer", "Commerce", "Supply Chain", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "Up to $550K pre-seed; $150K via Orbit program",
+      "leads_rounds": true,
+      "thesis": "A multi-stage accelerator-VC ($1.5B+ AUM) running programs including HAX (hard tech) and Orbit Startups (emerging/frontier-market consumer and commerce). Orbit and SOSV's consumer bets touch commerce and marketplaces, and SOSV writes real cash checks with follow-on — a capital-first option, though less US-retail-focused.",
+      "relevant_portfolio": [
+        "NotCo — food-tech commerce brand (SOSV / IndieBio, unicorn)",
+        "Orbit Startups portfolio — consumer/commerce apps across emerging markets (formerly Chinaccelerator/MOX)",
+        "Perfect Day — consumer/food ingredients (SOSV / IndieBio)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "",
+        "title": "",
+        "focus": "",
+        "why_this_partner": "",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 60,
+      "fit_rationale": "Deploys substantial pre-seed cash with follow-on and touches commerce via Orbit, but its center of gravity is deep tech/emerging markets — a general seed program fit rather than a retail-tech thesis.",
+      "source": "sosv.com/will-sosv-invest-in-your-company, sosv.com Orbit Startups announcement, sosv.com/portfolio"
+    },
+    {
+      "firm": "Expa",
+      "type": "Studio",
+      "website": "https://www.expa.com",
+      "hq": "San Francisco, USA",
+      "category": ["Marketplace", "Consumer", "Commerce", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$500K–$1M studio seed (2 unicorns from ~69 investments)",
+      "leads_rounds": true,
+      "thesis": "Uber co-founder Garrett Camp's venture studio ($350M raised) that designs, builds and funds marketplace and consumer companies as an 'institutional co-founder.' Its marketplace/commerce DNA (Reserve, Operator) is well aligned with ReRoute's marketplace-orchestration category.",
+      "relevant_portfolio": [
+        "Reserve — restaurant-booking marketplace (Expa-built, acq. by Resy/Amex)",
+        "Operator — conversational shopping/commerce concierge (Expa-built)",
+        "Haus — consumer beverage brand (Expa-built)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Garrett Camp",
+        "title": "Founder & CEO",
+        "focus": "Marketplace and consumer/commerce company creation",
+        "why_this_partner": "Founded Uber and StumbleUpon and builds marketplace/commerce companies at Expa; ReRoute's marketplace-orchestration thesis fits his studio's core focus.",
+        "linkedin": "",
+        "twitter_x": "https://twitter.com/gc"
+      },
+      "other_partners": [],
+      "fit_score": 68,
+      "fit_rationale": "Marketplace/commerce studio DNA and real $500K–$1M seed checks make it a strong thematic fit, tempered by lower recent deal volume than the top accelerators.",
+      "source": "expa.com, cbinsights.com/investor/expa, techcrunch.com Garrett Camp $200M fund"
+    }
+  ]
+}

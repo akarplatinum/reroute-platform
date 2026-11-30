@@ -1,0 +1,33 @@
+{
+  "section": 1,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "seconds": 34,
+  "native_vector_rasterization": true,
+  "native_font_rasterization": true,
+  "source": "current local scene sources; not an upscale of720p videos",
+  "render_seconds": 690.12,
+  "sha256": "7718351f46d55df6aaf57d65661c21bf6eca104f6a081b571fa538f9ba15bc97",
+  "audit": {
+    "native_svg_calls": 1058,
+    "native_text_calls": 15585,
+    "panel_shadow_layers": 3592
+  },
+  "higgsfield_calls": 0,
+  "creative_approval": "pending",
+  "scale_card": {
+    "value": "~$300B",
+    "scope": "Amazon US third-party GMV estimate; not reseller-only revenue",
+    "source": "https://www.marketplacepulse.com/articles/top-16-of-sellers-drive-50-of-amazons-3p-gmv",
+    "source_date": "2026-02-12",
+    "time_range": [
+      30,
+      34
+    ]
+  },
+  "sound_revision": "sfx-v2",
+  "audio": "Synchronized48kHz stereo effects only; no voiceover"
+}

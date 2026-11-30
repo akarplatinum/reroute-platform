@@ -1,0 +1,97 @@
+[
+  {
+    "path": "clips/local-sections/queue-waterfall-v4/sequence.py",
+    "bytes": 9605,
+    "sha256": "e5e9cd36aa0de4dc0fba9fe54f23e2f1d3aad09156da6cdb78bd4ee5f431c352"
+  },
+  {
+    "path": "clips/local-sections/queue-waterfall-v4/rigging.py",
+    "bytes": 1962,
+    "sha256": "e9c12771557e22bb13adedbd4d098a7344916fa7cd50833738cc838d13787305"
+  },
+  {
+    "path": "clips/local-sections/queue-waterfall-v4/build.py",
+    "bytes": 5153,
+    "sha256": "9a3443a1e9958ebfb5215399551b20def3bc5b3253262c4eef5b3ece2e0d9acf"
+  },
+  {
+    "path": "clips/local-sections/queue-waterfall-v4/reference-audit.py",
+    "bytes": 1581,
+    "sha256": "eaa771e66bcbcbfe2974486126fbb7fce23507e5d26a5118cf21fcb15b34998e"
+  },
+  {
+    "path": "clips/local-sections/queue-waterfall-v4/worker.sh",
+    "bytes": 672,
+    "sha256": "7de0a1401977f7ec2c660136840ae33cd9bbcc1bb7bfb1f0fda0ec6aefd5ddde"
+  },
+  {
+    "path": "clips/local-sections/queue-waterfall-v4/run-remote.sh",
+    "bytes": 584,
+    "sha256": "aa229bc4ea6533413bf4e082ffe640c00a62f40c4b103c50d585d2610f8a90f5"
+  },
+  {
+    "path": "clips/local-sections/queue-waterfall-v4/remote.sh",
+    "bytes": 799,
+    "sha256": "e93af9e571534c57c209b7f4fd1aade73538c4573b4b8c66cd677f510d84d97b"
+  },
+  {
+    "path": "clips/local-sections/queue-waterfall-v4/board-01.5.svg",
+    "bytes": 6774,
+    "sha256": "ae40c3354b51424cf2621dc2e7b90baa8e76db007061e74196fd1fc03748b6a4"
+  },
+  {
+    "path": "clips/local-sections/queue-waterfall-v4/board-04.0.svg",
+    "bytes": 7559,
+    "sha256": "80e719cf95114f4b37f52cb276a546a47bee08899c6a95b53928405110799058"
+  },
+  {
+    "path": "clips/local-sections/queue-waterfall-v4/board-07.3.svg",
+    "bytes": 13238,
+    "sha256": "b890276833349d6403a9c983cfa1ee8aa0bc1f16457de4164a47ef5aa4bd1a8a"
+  },
+  {
+    "path": "clips/local-sections/queue-waterfall-v4/board-08.6.svg",
+    "bytes": 14921,
+    "sha256": "1b897fce823c09f13def20fb6d478d05f3dd8197334f4fc33448db1d55ccfa97"
+  },
+  {
+    "path": "clips/local-sections/queue-waterfall-v4/board-10.5.svg",
+    "bytes": 13235,
+    "sha256": "fda219590c108b8839028b51f93f7e95be6424896a89739a19be7326cc262a41"
+  },
+  {
+    "path": "clips/local-sections/queue-waterfall-v4/board-13.0.svg",
+    "bytes": 11391,
+    "sha256": "ae82c4c4a17f29e9cfa4e91f682e00d9d4497a368ef072ef3ea102bd3776dd8a"
+  },
+  {
+    "path": "clips/local-sections/queue-waterfall-v4/board-16.0.svg",
+    "bytes": 13036,
+    "sha256": "da127d5d145460535fce1d3eee6ce7168d1b9c19f9882e6109425f0dd4f9ef3e"
+  },
+  {
+    "path": "clips/local-sections/queue-waterfall-v4/board-19.5.svg",
+    "bytes": 13949,
+    "sha256": "d8d95e4538f69f9cde0ddb5b21f8015fb27e4eaed879e81ed353a68f4ca3ea5c"
+  },
+  {
+    "path": "clips/local-sections/queue-waterfall-v4/index.html",
+    "bytes": 3601,
+    "sha256": "d2575d9ecc3ca7cd978be9471ed7d8100d2c1ce2ce4be4afb49486beb22c86b4"
+  },
+  {
+    "path": "clips/local-sections/queue-waterfall-v4/source-checks.json",
+    "bytes": 341,
+    "sha256": "55ebc33cb15e8374ac44fb0b72a816be9bcddeb87997f177eed96f5982fd16bf"
+  },
+  {
+    "path": "clips/local-sections/current-v3/assemble.py",
+    "bytes": 6406,
+    "sha256": "0805407be92aa4725c34e3a7058777f72b6caa8fbc06ca7657114fe975c887ab"
+  },
+  {
+    "path": "handoff/ANIMATION-RESEARCH-V4.md",
+    "bytes": 5286,
+    "sha256": "8c0928dba96a222a46567fb94b8a9be24449ef08416252414cadd028ebac387c"
+  }
+]

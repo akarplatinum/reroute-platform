@@ -1,0 +1,643 @@
+{
+  "investors": [
+    {
+      "firm": "Dundee Venture Capital",
+      "type": "VC",
+      "website": "https://www.dundeeventurecapital.com/",
+      "hq": "Omaha, NE",
+      "category": "Commerce",
+      "stages": ["Pre-Seed", "Seed"],
+      "check_size": "$500K–$1M",
+      "leads_rounds": true,
+      "thesis": "Leads seed-stage rounds for technology founders building in the 'Mighty Middle' across four verticals: Commerce, Construction, Transportation & Logistics, and Financial Services. Explicitly 'investing in the future of commerce for more than a decade.'",
+      "relevant_portfolio": [
+        "Pear Commerce — retail-media/commerce platform connecting CPG brands to grocery retailers, directly adjacent to ReRoute's marketplace layer",
+        "Nyla — no-code platform for e-commerce merchants",
+        "Omnia Fishing — vertical e-commerce marketplace for anglers",
+        "Summersalt — direct-to-consumer commerce brand"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Mark Hasebroock",
+        "title": "Founder & Managing Partner",
+        "focus": "Commerce and e-commerce founders in the Midwest",
+        "why_this_partner": "Founded GiftCertificates.com and Hayneedle (acquired by Walmart) before launching Dundee; his whole career is e-commerce operating experience, which maps cleanly onto ReRoute's Amazon/Walmart reseller-recapture thesis.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Nate Ford"],
+      "fit_score": 74,
+      "fit_rationale": "The single closest thematic fit in this batch — a self-described commerce fund with e-commerce/logistics portfolio (Pear Commerce, Nyla, Omnia) and a Walmart-exit founder. Leads seed rounds at ReRoute's exact check size. Deducted only for Midwest-geo bias and no Amazon-channel-specific bet yet.",
+      "source": "https://www.dundeeventurecapital.com/ ; https://www.crunchbase.com/organization/dundee-venture-capital"
+    },
+    {
+      "firm": "Mercury Fund",
+      "type": "VC",
+      "website": "https://www.mercuryfund.com/",
+      "hq": "Houston, TX",
+      "category": "B2B SaaS",
+      "stages": ["Seed", "Series A"],
+      "check_size": "$500K–$3M",
+      "leads_rounds": true,
+      "thesis": "Backs B2B SaaS and B2B2C marketplace platforms 'enabling the digital transformation of markets, industries, and customer relationships' in Middle America, outside the coastal hubs. Looks for early revenue traction.",
+      "relevant_portfolio": [
+        "Cart.com — end-to-end commerce enablement / DTC-and-marketplace operations platform, squarely in ReRoute's category",
+        "OpenTrade — B2B commerce infrastructure",
+        "Omniscience — data platform"
+      ],
+      "conflicts": ["Cart.com is a broad commerce-enablement platform and could be viewed as channel-adjacent to ReRoute"],
+      "best_partner": {
+        "name": "Blair Garrou",
+        "title": "Co-Founder & Managing Director",
+        "focus": "B2B SaaS and marketplace platforms digitizing legacy industries",
+        "why_this_partner": "Long-time thesis owner for Mercury's 'digitizing the customer journey' B2B2C marketplace theme, which is exactly where ReRoute's brand-side marketplace orchestration sits.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Aziz Gilani", "Samantha Lewis"],
+      "fit_score": 72,
+      "fit_rationale": "Explicit B2B SaaS + B2B2C marketplace thesis and a flagship commerce-enablement portfolio company (Cart.com). Leads seed rounds outside the coasts. Slight deduction: prefers ~$250K ARR minimum, and ReRoute's seed may be earlier than their sweet spot.",
+      "source": "https://www.mercuryfund.com/ ; https://techcrunch.com/2023/09/28/mercury-fund-venture-capital-saas/"
+    },
+    {
+      "firm": "SpringTime Ventures",
+      "type": "Micro-VC",
+      "website": "https://springtimeventures.com/",
+      "hq": "Denver, CO",
+      "category": "Supply Chain",
+      "stages": ["Seed"],
+      "check_size": "~$600K initial",
+      "leads_rounds": true,
+      "thesis": "Denver seed-stage fund investing in software companies across healthcare, fintech/insurtech, and logistics/supply chain & marketplaces; relationships-first, fast decisions, hands-on operational support.",
+      "relevant_portfolio": [
+        "Return Logic — SaaS returns-optimization platform for modern retailers, directly retail/commerce-tech",
+        "Veho — last-mile logistics for e-commerce",
+        "WorkHound — workforce feedback for logistics/supply chain"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Rich Maloy",
+        "title": "Managing Partner",
+        "focus": "Seed software in logistics/supply chain, fintech, and healthcare",
+        "why_this_partner": "Founding partner who has made 30+ seed investments with a logistics/supply-chain and retail-returns lens (Return Logic, Veho) that overlaps ReRoute's retail-commerce infrastructure angle.",
+        "linkedin": "https://www.linkedin.com/in/richmaloy/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Rick Patch"],
+      "fit_score": 70,
+      "fit_rationale": "Retail/commerce-adjacent seed thesis with a directly relevant retail-returns SaaS bet (Return Logic) and e-commerce logistics (Veho). Leads at ReRoute's check size. Deducted for smaller fund size and healthcare/fintech split of attention.",
+      "source": "https://springtimeventures.com/portfolio/ ; https://www.crunchbase.com/organization/springtime-ventures"
+    },
+    {
+      "firm": "Cofounders Capital",
+      "type": "VC",
+      "website": "https://www.cofounderscapital.com/",
+      "hq": "Cary, NC",
+      "category": "B2B SaaS",
+      "stages": ["Seed"],
+      "check_size": "$300K–$1M",
+      "leads_rounds": true,
+      "thesis": "Southeast-focused (special focus on North Carolina) B2B software seed fund aiming to be the first institutional investor on the cap table. Currently investing a $50M third fund.",
+      "relevant_portfolio": [
+        "Levitate — relationship/marketing SaaS for SMBs",
+        "Automated Insights — natural-language-generation software",
+        "Windsor Circle — retention/marketing automation for e-commerce retailers (early NC exit)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "David Gardner",
+        "title": "Founder & General Partner",
+        "focus": "First-check B2B SaaS in the Southeast",
+        "why_this_partner": "Serial B2B software founder (PeopleClick, $100M exit) who writes first institutional seed checks into vertical SaaS — the profile ReRoute needs from a lead.",
+        "linkedin": "https://www.linkedin.com/in/davidgardner4",
+        "twitter_x": ""
+      },
+      "other_partners": ["Tim McLoughlin", "Tobi Walter"],
+      "fit_score": 68,
+      "fit_rationale": "Pure B2B SaaS seed lead that likes to be first money in — a natural anchor for a $2.5M seed. Has backed e-commerce marketing SaaS before. Deducted for no explicit marketplace/Amazon-channel thesis and Southeast geo preference.",
+      "source": "https://cednc.org/cofounders-capital-raises-second-fund/ ; https://www.crunchbase.com/organization/cofounders-capital"
+    },
+    {
+      "firm": "Bull City Venture Partners",
+      "type": "VC",
+      "website": "https://www.bcvp.com/",
+      "hq": "Durham, NC",
+      "category": "B2B SaaS",
+      "stages": ["Pre-Seed", "Seed", "Series A"],
+      "check_size": "$250K–$2M",
+      "leads_rounds": true,
+      "thesis": "Backs B2B and tech-enabled businesses in software, mobile, e-commerce, health tech, logistics, cloud, and fintech across the East Coast; leads pre-seed through Series A and is often the first institutional investor.",
+      "relevant_portfolio": [
+        "Levitate — SMB relationship marketing SaaS",
+        "Cloneable — no-code enterprise app platform",
+        "Spiffy — on-demand car care marketplace/logistics"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Jason Caplain",
+        "title": "Co-Founder & General Partner",
+        "focus": "First-institutional B2B software and commerce-enabled startups",
+        "why_this_partner": "Two-decade Southeast seed investor who explicitly lists e-commerce and logistics in the firm's thesis and leads early rounds — the right person to anchor a commerce-infrastructure seed.",
+        "linkedin": "https://www.linkedin.com/in/jasoncaplain/",
+        "twitter_x": ""
+      },
+      "other_partners": ["David Jones", "Carly Connell"],
+      "fit_score": 68,
+      "fit_rationale": "Thesis explicitly names e-commerce and logistics alongside B2B software, and BCVP leads early rounds as first money. Deducted for East-Coast geo lean and generalist (not commerce-specialist) posture.",
+      "source": "https://www.bcvp.com/about ; https://grepbeat.com/2026/01/21/bull-city-venture-partners-jason-caplain-talks-expanded-team-new-office/"
+    },
+    {
+      "firm": "BIP Ventures",
+      "type": "VC",
+      "website": "https://www.bipventures.vc/",
+      "hq": "Atlanta, GA",
+      "category": "B2B SaaS",
+      "stages": ["Seed", "Series A", "Series B"],
+      "check_size": "$100K–$500K (seed)",
+      "leads_rounds": true,
+      "thesis": "Southeast-anchored venture platform focused on B2B SaaS and tech-enabled services, including enterprise SaaS, media & marketplace, fintech, and insurtech across North America.",
+      "relevant_portfolio": [
+        "ConnexPay — payments infrastructure for commerce/travel",
+        "Korio — vertical SaaS (clinical trials)",
+        "Lumu — cybersecurity SaaS"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Mark Buffington",
+        "title": "Co-Founder & Managing Partner / CEO",
+        "focus": "B2B SaaS and tech-enabled services",
+        "why_this_partner": "Leads BIP's B2B SaaS and marketplace strategy; ReRoute's brand-side marketplace software fits the enterprise-SaaS-plus-marketplace mandate he owns.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Mark Flickinger", "Paul Iaffaldano", "Austin Poole"],
+      "fit_score": 65,
+      "fit_rationale": "Real Atlanta B2B-SaaS-plus-marketplace investor that leads seed rounds. Deducted because seed check sizes skew small ($100–500K), so they'd more likely co-lead than anchor a $2.5M seed, and no direct commerce/Amazon bet.",
+      "source": "https://www.bipventures.vc/ ; https://www.bipcapital.com/insights/bip-capital-announces-core-north-american-venture-products-bip-ventures"
+    },
+    {
+      "firm": "Drive Capital",
+      "type": "VC",
+      "website": "https://drivecapital.com/",
+      "hq": "Columbus, OH",
+      "category": "Generalist",
+      "stages": ["Seed", "Series A", "Growth"],
+      "check_size": "$1M–$5M+ (seed program smaller)",
+      "leads_rounds": true,
+      "thesis": "Stage-agnostic Midwest flagship backing market-defining companies outside Silicon Valley across the 'Driveway' region; runs an $80M seed program supporting up to 160 early-stage founders alongside its core funds.",
+      "relevant_portfolio": [
+        "Root — insurtech that scaled from Columbus, proof of coastal-free consumer scaling",
+        "Duolingo — consumer platform (marquee return)",
+        "Vast Data — enterprise data infrastructure"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Chris Olsen",
+        "title": "Co-Founder & Partner",
+        "focus": "Consumer and market-defining platforms outside the coasts",
+        "why_this_partner": "Ex-Sequoia partner who relocated to Columbus to fund category-defining companies in the middle of the country; ReRoute's 'own your marketplace' story fits his contrarian-geography thesis.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Mark Kvamme", "Molly Bonakdarpour"],
+      "fit_score": 66,
+      "fit_rationale": "Highest-profile non-coastal fund with a dedicated seed program and consumer/commerce-adjacent wins (Root, Duolingo). Deducted because Drive's core focus skews larger/later and it is a generalist rather than a commerce specialist.",
+      "source": "https://drivecapital.com/ ; https://en.wikipedia.org/wiki/Drive_Capital"
+    },
+    {
+      "firm": "Atlanta Ventures",
+      "type": "VC",
+      "website": "https://www.atlantaventures.com/",
+      "hq": "Atlanta, GA",
+      "category": "B2B SaaS",
+      "stages": ["Seed"],
+      "check_size": "$250K–$1M",
+      "leads_rounds": true,
+      "thesis": "Empowers SaaS entrepreneurs through community, content, and capital; invests at seed and co-founds companies via an in-house studio across enterprise applications, real estate/construction tech, and consumer.",
+      "relevant_portfolio": [
+        "SalesLoft — sales-engagement SaaS (marquee outcome)",
+        "Calendly — scheduling SaaS (David Cummings is largest investor)",
+        "SingleOps — vertical field-service SaaS"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "David Cummings",
+        "title": "Founder & CEO",
+        "focus": "SaaS founders in the Southeast",
+        "why_this_partner": "Founder of Pardot and SalesLoft and a prolific Atlanta SaaS seed backer; ReRoute's B2B SaaS model is exactly his pattern-match, and his GTM network aids a sales-led product.",
+        "linkedin": "https://www.linkedin.com/in/davidcummings/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Jon Birdsong", "A.T. Gimbel", "Kathryn O'Day"],
+      "fit_score": 64,
+      "fit_rationale": "Strong pure-SaaS seed lead with elite GTM operator DNA and Southeast reach. Deducted for a heavier enterprise-SaaS (vs. commerce/marketplace) tilt and a studio-first orientation.",
+      "source": "https://www.atlantaventures.com/about-us ; https://tracxn.com/d/venture-capital/atlanta-ventures/"
+    },
+    {
+      "firm": "Kickstart Fund",
+      "type": "VC",
+      "website": "https://kickstart.com/",
+      "hq": "Salt Lake City, UT",
+      "category": "Generalist",
+      "stages": ["Pre-Seed", "Seed"],
+      "check_size": "$500K–$2M",
+      "leads_rounds": true,
+      "thesis": "Mountain West's premier pre-seed/seed fund, a geographically focused generalist backing founders in Utah, Colorado, Arizona, and the broader region; created to close the regional early-stage capital gap.",
+      "relevant_portfolio": [
+        "Podium — SMB messaging/commerce platform",
+        "Havenly — consumer e-commerce (interior design + product)",
+        "Pura — connected consumer/commerce hardware brand"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Gavin Christensen",
+        "title": "Founder & General Partner",
+        "focus": "Mountain West pre-seed/seed generalist with SMB software and commerce",
+        "why_this_partner": "Built the region's defining seed fund and has repeatedly backed SMB-commerce and consumer platforms (Podium, Havenly) that rhyme with ReRoute's brand-and-marketplace focus.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Dalton Wright", "Kat Kennedy", "Alex Soffe"],
+      "fit_score": 64,
+      "fit_rationale": "Active regional seed lead with real commerce/SMB-software portfolio (Podium, Havenly, Pura). Deducted for strict Mountain West geo focus and generalist breadth.",
+      "source": "https://kickstart.com/ ; https://www.vcsheet.com/fund/kickstart"
+    },
+    {
+      "firm": "Rev1 Ventures",
+      "type": "VC",
+      "website": "https://www.rev1ventures.com/",
+      "hq": "Columbus, OH",
+      "category": "B2B SaaS",
+      "stages": ["Pre-Seed", "Seed", "Series A"],
+      "check_size": "$300K–$1.5M",
+      "leads_rounds": true,
+      "thesis": "Midwest venture studio and seed investor focused on enterprise/B2B software (including AI/ML), digital health, future-of-work/HR tech, and insurtech; most active seed investor in Ohio.",
+      "relevant_portfolio": [
+        "Seamless.AI — B2B sales-intelligence SaaS",
+        "Matterport — spatial-data platform (early backer)",
+        "Driver Technologies — AI mobility SaaS"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Tom Walker",
+        "title": "President & CEO (Executive Chairman transition end-2026)",
+        "focus": "Enterprise/B2B SaaS seed and pre-seed in Ohio",
+        "why_this_partner": "Founding CEO who has led 200+ investments across concept-to-growth funds with an enterprise-SaaS core; ReRoute's applied-AI B2B SaaS matches Rev1's Future Value Fund mandate.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Wayne Embree", "Kristina Krkljus"],
+      "fit_score": 64,
+      "fit_rationale": "Enterprise-SaaS-focused seed lead and the most active seed investor in Ohio, with an AI/ML software mandate. Deducted for no commerce/marketplace lean and a preference for companies with an Ohio nexus.",
+      "source": "https://www.rev1ventures.com/ ; https://www.prweb.com/releases/rev1-ventures-launches-6mm-pre-seed-fund-targeting-companies-underserved-by-venture-capital-302132817.html"
+    },
+    {
+      "firm": "Flyover Capital",
+      "type": "VC",
+      "website": "https://www.flyovercapital.com/",
+      "hq": "Kansas City, MO",
+      "category": "B2B SaaS",
+      "stages": ["Seed", "Series A"],
+      "check_size": "$500K–$2M",
+      "leads_rounds": true,
+      "thesis": "Backs 'underestimated' high-growth B2B and enterprise-software founders transforming industries across the Flyover region; invests in seed and post-seed rounds with a supply-chain, fintech, and workforce lens.",
+      "relevant_portfolio": [
+        "Snappy Kraken — martech SaaS for advisors",
+        "EyeVerify/Zoloz — biometric software (acquired by Ant Group/Alibaba)",
+        "C2FO-adjacent supply-chain and workforce software bets"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Dan Kerr",
+        "title": "Managing Partner",
+        "focus": "B2B/enterprise software seed across the middle of the country",
+        "why_this_partner": "Leads sourcing and portfolio support with a B2B software and supply-chain focus; ReRoute's B2B commerce-infrastructure product fits Flyover's 'transforming industry through tech' mandate.",
+        "linkedin": "https://www.linkedin.com/in/dankerrkansas/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Keith Molzer"],
+      "fit_score": 64,
+      "fit_rationale": "Regional B2B/enterprise-software seed lead spanning SaaS, supply chain, and fintech, at ReRoute's check size. Deducted for no explicit commerce/Amazon-channel thesis and a broad industrial-tech tilt.",
+      "source": "https://www.flyovercapital.com/ ; https://www.businesswire.com/news/home/20210902005659/en/Flyover-Capital-Closes-Fund-II-at-$60-Million"
+    },
+    {
+      "firm": "Access Venture Partners",
+      "type": "VC",
+      "website": "https://accessvp.com/",
+      "hq": "Westminster, CO",
+      "category": "Marketplace",
+      "stages": ["Pre-Seed", "Seed", "Series A"],
+      "check_size": "$500K–$4M",
+      "leads_rounds": true,
+      "thesis": "Colorado-based early-stage firm investing in enterprise software, cybersecurity, and 'new marketplace models' at seed and Series A; supports founders with deep operational time and network.",
+      "relevant_portfolio": [
+        "Red Canary — enterprise security SaaS",
+        "Inspirato — consumer subscription/marketplace",
+        "SpotRight — marketing data platform"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "",
+        "title": "",
+        "focus": "",
+        "why_this_partner": "",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 63,
+      "fit_rationale": "Explicitly invests in 'new marketplace models' plus enterprise SaaS at seed, and leads rounds — directly relevant to ReRoute's marketplace-orchestration category. Deducted because the enterprise-security portfolio dominates and no specific partner could be verified without fabrication.",
+      "source": "https://accessvp.com/our-focus/ ; https://accessvp.com/portfolio/"
+    },
+    {
+      "firm": "Great North Ventures",
+      "type": "Micro-VC",
+      "website": "https://greatnorthventures.com/",
+      "hq": "Minneapolis, MN",
+      "category": "B2B SaaS",
+      "stages": ["Pre-Seed", "Seed", "Series A"],
+      "check_size": "$250K–$1M initial",
+      "leads_rounds": true,
+      "thesis": "Upper-Midwest seed fund spending most of its time in B2B SaaS and fintech, backing founders from pre-seed through Series B, often around AI-enabled software and network/marketplace effects.",
+      "relevant_portfolio": [
+        "Field Nation — marketplace for on-demand IT workforce (labor-marketplace software)",
+        "Branch — fintech (unicorn outcome)",
+        "Misty Robotics — hardware/software platform"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Rob Weber",
+        "title": "Co-Founder & Managing General Partner",
+        "focus": "B2B SaaS and marketplace/network-effect software",
+        "why_this_partner": "Twin co-founder who scaled NativeX before investing; his B2B SaaS and marketplace focus (Field Nation) aligns with ReRoute's marketplace-software model.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Ryan Weber"],
+      "fit_score": 63,
+      "fit_rationale": "Active B2B SaaS seed lead with a genuine marketplace-software bet (Field Nation) and an AI-enabled-software focus. Deducted for smaller fund size and fintech split of attention; not commerce-specific.",
+      "source": "https://greatnorthventures.com/ ; https://www.crunchbase.com/organization/great-north-labs"
+    },
+    {
+      "firm": "Refinery Ventures",
+      "type": "VC",
+      "website": "https://refinery.com/",
+      "hq": "Cincinnati, OH",
+      "category": "B2B SaaS",
+      "stages": ["Seed", "Series A"],
+      "check_size": "$100K–$5M (sweet spot ~$1.5M)",
+      "leads_rounds": true,
+      "thesis": "'Early-scale' fund bridging the post-seed-to-Series-A gap for founders building in emerging venture markets outside coastal hubs; invests across B2B SaaS, digital health, and human-capital technology.",
+      "relevant_portfolio": [
+        "Astronomer — data-orchestration SaaS (marquee)",
+        "Tealbook — supplier-data / supply-chain SaaS",
+        "Engage Talent — HR SaaS (acquired)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Tim Schigel",
+        "title": "Managing Partner",
+        "focus": "B2B SaaS scaling out of non-coastal markets",
+        "why_this_partner": "ShareThis founder and Cintrifuse creator who leads rounds for B2B SaaS companies scaling from the middle of the country; understands orchestration/data platforms (Astronomer, Tealbook).",
+        "linkedin": "https://www.linkedin.com/in/timschigel",
+        "twitter_x": ""
+      },
+      "other_partners": ["Toby Rush"],
+      "fit_score": 62,
+      "fit_rationale": "Leads B2B SaaS rounds with real supply-chain-data and orchestration exposure (Tealbook, Astronomer). Deducted because the firm's 'early-scale' focus is slightly post-seed, so ReRoute may be a touch early for the sweet spot.",
+      "source": "https://refinery.com/ ; https://techcrunch.com/2022/01/04/refinery-ventures-second-fund-aimed-at-getting-startups-to-series-a/"
+    },
+    {
+      "firm": "Cintrifuse Capital",
+      "type": "VC",
+      "website": "https://cintrifusecapital.com/",
+      "hq": "Cincinnati, OH",
+      "category": "B2B SaaS",
+      "stages": ["Pre-Seed", "Seed", "Series A"],
+      "check_size": "$100K–$1M",
+      "leads_rounds": false,
+      "thesis": "Investment arm of the Cintrifuse ecosystem; directly invests in Cincinnati-area pre-seed/seed/Series A IT-software and health-IT startups (Fund III is a hybrid direct + fund-of-funds vehicle).",
+      "relevant_portfolio": [
+        "Pantomath — data-observability SaaS",
+        "Tembo — Postgres developer platform (B2B software)",
+        "planeKrafty — B2B SaaS for private-jet records management"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "J.B. Kropp",
+        "title": "Managing Director (incoming CEO)",
+        "focus": "Cincinnati-region B2B software direct investments",
+        "why_this_partner": "Leads Fund III strategy and direct deployment; a Brandery co-founder with deep ecosystem ties who could anchor local support even if not the round lead.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Nikki Boehmker"],
+      "fit_score": 60,
+      "fit_rationale": "Real B2B-software seed investor with regional AUM and named partner. Deducted because it primarily co-invests / plays fund-of-funds rather than leading, and its direct mandate is tied to a Cincinnati nexus.",
+      "source": "https://cintrifusecapital.com/ ; https://cintrifusecapital.com/cintrifuse-announces-j-b-kropp-cintrifuse-capital-managing-director-to-become-ceo/"
+    },
+    {
+      "firm": "Next Frontier Capital",
+      "type": "VC",
+      "website": "https://nextfrontiercapital.com/",
+      "hq": "Bozeman, MT",
+      "category": "B2B SaaS",
+      "stages": ["Seed", "Series A"],
+      "check_size": "$500K–$3M",
+      "leads_rounds": true,
+      "thesis": "Rocky Mountain (Montana/Utah/Colorado) early-stage fund partnering with mission-driven founders in B2B software, AI & data, fintech, climate, and deep tech at seed and Series A; on Fund IV.",
+      "relevant_portfolio": [
+        "Submittable — B2B SaaS workflow platform (marquee Montana outcome)",
+        "Claravine — data-integrity SaaS for marketing/commerce data",
+        "SquarePeg — AI-driven HR technology"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Will Price",
+        "title": "Founder & General Partner",
+        "focus": "B2B software and data at seed/Series A in the Mountain West",
+        "why_this_partner": "Experienced B2B-software VC who leads rounds for data/software companies (Submittable, Claravine); ReRoute's applied-AI B2B SaaS fits the fund's core software mandate.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Richard Harjes", "Les Craig"],
+      "fit_score": 60,
+      "fit_rationale": "Credible multi-fund B2B software seed lead with relevant marketing/commerce-data exposure (Claravine). Deducted for a heavier climate/deep-tech/defense weighting and a Rocky Mountain geo concentration.",
+      "source": "https://nextfrontiercapital.com/ ; https://nextfrontiercapital.com/portfolio"
+    },
+    {
+      "firm": "Voyager Capital",
+      "type": "VC",
+      "website": "https://www.voyagercapital.com/",
+      "hq": "Seattle, WA",
+      "category": "B2B SaaS",
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$3M",
+      "leads_rounds": true,
+      "thesis": "Pacific Northwest B2B specialist investing in cloud infrastructure, enterprise SaaS, data/AI, and vertical markets (fintech, mediatech, agtech) across Seattle, Portland, and Vancouver.",
+      "relevant_portfolio": [
+        "DocuSign — enterprise SaaS (marquee early bet)",
+        "ClearCare — vertical B2B SaaS platform for home-care operators",
+        "Skytap — cloud infrastructure SaaS"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Erik Benson",
+        "title": "Managing Director & General Partner",
+        "focus": "Enterprise and vertical B2B SaaS in the Pacific Northwest",
+        "why_this_partner": "Long-tenured B2B SaaS investor (since 1998) who leads rounds in vertical software; ReRoute's vertical-B2B commerce SaaS fits Voyager's playbook.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Bill McAleer", "Diane Fraiman"],
+      "fit_score": 60,
+      "fit_rationale": "Established B2B SaaS lead with vertical-software depth and PNW reach. Deducted because the firm skews Series A and enterprise-infrastructure rather than seed-stage commerce/marketplace.",
+      "source": "https://www.voyagercapital.com/ ; https://www.geekwire.com/2019/voyager-capital-raises-100m-fifth-fund-doubles-pacific-northwest/"
+    },
+    {
+      "firm": "Moonshots Capital",
+      "type": "Micro-VC",
+      "website": "https://www.moonshotscapital.com/",
+      "hq": "Austin, TX",
+      "category": "Generalist",
+      "stages": ["Pre-Seed", "Seed"],
+      "check_size": "$250K–$1M",
+      "leads_rounds": true,
+      "thesis": "Seed-stage fund (Austin + LA) that backs 'extraordinary leaders,' concentrated in veteran-led and mission-driven companies across enterprise software, fintech, cybersecurity, and consumer internet.",
+      "relevant_portfolio": [
+        "Slack — enterprise SaaS (early angel exposure)",
+        "ID.me — identity/verification platform",
+        "Robinhood — consumer fintech (early exposure)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Kelly Perdew",
+        "title": "Co-Founder & Managing General Partner",
+        "focus": "Leadership-driven seed bets across enterprise software and consumer",
+        "why_this_partner": "West Point Ranger and repeat operator who leads seed rounds on founder quality; ReRoute's operator-founder story fits Moonshots' leadership-first diligence.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Craig Cummings"],
+      "fit_score": 58,
+      "fit_rationale": "Real Austin seed lead with enterprise-SaaS exposure and a leadership-first thesis that rewards strong founders. Deducted for a generalist/veteran-focused mandate with no commerce or marketplace specialization.",
+      "source": "https://www.moonshotscapital.com/meet-the-team/ ; https://news.crunchbase.com/venture/moonshots-capital-raises-20m-seed-fund-to-invest-in-military-veteran-founders/"
+    },
+    {
+      "firm": "TechSquare Labs",
+      "type": "Micro-VC",
+      "website": "https://techsquarelabs.com/",
+      "hq": "Atlanta, GA",
+      "category": "B2B SaaS",
+      "stages": ["Pre-Seed", "Seed"],
+      "check_size": "$100K–$1.5M",
+      "leads_rounds": true,
+      "thesis": "Atlanta company-building studio and seed fund backing early technical founders, largely in B2B software, fintech, and security; led by serial entrepreneurs.",
+      "relevant_portfolio": [
+        "Stackfolio — fintech lending marketplace (Atlanta)",
+        "Pindrop — voice-security SaaS (ecosystem)",
+        "Fraudscope — healthcare cybersecurity/AI platform"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Paul Judge",
+        "title": "Co-Founder & Managing Partner",
+        "focus": "Technical B2B software and AI/security founders",
+        "why_this_partner": "Three-time acquired founder and prolific Atlanta seed investor with an AI/security lens; suited to back an applied-AI B2B SaaS team early.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Allen Nance"],
+      "fit_score": 58,
+      "fit_rationale": "Active Atlanta seed lead for technical/AI founders with a fintech-marketplace bet (Stackfolio). Deducted for small fund size, studio orientation, and no commerce/retail thesis.",
+      "source": "https://www.crunchbase.com/organization/techsquare-labs ; https://signal.nfx.com/investors/paul-judge"
+    },
+    {
+      "firm": "Elevate Ventures",
+      "type": "VC",
+      "website": "https://elevateventures.com/",
+      "hq": "Indianapolis, IN",
+      "category": "B2B SaaS",
+      "stages": ["Pre-Seed", "Seed", "Series A"],
+      "check_size": "$250K–$2M",
+      "leads_rounds": true,
+      "thesis": "Great Lakes region's most active seed/early-stage fund, investing in software (enterprise, developer tools, vertical SaaS), life sciences, and hardtech in companies with an Indiana presence.",
+      "relevant_portfolio": [
+        "DemandJump — marketing-attribution SaaS",
+        "Greenlight Guru — vertical quality-management SaaS",
+        "Anvl — connected-worker software"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Christopher Day",
+        "title": "CEO",
+        "focus": "Vertical B2B SaaS and marketing-tech seed in the Great Lakes",
+        "why_this_partner": "DemandJump co-founder (marketing SaaS) now leading Elevate; his martech operating background maps to ReRoute's brand-marketing-adjacent commerce software.",
+        "linkedin": "https://www.linkedin.com/in/christopherday2",
+        "twitter_x": ""
+      },
+      "other_partners": ["Ting Gootee", "Mike Langellier"],
+      "fit_score": 58,
+      "fit_rationale": "Highly active Great Lakes seed lead with vertical-SaaS and martech portfolio and a martech-founder CEO. Deducted for a strict Indiana-nexus requirement and no commerce/marketplace focus.",
+      "source": "https://elevateventures.com/ ; https://www.ibj.com/articles/elevate-ventures-taps-local-entrepreneur-christopher-day-as-next-ceo"
+    },
+    {
+      "firm": "Overlooked Ventures",
+      "type": "Micro-VC",
+      "website": "https://www.overlookedventures.com/",
+      "hq": "Columbus, OH",
+      "category": "Generalist",
+      "stages": ["Pre-Seed", "Seed"],
+      "check_size": "$150K–$1M",
+      "leads_rounds": true,
+      "thesis": "Pre-seed/seed fund investing in high-potential, historically underrepresented founders across fintech, health tech, climate tech, mobility, and social impact; aims to be first institutional money.",
+      "relevant_portfolio": [
+        "Govalo — e-commerce gift-card SaaS for Shopify brands (commerce-tech)",
+        "Blooming Health — health-tech communications platform",
+        "Lalo — consumer platform"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Brandon Brooks",
+        "title": "Co-Founder & Managing Partner",
+        "focus": "Pre-seed generalist backing underrepresented founders",
+        "why_this_partner": "Leads Overlooked's early checks and has backed commerce/SaaS tools (Govalo, an e-commerce app); writes first institutional checks at ReRoute's stage.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Janine Sickmeyer"],
+      "fit_score": 56,
+      "fit_rationale": "Real, active pre-seed lead with one directly relevant e-commerce SaaS bet (Govalo) and first-check posture. Deducted for a mission-driven generalist mandate and small checks that fit pre-seed better than a $2.5M seed lead.",
+      "source": "https://www.overlookedventures.com/ ; https://www.crunchbase.com/organization/overlooked-ventures"
+    },
+    {
+      "firm": "Cortado Ventures",
+      "type": "VC",
+      "website": "https://cortado.ventures/",
+      "hq": "Oklahoma City, OK",
+      "category": "B2B SaaS",
+      "stages": ["Seed", "Series A"],
+      "check_size": "$500K–$2M",
+      "leads_rounds": true,
+      "thesis": "South-central US early-stage fund (Fund II ~$80M, ~$110M AUM) backing founder-led B2B tech in logistics, fintech/insurtech, mobility, energy tech, aerospace, and agtech.",
+      "relevant_portfolio": [
+        "Sober Sidekick — social platform",
+        "Onto Health — health-tech software",
+        "Various logistics/mobility B2B software bets across the south-central US"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Nathaniel Harding",
+        "title": "Managing Partner",
+        "focus": "B2B tech seed across the south-central US",
+        "why_this_partner": "Repeat founder/operator leading one of the region's largest seed funds with a logistics/mobility B2B focus adjacent to ReRoute's commerce-infrastructure category.",
+        "linkedin": "https://www.linkedin.com/in/nathanielharding/",
+        "twitter_x": ""
+      },
+      "other_partners": ["David Woods", "Mike Moradi"],
+      "fit_score": 56,
+      "fit_rationale": "Well-capitalized regional B2B seed lead with logistics/mobility exposure and a real named partner. Deducted for an industrial/energy/aerospace tilt and limited direct commerce or marketplace software in the portfolio.",
+      "source": "https://cortado.ventures/ ; https://cortado.ventures/cortado-ventures-starting-final-close-for-fund-ii-oversubscribed-at-80m/"
+    }
+  ]
+}

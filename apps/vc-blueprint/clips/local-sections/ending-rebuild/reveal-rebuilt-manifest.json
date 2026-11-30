@@ -1,0 +1,15 @@
+{
+  "file": "reveal-rebuilt.mp4",
+  "start_in_ending": 0,
+  "duration_seconds": 10,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "render_seconds": 37.05,
+  "sha256": "3f1f234eb68cd6b9c759016687b35ddc2901e6f7bd40706107193d0ed2c7809d",
+  "source": "Original local assets and animation; no provider calls",
+  "voiceover": false,
+  "creative_approval": "pending"
+}

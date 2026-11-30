@@ -1,0 +1,19 @@
+{
+  "purpose": "internal visual-quality evaluation, not approved final opener",
+  "model": "installed FLUX.1-dev",
+  "generation_elapsed_seconds": 112.42923408802017,
+  "image_width": 1024,
+  "image_height": 576,
+  "image_sha256": "f98eca3597623da4a8e3366c2f9d744c1091e0a15716cefba3e713e2c67311f5",
+  "seed": 731102,
+  "steps": 28,
+  "video_method": "deterministic 8 percent camera push over generated still; no independent character animation",
+  "video_seconds": 4,
+  "video_fps": 24,
+  "audio": false,
+  "image_references": [],
+  "style_direction": "text analysis of original reference; no storyboard drawings supplied",
+  "higgsfield_credits": 0,
+  "new_model_downloads": false,
+  "remaining_quality_gaps": ["sky lighter than intended navy reference", "human design not locked", "bird cast not included", "character animation not implemented"]
+}

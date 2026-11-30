@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {approveVideo,updateVideoNote,updateShotNote,reconcileApprovals} from '../review-state.js';
+const v={id:'V01',title:'Intro',shots:[{id:'V01-S01',narration:'Hello',visual:'Bird'}]};
+let state={videoReviews:{},shotNotes:{}};
+state=approveVideo(state,v);
+assert.equal(state.videoReviews.V01.status,'Approved');
+assert.ok(state.videoReviews.V01.approvedAt);
+assert.equal(reconcileApprovals(state,[v]).videoReviews.V01.status,'Approved');
+assert.equal(reconcileApprovals(state,[{...v,title:'Changed intro'}]).videoReviews.V01.status,'Needs revision');
+assert.equal(updateVideoNote(state,'V01','Change the opening').videoReviews.V01.status,'Needs revision');
+assert.equal(updateShotNote(state,'V01','V01-S01','Try a quail').videoReviews.V01.status,'Needs revision');
+assert.equal(state.videoReviews.V01.status,'Approved','updates must not mutate original state');
+console.log('PASS approval lifecycle: approve, retain unchanged approval, invalidate edited script/feedback, preserve previous state.');

@@ -1,0 +1,480 @@
+{
+  "investors": [
+    {
+      "firm": "Shopify Ventures",
+      "type": "VC",
+      "website": "https://shopify.vc",
+      "hq": "Ottawa, Canada",
+      "category": ["Commerce", "E-Commerce", "Retail", "Marketplace", "B2B SaaS"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$10M",
+      "leads_rounds": false,
+      "thesis": "Shopify's corporate venture arm backs Seed–Series B companies that advance commerce, empower merchants, and improve the entrepreneur/developer experience. ReRoute is squarely in the merchant-empowerment lane — it recovers revenue brands lose to third-party resellers across marketplaces. Strategic value is enormous: distribution to Shopify's millions of merchants, App Store placement, and category credibility as the commerce-native CVC.",
+      "relevant_portfolio": [
+        "Gumloop — AI workflow automation (Series B, 2026), signals appetite for applied-AI commerce tooling like ReRoute",
+        "Portfolio explicitly spans financial services, marketing, and commerce enablement for the merchant ecosystem — ReRoute's exact category"
+      ],
+      "conflicts": ["Shopify operates competing merchant tooling (Markets, Collabs); a brand-side reseller/MAP orchestration tool is adjacent but not a direct Shopify product today"],
+      "best_partner": {
+        "name": "",
+        "title": "",
+        "focus": "",
+        "why_this_partner": "",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Team run by senior Shopify corporate development leaders; Adena Merabi is Lead Partner Manager"],
+      "fit_score": 85,
+      "fit_rationale": "The single most on-thesis CVC for ReRoute — commerce-native, seed-active, and the distribution/credibility upside is exceptional. Only reason it isn't higher: Shopify's own roadmap could eventually overlap.",
+      "source": ["https://shopify.vc", "https://shopify.vc/portfolio", "https://www.cbinsights.com/investor/shopify-ventures"]
+    },
+    {
+      "firm": "PayPal Ventures",
+      "type": "VC",
+      "website": "https://www.paypal.vc",
+      "hq": "San Jose, California",
+      "category": ["Commerce", "E-Commerce", "Fintech", "Payments", "B2B SaaS", "AI"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$5M–$20M",
+      "leads_rounds": false,
+      "thesis": "PayPal Ventures invests for financial return across six strategic areas including commerce enablement, payments, fintech and AI. It has recently pushed earlier (more seed and Series A) to gather learnings. ReRoute fits the commerce-enablement bucket directly, and PayPal's merchant relationships plus checkout footprint make it a credible distribution partner for a brand-side marketplace tool.",
+      "relevant_portfolio": [
+        "Cart.com — commerce enablement / ecommerce operations infrastructure",
+        "Extend, Happy Returns, Olo, Loop Commerce — commerce-enablement portfolio adjacent to ReRoute's merchant-tooling category"
+      ],
+      "conflicts": ["Owns Happy Returns and other merchant-side tools; adjacent but not a direct reseller/MAP competitor"],
+      "best_partner": {
+        "name": "Ian Cox Moya",
+        "title": "Managing Partner",
+        "focus": "Fintech, payments, and commerce enablement",
+        "why_this_partner": "Promoted to Managing Partner in 2025 to lead the group; owns the commerce-enablement thesis where ReRoute sits.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 80,
+      "fit_rationale": "Explicit commerce-enablement mandate, real seed/Series A appetite, and strong merchant distribution. Check sizes skew a touch large for a $2.5M seed, hence not higher.",
+      "source": ["https://www.paypal.vc", "https://vcwire.tech/blog/2025/05/30/paypal-ventures-promotes-ian-cox-moya-as-managing-partner/", "https://www.cbinsights.com/investor/paypal-ventures"]
+    },
+    {
+      "firm": "Amex Ventures",
+      "type": "VC",
+      "website": "https://www.americanexpress.com/us/business/american-express-ventures/",
+      "hq": "New York, New York",
+      "category": ["Commerce", "Fintech", "Payments", "B2B SaaS", "Consumer"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$100K–$5M (~$1.5M sweet spot)",
+      "leads_rounds": false,
+      "thesis": "American Express's venture arm invests Seed–Series B in areas strategically relevant to Amex, explicitly including commerce and enterprise capabilities. ReRoute's marketplace revenue-recovery angle fits Amex's merchant/commerce interest, and Amex brings brand-side merchant relationships and B2B credibility.",
+      "relevant_portfolio": [
+        "Broad commerce & fintech portfolio; Margaret Lim's vertical explicitly covers Fintech, Commerce & Frontier Technologies",
+        "Backing agentic-commerce and autonomous-commerce startups per 2025 strategy — aligns with ReRoute's applied-AI marketplace angle"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Margaret Lim",
+        "title": "Managing Director",
+        "focus": "Fintech, Commerce & Frontier Technologies",
+        "why_this_partner": "Owns the commerce investment vertical at Amex Ventures — the closest mandate match to ReRoute.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Kevin Tsang — Managing Director, consumer services", "Ope Runsewe — Managing Director, Head of Business Development"],
+      "fit_score": 77,
+      "fit_rationale": "Real seed appetite, small-check comfort ideal for a $2.5M seed, and a dedicated commerce partner. Strategic value is more brand/relationship than direct marketplace distribution.",
+      "source": ["https://www.americanexpress.com/us/business/american-express-ventures/our-team.html", "https://news.crunchbase.com/fintech/amex-ventures-portfolio-strategy-agentic-ai-startups-kevin-tsang/"]
+    },
+    {
+      "firm": "Visa Ventures",
+      "type": "VC",
+      "website": "https://usa.visa.com/sites/ventures.html",
+      "hq": "San Francisco, California",
+      "category": ["Commerce", "Payments", "Fintech", "AI", "B2B SaaS"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$10M",
+      "leads_rounds": false,
+      "thesis": "Visa Ventures invests in and partners with early-stage companies in payments, fintech and emerging tech, and is expanding seed-stage activity around GenAI and agentic commerce (including a $100M GenAI Fund). ReRoute's applied-AI marketplace orchestration and commerce relevance fit the emerging-commerce thesis, with Visa's global merchant network as strategic upside.",
+      "relevant_portfolio": [
+        "GenAI Fund targeting AI companies reshaping commerce, payments and fintech — ReRoute's applied-AI commerce angle qualifies",
+        "Payments and emerging-commerce portfolio aligned with marketplace transaction flows"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "David Rolf",
+        "title": "Head of Visa Ventures",
+        "focus": "Payments, fintech, agentic/GenAI commerce",
+        "why_this_partner": "Leads the fund and its push into seed-stage GenAI and agentic commerce, the door through which ReRoute fits.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 75,
+      "fit_rationale": "Newly seed-active via the GenAI Fund with clear commerce relevance and enormous merchant distribution. Historically Series A–C, so seed fit is emerging rather than core.",
+      "source": ["https://usa.visa.com/sites/ventures.html", "https://finstratmgmt.com/podcast/inside-visa-ventures-strategic-corporate-investing-global-fintech-insights-and-founder-success-with-david-rolf/"]
+    },
+    {
+      "firm": "Mastercard Start Path",
+      "type": "VC",
+      "website": "https://www.mastercard.com/global/en/innovation/partner-with-us/start-path.html",
+      "hq": "Purchase, New York",
+      "category": ["Commerce", "Payments", "Fintech", "Retail", "B2B SaaS"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "Strategic equity + engagement program",
+      "leads_rounds": false,
+      "thesis": "Mastercard's Start Path is a global startup engagement program (with strategic equity) for companies transforming commerce, payments and financial services — 500+ startups since 2014, active cohorts through 2025 including digital-commerce and circular-commerce themes. For ReRoute, the value is Mastercard's merchant/commerce distribution, co-selling, and credibility more than a lead check.",
+      "relevant_portfolio": [
+        "2025 Emerging Fintech cohort included digital-commerce and circular-commerce startups (Save Your Wardrobe, Pentatonic, Circulae)",
+        "Acceptance program startups tied to merchant commerce infrastructure"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "",
+        "title": "",
+        "focus": "",
+        "why_this_partner": "",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 74,
+      "fit_rationale": "Genuine commerce/payments strategic value and active seed-stage engagement, but it is primarily a program with variable equity rather than a conventional seed lead — capital is secondary to distribution.",
+      "source": ["https://www.mastercard.com/global/en/innovation/partner-with-us/start-path.html", "https://www.mastercard.com/us/en/news-and-trends/press/2025/september/mastercard-welcomes-11-startups-to-start-path%E2%80%99s-emerging-fintech-program.html"]
+    },
+    {
+      "firm": "Mercado Libre Fund",
+      "type": "VC",
+      "website": "https://mercadolibre.com/fund",
+      "hq": "Buenos Aires, Argentina",
+      "category": ["Commerce", "E-Commerce", "Marketplace", "Fintech", "Payments"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "Seed–Series B (Business Development + Opportunities funds)",
+      "leads_rounds": false,
+      "thesis": "MercadoLibre's CVC invests in technology companies that democratize commerce and financial services, splitting a seed-stage Business Development Fund and an early/growth Opportunities Fund. ReRoute's marketplace revenue-recovery thesis maps directly to MELI's mandate, with access to Latin America's largest commerce and logistics ecosystem as strategic upside.",
+      "relevant_portfolio": [
+        "27 companies across Argentina, Brazil, Chile and Mexico focused on ecommerce, marketplace UX (AI, anti-fraud), logistics and digital finance",
+        "Explicit thesis around improving online commerce processes — ReRoute's category"
+      ],
+      "conflicts": ["MercadoLibre operates its own marketplace; a brand-side reseller-management tool is complementary but MELI's channel interests could color the relationship"],
+      "best_partner": {
+        "name": "",
+        "title": "",
+        "focus": "",
+        "why_this_partner": "",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 74,
+      "fit_rationale": "As on-thesis (marketplace commerce) as any CVC and has an explicit seed fund. Geographic focus is Latin America, which is why it isn't higher for a US-first brand tool.",
+      "source": ["https://mercadolibre.com/fund", "https://www.lavca.org/mercadolibre-commerce-fund-launches-with-us10-million-to-invest/"]
+    },
+    {
+      "firm": "Salesforce Ventures",
+      "type": "VC",
+      "website": "https://salesforceventures.com",
+      "hq": "San Francisco, California",
+      "category": ["B2B SaaS", "AI", "Commerce", "E-Commerce", "Productivity"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$20M+",
+      "leads_rounds": false,
+      "thesis": "Salesforce Ventures backs enterprise software founders from seed to IPO, with a $1B AI fund now fully deployed and a Commerce Cloud footprint. ReRoute's applied-AI, commerce-enablement B2B SaaS aligns with both the AI thesis and the Commerce Cloud ecosystem, offering AppExchange distribution and enterprise-brand credibility.",
+      "relevant_portfolio": [
+        "Paul Drews' investments span seed to IPO (Vercel, Monte Carlo, Databricks) — demonstrates seed-stage appetite",
+        "Salesforce Commerce Cloud ecosystem creates a natural strategic wedge for a brand-side marketplace tool"
+      ],
+      "conflicts": ["Salesforce Commerce Cloud is a competing/adjacent commerce platform, though not a reseller/MAP orchestration product"],
+      "best_partner": {
+        "name": "Paul Drews",
+        "title": "Managing Partner",
+        "focus": "Application & infrastructure software, seed to growth",
+        "why_this_partner": "Invests across stages including seed in application software with commerce/AI relevance; would be the natural sponsor.",
+        "linkedin": "https://www.linkedin.com/in/pauldrews/",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 72,
+      "fit_rationale": "Strong SaaS/AI credibility and Commerce Cloud distribution, but the fund skews later/larger and AI-infra heavy, so ReRoute is a plausible but not core fit.",
+      "source": ["https://salesforceventures.com", "https://salesforceventures.com/people/paul-drews/", "https://www.salesforce.com/news/stories/ventures-deploys-ai-fund/"]
+    },
+    {
+      "firm": "HubSpot Ventures",
+      "type": "VC",
+      "website": "https://www.hubspot.com/ventures",
+      "hq": "Cambridge, Massachusetts",
+      "category": ["B2B SaaS", "AI", "Commerce", "Productivity"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$10M",
+      "leads_rounds": false,
+      "thesis": "HubSpot Ventures ($100M+ fund) invests in Seed-plus front-office SaaS that delivers value to HubSpot's SMB and mid-market customer base across marketing, sales and service. ReRoute is a front-office commerce/revenue tool used by the same brands, giving HubSpot ecosystem distribution and App Marketplace placement as strategic value.",
+      "relevant_portfolio": [
+        "Hightouch, ClickUp, Vanta, Descript — front-office and go-to-market SaaS backed by Brandon Greer",
+        "Coffee (AI-first CRM, 2025) — signals continued early-stage, ecosystem-aligned investing"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Brandon Greer",
+        "title": "Head of HubSpot Ventures / Sr. Director, Corporate Development",
+        "focus": "Front-office SaaS, go-to-market, applied AI",
+        "why_this_partner": "Launched and leads the fund, has led 30+ investments in front-office SaaS — ReRoute's category and buyer overlap with HubSpot's base.",
+        "linkedin": "https://www.linkedin.com/in/brandon-greer/",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 72,
+      "fit_rationale": "Clear seed appetite, SMB/mid-market brand distribution, and a customer base that overlaps ReRoute's buyers. Commerce fit is via the customer, not HubSpot's core product.",
+      "source": ["https://www.hubspot.com/ventures", "https://www.saastr.com/fundraising-and-working-with-strategic-vcs-with-head-of-hubspot-ventures-brandon-greer-video/"]
+    },
+    {
+      "firm": "Citi Ventures",
+      "type": "VC",
+      "website": "https://www.citi.com/ventures/",
+      "hq": "San Francisco, California",
+      "category": ["Commerce", "Fintech", "Payments", "AI", "B2B SaaS"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$2M–$15M",
+      "leads_rounds": false,
+      "thesis": "Citi Ventures invests seed to Series C across seven themes including an explicit 'Future of Commerce' vertical plus AI & Data and Customer Experience & Marketing. ReRoute's marketplace revenue-recovery tool fits the Future of Commerce thesis, and Citi brings enterprise/brand relationships and payments context.",
+      "relevant_portfolio": [
+        "Honey — commerce/consumer savings, a Future-of-Commerce bet",
+        "Plaid, Square — fintech infrastructure demonstrating early-stage and commerce-adjacent appetite"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Arvind Purushotham",
+        "title": "Managing Director & Global Head of Venture Investing",
+        "focus": "Fintech, Future of Commerce, AI & Data",
+        "why_this_partner": "Leads all venture investing and champions the Future of Commerce theme where ReRoute sits.",
+        "linkedin": "https://www.linkedin.com/in/arvindpurushotham/",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 71,
+      "fit_rationale": "Dedicated Future-of-Commerce thesis and real seed appetite. Strategic value is enterprise/payments relationships rather than direct marketplace distribution.",
+      "source": ["https://www.citi.com/ventures/portfolio.html", "https://www.citi.com/ventures/bio/arvind-purushotham.html"]
+    },
+    {
+      "firm": "Zendesk Ventures",
+      "type": "VC",
+      "website": "https://www.zendesk.com/company/ventures/",
+      "hq": "San Francisco, California",
+      "category": ["B2B SaaS", "AI", "Commerce", "Consumer", "Productivity"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$500K–$1M",
+      "leads_rounds": false,
+      "thesis": "Zendesk Ventures invests mostly at seed (with some Series A) in companies advancing customer experience, employee experience and generative AI, writing $500K–$1M checks. ReRoute's applied-AI, brand-facing commerce software fits the CX-plus-AI thesis, with Zendesk Marketplace (1,300+ apps) and CX customer base as distribution.",
+      "relevant_portfolio": [
+        "PolyAI, Observe.AI, unitQ — applied-AI CX startups, ReRoute's seed peers",
+        "Zuper — field-service SaaS, another operational-tooling bet"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Terry Evans Jr.",
+        "title": "Zendesk Ventures (investing lead)",
+        "focus": "AI-first CX/EX, seed-stage SaaS",
+        "why_this_partner": "Public face of Zendesk Ventures' AI-first seed investing thesis.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 70,
+      "fit_rationale": "Explicitly seed-focused with check sizes ideal for a $2.5M round and an applied-AI mandate. Commerce fit is via the AI/CX angle rather than a pure marketplace thesis.",
+      "source": ["https://www.zendesk.com/company/ventures/", "https://www.zendesk.com/newsroom/articles/zendesk-ventures/", "https://vcwire.tech/2026/05/21/zendesk-commits-100m-to-expand-startups-and-vc-program/"]
+    },
+    {
+      "firm": "Comcast Ventures",
+      "type": "VC",
+      "website": "https://comcastventures.com",
+      "hq": "San Francisco, California",
+      "category": ["Commerce", "B2B SaaS", "AI", "Consumer", "Productivity"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$10M (~$3M seed avg)",
+      "leads_rounds": false,
+      "thesis": "Comcast Ventures is one of the most active corporate VCs, backing early-stage companies across commerce, SaaS, enterprise and future-of-work, leveraging Comcast NBCUniversal's scale and reach. ReRoute's commerce-SaaS profile fits its historical commerce/enterprise appetite (~42 seed investments averaging ~$3M).",
+      "relevant_portfolio": [
+        "Instacart — commerce/marketplace, demonstrates commerce appetite",
+        "Slack, DocuSign — enterprise SaaS at early stages"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "",
+        "title": "",
+        "focus": "",
+        "why_this_partner": "",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 68,
+      "fit_rationale": "Active seed investor with commerce and SaaS history and ideal check sizes. Broad generalist mandate and less direct marketplace-strategic value keep it mid-pack.",
+      "source": ["https://comcastventures.com", "https://tracxn.com/d/venture-capital/comcast-ventures/__sLZE7giQR8hOZ3ojY5XXuGAQqK-90pyzSmqwSgr-Qc8", "https://seedvclist.com/vcs/comcast-ventures-comcastventurescom/"]
+    },
+    {
+      "firm": "ServiceNow Ventures",
+      "type": "VC",
+      "website": "https://www.servicenow.com/company/ventures.html",
+      "hq": "Santa Clara, California",
+      "category": ["B2B SaaS", "AI", "Productivity", "Supply Chain"],
+      "stages": ["Pre-seed", "Seed", "Series A"],
+      "check_size": "$1M–$25M (~$10M sweet spot)",
+      "leads_rounds": false,
+      "thesis": "ServiceNow Ventures (committing $1B by 2026) invests from pre-seed through Series B in enterprise AI and workflow-automation companies that can integrate with the ServiceNow platform. ReRoute's applied-AI workflow/orchestration angle aligns with the enterprise-AI thesis, offering ServiceNow Store distribution and enterprise credibility.",
+      "relevant_portfolio": [
+        "~45 portfolio companies in AI, hyperautomation and data intelligence integrating with ServiceNow",
+        "Enterprise-AI focus matches ReRoute's orchestration/automation positioning"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "",
+        "title": "",
+        "focus": "",
+        "why_this_partner": "",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": ["Oversight from Gina Mastantuono, President & CFO, who guides ServiceNow's frontier-AI investment strategy"],
+      "fit_score": 67,
+      "fit_rationale": "Genuinely pre-seed/seed-active with a big AI mandate, but the thesis is enterprise-workflow/AI rather than commerce or marketplace — ReRoute fits on the AI-orchestration axis, not the core mandate.",
+      "source": ["https://www.servicenow.com/company/ventures.html", "https://www.servicenow.com/company/media/press-room/one-billion-ventures-investment.html"]
+    },
+    {
+      "firm": "Intuit Ventures",
+      "type": "VC",
+      "website": "https://www.intuit.com/ventures/",
+      "hq": "Mountain View, California",
+      "category": ["Commerce", "Fintech", "Payments", "B2B SaaS", "AI"],
+      "stages": ["Series A"],
+      "check_size": "$2M–$10M (non-lead)",
+      "leads_rounds": false,
+      "thesis": "Intuit Ventures backs early-to-growth companies solving financial challenges for consumers and small businesses, with an explicit Commerce focus (B2B payments, embedded financial services, e-commerce infrastructure) and an 'AI for Main Street' thesis. ReRoute's SMB/brand commerce tooling fits, with QuickBooks/Mailchimp small-business reach as strategic upside.",
+      "relevant_portfolio": [
+        "Commerce vertical explicitly covers e-commerce infrastructure and embedded financial services",
+        "Wildfire Systems, ZayZoon — SMB/consumer fintech and commerce-adjacent bets"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Craig Schedler",
+        "title": "Managing Director",
+        "focus": "SMB & commerce fintech, AI for Main Street",
+        "why_this_partner": "Runs Intuit Ventures investing; owns the commerce/SMB thesis relevant to ReRoute.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 66,
+      "fit_rationale": "Explicit e-commerce/commerce thesis and strong SMB distribution, but it invests Series A–C and writes non-lead checks, so it is a follow-on fit rather than a seed lead.",
+      "source": ["https://www.intuit.com/ventures/", "https://investors.intuit.com/news-events/press-releases/detail/160/intuit-ventures-launches-to-accelerate-innovation-for-early-and-growth-stage-small-business-and-consumer-fintech-companies"]
+    },
+    {
+      "firm": "Snowflake Ventures",
+      "type": "VC",
+      "website": "https://www.snowflake.com/en/why-snowflake/startup-program/snowflake-ventures/",
+      "hq": "Bozeman, Montana",
+      "category": ["B2B SaaS", "AI", "Commerce", "Supply Chain", "Productivity"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$10M",
+      "leads_rounds": false,
+      "thesis": "Snowflake Ventures invests in early and growth-stage companies building on the AI Data Cloud, expanding a $200M commitment to startups building industry-specific solutions. ReRoute's data-heavy marketplace analytics (offer/pricing/reseller data) is a natural fit for a data-cloud ecosystem play with co-marketing and technical distribution.",
+      "relevant_portfolio": [
+        "Coalesce, Metaplane, Omni Analytics — data/AI startups extending Snowflake",
+        "Industry-specific solution focus aligns with retail/commerce data applications like ReRoute"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "",
+        "title": "",
+        "focus": "",
+        "why_this_partner": "",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 66,
+      "fit_rationale": "Seed-active with a strong data/AI ecosystem and retail-data relevance, but the mandate is data-cloud integration rather than commerce/marketplace per se — ReRoute fits on the data axis.",
+      "source": ["https://www.snowflake.com/en/why-snowflake/startup-program/snowflake-ventures/", "https://www.snowflake.com/en/blog/startup-accelerator-investment-expansion/"]
+    },
+    {
+      "firm": "Samsung Next",
+      "type": "VC",
+      "website": "https://www.samsungnext.com",
+      "hq": "Mountain View, California",
+      "category": ["AI", "Commerce", "Payments", "Consumer", "B2B SaaS"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$500K–$5M",
+      "leads_rounds": false,
+      "thesis": "Samsung Next backs early-stage startups across AI, consumer services, agentic experiences and payments. Its 2025 activity includes agent-native payments (Circuit & Chisel) and consumer/agentic commerce — a lane ReRoute's applied-AI marketplace orchestration sits alongside, with Samsung's global consumer distribution as upside.",
+      "relevant_portfolio": [
+        "Circuit & Chisel — agent-native payments seed round (2025)",
+        "Music AI, Reality Defender, Memories.ai — early-stage applied-AI bets"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "",
+        "title": "",
+        "focus": "",
+        "why_this_partner": "",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 64,
+      "fit_rationale": "Active seed investor with agentic-commerce and payments interest and founder-friendly check sizes, but AI-frontier and consumer-tech skew make ReRoute a loose, opportunistic fit.",
+      "source": ["https://www.samsungnext.com", "https://www.samsungnext.com/ai-portfolio"]
+    },
+    {
+      "firm": "Rakuten Capital",
+      "type": "VC",
+      "website": "https://capital.rakuten.com",
+      "hq": "San Mateo, California",
+      "category": ["Commerce", "E-Commerce", "Marketplace", "Fintech", "AI"],
+      "stages": ["Series A"],
+      "check_size": "$5M–$20M",
+      "leads_rounds": false,
+      "thesis": "Rakuten Capital invests in technology, fintech and e-commerce, including a Global EC Fund dedicated to growing e-commerce businesses by leveraging the Rakuten ecosystem's data and resources. ReRoute's marketplace revenue-recovery tool is on-theme, and Rakuten offers a global commerce/loyalty ecosystem as strategic distribution.",
+      "relevant_portfolio": [
+        "Baaz (social commerce) and other e-commerce/mobility platform bets",
+        "Global EC Fund explicitly builds and grows e-commerce businesses — ReRoute's category"
+      ],
+      "conflicts": ["Rakuten operates its own marketplaces; channel-alignment considerations similar to other marketplace-operator CVCs"],
+      "best_partner": {
+        "name": "",
+        "title": "",
+        "focus": "",
+        "why_this_partner": "",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 62,
+      "fit_rationale": "On-thesis e-commerce/marketplace CVC with strong strategic ecosystem value, but it invests mostly at Series A with larger checks, making it a follow-on rather than a seed lead.",
+      "source": ["https://capital.rakuten.com/", "https://tracxn.com/d/venture-capital/rakutencapital/__KFdJPPPFqLrQztuiv39IpHTIJuY8g1msL2QeIToZy5w"]
+    },
+    {
+      "firm": "NVentures (NVIDIA)",
+      "type": "VC",
+      "website": "https://www.nvidia.com/en-us/",
+      "hq": "Santa Clara, California",
+      "category": ["AI", "B2B SaaS", "Commerce", "Productivity"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "Few $M–tens of $M",
+      "leads_rounds": false,
+      "thesis": "NVIDIA's venture arm NVentures focuses on early-stage 'hard tech' and applied-AI companies that can benefit from NVIDIA's technology, investing from Seed onward. ReRoute's applied-AI marketplace software could fit as a vertical AI application, with NVIDIA compute/GTM credibility as strategic value.",
+      "relevant_portfolio": [
+        "Twelve Labs — multimodal AI (Series A co-led)",
+        "Push into vertical, inference-heavy application companies signals appetite beyond pure infra"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Mohamed (Sid) Siddeek",
+        "title": "Corporate VP & Head of NVentures",
+        "focus": "Early-stage applied AI and hard tech",
+        "why_this_partner": "Runs NVentures' early-stage investing; the entry point for an applied-AI vertical application like ReRoute.",
+        "linkedin": "https://www.linkedin.com/in/mohamed-sid-siddeek-0b1718132/",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 60,
+      "fit_rationale": "Seed-active and applied-AI oriented, but the portfolio skews to AI infrastructure and frontier tech with no commerce/marketplace mandate — ReRoute is a loose, AI-angle fit only.",
+      "source": ["https://pitchbook.com/news/articles/interview-nvidia-nventures-sid-siddeek-ai", "https://techcrunch.com/2026/01/02/nvidias-ai-empire-a-look-at-its-top-startup-investments/"]
+    }
+  ]
+}

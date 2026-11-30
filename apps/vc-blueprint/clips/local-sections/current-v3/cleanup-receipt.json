@@ -1,0 +1,148 @@
+{
+  "scope": "/home/sean/reroute-vc-blueprint/clips/local-sections",
+  "rule": "Only exact SHA-256 duplicate media removed. Unique source media and baseline retained.",
+  "files_consolidated": 20,
+  "bytes_freed": 32716663,
+  "entries": [
+    {
+      "removed": "section-07/effects.wav",
+      "kept": "section-06/effects.wav",
+      "sha256": "3c37f104c44c09e2edee3794d37e1c2923e0efa2c57ef5ef2a466b2c589efcf2",
+      "bytes_freed": 480044,
+      "legacy_path": "symlink"
+    },
+    {
+      "removed": "section-08/effects.wav",
+      "kept": "section-06/effects.wav",
+      "sha256": "3c37f104c44c09e2edee3794d37e1c2923e0efa2c57ef5ef2a466b2c589efcf2",
+      "bytes_freed": 480044,
+      "legacy_path": "symlink"
+    },
+    {
+      "removed": "section-09/effects.wav",
+      "kept": "section-06/effects.wav",
+      "sha256": "3c37f104c44c09e2edee3794d37e1c2923e0efa2c57ef5ef2a466b2c589efcf2",
+      "bytes_freed": 480044,
+      "legacy_path": "symlink"
+    },
+    {
+      "removed": "section-10/effects.wav",
+      "kept": "section-06/effects.wav",
+      "sha256": "3c37f104c44c09e2edee3794d37e1c2923e0efa2c57ef5ef2a466b2c589efcf2",
+      "bytes_freed": 480044,
+      "legacy_path": "symlink"
+    },
+    {
+      "removed": "polished-1080/section-04-1080.mp4",
+      "kept": "polished-1080/section-04-1080-sfx.mp4",
+      "sha256": "962c745b2e88fd07d8a389fd228a3bff22a9e1ef86558006caa0b3d645a856b4",
+      "bytes_freed": 1428423,
+      "legacy_path": "symlink"
+    },
+    {
+      "removed": "polished-1080/section-07-1080.mp4",
+      "kept": "polished-1080/section-07-1080-sfx.mp4",
+      "sha256": "60ba70859d721f04c4f249173cc103851133c12a5b38d712a40c09985ca9cae8",
+      "bytes_freed": 590462,
+      "legacy_path": "symlink"
+    },
+    {
+      "removed": "polished-1080/section-08-1080.mp4",
+      "kept": "polished-1080/section-08-1080-sfx.mp4",
+      "sha256": "b4a630cd702d5efd8e2b8dee5afbc77c4a1f5830f5382de8401949f433bf8a16",
+      "bytes_freed": 553542,
+      "legacy_path": "symlink"
+    },
+    {
+      "removed": "polished-1080/centered-agent-demo.mp4",
+      "kept": "polished-1080/centered-agent-demo-sfx.mp4",
+      "sha256": "60ec4fff898b8c9b08d34780ecc49ecdcca931df17d6290ed0c3a48ea002eb73",
+      "bytes_freed": 1143183,
+      "legacy_path": "symlink"
+    },
+    {
+      "removed": "polished-1080/section-02-1080.mp4",
+      "kept": "polished-1080/section-02-1080-sfx.mp4",
+      "sha256": "285e13995bf25e596c16c4a0f5edf51a6bdfb022d013858459ed3133c759b7e4",
+      "bytes_freed": 1277554,
+      "legacy_path": "symlink"
+    },
+    {
+      "removed": "polished-1080/section-03-1080.mp4",
+      "kept": "polished-1080/section-03-1080-sfx.mp4",
+      "sha256": "2bbf5257ba03c7b232a4f51eaa8889ae6d451101d2a8f4451408f70519ce61ca",
+      "bytes_freed": 1418447,
+      "legacy_path": "symlink"
+    },
+    {
+      "removed": "polished-1080/section-05-1080.mp4",
+      "kept": "polished-1080/section-05-1080-sfx.mp4",
+      "sha256": "602a0b137dc9fe202da5352a64587ebc78a913f1c57afc475a42ff164f47e92a",
+      "bytes_freed": 696667,
+      "legacy_path": "symlink"
+    },
+    {
+      "removed": "polished-1080/section-09-1080.mp4",
+      "kept": "polished-1080/section-09-1080-sfx.mp4",
+      "sha256": "60e315af494c8dddca3d6d581727dd36be4208fa60222db86fbf1399627bdd57",
+      "bytes_freed": 351387,
+      "legacy_path": "symlink"
+    },
+    {
+      "removed": "polished-1080/section-10-1080.mp4",
+      "kept": "polished-1080/section-10-1080-sfx.mp4",
+      "sha256": "005f7ea8bde65e1b08f3ec99079076a028e2c9236202a11db9fea845fcdd63cd",
+      "bytes_freed": 224648,
+      "legacy_path": "symlink"
+    },
+    {
+      "removed": "polished-1080/section-01-1080.mp4",
+      "kept": "polished-1080/section-01-1080-sfx.mp4",
+      "sha256": "7718351f46d55df6aaf57d65661c21bf6eca104f6a081b571fa538f9ba15bc97",
+      "bytes_freed": 2761373,
+      "legacy_path": "symlink"
+    },
+    {
+      "removed": "polished-1080/reroute-opening-1080.mp4",
+      "kept": "polished-1080/reroute-opening-1080-sfx.mp4",
+      "sha256": "259ba1661faa96cd598a7a482465efb27ab2633ee8bae2900375cef5d42814df",
+      "bytes_freed": 9668083,
+      "legacy_path": "symlink"
+    },
+    {
+      "removed": "polished-1080/part-01-1080.mp4",
+      "kept": "polished-1080/part-01-1080-sfx.mp4",
+      "sha256": "fe15f5f81e4d564f639de220e702d35003c53d57a3f7c4ae6eac782c457c4bc8",
+      "bytes_freed": 5454290,
+      "legacy_path": "symlink"
+    },
+    {
+      "removed": "polished-1080/part-02-1080.mp4",
+      "kept": "polished-1080/part-02-1080-sfx.mp4",
+      "sha256": "de833207e08a33855c4bdbdc56794170daa30febd67e6c60e926e22168264a46",
+      "bytes_freed": 2124820,
+      "legacy_path": "symlink"
+    },
+    {
+      "removed": "polished-1080/part-03-1080.mp4",
+      "kept": "polished-1080/part-03-1080-sfx.mp4",
+      "sha256": "1a330b2b7bc886fcdfd6913399cc699c77191a5a523ae6331dd2fea09de07439",
+      "bytes_freed": 2080449,
+      "legacy_path": "symlink"
+    },
+    {
+      "removed": "polished-1080/section-06-1080.mp4",
+      "kept": "polished-1080/section-06-1080-sfx.mp4",
+      "sha256": "be5888e6aece435b7c519c881402870ab3764025482377f45a099742547f59c5",
+      "bytes_freed": 361518,
+      "legacy_path": "symlink"
+    },
+    {
+      "removed": "listing-performance/listing-and-standoff.mp4",
+      "kept": "listing-performance/shared-listing.mp4",
+      "sha256": "678a19346b7e6fb2b4eadd3483b5aa1c7dfa97bb7cf61169047a5971d70c1efa",
+      "bytes_freed": 661641,
+      "legacy_path": "symlink"
+    }
+  ]
+}

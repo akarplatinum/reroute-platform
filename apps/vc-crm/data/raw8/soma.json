@@ -1,0 +1,54 @@
+{
+  "investors": [
+    {
+      "firm": "Soma Capital",
+      "type": "VC",
+      "website": "https://somacap.com",
+      "hq": "San Francisco, CA",
+      "category": [
+        "Generalist",
+        "B2B SaaS",
+        "AI",
+        "Fintech",
+        "Marketplace",
+        "Consumer",
+        "E-Commerce"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$100K–$1M (avg ~$430K)",
+      "leads_rounds": false,
+      "thesis": "Prolific, seed-focused generalist founded in 2015 by Aneel Ranadive, backing 'brilliant entrepreneurs who use technology to improve humanity on the largest scales possible.' Very high-volume (900+ companies, 19+ unicorns, 130+ YC grads) with core interest areas in AI, fintech, SaaS, dev tools, future of work, and consumer. Known for building deep founder relationships early, a fellowship program, and leveraging the Ranadive family network (TIBCO, Sacramento Kings) rather than leading rounds — Soma typically writes early, non-lead checks alongside a lead. ReRoute (marketplace-orchestration SaaS for consumer brands) sits at the intersection of Soma's SaaS, commerce, and applied-AI interests, though it is not a thesis-specific commerce fund.",
+      "relevant_portfolio": [
+        "Instawork — on-demand labor marketplace; shows Soma's comfort with marketplace/commerce-operations models",
+        "Deel — global payroll/HR commerce-infrastructure unicorn; core B2B SaaS-at-scale bet",
+        "Flutterwave — African payments/commerce infrastructure; adjacent to ReRoute's marketplace-payments surface",
+        "Razorpay — payments and commerce infrastructure platform",
+        "Ramp — fintech/spend-management SaaS sold to operators, a comparable B2B-SaaS motion"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Aneel Ranadive",
+        "title": "Founder & Managing Partner",
+        "focus": "Seed-stage SaaS, fintech, consumer, and applied AI; founder-first relationship building",
+        "why_this_partner": "As founder and the fund's primary decision-maker, Aneel personally drives Soma's seed bets across SaaS and commerce infrastructure and brings a Fortune 500 / enterprise network (via the TIBCO legacy) useful for a brand-facing B2B tool like ReRoute. His consumer + SaaS thesis maps directly onto marketplace-orchestration software.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [
+        {
+          "name": "Nikhita Jaaswal",
+          "title": "Investment Partner",
+          "focus": "Early-stage SaaS and consumer/commerce sourcing and diligence",
+          "linkedin": "",
+          "twitter_x": ""
+        }
+      ],
+      "fit_score": 72,
+      "fit_rationale": "Generalist seed fund with genuine but not thesis-central exposure to commerce, marketplaces, and payments (Instawork, Deel, Flutterwave, Razorpay) and a strong SaaS/applied-AI appetite that fits ReRoute's category. Upsides: writes early checks, high volume, useful enterprise network, and ReRoute's brand-facing SaaS + marketplace angle matches their interest areas. Tempering factors: Soma rarely leads (ReRoute needs a $2.5M lead), invests very broadly rather than with retail/commerce conviction, and its highest-profile wins skew fintech/infra rather than DTC/marketplace-orchestration. Solid non-lead prospect, moderate priority.",
+      "source": "https://somacap.com/team ; https://somacap.com/about ; https://www.vcsheet.com/fund/soma-capital ; https://superscout.co/investor/soma-capital ; https://tracxn.com/d/venture-capital/soma-capital"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Editorial stand-ins for Amazon 1P, exclusive resellers and agencies. ReRoute controls the brand’s own operations; this is not a claim that all competing offers can be removed. The robotic pigeon is an original local draft using the current flat-vector rig, not the old storyboard artwork.

@@ -1,0 +1,15 @@
+{
+  "version": "v2",
+  "mode": "script_and_storyboard",
+  "production_authorized": false,
+  "deployment": "blocked before upload: Cloudflare auth server unreachable; token refresh failed; current hosted V1 unchanged by this attempt",
+  "browser_check": "blocked: Chromium setsockopt Operation not permitted; Browser plugin unavailable",
+  "checks": {
+    "syntax": "passed",
+    "migration_preserves_v1_and_is_idempotent": "passed",
+    "all_13_svg_boards_parse": "passed",
+    "wrangler_dry_run": "passed"
+  },
+  "deployment_command": "python3 /home/sean/reroute-vc-blueprint/story-room/deploy.py",
+  "planned_path": "/v2/"
+}

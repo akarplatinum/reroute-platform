@@ -1,0 +1,5 @@
+0–4s: “Send the shipment brief and update our records.”
+
+4–7s: Watch the document send and the record update.
+
+7–10s: The activity log shows what changed and who owns the work.

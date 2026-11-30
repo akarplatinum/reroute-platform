@@ -1,0 +1,18 @@
+{
+  "created_at": "2026-11-17T06:57:30.457624+00:00",
+  "evidence_scope": "still",
+  "creative_approval": false,
+  "media_decode_verified": false,
+  "labels": {
+    "A": {
+      "role": "candidate",
+      "path": "/home/sean/reports/hermes-art-review-20261116/current-test-frame.jpg",
+      "sha256": "b07521572041427be096fabb5fa90b6e73a14816242791b4cfbd66a075d98d0b"
+    },
+    "B": {
+      "role": "reference",
+      "path": "/home/sean/reports/hermes-art-review-20261116/original-reference-frame.jpg",
+      "sha256": "5ceed433b4757d4e5fe589e8872b90943e4aa3bcbe46d496b9e05d5a7f0e42b1"
+    }
+  }
+}

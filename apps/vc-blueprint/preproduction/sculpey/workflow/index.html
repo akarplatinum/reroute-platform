@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ReRoute · Sculpey deal workflow</title>
+<style>
+:root{color-scheme:dark;--ink:#f5eee2;--muted:#b6becd;--gold:#f8c277;--edge:#314055;--panel:#111d2c}*{box-sizing:border-box}body{margin:0;background:#0a131e;color:var(--ink);font:16px/1.6 system-ui,sans-serif}header,main,footer{max-width:1200px;margin:auto;padding:24px clamp(18px,4vw,56px)}header{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--edge);font-size:14px}header strong{letter-spacing:.12em;color:var(--gold)}small,.muted{color:var(--muted)}h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.08}h1{font-size:clamp(48px,8vw,100px);margin:40px 0 15px}h2{font-size:clamp(32px,5vw,54px);margin:0 0 16px}.intro{max-width:690px;font-size:19px;color:var(--muted)}.metrics,nav,.grid{display:grid;gap:12px}.metrics{grid-template-columns:repeat(3,1fr);margin:30px 0}.metrics div,nav a,article,details{border:1px solid var(--edge);background:var(--panel);padding:18px}.metrics strong{display:block;color:var(--gold);font-size:22px}nav{grid-template-columns:repeat(4,1fr);margin:32px 0 16px}nav a{display:block;text-decoration:none;color:var(--ink);border-top:2px solid var(--edge)}nav a small{display:block}a{color:var(--gold)}nav a[aria-current=page],nav a:hover{border-top-color:var(--gold);background:#1b2737}a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:4px}article{padding:clamp(18px,4vw,38px);margin-bottom:18px}article:target{animation:reveal .4s ease-out}@keyframes reveal{from{opacity:.5;transform:translateY(5px)}}.grid{grid-template-columns:1fr 1fr}.grid section{border-top:1px solid var(--edge)}details{margin-top:14px}summary{cursor:pointer;color:var(--gold)}pre{white-space:pre-wrap;overflow-wrap:anywhere;color:#c6d9ed}input{display:block;width:100%;max-width:440px;padding:10px;margin:12px 0;background:#0a131e;border:1px solid var(--edge);color:var(--ink);font:inherit}.seeds{display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:8px;margin-top:16px}.seeds a{padding:7px;border:1px solid var(--edge);text-align:center;font:14px monospace}footer{border-top:1px solid var(--edge);color:var(--muted)}[hidden]{display:none!important}@media(max-width:650px){nav,.metrics{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){article:target{animation:none}}
+</style>
+<header><strong>RE ROUTE</strong><span>Investor room · Workflow sketch</span></header>
+<main>
+<h1>Sculpey / Polyform</h1>
+<p class="intro">Follow a marketplace listing from a title match to a reviewed record in the deal brief. Select any step to inspect its data and Cloudflare role.</p>
+<div class="metrics"><div><strong>47</strong>Historical ASIN leads</div><div><strong>Unavailable</strong>Production catalog count</div><div><strong>Unavailable</strong>SKU mapping</div></div>
+<nav aria-label="Workflow stages">
+<a href="#discover"><small>01 · EC2 SQLite</small>Title discovery</a>
+<a href="#review"><small>02 · Worker + D1</small>Catalog review</a>
+<a href="#evidence"><small>03 · D1 + private R2</small>Evidence and approval</a>
+<a href="#portfolio"><small>04 · Access + Worker</small>Investor deal brief</a>
+</nav>
+<article id="discover">
+<h2>Find listings by title</h2>
+<p>Scan production listing titles for Sculpey and Polyform, regardless of the recorded marketplace brand. Flag Premo, Soufflé, Bake Shop and Living Doll matches in clay-related titles for review.</p>
+<div class="grid"><section><h3>Input</h3><p>Production EC2 SQLite listing data. Each export records its database, query, observation time and covered population.</p></section><section><h3>Output</h3><p>One observation per listing and source run, with the original title, recorded brand, matching term, match category and any source SKU.</p></section></div>
+<details><summary>Inspect the source schema</summary><pre>source_run(run_id PK, database_path, query_text, observed_at, population)
+listing_observation(observation_id PK, run_id FK, marketplace, asin,
+                    title, catalog_brand, source_sku NULL, parent_asin NULL)
+title_match(observation_id FK, alias_id FK, match_type)</pre></details>
+<details><summary>Browse the 47 historical seed ASINs</summary><p class="muted">Older, brand-labeled export. Use these IDs for reconciliation when production access returns.</p><label for="filter">Filter by ASIN</label><input id="filter" type="search" placeholder="Enter an ASIN"><p id="result-count" role="status"></p><div class="seeds" id="seeds"></div></details>
+</article>
+<article id="review">
+<h2>Resolve the catalog</h2>
+<p>Group observations by marketplace and ASIN. A reviewer confirms the product line and flags third-party bundles, accessories or ambiguous names. Link an ASIN to a manufacturer SKU only when evidence supports the mapping.</p>
+<div class="grid"><section><h3>Review states</h3><p>Pending → Confirmed, rejected or needs evidence. Keep the original listing attributes for audit.</p></section><section><h3>Cloudflare role</h3><p>An internal Worker would validate incoming batches. D1 would hold normalized records and reviewer decisions.</p></section></div>
+<details><summary>Inspect catalog relationships</summary><pre>brand_family(family_id PK, display_name)
+product_line(line_id PK, family_id FK, name)
+title_alias(alias_id PK, line_id FK, pattern)
+listing(listing_id PK, marketplace, asin, UNIQUE(marketplace, asin))
+catalog_review(review_id PK, listing_id FK, observation_id FK, line_id FK,
+               decision, reviewer, reviewed_at, reason)
+sku_mapping(mapping_id PK, listing_id FK, manufacturer_sku, evidence_id FK)</pre></details>
+</article>
+<article id="evidence">
+<h2>Record the source. Approve the claim.</h2>
+<p>Attach source receipts to catalog, agreement and launch claims. Record which brief revision a reviewer approved and which claims that revision includes.</p>
+<div class="grid"><section><h3>D1</h3><p>Stores evidence metadata, milestone states, approval records and the list of claims attached to a brief.</p></section><section><h3>Private R2</h3><p>Stores original evidence files. An authenticated Worker would serve only objects authorized for the viewer and deal.</p></section></div>
+<details><summary>Inspect evidence and approval schema</summary><pre>evidence(evidence_id PK, source_run_id FK, r2_key, source_url,
+         observed_at, checksum)
+deal(deal_id PK, family_id FK, stage, next_action)
+claim(claim_id PK, deal_id FK, claim_type, value, currency, period)
+claim_evidence(claim_id FK, evidence_id FK)
+brief_revision(revision_id PK, deal_id FK, approval_state, approved_at)
+revision_claim(revision_id FK, claim_id FK)</pre></details>
+</article>
+<article id="portfolio">
+<h2>The brief Mario sees</h2>
+<p><strong>Sculpey / Polyform</strong> · Catalog evidence under review</p>
+<p>Present the brand logo once approved, then give Mario the listing opportunity, commercial terms, launch timeline and the next decision. The eye opens the source evidence for the displayed claim.</p>
+<div class="grid"><section><h3>Operating timeline</h3><p>Brand sells on its own listing → Unauthorized reseller removal → Route orchestration. Track the first ReRoute cash receipt as a separate milestone.</p></section><section><h3>Commercial evidence</h3><p>Show marketplace sales estimates, modeled ReRoute fees and actual cash received as distinct measures. Current production totals and SKU coverage remain unavailable.</p></section></div>
+<details><summary>Inspect the access boundary</summary><p>Cloudflare Access would authenticate the investor. The Worker would check the deal entitlement and approved revision before serving the brief, data or evidence. The workflow review interface would have its own internal access policy.</p><pre>deal_entitlement(viewer_id, deal_id FK, expires_at)
+deal_milestone(deal_id FK, milestone_type, state, observed_at, evidence_id FK)</pre></details>
+</article>
+</main>
+<footer>Local storyboard · Cloudflare services shown as proposed architecture</footer>
+<script>
+const links = [...document.querySelectorAll('nav a')];
+const pages = [...document.querySelectorAll('article')];
+function selectStage() {
+  const selected = pages.find(page => '#' + page.id === location.hash) || pages[0];
+  for (const page of pages) page.hidden = page !== selected;
+  for (const link of links) {
+    if (link.hash === '#' + selected.id) link.setAttribute('aria-current','page');
+    else link.removeAttribute('aria-current');
+  }
+}
+addEventListener('hashchange', selectStage);
+selectStage();
+const ids = 'B0000CGB68 B0009FJEV2 B000EFLYQA B000H6QR8Q B000XAUKZM B00114LS4Q B00114M3OK B00114PWWU B00114PYGO B00114Q3QO B0016N6CMU B001C4TZ40 B002O9APSM B003O2PGBE B003O2RF5Y B003O2VCOO B003O2VCXK B0047VCF74 B0047VG296 B004BPPY4W B004CFD8FS B004HKSYKM B004KQQJ3M B004KQS430 B004XMD3GO B005IRC9CM B007QNEDK2 B007QNEE8I B007QNEF3C B007QNEGIG B007WDNU1E B008R86AOW B00CDB8272 B00CO9MPMQ B00E7SMNYM B00K58UE6W B00KC0EFVI B00LH1TV56 B00LH2DWDW B00XJD5XLQ B07143WC4F B07RKFS8RC B084PW3BFR B084PW4F12 B084PW4RRQ B084PW9NCM B092P825F4'.split(' ');
+const filter = document.querySelector('#filter');
+const seeds = document.querySelector('#seeds');
+function showSeeds(){
+  const found = ids.filter(id => id.includes(filter.value.trim().toUpperCase()));
+  document.querySelector('#result-count').textContent = found.length + ' historical ASINs';
+  seeds.replaceChildren(...found.map(id => {
+    const link = document.createElement('a');
+    link.href = 'https://www.amazon.com/dp/' + id;
+    link.textContent = id;
+    return link;
+  }));
+}
+filter.addEventListener('input', showSeeds);
+showSeeds();
+</script>
+</html>

@@ -1,0 +1,18 @@
+{
+  "status": "internal unapproved quality study",
+  "duration_seconds": 6,
+  "fps": 24,
+  "resolution": [
+    1280,
+    720
+  ],
+  "audio": false,
+  "method": "cleaned generated artwork with deterministic facial, tag and sale-reaction animation",
+  "not_complete": [
+    "full opener",
+    "voiceover",
+    "distinct cast identities",
+    "full-speed human playback review"
+  ],
+  "reference": "original navy video; rough storyboard excluded"
+}

@@ -1,0 +1,83 @@
+{
+  "section": "01",
+  "title": "Retail brands meet marketplaces",
+  "duration_seconds": 24,
+  "fps": 24,
+  "size": [
+    1280,
+    720
+  ],
+  "scenes": [
+    {
+      "start": 0,
+      "end": 3,
+      "name": "clouds"
+    },
+    {
+      "start": 3,
+      "end": 8,
+      "name": "store-exterior"
+    },
+    {
+      "start": 8,
+      "end": 14,
+      "name": "store-interior"
+    },
+    {
+      "start": 14,
+      "end": 21,
+      "name": "brand-boardroom"
+    },
+    {
+      "start": 21,
+      "end": 24,
+      "name": "reseller-window"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 3,
+      "text": "Marketplace autopilots for legacy brands."
+    },
+    {
+      "start": 3,
+      "end": 8,
+      "text": "Your favorite retail brands know their stores."
+    },
+    {
+      "start": 8,
+      "end": 11,
+      "text": "They know their products. Their shelves. Their customers."
+    },
+    {
+      "start": 11,
+      "end": 14,
+      "text": "Online marketplaces bring a different set of workflows."
+    },
+    {
+      "start": 14,
+      "end": 17.5,
+      "text": "Listings. Pricing. Inventory. Fulfillment."
+    },
+    {
+      "start": 17.5,
+      "end": 21,
+      "text": "So brands could hand marketplace operations to middlemen."
+    },
+    {
+      "start": 21,
+      "end": 24,
+      "text": "Meet the resellers who learned to run the channel."
+    }
+  ],
+  "status": "local animation draft; visual fidelity and creative acceptance pending",
+  "audio": "locally synthesized ambience/effects, no final narration",
+  "higgsfield_calls": 0,
+  "higgsfield_credits_spent": 0,
+  "network_calls": 0,
+  "render_seconds": 191.6,
+  "video_sha256": "beb4e22d3a89e3ed4f0ed77958a2f72f68a0c728f676cc98f429dad0193eae48",
+  "source_sha256": "d1e76d264e257a96945db8fbe690d47f319369e9b695ad88a6e7522dfb30c3a3",
+  "rig_source": "/home/sean/reroute-vc-blueprint/clips/isolated-performance-v6/render_listing.py"
+}

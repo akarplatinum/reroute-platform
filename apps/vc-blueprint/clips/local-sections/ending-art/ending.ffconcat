@@ -1,0 +1,13 @@
+ffconcat version 1.0
+file '/home/sean/reroute-vc-blueprint/clips/local-sections/ending-art/tight-0.mp4'
+duration 10
+file '/home/sean/reroute-vc-blueprint/clips/local-sections/ending-art/tight-10.mp4'
+duration 10
+file '/home/sean/reroute-vc-blueprint/clips/local-sections/ending-art/tight-20.mp4'
+duration 10
+file '/home/sean/reroute-vc-blueprint/clips/local-sections/ending-art/tight-30.mp4'
+duration 10
+file '/home/sean/reroute-vc-blueprint/clips/local-sections/ending-art/closing-40.mp4'
+duration 5
+file '/home/sean/reroute-vc-blueprint/clips/local-sections/ending-art/closing-45.mp4'
+duration 5

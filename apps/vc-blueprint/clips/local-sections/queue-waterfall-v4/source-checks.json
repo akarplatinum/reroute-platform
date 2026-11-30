@@ -1,0 +1,12 @@
+{
+  "svg_samples": 19,
+  "svg_parse": "passed",
+  "arm_lengths_and_reachable_targets": "passed",
+  "human_pose_samples": 15,
+  "price_progression": "passed",
+  "waterfall_arithmetic": "passed",
+  "expected_full_seconds": 160,
+  "expected_full_frames": 3840,
+  "remote_render": "not submitted",
+  "visual_quality": "pending rendered review"
+}

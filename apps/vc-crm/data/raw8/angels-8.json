@@ -1,0 +1,917 @@
+{
+  "investors": [
+    {
+      "firm": "Ben Jabbawy",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/benjaminjabbawy",
+      "hq": "Boston, MA",
+      "category": [
+        "E-Commerce",
+        "Commerce",
+        "B2B SaaS",
+        "Marketplace"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$10K-$100K",
+      "leads_rounds": false,
+      "thesis": "Founder/CEO of Privy, the e-commerce marketing SaaS he sold to Attentive for ~$120M in 2021, and now a prolific angel via his AngelList fund investing $10K-$100K exclusively in commerce-related SaaS. His thesis is distribution-focused, cash-efficient commerce software for growing brands; ReRoute (marketplace-orchestration SaaS that recaptures reseller-taken revenue on Amazon/Walmart) sits squarely in his lane, next to his existing Shopify-ecosystem bets.",
+      "relevant_portfolio": [
+        "Rebuy",
+        "Postscript",
+        "PostPilot",
+        "Malomo",
+        "Junip",
+        "Soona",
+        "Endear",
+        "Blue Onion",
+        "Chargeflow",
+        "EcoCart",
+        "Motion",
+        "Grayscale"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Ben Jabbawy",
+        "title": "Angel Investor; Founder, Privy (acq. Attentive)",
+        "focus": "Commerce SaaS for growing DTC/marketplace brands",
+        "why_this_partner": "He built and exited an e-commerce SaaS company selling into the exact merchants ReRoute targets, and explicitly invests in distribution-focused commerce software, so he grasps the reseller-revenue-gap wedge immediately.",
+        "linkedin": "https://www.linkedin.com/in/benjaminjabbawy",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 88,
+      "fit_rationale": "Commerce-SaaS operator-founder turned dedicated commerce-SaaS angel; the tightest thesis match for a marketplace-orchestration tool sold to brands.",
+      "source": "https://benjabbawy.com/about ; https://signal.nfx.com/investors/ben-jabbawy ; https://tracxn.com/d/people/ben-jabbawy"
+    },
+    {
+      "firm": "Casey Winters",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/caseywinters",
+      "hq": "San Francisco, CA",
+      "category": [
+        "Marketplace",
+        "Commerce",
+        "B2B SaaS",
+        "Consumer"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$25K-$100K",
+      "leads_rounds": false,
+      "thesis": "Ran growth at Grubhub and Pinterest, was CPO at Eventbrite, and is one of the most cited marketplace-growth operators in tech. He angel-invests in and advises marketplace/commerce companies including Whatnot and Faire. ReRoute's premise of orchestrating a brand's presence across Amazon/Walmart/eBay maps directly to his multi-marketplace growth expertise.",
+      "relevant_portfolio": [
+        "Whatnot",
+        "Faire",
+        "Swimply",
+        "Hipcamp"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Casey Winters",
+        "title": "Angel Investor; ex-CPO Eventbrite, Growth lead Pinterest/Grubhub",
+        "focus": "Marketplace and commerce growth",
+        "why_this_partner": "Deep operator credibility on marketplace dynamics and channel growth means he can pressure-test ReRoute's take-rate and orchestration thesis fast.",
+        "linkedin": "https://www.linkedin.com/in/caseywinters",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 83,
+      "fit_rationale": "Marketplace-growth operator with an active angel portfolio full of commerce marketplaces (Whatnot, Faire); strong domain fit for a marketplace-orchestration SaaS.",
+      "source": "https://www.crunchbase.com/person/casey-winters ; https://review.firstround.com/podcast/building-winning-marketplaces-casey-winters/"
+    },
+    {
+      "firm": "Brian Balfour",
+      "type": "Angel",
+      "website": "https://brianbalfour.com/about",
+      "hq": "Boston, MA",
+      "category": [
+        "B2B SaaS",
+        "Consumer",
+        "Productivity",
+        "Commerce"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$25K-$100K",
+      "leads_rounds": false,
+      "thesis": "Former VP of Growth at HubSpot and founder/CEO of Reforge, the definitive growth-education company; runs an AngelList syndicate with 17+ angel investments. His 'Four Fits' growth framework and channel expertise make him a natural evaluator of ReRoute's brand-acquisition motion and its channel/model fit selling marketplace software to consumer brands.",
+      "relevant_portfolio": [
+        "Drift",
+        "Loom",
+        "Kettle & Fire",
+        "Gametime",
+        "Help Scout"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Brian Balfour",
+        "title": "Angel Investor; Founder/CEO Reforge, ex-VP Growth HubSpot",
+        "focus": "Growth strategy and go-to-market for SaaS and consumer",
+        "why_this_partner": "As a leading authority on growth-model and channel fit, he can advise ReRoute on scaling brand acquisition; his value-add beyond capital is directly relevant.",
+        "linkedin": "https://www.linkedin.com/in/bbalfour/",
+        "profile_url": "https://brianbalfour.com/about",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 77,
+      "fit_rationale": "Top-tier growth operator and active syndicate angel; strong on the GTM/growth-marketing axis, slightly less commerce-specific than the marketplace operators.",
+      "source": "https://brianbalfour.com/about ; https://venture.angellist.com/bbalfour/syndicate"
+    },
+    {
+      "firm": "Emily Kramer",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/emilykramer",
+      "hq": "San Francisco, CA",
+      "category": [
+        "B2B SaaS",
+        "Productivity",
+        "AI",
+        "Generalist"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$25K-$100K",
+      "leads_rounds": false,
+      "thesis": "Ex-marketing leader at Asana, Carta, and Ticketfly; co-founded MKT1 Capital ($5M fund, 30+ B2B SaaS portfolio) and angel-invests. She specializes in early go-to-market and marketing for B2B SaaS founders, exactly ReRoute's need as it builds a brand-facing sales motion, and brings a large operator LP network.",
+      "relevant_portfolio": [
+        "Clay",
+        "Mutiny",
+        "Tracksuit",
+        "Pulley",
+        "Arrows"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Emily Kramer",
+        "title": "Angel Investor; Co-founder MKT1 Capital, ex-Head of Marketing Asana/Carta",
+        "focus": "B2B SaaS go-to-market and marketing",
+        "why_this_partner": "She backs B2B SaaS founders specifically to help them crack marketing and GTM, a concrete value-add for ReRoute's early brand-acquisition engine.",
+        "linkedin": "https://www.linkedin.com/in/emilykramer",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 74,
+      "fit_rationale": "Proven B2B SaaS growth-marketing operator and active angel; fit is on the GTM/SaaS axis rather than commerce domain.",
+      "source": "https://www.mkt1.co/capital ; https://www.crunchbase.com/person/emily-kramer-2"
+    },
+    {
+      "firm": "Julian Shapiro",
+      "type": "Angel",
+      "website": "https://www.julian.com/about",
+      "hq": "San Francisco, CA",
+      "category": [
+        "B2B SaaS",
+        "Consumer",
+        "Generalist",
+        "Fintech"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$25K-$100K",
+      "leads_rounds": false,
+      "thesis": "Founder of Demand Curve, the largest growth-marketing educator for startups (trained Microsoft, Zendesk, Superhuman). Active angel writing $25K-$100K checks who explicitly uses growth-marketing pattern-matching (which value props the market finds compelling) to pick companies. He can quickly evaluate ReRoute's positioning against reseller pain and its acquisition funnel.",
+      "relevant_portfolio": [
+        "ClassDojo",
+        "Republic",
+        "Synthesis"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Julian Shapiro",
+        "title": "Angel Investor; Founder Demand Curve / Julian Capital",
+        "focus": "Growth marketing and product-led growth",
+        "why_this_partner": "His edge is judging which value propositions convert, directly useful for sharpening ReRoute's message to brands losing revenue to resellers.",
+        "linkedin": "https://www.linkedin.com/in/julian-shapiro/",
+        "profile_url": "https://www.julian.com/about",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 73,
+      "fit_rationale": "Growth-marketing operator and active $25K-$100K angel; broad rather than commerce-specific portfolio, so mid-range but a clear segment match.",
+      "source": "https://www.angellist.com/blog/julian-shapiro-angel-investing ; https://signal.nfx.com/investors/julian-shapiro"
+    },
+    {
+      "firm": "Bangaly Kaba",
+      "type": "Angel",
+      "website": "https://x.com/iambangaly",
+      "hq": "San Francisco, CA",
+      "category": [
+        "Consumer",
+        "Marketplace",
+        "B2B SaaS",
+        "Generalist"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$25K-$100K",
+      "leads_rounds": false,
+      "thesis": "Former Head of Growth at Instagram (scaled 450M to 1B+ MAU), VP Product at Instacart, and a product leader at YouTube; an active angel and former Sequoia Scout. His Instacart tenure gives him direct exposure to marketplace and retail-media dynamics that underpin ReRoute's wedge.",
+      "relevant_portfolio": [
+        "Career Karma",
+        "Binti",
+        "Squad"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Bangaly Kaba",
+        "title": "Angel Investor; ex-Head of Growth Instagram, ex-VP Product Instacart",
+        "focus": "Consumer and marketplace growth",
+        "why_this_partner": "Instacart marketplace/retail-media experience plus deep growth credibility make him a strong sounding board for ReRoute's cross-marketplace orchestration story.",
+        "linkedin": "https://www.linkedin.com/in/bangaly",
+        "twitter_x": "https://x.com/iambangaly"
+      },
+      "other_partners": [],
+      "fit_score": 74,
+      "fit_rationale": "Growth leader with marketplace (Instacart) operating experience and an active angel/scout track record; strong on growth, moderate on direct commerce-SaaS.",
+      "source": "https://www.lennysnewsletter.com/p/frameworks-for-growing-your-career-bangaly-kaba ; https://x.com/iambangaly"
+    },
+    {
+      "firm": "Elena Verna",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/elenaverna",
+      "hq": "Nashville, TN",
+      "category": [
+        "B2B SaaS",
+        "Productivity",
+        "Generalist"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$10K-$50K",
+      "leads_rounds": false,
+      "thesis": "Longtime B2B SaaS growth leader (ex-SurveyMonkey/Miro/Amplitude/Dropbox growth roles, Reforge partner) and active angel and advisor focused on product-led growth. She can help ReRoute design a self-serve/PLG-flavored acquisition motion for the brands it sells marketplace-orchestration software to.",
+      "relevant_portfolio": [
+        "MadKudu",
+        "TheyDo",
+        "Softr",
+        "Matik"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Elena Verna",
+        "title": "Angel Investor; B2B SaaS Growth Advisor (ex-Amplitude, Miro, SurveyMonkey)",
+        "focus": "Product-led growth for B2B SaaS",
+        "why_this_partner": "Her PLG and B2B-growth expertise is a practical add for ReRoute's early motion, and she actively writes angel checks into SaaS tools.",
+        "linkedin": "https://www.linkedin.com/in/elenaverna",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 73,
+      "fit_rationale": "Active B2B SaaS growth angel with a verifiable PLG portfolio; segment fit is on the growth/SaaS axis rather than commerce domain.",
+      "source": "https://www.crunchbase.com/person/elena-verna ; https://tracxn.com/d/people/elena-verna"
+    },
+    {
+      "firm": "Keith Richman",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/keithrichman",
+      "hq": "Los Angeles, CA",
+      "category": [
+        "Commerce",
+        "E-Commerce",
+        "Marketplace",
+        "Retail",
+        "Consumer"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$50K-$250K",
+      "leads_rounds": false,
+      "thesis": "Co-founder/CEO of Boosted Commerce, an Amazon-native aggregator that acquired and scaled 3P brands (raised $100M+), and earlier co-founded Billpoint (acquired by eBay) and Break Media. He lives and breathes Amazon Buy Box, MAP and channel economics, so ReRoute's reseller-recapture thesis maps directly to problems he operated against daily.",
+      "relevant_portfolio": [
+        "Boosted Commerce (founder)",
+        "Teemyco",
+        "Memmo",
+        "dot.LA"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Keith Richman",
+        "title": "Angel; Co-Founder & CEO, Boosted Commerce",
+        "focus": "Amazon 3P aggregation, marketplace commerce, consumer brands",
+        "why_this_partner": "Ran an Amazon aggregator acquiring dozens of 3P brands; understands Buy Box control, MAP enforcement and unauthorized-reseller leakage first-hand.",
+        "linkedin": "https://www.linkedin.com/in/keithrichman",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 87,
+      "fit_rationale": "One of the closest operator matches: an Amazon 3P aggregator founder and active angel who knows marketplace channel-control economics cold.",
+      "source": "https://www.crunchbase.com/person/keith-richman ; https://alejandrocremades.com/keith-richman/"
+    },
+    {
+      "firm": "Deborah Liu",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/deborahliu",
+      "hq": "Palo Alto, CA",
+      "category": [
+        "Commerce",
+        "Marketplace",
+        "E-Commerce",
+        "Payments",
+        "Consumer"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$25K-$100K",
+      "leads_rounds": false,
+      "thesis": "Built and scaled Facebook Marketplace to 1B+ users and created Facebook Pay, after senior product roles at PayPal and eBay; later CEO of Ancestry. She is an active angel (16+ investments) explicitly focused on commerce, marketplaces and AI, making ReRoute's marketplace-channel control thesis squarely in her wheelhouse.",
+      "relevant_portfolio": [
+        "Curtsy",
+        "Swimply",
+        "Maven",
+        "Locale"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Deborah Liu",
+        "title": "Angel; former VP Facebook Marketplace, CEO Ancestry",
+        "focus": "Marketplaces, commerce, payments, consumer platforms",
+        "why_this_partner": "Operated one of the world's largest marketplaces and its payments layer; understands seller/buyer dynamics and brand presence on marketplaces at scale.",
+        "linkedin": "https://www.linkedin.com/in/deborahliu",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 86,
+      "fit_rationale": "Deep marketplace + payments operator background (Facebook Marketplace, PayPal, eBay) and an active commerce/marketplace-focused angel portfolio.",
+      "source": "https://signal.nfx.com/investors/deborah-liu ; https://www.crunchbase.com/person/deborah-liu"
+    },
+    {
+      "firm": "Gil Penchina",
+      "type": "Angel",
+      "website": "https://venture.angellist.com/penchina/syndicate",
+      "hq": "San Francisco, CA",
+      "category": [
+        "Marketplace",
+        "Commerce",
+        "E-Commerce",
+        "B2B SaaS",
+        "Consumer"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$25K-$150K",
+      "leads_rounds": false,
+      "thesis": "Former VP/GM International at eBay (a core marketplace operator role) who became one of the most prolific angels in the world, investing in 100+ startups and running Flight.vc, including a dedicated marketplaces-focused syndicate. His marketplace-mechanics fluency and syndicate reach fit ReRoute's category directly.",
+      "relevant_portfolio": [
+        "PayPal (early angel)",
+        "LinkedIn (early angel)",
+        "Wealthfront",
+        "Indiegogo",
+        "Evite"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Gil Penchina",
+        "title": "Angel; Founder, Flight.vc; ex-VP GM International, eBay",
+        "focus": "Marketplaces, network effects, commerce, SaaS",
+        "why_this_partner": "Ran eBay's international marketplace business and leads a marketplaces-focused AngelList syndicate; instantly grasps Buy Box / seller-competition dynamics.",
+        "linkedin": "https://www.linkedin.com/in/gilpenchina",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 85,
+      "fit_rationale": "eBay marketplace operator and one of the most active marketplace-focused angels/syndicate leads; both the expertise and check-writing are verified and current.",
+      "source": "https://en.wikipedia.org/wiki/Gil_Penchina ; https://venture.angellist.com/penchina/syndicate"
+    },
+    {
+      "firm": "Rick Marini",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/rickmarini",
+      "hq": "San Francisco, CA",
+      "category": [
+        "Marketplace",
+        "Commerce",
+        "E-Commerce",
+        "Consumer",
+        "Generalist"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$25K-$150K",
+      "leads_rounds": false,
+      "thesis": "Three-time founder (Tickle, BranchOut, Talk.co) and one of Silicon Valley's most active angels (50+ investments) including marketplaces/commerce like Poshmark, Opendoor, Wanelo and MassDrop. His explicit focus areas include marketplaces and consumer commerce, matching ReRoute's category.",
+      "relevant_portfolio": [
+        "Poshmark",
+        "Opendoor",
+        "Wanelo",
+        "MassDrop (Drop)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Rick Marini",
+        "title": "Angel; Managing Partner, Catapult Capital; 3x founder",
+        "focus": "Marketplaces, consumer commerce, subscription businesses",
+        "why_this_partner": "Prolific marketplace/commerce angel (Poshmark, Wanelo, MassDrop) who evaluates marketplace unit economics and supply/demand mechanics for a living.",
+        "linkedin": "https://www.linkedin.com/in/rickmarini",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 82,
+      "fit_rationale": "High-volume, verified angel with a concentration of marketplace/commerce bets; understands the seller-competition dynamics ReRoute addresses.",
+      "source": "https://signal.nfx.com/investors/rick-marini ; https://www.angelbacked.co/investor/rick-marini-tickle"
+    },
+    {
+      "firm": "Sander Daniels",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/sander-daniels",
+      "hq": "San Francisco, CA",
+      "category": [
+        "Marketplace",
+        "Commerce",
+        "B2B SaaS",
+        "Productivity"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$10K-$50K",
+      "leads_rounds": false,
+      "thesis": "Co-founder of Thumbtack (a $1.7B services marketplace) who moved to an advisory role and now angel-invests at pre-seed. As a from-scratch marketplace builder he understands ranking, supply/demand liquidity and seller-competition dynamics that underpin ReRoute's Buy Box/channel thesis.",
+      "relevant_portfolio": [
+        "Thumbtack (co-founder)",
+        "Career Karma",
+        "Continuum"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Sander Daniels",
+        "title": "Angel; Co-Founder, Thumbtack",
+        "focus": "Marketplaces, pre-seed operator bets, future of work",
+        "why_this_partner": "Built a large two-sided marketplace ground-up; grasps liquidity, seller ranking and platform-control mechanics relevant to ReRoute.",
+        "linkedin": "https://www.linkedin.com/in/sander-daniels",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 80,
+      "fit_rationale": "Genuine marketplace-founder operator who actively writes pre-seed checks; strong marketplace-mechanics understanding, though his named thesis is broader than commerce.",
+      "source": "https://www.everythingmarketplaces.com/marketplace-investors ; https://www.crunchbase.com/person/sander-daniels"
+    },
+    {
+      "firm": "Eric Ryan",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/ericthomasryan/",
+      "hq": "San Francisco, CA",
+      "category": [
+        "Consumer",
+        "E-Commerce",
+        "Retail"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$25K-$150K",
+      "leads_rounds": false,
+      "thesis": "Serial consumer-brand founder behind Method, OLLY, and Welly who built multiple DTC/CPG brands to nine-figure exits and now angel-invests in early-stage consumer companies. His deep branding and retail-distribution expertise maps directly to ReRoute's mission of helping consumer brands control their own marketplace channel rather than cede it to resellers.",
+      "relevant_portfolio": [
+        "Myro",
+        "Wondermind",
+        "California Naturals"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Eric Ryan",
+        "title": "Founder (Method, OLLY, Welly) & Angel Investor",
+        "focus": "Early-stage consumer / CPG brands, branding and channel strategy",
+        "why_this_partner": "Built and scaled multiple DTC brands across Amazon and retail; understands firsthand the revenue leakage brands suffer to third-party resellers.",
+        "linkedin": "https://www.linkedin.com/in/ericthomasryan/",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 80,
+      "fit_rationale": "A repeat CPG/DTC operator-founder who invests in consumer brands and lives the Amazon/retail channel problem ReRoute solves.",
+      "source": "https://pitchbook.com/profiles/investor/233909-11 ; https://www.cnbc.com/2019/11/19/method-olly-now-welly-eric-ryans-secret-to-being-a-serial-success.html ; https://www.linkedin.com/in/ericthomasryan/"
+    },
+    {
+      "firm": "Justin Gold",
+      "type": "Angel",
+      "website": "https://tracxn.com/d/people/justin-gold/__LxDFUxCB4hjEsBSoV1P25ui1vBzU7PhIhFoay62GvTY",
+      "hq": "Boulder, CO",
+      "category": [
+        "Consumer",
+        "Retail",
+        "E-Commerce"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$25K-$150K",
+      "leads_rounds": false,
+      "thesis": "Founder of Justin's Nut Butter, which he built from a Boulder kitchen to a $286M Hormel acquisition, and now an active CPG angel. His experience scaling a food brand across retail and e-commerce distribution makes him a natural fit for ReRoute's channel-control and reseller-recapture thesis.",
+      "relevant_portfolio": [
+        "Wonderbelly",
+        "Rowdy Mermaid",
+        "Weller"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Justin Gold",
+        "title": "Founder, Justin's & CPG Angel Investor",
+        "focus": "Early-stage food/beverage and consumer packaged goods brands",
+        "why_this_partner": "Scaled a national CPG brand across mass retail and online; understands margin erosion from uncontrolled distribution.",
+        "linkedin": "",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 78,
+      "fit_rationale": "Proven CPG founder-operator who angel-invests in consumer brands facing the exact marketplace-distribution challenges ReRoute addresses.",
+      "source": "https://pitchbook.com/profiles/investor/436020-13 ; https://tracxn.com/d/people/justin-gold/__LxDFUxCB4hjEsBSoV1P25ui1vBzU7PhIhFoay62GvTY ; https://www.cnbc.com/2024/04/11/how-justins-became-national-peanut-butter-brand-worth-millions.html"
+    },
+    {
+      "firm": "Scott Norton",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/swhnorton",
+      "hq": "New York, NY",
+      "category": [
+        "Consumer",
+        "Retail",
+        "E-Commerce",
+        "Marketplace"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$25K-$150K",
+      "leads_rounds": false,
+      "thesis": "Co-founder and former CEO of Sir Kensington's (sold to Unilever in 2017) who now runs N+1 Ventures and has backed 20+ early-stage consumer companies. His operator background building a condiments brand across retail and online distribution aligns tightly with ReRoute's brand-channel-control pitch.",
+      "relevant_portfolio": [
+        "Omsom",
+        "MUD\\WTR",
+        "Who Gives a Crap",
+        "Imperfect Foods"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Scott Norton",
+        "title": "Co-Founder, Sir Kensington's & Founder, N+1 Ventures",
+        "focus": "Purpose-driven consumer and food brands, early and growth stage",
+        "why_this_partner": "Built and exited a CPG brand and now advises/invests in 20+ consumer companies; understands multichannel distribution economics.",
+        "linkedin": "https://www.linkedin.com/in/swhnorton",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 82,
+      "fit_rationale": "Exited CPG founder actively deploying angel checks into consumer brands, with distribution and channel expertise directly relevant to ReRoute.",
+      "source": "https://www.nosh.com/news/2023/sir-kensingtons-co-founder-fidelity-unveil-new-fund/ ; https://www.crunchbase.com/person/scott-norton-2 ; https://nplusone.vc/About-Me"
+    },
+    {
+      "firm": "Alli Webb",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/alliwebb",
+      "hq": "Los Angeles, CA",
+      "category": [
+        "Consumer",
+        "Retail",
+        "E-Commerce"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$25K-$150K",
+      "leads_rounds": false,
+      "thesis": "Founder of Drybar (sold for $255M) and serial consumer-brand builder (Squeeze, Becket + Quill) who actively angel-invests in and advises early-stage consumer companies. Her hands-on experience scaling retail and DTC consumer brands makes ReRoute's marketplace-recapture value proposition intuitive to her.",
+      "relevant_portfolio": [
+        "Brightside",
+        "Cherub",
+        "Alchemy 43"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Alli Webb",
+        "title": "Founder, Drybar & Consumer Angel Investor",
+        "focus": "Consumer, beauty, and retail-services brands at seed stage",
+        "why_this_partner": "Built a category-defining consumer brand and invests in the next generation; understands brand equity and channel control.",
+        "linkedin": "https://www.linkedin.com/in/alliwebb",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 78,
+      "fit_rationale": "High-profile consumer-brand founder who angel-invests in DTC/consumer companies that live the channel-management problem ReRoute solves.",
+      "source": "https://tracxn.com/d/people/alli-webb/__cPkGBoavme4l4ZbAcLHRwVfwNrH39XXTx7vEmc-UtC8 ; https://en.wikipedia.org/wiki/Alli_Webb ; https://sophisticatedinvestor.com/alli-webb-net-worth-companies-full-bio-investor-profile/"
+    },
+    {
+      "firm": "Divya Gugnani",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/divya-gugnani-6ba98",
+      "hq": "New York, NY",
+      "category": [
+        "Consumer",
+        "E-Commerce",
+        "Retail"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$25K-$150K",
+      "leads_rounds": false,
+      "thesis": "Serial consumer-brand founder (Wander Beauty, 5 SENS, Send the Trend) and prolific angel who has invested in 75+ companies over two decades through Concept to Co. Her beauty/e-commerce operating experience and deep consumer-brand portfolio make her an ideal fit for ReRoute's marketplace-orchestration thesis.",
+      "relevant_portfolio": [
+        "Tower 28",
+        "Topicals",
+        "Thirty Madison"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Divya Gugnani",
+        "title": "Founder, Wander Beauty & Partner, Concept to Co",
+        "focus": "Consumer, beauty, and e-commerce brands; 75+ angel investments",
+        "why_this_partner": "Built and exited beauty brands sold across Amazon and retail, and backs dozens of consumer founders who face reseller and channel problems.",
+        "linkedin": "https://www.linkedin.com/in/divya-gugnani-6ba98",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 82,
+      "fit_rationale": "One of the most prolific consumer-brand founder-angels, with beauty/e-commerce operating depth squarely aligned with ReRoute's buyer.",
+      "source": "https://pitchbook.com/profiles/investor/233879-50 ; https://www.beautyindependent.com/wander-beauty-serial-entrepreneur-divya-gugnani-fundraising-fragrance-brand-5-sens/ ; https://findyournorth.co/advisors/divya-gugnani"
+    },
+    {
+      "firm": "Jaclyn Johnson",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/jaclynjohnson/",
+      "hq": "Los Angeles, CA",
+      "category": [
+        "Consumer",
+        "E-Commerce",
+        "Marketplace",
+        "Retail"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$25K-$150K",
+      "leads_rounds": false,
+      "thesis": "Founder of consumer media/commerce brand Create & Cultivate (stake sold for $22M) and an active angel with 20+ portfolio companies who has since launched the Cherub investing marketplace and Receipts VC. Her consumer and e-commerce operating background plus marketplace-building experience align well with ReRoute's channel-orchestration model.",
+      "relevant_portfolio": [
+        "Away",
+        "Live Tinted",
+        "Chillhouse"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Jaclyn Johnson",
+        "title": "Founder, Create & Cultivate / Cherub / Receipts VC",
+        "focus": "Consumer, beauty, and commerce brands; angel + emerging fund",
+        "why_this_partner": "Built and exited a consumer brand and backs DTC founders; her marketplace (Cherub) work signals she grasps orchestration/channel plays like ReRoute.",
+        "linkedin": "https://www.linkedin.com/in/jaclynjohnson/",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 80,
+      "fit_rationale": "Consumer-brand founder actively investing in DTC/e-commerce companies, with marketplace-building instincts that map to ReRoute.",
+      "source": "https://www.beautyindependent.com/create-cultivate-founder-jaclyn-johnson-connects-brands-angel-investors-cherub/ ; https://www.crunchbase.com/person/jaclyn-johnson ; https://www.theretaility.com/home/jaclyn-johnson"
+    },
+    {
+      "firm": "Dan Lewis",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/danlewis4545/",
+      "hq": "Seattle, WA",
+      "category": [
+        "Logistics",
+        "Supply Chain",
+        "Marketplace",
+        "B2B SaaS"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$25K-$150K",
+      "leads_rounds": false,
+      "thesis": "Co-founder/CEO of Convoy (digital freight marketplace, peaked at $3.8B) and ex-Amazon GM of New Shopping Experiences. He lived the exact fight ReRoute picks: applying software to reclaim margin and control in a fragmented physical-goods supply chain. Deep instincts on marketplace liquidity and enterprise commerce ops.",
+      "relevant_portfolio": [
+        "Pallet",
+        "Solo Technologies",
+        "Range",
+        "Collective",
+        "Outgo"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Dan Lewis",
+        "title": "Angel / ex-Founder & CE, Convoy",
+        "focus": "Logistics, marketplaces, supply-chain SaaS",
+        "why_this_partner": "Ran a marketplace against entrenched middlemen and came from Amazon retail ops, so he immediately grasps recapturing revenue lost to third-party resellers.",
+        "linkedin": "https://www.linkedin.com/in/danlewis4545/",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 85,
+      "fit_rationale": "Logistics/marketplace founder plus Amazon commerce-ops background is a near-perfect operator match for ReRoute's thesis.",
+      "source": "https://www.cbinsights.com/investor/dan-lewis ; https://tracxn.com/d/people/dan-lewis/ ; https://www.crunchbase.com/person/dan-lewis-b77c"
+    },
+    {
+      "firm": "Shoaib Makani",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/smakani/",
+      "hq": "San Francisco, CA",
+      "category": [
+        "Logistics",
+        "Supply Chain",
+        "B2B SaaS",
+        "AI"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$25K-$200K",
+      "leads_rounds": false,
+      "thesis": "Co-founder/CEO of Motive (formerly KeepTruckin, ~$2.85B) and a former Khosla Ventures investor who led deals in Instacart and Indiegogo. He combines an operator's view of physical-economy SaaS with a trained VC's eye, and actively angel-invests including in freight/ops startups like Baton.",
+      "relevant_portfolio": [
+        "Baton",
+        "Vartana",
+        "Tango",
+        "Paradigm Robotics"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Shoaib Makani",
+        "title": "Angel / Founder & CEO, Motive",
+        "focus": "Supply-chain SaaS, logistics, applied AI",
+        "why_this_partner": "Built a category-defining vertical SaaS on top of a messy physical industry and previously vetted commerce/marketplace deals at Khosla, so ReRoute's marketplace-orchestration wedge reads clearly to him.",
+        "linkedin": "https://www.linkedin.com/in/smakani/",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 84,
+      "fit_rationale": "Freight-tech founder with prior VC pedigree and an active angel portfolio spanning logistics and B2B SaaS.",
+      "source": "https://www.cbinsights.com/investor/shoaib-makani ; https://tracxn.com/d/people/shoaib-makani/ ; https://www.crunchbase.com/person/shoaib-makani"
+    },
+    {
+      "firm": "Casey Armstrong",
+      "type": "Angel",
+      "website": "https://www.crunchbase.com/person/casey-armstrong-2",
+      "hq": "Chicago, IL",
+      "category": [
+        "E-Commerce",
+        "Commerce",
+        "B2B SaaS",
+        "Retail"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$10K-$50K",
+      "leads_rounds": false,
+      "thesis": "CMO of ShipBob (e-commerce fulfillment) and former VP Marketing at BigCommerce, so he has operated at the exact Shopify/Amazon brand layer ReRoute sells into. His angel checks go into commerce-ops SaaS (Cogsy, Rush, Fairing) aimed at DTC/marketplace sellers.",
+      "relevant_portfolio": [
+        "Cogsy",
+        "Rush",
+        "Fairing"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Casey Armstrong",
+        "title": "Angel / CMO, ShipBob",
+        "focus": "E-commerce ops, DTC/marketplace SaaS, growth",
+        "why_this_partner": "Spends every day with Shopify and Amazon brands and backs the tooling around them, so ReRoute's reseller-revenue-recovery pitch lands in his core wheelhouse.",
+        "linkedin": "https://www.linkedin.com/in/caseytarmstrong/",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 84,
+      "fit_rationale": "Commerce-fulfillment and e-commerce-platform operator whose angel portfolio is squarely Shopify/Amazon seller SaaS, directly adjacent to ReRoute.",
+      "source": "https://www.cbinsights.com/investor/casey-armstrong ; https://tracxn.com/d/people/casey-armstrong/ ; https://www.crunchbase.com/person/casey-armstrong-2"
+    },
+    {
+      "firm": "Nathan Resnick",
+      "type": "Angel",
+      "website": "https://nathanresnick.com/",
+      "hq": "San Diego, CA",
+      "category": [
+        "Supply Chain",
+        "E-Commerce",
+        "Commerce",
+        "Consumer"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$10K-$50K",
+      "leads_rounds": false,
+      "thesis": "Founder/CEO of Sourcify (manufacturing/sourcing platform) and a repeat e-commerce operator who has brought dozens of products to market and sold a DTC brand. Angel-investing since 2018 across commerce and consumer, giving him firsthand feel for the brand-side supply-chain and marketplace pain ReRoute solves.",
+      "relevant_portfolio": [
+        "Italic",
+        "Grin",
+        "Pilot",
+        "JuneShine"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Nathan Resnick",
+        "title": "Angel / Founder, Sourcify",
+        "focus": "Supply chain, sourcing, DTC commerce",
+        "why_this_partner": "Has run product sourcing and DTC brands himself, so the economics of resellers siphoning marketplace revenue from brands are concrete and personal to him.",
+        "linkedin": "https://www.linkedin.com/in/nathanresnick/",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 81,
+      "fit_rationale": "Supply-chain/sourcing operator and serial e-commerce founder actively angel-investing in commerce and consumer startups.",
+      "source": "https://www.crunchbase.com/person/nathan-resnick ; https://nathanresnick.com/ ; https://svangel.medium.com/"
+    },
+    {
+      "firm": "Matt McKinney",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/mattlmckinney/",
+      "hq": "San Francisco, CA",
+      "category": [
+        "Logistics",
+        "Supply Chain",
+        "B2B SaaS",
+        "AI",
+        "Fintech"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$10K-$50K",
+      "leads_rounds": false,
+      "thesis": "Co-founder/CEO of Loop (freight audit-and-pay SaaS, $95M Series C) and an Uber Freight alum, so he has built AI/data tooling that reclaims dollars leaking out of complex supply chains — structurally the same problem ReRoute attacks on the marketplace side. Angel-invests alongside other freight operators (e.g., Terminal).",
+      "relevant_portfolio": [
+        "Terminal"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Matt McKinney",
+        "title": "Angel / Founder & CEO, Loop",
+        "focus": "Freight-tech, supply-chain fintech, applied AI",
+        "why_this_partner": "His company exists to recover revenue lost inside opaque logistics flows, a direct analog to ReRoute recovering revenue lost to third-party resellers.",
+        "linkedin": "https://www.linkedin.com/in/mattlmckinney/",
+        "twitter_x": "https://x.com/mattlmckinney"
+      },
+      "other_partners": [],
+      "fit_score": 80,
+      "fit_rationale": "Freight-tech founder and Uber Freight operator who angel-invests in supply-chain startups; smaller/earlier-stage angel footprint tempers the score.",
+      "source": "https://www.crunchbase.com/person/matt-mckinney-2 ; https://betakit.com/y-combinator-graduate-terminal-closes-4-2-million-cad-seed-round/ ; https://techcrunch.com/2022/11/03/meet-loop/"
+    },
+    {
+      "firm": "Eli Weiss",
+      "type": "Angel",
+      "website": "https://www.linkedin.com/in/eliweisss",
+      "hq": "New York, NY",
+      "category": [
+        "E-Commerce",
+        "Commerce",
+        "Consumer",
+        "Retail"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$10K-$50K",
+      "leads_rounds": false,
+      "thesis": "Spent a decade operating CX and retention at leading DTC brands (Jones Road Beauty, OLIPOP) and is now VP of Retention Advocacy at Yotpo; also an ex Amazon/e-commerce seller. He angel-invests in and advises commerce-tooling startups (Portless, Huron, PrettyDamnQuick), so ReRoute's brand-channel-recapture pitch lands in his core wheelhouse.",
+      "relevant_portfolio": [
+        "Portless",
+        "Huron",
+        "PrettyDamnQuick"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Eli Weiss",
+        "title": "Angel; VP Retention Advocacy, Yotpo (ex-Jones Road, OLIPOP)",
+        "focus": "DTC retention/CX and commerce-ops SaaS",
+        "why_this_partner": "Operated at the exact brand layer ReRoute sells into and backs the tooling around Shopify/Amazon brands, so the reseller-revenue-recovery wedge is intuitive to him.",
+        "linkedin": "https://www.linkedin.com/in/eliweisss",
+        "twitter_x": "https://x.com/eliweisss"
+      },
+      "other_partners": [],
+      "fit_score": 80,
+      "fit_rationale": "DTC CX/retention operator and active commerce-tooling angel; strong brand-side domain fit for ReRoute's marketplace-orchestration thesis.",
+      "source": "https://www.linkedin.com/in/eliweisss ; https://www.modernretail.co/operations/modern-retail-vanguard-eli-weiss-jones-road-beauty/"
+    }
+  ]
+}

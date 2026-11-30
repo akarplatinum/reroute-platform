@@ -1,0 +1,15 @@
+{
+  "file": "desktop-motion-proof.mp4",
+  "start_in_ending": 10,
+  "duration_seconds": 20,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "render_seconds": 67.14,
+  "sha256": "ec169fa1b50bd158e7ebd8e4cc61df4ae3b3f6b4724be420a0c414081b8ab313",
+  "source": "Original local assets and animation; no provider calls",
+  "voiceover": false,
+  "creative_approval": "pending"
+}

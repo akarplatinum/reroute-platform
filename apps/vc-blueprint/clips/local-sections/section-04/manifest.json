@@ -1,0 +1,19 @@
+{
+  "section": "04",
+  "title": "One product page. Competing offers.",
+  "duration_seconds": 24,
+  "fps": 24,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "render_seconds": 49.58,
+  "sha256": "fb7080003efec19c38dc15783129fab1ce2aeca241f333bdbe5053eabe5de064",
+  "source_sha256": "4508d70c04a43fb5fd5469ccc8f34f6af6f7d4faba4eeae703b64b79ab14bc7f",
+  "higgsfield_calls": 0,
+  "network_calls": 0,
+  "mode": "cached original SVG layers with live local compositing",
+  "audio": "local effects; final narration not recorded",
+  "claims": "illustrative economics and fictional sellers; not real marketplace transaction data",
+  "creative_approval": "pending"
+}

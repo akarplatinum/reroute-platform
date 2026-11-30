@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ecommerce-share",
+    "status": "verified prior research; period preserved",
+    "value": 17.1,
+    "unit": "percent of US retail",
+    "period": "Q2 2026 seasonally adjusted",
+    "source": "https://www.census.gov/retail/eCommerce.html"
+  },
+  {
+    "id": "requested-marketplace-scale",
+    "status": "working figures; do not publish unqualified",
+    "requested": {
+      "annual_ecommerce": "$1T+",
+      "marketplace": "$400B",
+      "marketplace_retail_share": "8%"
+    },
+    "needs": "Common geography, annual period, marketplace definition and denominator",
+    "spec": "SECTION-02-SMALL-CHANNEL-OUTSOURCE.md"
+  },
+  {
+    "id": "loss-pricing",
+    "status": "illustrative tactic and constant-cost model",
+    "inventory_cost_usd": 20,
+    "channel_costs_usd": 10,
+    "prices_usd": [
+      35,
+      32,
+      29,
+      26
+    ],
+    "contribution_usd": [
+      5,
+      2,
+      -1,
+      -4
+    ],
+    "limits": "Before overhead/taxes; no measured frequency; no assertion about Invidica pricing practices"
+  },
+  {
+    "id": "invidica",
+    "status": "founder-provided account",
+    "source": "Sean in this conversation",
+    "claim": "Previous venture-backed company introduced resellers to existing listings and captured sales",
+    "historical_share_series": null,
+    "graph_treatment": "Use historical measurements if supplied; otherwise explicitly label strategy illustration and invent no percentages"
+  },
+  {
+    "id": "grandmother",
+    "status": "founder-provided account",
+    "source": "Sean clarification: grandmother was a reseller, struggled to check email, still captured Amazon sales",
+    "literal_visual_impairment": false,
+    "privacy": "Generic character; no real identity or private details"
+  },
+  {
+    "id": "direct-proceeds",
+    "status": "illustrative model",
+    "same_retail_price_usd": 35,
+    "wholesale_proceeds_usd": 20,
+    "direct_channel_costs_usd": 11,
+    "direct_proceeds_usd": 24,
+    "uplift_percent": 20,
+    "limits": "Before identical product costs/overhead; not a marketplace fee reduction or universal return"
+  },
+  {
+    "id": "product",
+    "status": "simulated investor demonstration",
+    "customer": "brand",
+    "seller_account_owner": "brand",
+    "recipient_of_seller_proceeds": "brand",
+    "assistant": "ReRoute robotic pigeon",
+    "retail_fulfillment": "future vision"
+  }
+]

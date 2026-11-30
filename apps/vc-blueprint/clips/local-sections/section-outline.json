@@ -1,0 +1,104 @@
+{
+  "total_planned_seconds": 180,
+  "production_mode": "local_only_section_by_section",
+  "notes": "Ten local clips form a three-minute visual draft. Final voiceover, creative approval, verified traction and real booking integration remain pending. No Higgsfield calls.",
+  "sections": [
+    {
+      "id": "01",
+      "start_seconds": 0,
+      "duration_seconds": 34,
+      "title": "Retail brands meet marketplaces",
+      "scope": "Clouds/logo; retail exterior; shoppers and checkout; confused brand boardroom; helpful reseller at window.",
+      "status": "revised_local_draft_ready_for_review",
+      "higgsfield_submission_allowed": false,
+      "review_path": "section-01-market-context/index.html"
+    },
+    {
+      "id": "02",
+      "start_seconds": 34,
+      "duration_seconds": 24,
+      "title": "Helpful resellers establish the channel",
+      "scope": "Helpful reseller creates offer and coordinates pricing/fulfillment; software signals; classes commercialize playbook; newcomers follow.",
+      "status": "local_draft_ready_for_review",
+      "higgsfield_submission_allowed": false,
+      "review_path": "section-02/index.html"
+    },
+    {
+      "id": "03",
+      "start_seconds": 58,
+      "duration_seconds": 24,
+      "title": "Sourcing, theft and counterfeit abuse",
+      "scope": "Legitimate sourcing; masked theft; genuine stolen inventory and counterfeit goods offered under the same product page as legitimate stock. Sources are explanatory story overlays.",
+      "status": "local_draft_ready_for_review",
+      "higgsfield_submission_allowed": false,
+      "review_path": "section-03/index.html"
+    },
+    {
+      "id": "04",
+      "start_seconds": 82,
+      "duration_seconds": 24,
+      "title": "One listing, competing offers",
+      "scope": "One catalog page with separate seller offers; teleporting birds, prices and payouts; stolen and fake product props; four-panel close-up reciprocal stare-off at global102\u2013106s.",
+      "status": "local_draft_ready_for_review",
+      "higgsfield_submission_allowed": false,
+      "review_path": "section-04/index.html"
+    },
+    {
+      "id": "05",
+      "start_seconds": 106,
+      "duration_seconds": 24,
+      "title": "Economics and consequences",
+      "scope": "Illustrative payout waterfall; wholesale-versus-direct proceeds with channel costs; pricing effects on local retail.",
+      "status": "local_draft_ready_for_review",
+      "higgsfield_submission_allowed": false,
+      "review_path": "section-05/index.html"
+    },
+    {
+      "id": "06",
+      "start_seconds": 130,
+      "duration_seconds": 10,
+      "title": "Give the operating power to the brand",
+      "status": "local_draft_ready_for_review",
+      "review_path": "section-06/index.html",
+      "higgsfield_submission_allowed": false
+    },
+    {
+      "id": "07",
+      "start_seconds": 140,
+      "duration_seconds": 10,
+      "title": "Ask ReRoute what needs attention",
+      "status": "local_draft_ready_for_review",
+      "review_path": "section-07/index.html",
+      "higgsfield_submission_allowed": false
+    },
+    {
+      "id": "08",
+      "start_seconds": 150,
+      "duration_seconds": 10,
+      "title": "Turn a request into accountable work",
+      "status": "local_draft_ready_for_review",
+      "review_path": "section-08/index.html",
+      "higgsfield_submission_allowed": false
+    },
+    {
+      "id": "09",
+      "start_seconds": 160,
+      "duration_seconds": 10,
+      "title": "Route demand through participating retail",
+      "status": "local_draft_ready_for_review",
+      "review_path": "section-09/index.html",
+      "higgsfield_submission_allowed": false
+    },
+    {
+      "id": "10",
+      "start_seconds": 170,
+      "duration_seconds": 10,
+      "title": "Marketplace commerce first. Retail next.",
+      "status": "local_draft_ready_for_review",
+      "review_path": "section-10/index.html",
+      "higgsfield_submission_allowed": false
+    }
+  ],
+  "target_final_seconds": 180,
+  "rendered_seconds": 180
+}

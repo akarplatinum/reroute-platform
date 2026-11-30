@@ -1,0 +1,13 @@
+[Unit]
+Description=Check the mailbox for replies to intro emails
+
+[Timer]
+# Every 20 minutes, not every minute. A reply is not urgent the way an outgoing
+# send is, and each run is a full IMAP login plus a header fetch.
+OnBootSec=5min
+OnUnitActiveSec=20min
+AccuracySec=2min
+Unit=reroute-replies.service
+
+[Install]
+WantedBy=timers.target

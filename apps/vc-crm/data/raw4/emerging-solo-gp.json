@@ -1,0 +1,487 @@
+{
+  "investors": [
+    {
+      "firm": "Nomad Capital",
+      "type": "Micro-VC",
+      "website": "https://www.nomadcap.vc/",
+      "hq": "London, UK",
+      "category": ["Marketplace", "B2B SaaS", "Commerce", "Generalist"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$150k-$750k",
+      "leads_rounds": true,
+      "thesis": "Solo-GP seed fund investing specifically in emerging companies building marketplaces and B2B software. Founded by an early Airbnb employee, Nomad backs founders attacking network-effect and transactional-commerce problems and is comfortable being an early, high-conviction check.",
+      "relevant_portfolio": [
+        "Deel — global payroll/commerce infrastructure marketplace scaled to unicorn",
+        "Intercom — B2B SaaS support layer for online businesses",
+        "Substack — creator marketplace with strong network effects"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Marc McCabe",
+        "title": "Founder & General Partner",
+        "focus": "Marketplaces and B2B software at pre-seed/seed",
+        "why_this_partner": "Marc is the sole decision-maker; his marketplace + B2B thesis maps directly onto ReRoute as a transactional layer sitting between brands and Amazon/Walmart/eBay. As an ex-Airbnb operator he understands multi-sided commerce economics.",
+        "linkedin": "https://www.linkedin.com/in/marcmccabe",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 80,
+      "fit_rationale": "Explicit marketplace + B2B-software mandate, solo GP who moves fast and writes the first check — an ideal profile to lead or co-lead a slice of a $2.5M seed for a marketplace-orchestration company.",
+      "source": "https://www.nomadcap.vc/ ; https://www.crunchbase.com/organization/nomad-capital-partners"
+    },
+    {
+      "firm": "Charge Ventures",
+      "type": "Micro-VC",
+      "website": "https://charge.vc/",
+      "hq": "Brooklyn, NY",
+      "category": ["Marketplace", "B2B SaaS", "AI", "Commerce"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$250k-$1M",
+      "leads_rounds": true,
+      "thesis": "Data-driven pre-seed/seed fund that only invests before a company has raised $1.5M, biased toward software companies with strong product sense and bottoms-up growth across marketplaces, AI/ML, creator economy, and the future of work. Frequently the first institutional check alongside angels.",
+      "relevant_portfolio": [
+        "Clay — GTM data/automation SaaS (now a category leader) fits ReRoute's applied-AI commerce-ops lens",
+        "Higgsfield.ai — applied AI for commerce/creative",
+        "Republic — investment marketplace with network effects"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Brett Martin",
+        "title": "Founder & Managing Partner",
+        "focus": "Bottoms-up software, marketplaces, and future-of-work at pre-seed",
+        "why_this_partner": "Brett is a repeat SaaS founder who runs the fund himself and specializes in being first-institutional-money into data-driven software — exactly ReRoute's profile. His marketplace and AI interests align with recapturing reseller revenue on Amazon.",
+        "linkedin": "https://www.linkedin.com/in/brittlestar",
+        "twitter_x": ""
+      },
+      "other_partners": ["Chris Habachy — General Partner"],
+      "fit_score": 78,
+      "fit_rationale": "Pre-seed-first NYC fund explicitly investing in marketplaces, commerce data, and applied AI; often leads the first institutional round, a strong fit for ReRoute's $2.5M seed.",
+      "source": "https://charge.vc/team/ ; https://www.vcsheet.com/fund/charge-ventures"
+    },
+    {
+      "firm": "Script Capital",
+      "type": "Micro-VC",
+      "website": "https://script.capital/",
+      "hq": "San Francisco, CA",
+      "category": ["Commerce", "Marketplace", "B2B SaaS", "AI"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$250k-$500k",
+      "leads_rounds": true,
+      "thesis": "Pre-seed/seed fund (formerly 122 West) partnering with technical founders across internet and software — marketplaces, consumer commerce, developer tools, and applied AI. Raised a dedicated $38M pre-seed fund and publishes an open data platform for founders.",
+      "relevant_portfolio": [
+        "Anycart — grocery e-commerce shopping platform",
+        "Soomgo — Korea's #1 home-services marketplace",
+        "Patreon — creator commerce platform (early exit-track investment)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Evan Tana",
+        "title": "Founding General Partner",
+        "focus": "Consumer commerce, marketplaces, and applied AI at pre-seed",
+        "why_this_partner": "Evan co-runs a small, fast pre-seed fund with real commerce/marketplace pattern-matching (Anycart, Soomgo, Patreon) — directly relevant to ReRoute's marketplace-orchestration model.",
+        "linkedin": "https://www.linkedin.com/in/evantana",
+        "twitter_x": ""
+      },
+      "other_partners": ["AJ Solimine — Founder & Managing Partner"],
+      "fit_score": 77,
+      "fit_rationale": "Commerce- and marketplace-heavy pre-seed portfolio, technical-founder focus, and dedicated pre-seed fund make Script a strong first-check candidate for ReRoute.",
+      "source": "https://script.capital/ ; https://www.prnewswire.com/news-releases/script-capital-announces-a-38m-pre-seed-fund-and-launches-open-data-platform-for-founders-301442837.html"
+    },
+    {
+      "firm": "2048 Ventures",
+      "type": "Micro-VC",
+      "website": "https://www.2048.vc/",
+      "hq": "New York, NY / Boston, MA",
+      "category": ["Marketplace", "B2B SaaS", "AI", "Generalist"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$500k-$2M",
+      "leads_rounds": true,
+      "thesis": "Thesis-driven earliest-stage fund that leads pre-seed rounds, betting on platform companies with strong data moats — systems of record, APIs, infrastructure, marketplaces, and vertical AI/SaaS. Commits to lead in 10-15 business days.",
+      "relevant_portfolio": [
+        "Platform/marketplace and vertical-SaaS bets with data-moat theses (core focus areas: APIs, infrastructure, marketplaces, vertical SaaS)",
+        "Vertical-AI systems-of-record companies (stated Fund III focus)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Alex Iskold",
+        "title": "Co-founder & Managing Partner",
+        "focus": "Data-moat platforms, marketplaces, and vertical AI at pre-seed",
+        "why_this_partner": "Alex is a 4x founder who leads pre-seed rounds fast and explicitly loves marketplace + data-moat businesses; ReRoute's offer-snapshot dataset (a proprietary data moat on marketplace pricing) is squarely his thesis.",
+        "linkedin": "https://www.linkedin.com/in/iskold",
+        "twitter_x": "https://x.com/alexiskold"
+      },
+      "other_partners": ["Paul Sethi — Co-founder & Managing Partner"],
+      "fit_score": 76,
+      "fit_rationale": "Leads pre-seed rounds with $82M Fund III, explicit data-moat + marketplace + vertical-AI thesis, and famously fast decisions — a high-value lead candidate for ReRoute.",
+      "source": "https://www.2048.vc/ ; https://vcwire.tech/2026/02/06/2048-ventures-closes-third-fund-at-82m/"
+    },
+    {
+      "firm": "Pareto Holdings",
+      "type": "Micro-VC",
+      "website": "https://www.pareto20.com/",
+      "hq": "Miami, FL",
+      "category": ["E-Commerce", "Fintech", "B2B SaaS", "Logistics", "AI"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$100k-$1M (super-angel)",
+      "leads_rounds": false,
+      "thesis": "Super-angel venture studio deploying founders' own capital (Edward Lando, Jon Oringer/Shutterstock) into pre-seed founders across e-commerce, fintech, SaaS, and logistics. Moves fast, backs relentless people, and has made 500+ early-stage investments.",
+      "relevant_portfolio": [
+        "Broad e-commerce and commerce-enablement portfolio (stated focus sector)",
+        "Logistics and SaaS pre-seed bets aligned with commerce infrastructure"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Edward Lando",
+        "title": "Co-founder & Managing Partner",
+        "focus": "Pre-seed e-commerce, fintech, and SaaS super-angel investing",
+        "why_this_partner": "Edward personally deploys capital into commerce/SaaS founders at pre-seed with no committee — one conversation can close a check. His e-commerce and logistics interests fit ReRoute's marketplace-revenue-recapture model.",
+        "linkedin": "https://www.linkedin.com/in/edwardlando",
+        "twitter_x": "https://x.com/edwardlando"
+      },
+      "other_partners": ["Jon Oringer — Co-founder (Founder/Chairman of Shutterstock)"],
+      "fit_score": 74,
+      "fit_rationale": "Prolific, fast-moving super-angel with an explicit e-commerce/logistics/SaaS lean; strong for a quick early co-investment in a $2.5M commerce-software seed.",
+      "source": "https://www.pareto20.com/ ; https://signal.nfx.com/firms/pareto-holdings"
+    },
+    {
+      "firm": "Female Founders Fund",
+      "type": "Micro-VC",
+      "website": "https://femalefoundersfund.com/",
+      "hq": "New York, NY",
+      "category": ["E-Commerce", "Commerce", "Consumer", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$250k-$1M",
+      "leads_rounds": true,
+      "thesis": "Emerging-manager seed fund ($125M+ across funds) backing women-led companies, with a founding DNA in e-commerce, marketplaces, and consumer commerce that has broadened into vertical software and commerce enablement.",
+      "relevant_portfolio": [
+        "ELOQUII — DTC apparel brand acquired by Walmart (commerce exit)",
+        "Billie — DTC razor brand acquired by Edgewell",
+        "Zola & Rent the Runway — consumer-commerce marketplaces"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Anu Duggal",
+        "title": "Founding Partner",
+        "focus": "E-commerce, consumer commerce, and vertical software",
+        "why_this_partner": "Anu came from e-commerce operating and built the fund's track record on DTC/commerce exits (ELOQUII to Walmart, Billie). She understands the brand-vs-marketplace revenue dynamic ReRoute solves.",
+        "linkedin": "https://www.linkedin.com/in/anuduggal",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 74,
+      "fit_rationale": "Deep commerce/e-commerce DNA and Walmart/Amazon-brand exits make FFF a natural evaluator of ReRoute's revenue-recapture thesis; leads and co-leads seed checks.",
+      "source": "https://femalefoundersfund.com/ ; https://fortune.com/2025/12/01/female-founders-fund-fourth-fund-emerging-managers-milestone/"
+    },
+    {
+      "firm": "Halogen Ventures",
+      "type": "Micro-VC",
+      "website": "https://halogenvc.com/",
+      "hq": "Los Angeles, CA",
+      "category": ["Consumer", "Commerce", "E-Commerce", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$100k-$500k",
+      "leads_rounds": false,
+      "thesis": "Early-stage fund investing in female-led consumer-technology and commerce companies (plus strategic B2B software), founded by Jesse Draper. Track record of commerce exits into Walmart and P&G.",
+      "relevant_portfolio": [
+        "Eloquii — DTC apparel acquired by Walmart (commerce exit)",
+        "Babylist — baby-registry commerce marketplace",
+        "ThisisL — consumer brand acquired by P&G"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Jesse Draper",
+        "title": "Founding Partner",
+        "focus": "Consumer technology and commerce",
+        "why_this_partner": "Jesse (4th-gen Draper investor) has a consumer-commerce portfolio with real retail exits; she grasps how brands capture value across retail channels — the core of ReRoute's pitch.",
+        "linkedin": "https://www.linkedin.com/in/jessecdraper",
+        "twitter_x": "https://x.com/jessecdraper"
+      },
+      "other_partners": [],
+      "fit_score": 73,
+      "fit_rationale": "Consumer-commerce specialist with Walmart/P&G-linked exits; strong thesis fit though typically co-invests rather than leads.",
+      "source": "https://halogenvc.com/ ; https://techcrunch.com/2025/06/27/jesse-drapers-halogen-ventures-closes-30m-fund-iii-to-focus-on-future-of-family/"
+    },
+    {
+      "firm": "January Ventures",
+      "type": "Micro-VC",
+      "website": "https://www.january.ventures/",
+      "hq": "Boston, MA",
+      "category": ["B2B SaaS", "Commerce", "Supply Chain", "AI"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$150k-$500k",
+      "leads_rounds": true,
+      "thesis": "Pre-seed fund backing category-defining B2B software startups digitally transforming traditional industries — SaaS, commerce, supply chain, and legacy verticals (manufacturing, food, retail) disrupted by domain-expert founders.",
+      "relevant_portfolio": [
+        "B2B commerce and supply-chain SaaS across legacy-industry verticals (stated focus)",
+        "Vertical B2B software for traditional/retail industries"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Jennifer Neundorfer",
+        "title": "Co-founder & Managing Partner",
+        "focus": "B2B software transforming traditional/commerce industries",
+        "why_this_partner": "Jennifer invests at pre-seed in B2B software modernizing legacy commerce and retail operations — ReRoute's software-for-brands wedge fits her 'digitizing traditional industries' thesis.",
+        "linkedin": "https://www.linkedin.com/in/jenneundorfer",
+        "twitter_x": ""
+      },
+      "other_partners": ["Maren Thomas Bannon — Co-founder & Managing Partner"],
+      "fit_score": 72,
+      "fit_rationale": "Pre-seed B2B-SaaS-for-commerce mandate and willingness to lead first rounds; retail/commerce vertical focus aligns with ReRoute.",
+      "source": "https://www.january.ventures/ ; https://f4.fund/firms/january-ventures"
+    },
+    {
+      "firm": "Todd & Rahul's Angel Fund",
+      "type": "Angel",
+      "website": "https://www.toddandrahulangelfund.com/",
+      "hq": "San Francisco, CA",
+      "category": ["B2B SaaS", "Productivity", "Consumer", "AI"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$300k-$500k",
+      "leads_rounds": false,
+      "thesis": "Fast-moving angel fund from operators Todd Goldberg (Eventjoy, acq. Ticketmaster) and Rahul Vohra (Superhuman) focused on viral SaaS, productivity, business infrastructure, and creator/maker tools. 120+ investments, known for near-instant decisions.",
+      "relevant_portfolio": [
+        "Mercury — B2B fintech infrastructure for startups",
+        "Supabase — developer/infra SaaS (breakout)",
+        "Clearbit — B2B data/GTM SaaS (acq. HubSpot)"
+      ],
+      "conflicts": ["Individual angel Rahul Vohra is separately listed in the CRM; this is the joint fund vehicle, not a duplicate of the personal angel entry"],
+      "best_partner": {
+        "name": "Todd Goldberg",
+        "title": "Co-founder & General Partner",
+        "focus": "Viral SaaS, productivity, and business infrastructure",
+        "why_this_partner": "Todd runs the fund's day-to-day and specializes in B2B/SaaS infrastructure with famously quick checks — useful velocity for filling a $2.5M round. (Partner Rahul Vohra is tracked separately as an individual angel.)",
+        "linkedin": "https://www.linkedin.com/in/toddg",
+        "twitter_x": "https://x.com/toddg"
+      },
+      "other_partners": ["Rahul Vohra — Co-founder (CEO of Superhuman); note: listed individually elsewhere in the CRM"],
+      "fit_score": 71,
+      "fit_rationale": "Operator-led angel fund with strong B2B-SaaS pattern and rapid decisions; consumer/SaaS lean fits ReRoute, though it co-invests rather than leads. Flagged to avoid duplication with the standalone Rahul Vohra angel entry.",
+      "source": "https://www.toddandrahulangelfund.com/ ; https://www.cbinsights.com/investor/todd-rahul-angel-fund"
+    },
+    {
+      "firm": "Adjacent",
+      "type": "Micro-VC",
+      "website": "https://www.adjacent.vc/",
+      "hq": "New York, NY",
+      "category": ["Consumer", "AI", "Commerce", "B2B SaaS"],
+      "stages": ["Seed"],
+      "check_size": "$100k-$1M",
+      "leads_rounds": true,
+      "thesis": "Solo-GP seed fund built around the 'adjacent possible' — consumer subscription, prosumer, and applied-AI products that are the obvious next step for users. Nico Wittenborn's track record includes Revolut, Oura, and RevenueCat (subscription-commerce infrastructure).",
+      "relevant_portfolio": [
+        "RevenueCat — subscription-commerce infrastructure for apps",
+        "PhotoRoom — applied-AI commerce/product-imaging tool used by sellers",
+        "Copilot — consumer money-tracking subscription app"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Nico Wittenborn",
+        "title": "Founder & Solo GP",
+        "focus": "Consumer subscription, prosumer, and applied AI",
+        "why_this_partner": "Nico is a decisive solo GP who has backed commerce-adjacent tooling (RevenueCat, PhotoRoom) used by online sellers; ReRoute's applied-AI-for-sellers angle resonates with his 'next logical step' lens.",
+        "linkedin": "https://www.linkedin.com/in/nicowittenborn",
+        "twitter_x": "https://x.com/nico"
+      },
+      "other_partners": [],
+      "fit_score": 70,
+      "fit_rationale": "Solo GP who leads seed rounds and backs commerce-adjacent SaaS/AI tools; consumer-subscription tilt is slightly off ReRoute's B2B core but the applied-AI-for-sellers overlap is real.",
+      "source": "https://www.adjacent.vc/ ; https://www.vcsheet.com/who/nico-wittenborn"
+    },
+    {
+      "firm": "Kearny Jackson",
+      "type": "Micro-VC",
+      "website": "https://www.kearnyjackson.com/",
+      "hq": "San Francisco, CA",
+      "category": ["B2B SaaS", "Fintech", "AI", "Marketplace"],
+      "stages": ["Seed"],
+      "check_size": "$1M-$1.5M",
+      "leads_rounds": true,
+      "thesis": "Seed fund specializing in B2B SaaS, developer tools, and fintech infrastructure, writing ~$1.5M checks for 6-10% with a founder/VC-heavy LP base (Sequoia, Marc Andreessen). $65M Fund III actively deploying.",
+      "relevant_portfolio": [
+        "B2B SaaS and network-effect software companies (28+ B2B investments)",
+        "Fintech-infrastructure and vertical-SaaS bets aligned with commerce operations"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Sunil Chhaya",
+        "title": "Co-founder & General Partner",
+        "focus": "B2B SaaS and infrastructure at seed",
+        "why_this_partner": "Sunil (ex-Menlo Ventures principal) leads B2B SaaS seed rounds with meaningful check sizes; ReRoute's B2B commerce-software model fits his infrastructure/network-effects thesis.",
+        "linkedin": "https://www.linkedin.com/in/sunilchhaya",
+        "twitter_x": ""
+      },
+      "other_partners": ["Sriram Krishnan — Co-founder & General Partner (ex-HeadSpin)"],
+      "fit_score": 70,
+      "fit_rationale": "Leads seed rounds with $1M+ checks and a clean B2B-SaaS mandate; commerce lean is indirect but the stage, check size, and lead posture fit a $2.5M seed well.",
+      "source": "https://www.kearnyjackson.com/ ; https://techcrunch.com/2024/07/10/marc-andreessen-kearny-jackson-fund-venture-capital/"
+    },
+    {
+      "firm": "Adverb Ventures",
+      "type": "Micro-VC",
+      "website": "https://www.adverb.vc/",
+      "hq": "San Francisco, CA",
+      "category": ["Fintech", "B2B SaaS", "AI", "Payments"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$500k-$5M",
+      "leads_rounds": true,
+      "thesis": "Emerging-manager fund ($75M Fund I) from operators Jessica Verrilli (ex-Twitter Corp Dev) and April Underwood (ex-Slack CPO), investing pre-seed to Series A in enterprise software, automation, AI, and fintech.",
+      "relevant_portfolio": [
+        "Le Walk — co-led seed with Lerer Hippeau (commerce/consumer)",
+        "GoodDay Software and Cambio — enterprise/AI SaaS bets"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Jessica Verrilli",
+        "title": "Co-founder & General Partner",
+        "focus": "Enterprise software, fintech, and applied AI",
+        "why_this_partner": "Jessica led corporate development at Twitter and now co-leads seed rounds in B2B software and AI; ReRoute's enterprise-software-plus-payments-recapture profile fits her fintech/AI SaaS mandate.",
+        "linkedin": "https://www.linkedin.com/in/jessicaverrilli",
+        "twitter_x": ""
+      },
+      "other_partners": ["April Underwood — Co-founder & General Partner (ex-Slack CPO)"],
+      "fit_score": 68,
+      "fit_rationale": "Operator-led emerging manager that leads/co-leads seed rounds in enterprise SaaS, fintech, and AI; commerce lean is adjacent (payments/automation) rather than core.",
+      "source": "https://www.adverb.vc/ ; https://www.venturecapitaljournal.com/women-founded-adverb-ventures-collects-75m-for-inaugural-fund/"
+    },
+    {
+      "firm": "Cocoa",
+      "type": "Micro-VC",
+      "website": "https://cocoa.vc/",
+      "hq": "London, UK",
+      "category": ["Fintech", "B2B SaaS", "Consumer", "AI"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$200k-$500k",
+      "leads_rounds": false,
+      "thesis": "Solo-GP fund that acts like an angel with a VC checkbook, becoming the in-house VC for European pre-seed/seed founders across fintech, consumer, and B2B software. Backed by top European unicorn founders.",
+      "relevant_portfolio": [
+        "Pivot — B2B procurement/spend software",
+        "Papaya — European early-stage bet across fintech/consumer"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Carmen Alfonso Rico",
+        "title": "Founder & Solo GP",
+        "focus": "European pre-seed/seed across fintech, consumer, and B2B software",
+        "why_this_partner": "Carmen now runs Cocoa solo and invests like an angel with fast, founder-first checks; her fintech/B2B lens fits ReRoute, though she skews European.",
+        "linkedin": "https://www.linkedin.com/in/calfonsorico",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 66,
+      "fit_rationale": "Fast solo-GP first-check writer with fintech/B2B/consumer lean; primarily European geography and co-investing posture temper the fit for a US-centric commerce seed.",
+      "source": "https://cocoa.vc/ ; https://signal.nfx.com/investors/carmen-alfonso-rico"
+    },
+    {
+      "firm": "Lombardstreet Ventures",
+      "type": "Micro-VC",
+      "website": "https://lombardstreet.vc/",
+      "hq": "Menlo Park, CA",
+      "category": ["B2B SaaS", "AI", "Fintech", "Generalist"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$100k-$500k",
+      "leads_rounds": true,
+      "thesis": "Silicon Valley pre-seed/seed fund investing at the earliest possible stage in B2B software, SaaS, developer tools, and AI. Track record of getting into companies like Brex and Calm at inception.",
+      "relevant_portfolio": [
+        "Brex — B2B fintech/spend infrastructure (early check)",
+        "Turing — B2B talent marketplace/SaaS"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Luigi Bajetti",
+        "title": "Managing Partner & Founder",
+        "focus": "Earliest-stage B2B SaaS and AI",
+        "why_this_partner": "Luigi writes the first seed check into B2B software and AI companies and moves quickly; ReRoute's early-stage B2B commerce SaaS fits his inception-stage mandate.",
+        "linkedin": "https://www.linkedin.com/in/luigibajetti",
+        "twitter_x": ""
+      },
+      "other_partners": ["Massimo Sgrelli — Founder & Partner"],
+      "fit_score": 66,
+      "fit_rationale": "Earliest-stage B2B-SaaS/AI fund that leads small pre-seed/seed checks; generalist tilt but real appetite to be first money into commerce-adjacent software.",
+      "source": "https://lombardstreet.vc/ ; https://signal.nfx.com/investors/luigi-bajetti"
+    },
+    {
+      "firm": "Behind Genius Ventures",
+      "type": "Micro-VC",
+      "website": "https://www.behindgeniusventures.com/",
+      "hq": "San Diego / New York",
+      "category": ["B2B SaaS", "Consumer", "AI", "Commerce"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$100k-$400k",
+      "leads_rounds": false,
+      "thesis": "Gen-Z-led emerging manager positioning as 'firm builders,' backing pre-seed founders across B2B software, consumer, and applied AI (50+ investments) with age-peer alignment on the cap table.",
+      "relevant_portfolio": [
+        "Beacons — AI-powered creator commerce/link-in-bio platform",
+        "Aviron — connected-fitness consumer hardware/subscription"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Paige Finn Doherty",
+        "title": "Founding Partner",
+        "focus": "B2B software, consumer, and applied AI at pre-seed",
+        "why_this_partner": "Paige (ex-WorkOS) co-founded and runs the fund, investing pre-seed across B2B SaaS and creator/commerce tooling; her portfolio includes commerce-adjacent AI (Beacons).",
+        "linkedin": "https://www.linkedin.com/in/paigedoherty/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Joshua Schlisserman — Co-founder", "Andy Singh — Partner"],
+      "fit_score": 66,
+      "fit_rationale": "Active pre-seed emerging manager with B2B-SaaS and commerce-adjacent AI investments; typically co-invests, and mandate is broad, but commerce/creator overlap is genuine.",
+      "source": "https://www.behindgeniusventures.com/ ; https://superscout.co/investor/behind-genius-ventures"
+    },
+    {
+      "firm": "TinySeed",
+      "type": "Micro-VC",
+      "website": "https://tinyseed.com/",
+      "hq": "Minneapolis, MN (remote)",
+      "category": ["B2B SaaS", "Productivity", "AI"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$120k-$300k",
+      "leads_rounds": true,
+      "thesis": "First B2B-SaaS-focused accelerator/fund (Rob Walling & Einar Vollset) investing broadly in profitable, capital-efficient B2B SaaS companies not reliant on traditional VC — 210+ portfolio companies via a year-long remote program.",
+      "relevant_portfolio": [
+        "210+ B2B SaaS companies across vertical and horizontal software",
+        "Capital-efficient SaaS tools (many bootstrapped-to-profitable)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Rob Walling",
+        "title": "Co-founder & General Partner",
+        "focus": "Capital-efficient B2B SaaS",
+        "why_this_partner": "Rob is the leading voice for pragmatic, profitable B2B SaaS and writes the first institutional check into software founders; ReRoute's efficient B2B commerce-software model fits the model, though check size is small.",
+        "linkedin": "https://www.linkedin.com/in/robwalling",
+        "twitter_x": "https://x.com/robwalling"
+      },
+      "other_partners": ["Einar Vollset — Co-founder & General Partner"],
+      "fit_score": 65,
+      "fit_rationale": "Clean B2B-SaaS mandate and first-check posture, but small check sizes and a bootstrapper (non-mega-round) philosophy make it a supporting rather than lead source for a $2.5M seed.",
+      "source": "https://tinyseed.com/ ; https://tinyseed.com/latest/16m-fourth-saas-fund-raise"
+    },
+    {
+      "firm": "basecase capital",
+      "type": "Micro-VC",
+      "website": "https://basecase.vc/",
+      "hq": "San Francisco, CA",
+      "category": ["B2B SaaS", "AI", "Productivity"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$250k-$1M",
+      "leads_rounds": true,
+      "thesis": "Solo-GP fund ($90M across three funds) writing the first institutional check to deeply technical founders building developer tools, infrastructure, and B2B SaaS — embedding as first user, paying customer, and operational partner.",
+      "relevant_portfolio": [
+        "Supabase — developer-infrastructure SaaS (breakout)",
+        "Technical B2B SaaS and dev-tools companies (30+ portfolio, five Series B raises since 2023)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Alana Goyal",
+        "title": "Founder & Managing Partner (Solo GP)",
+        "focus": "Technical founders in dev tools, infra, and B2B SaaS",
+        "why_this_partner": "Alana is a decisive solo GP who writes first checks into technical B2B founders and rolls up her sleeves operationally; ReRoute's technical B2B commerce platform fits her mandate.",
+        "linkedin": "https://www.linkedin.com/in/alanagoyal",
+        "twitter_x": "https://x.com/alanagoyal"
+      },
+      "other_partners": [],
+      "fit_score": 64,
+      "fit_rationale": "Solo GP who leads first institutional checks with strong B2B-SaaS/dev-tools focus; commerce lean is minimal, but stage, speed, and lead posture are a fit for a technical commerce-software seed.",
+      "source": "https://basecase.vc/ ; https://www.vcsheet.com/fund/base-case-capital"
+    }
+  ]
+}

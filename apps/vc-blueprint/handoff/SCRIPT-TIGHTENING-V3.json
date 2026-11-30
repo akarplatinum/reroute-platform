@@ -1,0 +1,117 @@
+{
+  "status": "Proposed script, not rendered or recorded",
+  "seconds": 180,
+  "voiceover_recorded": false,
+  "beats": [
+    {
+      "start": 0,
+      "end": 18,
+      "title": "Small channel, big checklist",
+      "vo": "Your favorite retail brands built their businesses around stores. Even today, e-commerce is only about seventeen percent of U.S. retail. Early marketplaces were much smaller, with plenty of setup work. So brands handed that job to middlemen.",
+      "visual": "Cloud logo into the familiar store. NOW: retail/e-commerce/marketplace subset. REWIND: marketplace becomes a crumb. One operator clicks Set up marketplace sales; a checklist unrolls off the desk. A helpful quail accepts the laptop.",
+      "sound": "Store ambience and scan establish the motif. Checklist unfurls. One window knock. No payout here.",
+      "change": "Combine chart, setup joke and delegation; remove repeated confused-boardroom shots.",
+      "words": 38,
+      "wpm": 126.7
+    },
+    {
+      "start": 18,
+      "end": 31,
+      "title": "Useful work",
+      "vo": "At first, those resellers were useful. They created offers, managed prices, and arranged fulfillment. The brand could keep focusing on retail.",
+      "visual": "Follow the same SKU. The quail creates an operable offer, sets a price, prepares fulfillment. Three actions develop one scene; human operator is relieved.",
+      "sound": "Purposeful key presses, one save/confirm, paper. Quiet hold on completed offer.",
+      "change": "Keep the helpful reseller; avoid another purchase or payout demonstration.",
+      "words": 21,
+      "wpm": 96.9
+    },
+    {
+      "start": 31,
+      "end": 47,
+      "title": "The playbook becomes a product",
+      "vo": "Software made demand and price gaps easier to find. Then came the courses. More sellers learned how to chase the same opportunity.",
+      "visual": "Pull back from the confident quail to its demand/pricing/replenishment tools. Match-cut its screen into the guru video: SIGN UP FOR MY CLASS! The derpy chicken clicks; carry that click into the eventual portal.",
+      "sound": "Course-video play cue, a comic pause, click. A spoken guru line is a later optional recording, not generated now.",
+      "change": "Keep the YouTube joke. Tools must support recognizable decisions rather than float as generic cards.",
+      "words": 22,
+      "wpm": 82.5
+    },
+    {
+      "start": 47,
+      "end": 59,
+      "title": "Distinct abuse",
+      "vo": "Some bought legitimate discounted stock. Bad actors could use similar visibility to target stores and move stolen goods. Others sold fakes, sometimes under the same product listing.",
+      "visual": "Brief legitimate sourcing. Masked bird checks signals, then the familiar store has missing stock. A separate counterfeit seller has a clearly fake product. These are abuse illustrations, not real named sellers.",
+      "sound": "Scan, darker room tone, missing-stock beat. No extra money animation.",
+      "change": "Shorten separate catalogs. Keep stolen genuine goods distinct from counterfeits.",
+      "words": 27,
+      "wpm": 135.0
+    },
+    {
+      "start": 59,
+      "end": 80,
+      "title": "One listing, then a price war",
+      "vo": "One product page can host offers from many sellers. They compete for the same order. Prices fall. Some even accept a loss to outlast competitors, while the brand's retail partners struggle to compete.",
+      "visual": "Existing listing into internal white space. Staggered teleports; exactly one selected seller and one payout. Rival eye contact, then a short stillness. A reprice action pushes $35 to $32 to $29 to $26 against a fixed $30 contribution break-even. Negative margin turns red. One rival withdraws its offer; nobody is magically banned. MSRP stays fixed at $35.",
+      "sound": "Portals, one order/settlement cue, glare, a short silence, falling price ticks and one low impact below break-even.",
+      "change": "Replace repeated sales examples with one competition-to-loss chain. Cost assumptions and tactic remain explicitly illustrative.",
+      "words": 33,
+      "wpm": 94.3
+    },
+    {
+      "start": 80,
+      "end": 99,
+      "title": "Where the money goes",
+      "vo": "The marketplace pays the seller. The brand already took its wholesale proceeds upstream. Selling directly changes those economics, but the brand still pays marketplace, fulfillment and operating costs. In this example, that leaves the brand twenty percent more than wholesale.",
+      "visual": "Carry the same order into a waterfall. Brand wholesale proceeds remain visible. Compare at the SAME $35 retail price: $20 wholesale versus $24 brand net channel proceeds after $11 assumed direct channel costs. No claim that lower online price retroactively changes an already-paid wholesale amount.",
+      "sound": "One restrained waterfall accent per accounting step. Reading holds. No looping coins.",
+      "change": "Merge cash flow and comparative economics. The 20% is a modeled proceeds uplift, not a universal margin/fee recovery.",
+      "words": 40,
+      "wpm": 126.3
+    },
+    {
+      "start": 99,
+      "end": 124,
+      "title": "Invidica and the grandmother",
+      "vo": "At Invidica, our previous venture-backed company, we put more resellers onto existing listings and captured sales. One was somebody's grandmother. She struggled to check her email, but she was making Amazon sales. We knew we were onto something. The brand should have that capability directly.",
+      "visual": "PAST / INVIDICA. Ordinary reseller birds are added to an existing listing; their cohort takes a larger portion of a fixed sales pool. Use historical data if supplied; otherwise label this a strategy illustration and show no invented percentages. Pan to a grandmotherly reseller bird puzzling over the email icon while an order notification arrives. She is capable of participating through the system; the founders realize the brand remains outside it. No literal visual-impairment portrayal.",
+      "sound": "Small graph steps, order notification, a dry pause on the email problem. No extra payout loop, mocking age sound, or forced laugh.",
+      "change": "Replace generic founder biography with the actual anecdote. Sean clarified that blind meant lack of email/operating fluency, not literal blindness. The anecdote is founder-provided; no numerical Invidica performance is invented.",
+      "words": 45,
+      "wpm": 108.0
+    },
+    {
+      "start": 124,
+      "end": 151,
+      "title": "The brand operates through ReRoute",
+      "vo": "That's why we're building ReRoute. The brand asks what needs restocking. ReRoute checks demand and inventory, prepares a plan, and creates the tasks and shipment documents. The brand approves what needs approval and tracks each action. It is the brand's seller account, its inventory, and its marketplace sale.",
+      "visual": "NOW / REROUTE. Show the brand-owned seller account and Sold by: [Brand] on the same product. Muse-like desktop; robotic pigeon centered. One request becomes a recommendation, approval, note/task, prepared label/shipment document and saved record. Show actual confirmed versus pending states. Any illustrated seller proceeds land at the brand account, not the pigeon. Keep simulated UI labeled.",
+      "sound": "A consistent keyboard/UI family, label printer, send, confirm. Each sound follows an actual visible action.",
+      "change": "The brand is the user. Do not make the same screens look like another reseller tool. Avoid continuous idle typing and unrelated prompts.",
+      "words": 48,
+      "wpm": 106.7
+    },
+    {
+      "start": 151,
+      "end": 169,
+      "title": "The same store, a new fulfillment role",
+      "vo": "Marketplace operations are our starting point. Next, we want to route eligible orders through participating retail stores. Inventory, capacity and delivery promises determine which location can fulfill. The storefront becomes part of the network.",
+      "visual": "FUTURE VISION. Return to the opening store. Accept an order, pick the familiar SKU, scan, label and hand it off. Pull back to a routing view only after the physical process reads. Establishment-count data belongs in a scoped comparison, not a claim of ready capacity.",
+      "sound": "Return of the original store scan motif; pick, paper/label, door. Let the final network view breathe.",
+      "change": "Replace map-only vision with a fulfillment action and narrative callback. Use participating retailers, not assumed brand-owned stores.",
+      "words": 34,
+      "wpm": 113.3
+    },
+    {
+      "start": 169,
+      "end": 180,
+      "title": "Raise and next click",
+      "vo": "We're raising three million dollars to build that infrastructure. Explore the listing and follow the money below.",
+      "visual": "One calm closing frame. ReRoute wordmark and existing slogan. The surrounding page provides sources, verified traction and meeting booking. No repeated full-story montage.",
+      "sound": "One restrained signature cue and a readable hold. Effects only in current production.",
+      "change": "Keep one video handoff. Detailed agency/Amazon1P/exclusive-reseller cards stay in the interactive page.",
+      "words": 17,
+      "wpm": 92.7
+    }
+  ]
+}

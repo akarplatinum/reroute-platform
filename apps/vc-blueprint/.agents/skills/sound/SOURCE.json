@@ -1,0 +1,26 @@
+{
+  "name": "sound",
+  "repo": "langchain-ai/design-agent",
+  "ref": "a389e53c6d16b8139c233d7c666cda1255e30cb1",
+  "bytes": 42977,
+  "files": 10,
+  "archive_sha256": "90d143a8e9b7ad567d75a1937bbc9a445680dd3b915b8ed34dd0ec475e8b98c2",
+  "installed_to": "/home/sean/reroute-vc-blueprint/.agents/skills/sound",
+  "codex_link": "/home/sean/reroute-vc-blueprint/.codex/skills/sound",
+  "file_hashes": {
+    "SKILL.md": "ff0aa7e3f2347d6dd3b7a6fce1471584eebe4120fa4389a81130eb2d70688fb4",
+    "UPSTREAM-LICENSE": "21c74324584ca851e4ca58a53dda3936a18ec8799506f82c97b35898d16ff043",
+    "UPSTREAM-NOTICE.md": "329ea2eeb13cf08652db4087fd43c946c35cb23998ed0340e47f2ce449fdb496",
+    "references/voice-and-plan.md": "93be1f2e2b47d233a806ed68703262c13581b61bd3294d861b3d28839c743038",
+    "scripts/extract-edl.mjs": "6b276d6aad441e9ccefb8919322896ac5f6ea3d8b2dfa47fa39d1cb941fedf2f",
+    "scripts/master.mjs": "9e3e85d3232ff268eac37d9715674dcbfec023096b6679e27cb1bf96042bbf8e",
+    "scripts/repo-root.mjs": "d87656d7de30ff87c79ce5816ad475abc4ec18ebd54ab6eecf6501208d641e80",
+    "scripts/resolve.mjs": "9f29f1bff6a755186c3b9257f54a5f4520a2ad22fbe9dcaeda827e665f11ac88",
+    "scripts/score-video.mjs": "a062c9f7ca36cd6dc0b66bec7862bac3f0e92ac545309d53084db9f2f7d8d388",
+    "scripts/score.mjs": "bcbdad437eefa4af6a86b3e90330cd3af5767f333b001e62922f7949d7565706",
+    "scripts/synth-cue.mjs": "10761f983a22495a3b9523b26152ee6f3df06116078bb49d745b0bfde4451425",
+    "scripts/vo-from-index.mjs": "1c619b8ffb2f135a48555f9116cf8a75ef7f0fbf4232508738ada5ee338370d9"
+  },
+  "install_method": "Pinned GitHub archive fetched via curl; official Codex installer safe extraction, validation and copy helpers",
+  "provider_runtime_installed": false
+}

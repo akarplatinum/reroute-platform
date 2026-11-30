@@ -1,0 +1,23 @@
+{
+  "primary_visual_reference": {
+    "path": "/home/sean/Kurzgesagt-animation-style-dark-navy-ba.mp4",
+    "sha256": "55adea3ae06befac7ed142713157e8920622712e1b47b2e39ec7fd3e8e40e27d",
+    "role": "visual finish and motion reference",
+    "source": "user-supplied original MP4",
+    "approval": "user-selected reference; final ReRoute character sheets still need explicit review"
+  },
+  "composition_sketches": {
+    "path": "boards/*.svg",
+    "role": "composition and action planning only",
+    "forbidden_as": "style conditioning or training examples by default"
+  },
+  "prior_procedural_clips": {
+    "role": "timing/logic evidence and editable source",
+    "forbidden_as": "automatic final look reference"
+  },
+  "kurzgesagt": {
+    "role": "educational staging, pacing and craft inspiration",
+    "source": "engineering brain S19/S21",
+    "forbidden_as": "an instruction to reproduce every visual identity/detail"
+  }
+}

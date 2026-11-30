@@ -1,0 +1,18 @@
+{
+  "section": "08",
+  "title": "Turn a request into accountable work",
+  "duration_seconds": 10,
+  "fps": 24,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "render_seconds": 11.67,
+  "sha256": "a599f5d18e4151240590b435cc817441f282d85209cd7dd0f56a655dc12e8b6c",
+  "source_sha256": "33d97e1a073780c2f134d41d133cf7e5cf45d110f9eae40be2be6957ec9f2c03",
+  "higgsfield_calls": 0,
+  "network_calls": 0,
+  "status": "local creative draft; review pending",
+  "capability_status": "illustrative product demo",
+  "audio": "local effects; final voiceover pending"
+}

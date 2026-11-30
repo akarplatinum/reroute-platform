@@ -1,0 +1,12 @@
+{
+  "seconds": 14,
+  "fps": 24,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "sha256": "388a70b74e8efdf479d4b6fd6bdcc9d6b2dc63003646583a09c7a52b96082164",
+  "render_seconds": 135.3,
+  "provider_calls": 0,
+  "voiceover": false
+}

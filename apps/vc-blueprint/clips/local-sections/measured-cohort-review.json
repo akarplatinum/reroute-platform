@@ -1,0 +1,47 @@
+{
+  "status": "provisional local export; not evidence for8%",
+  "source": "/home/sean/reroute-revenue-demo/handoff/catalog-statistics-provenance.json",
+  "observedAt": "2026-11-11T00:50:56.165731+00:00",
+  "basis": "Provisional dominant recorded monthly channel estimate; not independently verified ownership or agency contracts.",
+  "scopeNote": "162,059 indexed brand keys in the Nov11 catalog snapshot. Category shares include79,028unclassified keys. These are not unique legal companies or all brands worldwide.",
+  "revenueBasis": "Whole-brand estimated monthly marketplace sales grouped by dominant brand classification; not sales attributed to each individual selling-account role, realized company revenue or a current live ledger.",
+  "raw_source_query": "not located in checked local provenance",
+  "requested_8_percent_status": "awaiting source/cohort",
+  "models": [
+    {
+      "classification": "Direct to Consumer (DTC)",
+      "indexed_brand_keys": 19659,
+      "share_of_indexed_keys": 0.12130767189727198,
+      "estimated_monthly_USD_whole_brand_sales": 1901806406.61,
+      "unavailable_estimates": 0
+    },
+    {
+      "classification": "Open Market",
+      "indexed_brand_keys": 53018,
+      "share_of_indexed_keys": 0.32715245682128113,
+      "estimated_monthly_USD_whole_brand_sales": 3430814332.24,
+      "unavailable_estimates": 0
+    },
+    {
+      "classification": "Amazon 1P",
+      "indexed_brand_keys": 9215,
+      "share_of_indexed_keys": 0.056862007046816286,
+      "estimated_monthly_USD_whole_brand_sales": 6178246289.78,
+      "unavailable_estimates": 0
+    },
+    {
+      "classification": "Reseller Agencies",
+      "indexed_brand_keys": 1139,
+      "share_of_indexed_keys": 0.007028304506383478,
+      "estimated_monthly_USD_whole_brand_sales": 233231525.97,
+      "unavailable_estimates": 0
+    },
+    {
+      "classification": "Unclassified",
+      "indexed_brand_keys": 79028,
+      "share_of_indexed_keys": 0.48764955972824714,
+      "estimated_monthly_USD_whole_brand_sales": 3564716.45,
+      "unavailable_estimates": 78790
+    }
+  ]
+}

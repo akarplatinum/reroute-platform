@@ -1,0 +1,23 @@
+{
+  "section": 6,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "seconds": 10,
+  "native_vector_rasterization": true,
+  "native_font_rasterization": true,
+  "source": "current local scene sources; not an upscale of720p videos",
+  "render_seconds": 43.96,
+  "sha256": "be5888e6aece435b7c519c881402870ab3764025482377f45a099742547f59c5",
+  "audit": {
+    "native_svg_calls": 114,
+    "native_text_calls": 424,
+    "panel_shadow_layers": 10
+  },
+  "higgsfield_calls": 0,
+  "creative_approval": "pending",
+  "sound_revision": "sfx-v2",
+  "audio": "Synchronized48kHz stereo effects only; no voiceover"
+}

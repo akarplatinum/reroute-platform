@@ -1,0 +1,12 @@
+{
+  "source": "/home/sean/Kurzgesagt-animation-style-dark-navy-ba.mp4",
+  "timestamp_seconds": 0.7,
+  "extracted_png_sha256": "4fa5a82e9980ad94087e437372228aea36620a08ee5b494845086b577d8905d6",
+  "model_input": "wan-reference-input.jpg",
+  "resize": "1280x704 centered crop; no style alteration",
+  "purpose": "internal image-conditioned preservation/motion test, not a new final storyboard shot",
+  "excluded": [
+    "storyboard sketches",
+    "v3/v4/v5 simplified rigs"
+  ]
+}

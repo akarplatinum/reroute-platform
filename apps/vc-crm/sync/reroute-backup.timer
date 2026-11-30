@@ -1,0 +1,11 @@
+[Unit]
+Description=Nightly ReRoute CRM snapshot
+
+[Timer]
+OnCalendar=*-*-* 04:17:00
+Persistent=true
+RandomizedDelaySec=300
+Unit=reroute-backup.service
+
+[Install]
+WantedBy=timers.target

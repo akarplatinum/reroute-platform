@@ -1,0 +1,1 @@
+The $3M raise is founder-provided. The three milestones are broad direction, not quantified allocation or committed delivery dates. No customer traction or results were invented. Actual traction evidence and a booking URL remain needed for investor release.

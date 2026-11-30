@@ -1,0 +1,19 @@
+{
+  "section": "03",
+  "title": "Sourcing, theft and counterfeit abuse",
+  "duration_seconds": 24,
+  "fps": 24,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "render_seconds": 17.45,
+  "sha256": "97bdcdf29329692a3cb9ec95466643a1658064b502a5baa21261ffe9467d2237",
+  "source_sha256": "3f72b61d537fa525f28ec4236f02158127f6fdb09ecb6784a3fb0063c4177a0e",
+  "higgsfield_calls": 0,
+  "network_calls": 0,
+  "mode": "cached original SVG layers with live local compositing",
+  "audio": "local effects; final narration not recorded",
+  "claims": "illustrative economics and fictional sellers; not real marketplace transaction data",
+  "creative_approval": "pending"
+}

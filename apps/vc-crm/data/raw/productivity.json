@@ -1,0 +1,456 @@
+[
+  {
+    "firm": "Commerce Ventures",
+    "type": "VC",
+    "website": "https://commerce.vc",
+    "hq": "San Francisco, CA / New York, NY",
+    "category": ["Commerce", "Retail", "E-Commerce", "Logistics", "B2B SaaS"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$1M-$5M (Seed/Series A)",
+    "leads_rounds": true,
+    "thesis": "Early-stage firm investing exclusively in retail and financial-services technology innovators. LPs include nine of the largest US banks and two of the largest US retailers, so LPs double as customers and domain experts for retail-tech and commerce-enablement portfolio companies.",
+    "relevant_portfolio": [
+      "Retail-tech and e-commerce enablement portfolio — ReRoute's reseller-revenue-recapture is a direct commerce-ops workflow their retailer LPs feel acutely",
+      "Logistics and commerce-infrastructure bets — align with marketplace enforcement/operations tooling"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Dan Rosen",
+      "title": "Founder & General Partner",
+      "focus": "Retail tech, commerce enablement, fintech at seed/Series A",
+      "why_this_partner": "Founded the firm around retail and commerce technology; ReRoute's brand-side marketplace revenue recapture and enforcement workflow sits squarely in his retail-tech thesis, and his retailer LP base is the exact buyer network.",
+      "linkedin": "https://www.linkedin.com/in/danrosenvc/",
+      "twitter_x": ""
+    },
+    "other_partners": [
+      {"name": "Matt Nichols", "title": "General Partner", "focus": "Commerce enablement, retail and fintech infrastructure"}
+    ],
+    "fit_score": 78,
+    "fit_rationale": "Highest commerce alignment of the category: a dedicated retail/commerce-tech seed fund whose retailer LPs are ReRoute's exact customer profile. Productivity/workflow angle is secondary but the commerce thesis is a bullseye.",
+    "source": "https://commerce.vc/team/dan-rosen/ ; https://signal.nfx.com/investors/dan-rosen"
+  },
+  {
+    "firm": "Base10 Partners",
+    "type": "VC",
+    "website": "https://base10.vc",
+    "hq": "San Francisco, CA",
+    "category": ["AI", "Logistics", "Supply Chain", "Commerce", "B2B SaaS", "Productivity"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "Seed-focused (70% seed, 25% Series A, 5% pre-seed); $850M closed 2025-26",
+    "leads_rounds": true,
+    "thesis": "'Automation for the Real Economy' — backing software that automates the operational functions of logistics, commerce, financial services, healthcare and construction. Explicitly avoids pure consumer social; leans into operational automation.",
+    "relevant_portfolio": [
+      "Instacart / commerce operations — real-economy commerce automation thesis maps to marketplace enforcement",
+      "Motive (fleet/logistics ops) — operational-automation workflow software, adjacent to ReRoute's ops surface",
+      "Notion — invested in productivity/work software"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Adeyemi Ajao",
+      "title": "Co-Founder & Managing Partner",
+      "focus": "Real-economy automation, commerce/logistics ops software; ex-Identified (acq. Workday)",
+      "why_this_partner": "Leads Base10's real-economy commerce/logistics automation bets (joined Motive's board in Dec 2025); ReRoute automates a manual brand-marketplace operations problem, which fits his automation-of-the-real-economy thesis.",
+      "linkedin": "https://www.linkedin.com/in/adeyemiajao/",
+      "twitter_x": ""
+    },
+    "other_partners": [
+      {"name": "TJ Nahigian", "title": "Co-Founder & Managing Partner", "focus": "Early-stage seed leads across real-economy automation"}
+    ],
+    "fit_score": 70,
+    "fit_rationale": "Strong: automation-of-real-economy thesis directly covers commerce/logistics ops workflow software, and they lead seeds. Slightly diluted because they increasingly frame around AI-native automation.",
+    "source": "https://base10.vc/team/adeyemi-ajao/ ; https://news.crunchbase.com/venture/base10-partners-invests-real-economy-automation-ajao/"
+  },
+  {
+    "firm": "Bloomberg Beta",
+    "type": "VC",
+    "website": "https://www.bloombergbeta.com",
+    "hq": "San Francisco, CA / New York, NY",
+    "category": ["Productivity", "B2B SaaS", "AI"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "Seed; Fund V is $75M (2025)",
+    "leads_rounds": true,
+    "thesis": "First venture fund built around the 'future of work' — how founders reshape business to be more productive, humane and fair, now with a machine-intelligence/AI emphasis. Backs work-productivity and ops tooling at seed.",
+    "relevant_portfolio": [
+      "Future-of-work / work-productivity portfolio — ReRoute's case- and task-management surface for brand marketplace teams is squarely future-of-work",
+      "Standard Practice and other 2025 workflow-automation seeds — operational productivity tooling"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Roy Bahat",
+      "title": "Head of Bloomberg Beta",
+      "focus": "Future of work, work-productivity software, ops tooling",
+      "why_this_partner": "Defined the fund's future-of-work thesis; ReRoute's productivity/case-management surface for marketplace enforcement teams is a future-of-work workflow tool, his core interest.",
+      "linkedin": "https://www.linkedin.com/in/roybahat/",
+      "twitter_x": "https://x.com/roybahat"
+    },
+    "other_partners": [
+      {"name": "James Cham", "title": "Partner", "focus": "Machine intelligence / AI applied to work"},
+      {"name": "Karin Klein", "title": "Partner", "focus": "Future of work, enterprise and vertical software"}
+    ],
+    "fit_score": 68,
+    "fit_rationale": "Best pure productivity/future-of-work fit in the set — ReRoute's workflow surface is exactly their lane. Loses points only because they are commerce-light and ReRoute is commerce-first.",
+    "source": "https://en.wikipedia.org/wiki/Bloomberg_Beta ; https://www.newcomer.co/p/my-conversation-with-roy-bahat-as"
+  },
+  {
+    "firm": "Susa Ventures",
+    "type": "VC",
+    "website": "https://susaventures.com",
+    "hq": "San Francisco, CA",
+    "category": ["B2B SaaS", "Logistics", "Supply Chain", "Fintech", "AI"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$500K-$5M; Fund V $175M",
+    "leads_rounds": true,
+    "thesis": "Pre-seed/seed only since 2012, focused on data-centric, moat-driven startups with a founder-first approach. Sector coverage explicitly includes B2B SaaS, logistics/supply chain and fintech.",
+    "relevant_portfolio": [
+      "Logistics/supply-chain B2B SaaS — adjacent to ReRoute's marketplace-operations domain",
+      "Data-moat B2B companies — thesis rewards proprietary-data moats like ReRoute's offer-snapshot dataset"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Chad Byers",
+      "title": "Co-Founder & General Partner",
+      "focus": "Data-centric, moat-driven B2B SaaS at seed",
+      "why_this_partner": "Leads Susa's moat-driven B2B investing; ReRoute's proprietary marketplace-offer dataset is exactly the durable data moat Susa underwrites.",
+      "linkedin": "https://www.linkedin.com/in/chadbyers/",
+      "twitter_x": "https://x.com/byerschad"
+    },
+    "other_partners": [
+      {"name": "Leo Polovets", "title": "General Partner (co-founder)", "focus": "Data / technical B2B SaaS"}
+    ],
+    "fit_score": 66,
+    "fit_rationale": "Their explicit 'data moat' thesis maps cleanly to ReRoute's offer-snapshot moat, and they cover logistics/supply-chain B2B. Commerce-enforcement is adjacent, not central to their portfolio.",
+    "source": "https://susaventures.substack.com/p/susa-ventures-v-175m-for-seed-stage ; https://susaventures.com/"
+  },
+  {
+    "firm": "Point Nine Capital",
+    "type": "VC",
+    "website": "https://www.pointnine.com",
+    "hq": "Berlin, Germany",
+    "category": ["B2B SaaS", "Marketplace", "Commerce", "Productivity"],
+    "stages": ["Seed"],
+    "check_size": "€0.5M-€4M initial; commits to Series A follow-on",
+    "leads_rounds": true,
+    "thesis": "Seed specialist in B2B SaaS and B2B marketplaces. ~40% of deals in the US/Canada. Deep operational SaaS-metrics support; famous for the SaaS napkin frameworks.",
+    "relevant_portfolio": [
+      "B2B marketplace and SaaS portfolio — ReRoute sits at the SaaS-plus-marketplace-enforcement intersection they know well",
+      "Vertical workflow SaaS bets — align with ReRoute's operational task-management surface"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Christoph Janz",
+      "title": "Co-Founder & Managing Partner",
+      "focus": "B2B SaaS at seed; SaaS metrics and GTM",
+      "why_this_partner": "Has backed 20+ SaaS startups and authored Point Nine's SaaS playbooks; ReRoute is a metrics-driven B2B SaaS with recurring revenue, his sweet spot.",
+      "linkedin": "https://www.linkedin.com/in/christophjanz/",
+      "twitter_x": "https://x.com/chrija"
+    },
+    "other_partners": [
+      {"name": "Pawel Chudzinski", "title": "Co-Founder & Managing Partner", "focus": "B2B marketplaces"}
+    ],
+    "fit_score": 66,
+    "fit_rationale": "Rare fund that explicitly does both B2B SaaS and B2B marketplaces at seed and invests heavily in North America — a natural fit for ReRoute's marketplace-plus-SaaS shape. Europe HQ is a minor friction.",
+    "source": "https://www.pointnine.com/ ; https://saasvclist.com/vcs/point-nine-pointninecom/"
+  },
+  {
+    "firm": "Uncork Capital",
+    "type": "VC",
+    "website": "https://uncorkcapital.com",
+    "hq": "San Francisco, CA",
+    "category": ["B2B SaaS", "Marketplace", "Generalist"],
+    "stages": ["Seed"],
+    "check_size": "Seed; Uncork VIII is a $225M seed fund (2025)",
+    "leads_rounds": true,
+    "thesis": "Classic SF seed lead. Fund VIII allocates ~45% to B2B SaaS solving real business problems, ~30% dev tools/infra/security, ~15% consumer/marketplace platforms.",
+    "relevant_portfolio": [
+      "B2B SaaS solving concrete business problems — ReRoute's enforcement/ops workflow fits the 45% core allocation",
+      "Marketplace/network-effect platforms — adjacent to ReRoute's marketplace context"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Andy McLoughlin",
+      "title": "Sole Managing Partner",
+      "focus": "B2B SaaS and enterprise software; ex-Huddle founder",
+      "why_this_partner": "Now runs the firm and is its lead B2B SaaS voice; as a former SaaS founder (Huddle, a work-collaboration tool) he understands operational-workflow software that ReRoute is building.",
+      "linkedin": "https://www.linkedin.com/in/amcloughlin/",
+      "twitter_x": "https://x.com/bandrew"
+    },
+    "other_partners": [
+      {"name": "Susan Liu", "title": "Partner", "focus": "B2B SaaS (ex-Scale Venture Partners)"},
+      {"name": "Tripp Jones", "title": "Partner", "focus": "Enterprise and consumer seed"}
+    ],
+    "fit_score": 63,
+    "fit_rationale": "Well-capitalized seed lead with a majority B2B-SaaS allocation and a managing partner who founded a workflow-SaaS company. Generalist rather than commerce-specific, so a solid but not bullseye fit.",
+    "source": "https://uncorkcapital.com/ ; https://medium.com/uncorkcapital/uncork-capital-closes-300m-to-support-early-stage-founders-e1015b772be1"
+  },
+  {
+    "firm": "Founder Collective",
+    "type": "VC",
+    "website": "https://foundercollective.com",
+    "hq": "Cambridge, MA / New York, NY",
+    "category": ["B2B SaaS", "Commerce", "Productivity", "Generalist"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "Seed lead",
+    "leads_rounds": true,
+    "thesis": "Founder-run seed fund investing at the earliest stage across B2B SaaS, commerce and consumer. Notable spend-ops and commerce outcomes (Tropic procurement, Coupang, Airtable).",
+    "relevant_portfolio": [
+      "Tropic — procurement/spend-management ops software; a B2B operations workflow analog to ReRoute",
+      "Coupang — commerce marketplace at scale (David Frankel lead), showing commerce conviction",
+      "Airtable — work-productivity/ops platform"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Micah Rosenbloom",
+      "title": "Managing Partner",
+      "focus": "B2B software and operational workflow tools; led Tropic, Verkada, Talos",
+      "why_this_partner": "Led Founder Collective's investment in Tropic, a B2B operations/spend-management workflow tool — the closest analog to ReRoute's operational task-management surface for brand teams.",
+      "linkedin": "https://www.linkedin.com/in/micah-rosenbloom-a0350/",
+      "twitter_x": ""
+    },
+    "other_partners": [
+      {"name": "David Frankel", "title": "Managing Partner", "focus": "Commerce and marketplaces (Coupang, SeatGeek)"}
+    ],
+    "fit_score": 63,
+    "fit_rationale": "Has both a commerce track record (Coupang) and a B2B-ops-workflow win (Tropic), plus writes early seed checks. Generalist mandate keeps it from a top score, but the partner-level analogs are strong.",
+    "source": "https://foundercollective.com/team/ ; https://www.vcsheet.com/who/micah-rosenbloom"
+  },
+  {
+    "firm": "Cowboy Ventures",
+    "type": "VC",
+    "website": "https://www.cowboy.vc",
+    "hq": "Palo Alto, CA",
+    "category": ["B2B SaaS", "Productivity", "Generalist"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "Seed lead",
+    "leads_rounds": true,
+    "thesis": "Purpose-built seed fund backing 'generational software companies,' with depth in vertical SaaS, future-of-work, and software that productizes business processes.",
+    "relevant_portfolio": [
+      "Vertical SaaS that productizes business processes — ReRoute productizes the manual brand-marketplace enforcement process",
+      "Future-of-work applications — align with ReRoute's team-facing workflow surface"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Aileen Lee",
+      "title": "Founder & Managing Partner",
+      "focus": "Seed-stage vertical SaaS, future of work, software that productizes business processes",
+      "why_this_partner": "Her stated preference for 'software that productizes business processes' describes ReRoute precisely — turning manual reseller-enforcement work into repeatable software.",
+      "linkedin": "https://www.linkedin.com/in/aileenlee/",
+      "twitter_x": "https://x.com/aileenlee"
+    },
+    "other_partners": [
+      {"name": "Ted Wang", "title": "Partner", "focus": "B2B software and infrastructure"}
+    ],
+    "fit_score": 62,
+    "fit_rationale": "Thesis language ('productizes business processes,' 'future of work') fits ReRoute's ops surface well, and they lead seeds. Generalist and commerce-light lowers the ceiling; deployment pace has been selective.",
+    "source": "https://www.cowboy.vc/team/aileen-lee ; https://f4.fund/firms/cowboy-ventures"
+  },
+  {
+    "firm": "Work-Bench",
+    "type": "VC",
+    "website": "https://www.work-bench.com",
+    "hq": "New York, NY",
+    "category": ["B2B SaaS", "Productivity", "AI"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$2M-$10M; Fund IV $160M (2025)",
+    "leads_rounds": true,
+    "thesis": "NYC enterprise-software specialist that leads pre-seed and seed rounds in enterprise SaaS and infrastructure, with a strong Fortune 500 customer-introduction network.",
+    "relevant_portfolio": [
+      "Enterprise SaaS workflow and vertical-application portfolio — ReRoute's brand-team workflow tool fits the enterprise-SaaS thesis",
+      "Courier Health, GovWell — vertical operational SaaS, analogous operating model to ReRoute"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Jessica Lin",
+      "title": "Co-Founder & General Partner",
+      "focus": "Enterprise SaaS GTM and vertical applications; writes Enterprise Weekly",
+      "why_this_partner": "Focuses on enterprise SaaS go-to-market and vertical workflow applications; ReRoute is a vertical B2B ops tool needing exactly the enterprise-GTM support she specializes in.",
+      "linkedin": "https://www.linkedin.com/in/jessicaklin/",
+      "twitter_x": "https://x.com/jessicasklin"
+    },
+    "other_partners": [
+      {"name": "Jonathan Lehr", "title": "Co-Founder & General Partner", "focus": "Enterprise infrastructure and SaaS"},
+      {"name": "Kelley Mak", "title": "General Partner", "focus": "Enterprise software and AI"}
+    ],
+    "fit_score": 60,
+    "fit_rationale": "Credible enterprise-SaaS seed lead with deep pockets and a Fortune 500 network. But their portfolio skews infra/enterprise-IT rather than commerce, so ReRoute's commerce-first framing is a modest stretch.",
+    "source": "https://www.work-bench.com/ ; https://www.vcsheet.com/fund/work-bench"
+  },
+  {
+    "firm": "Homebrew",
+    "type": "VC",
+    "website": "https://www.homebrew.co",
+    "hq": "San Francisco, CA",
+    "category": ["Productivity", "B2B SaaS", "Consumer"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "Seed (now investing partners' own capital via 'Homebrew Forever')",
+    "leads_rounds": true,
+    "thesis": "Seed fund backing the 'Bottom-Up Economy' and 'New Work' — products people love to use that enterprises pay for. Since ~2023 invests from the partners' own capital (Homebrew Forever) rather than new LP funds.",
+    "relevant_portfolio": [
+      "'New Work' theme — how people work, learn and organize; ReRoute's team workflow surface aligns",
+      "Gusto, Plaid — bottom-up B2B tools that operationalized a back-office function"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Satya Patel",
+      "title": "Partner & Co-Founder",
+      "focus": "B2B SaaS, bottom-up 'New Work' software",
+      "why_this_partner": "Drives Homebrew's bottom-up B2B/New-Work thesis (ex-Google, Twitter product); ReRoute's operational workflow adopted by brand marketplace teams fits the bottom-up-tool-enterprises-pay-for model.",
+      "linkedin": "https://www.linkedin.com/in/satyap/",
+      "twitter_x": "https://x.com/satyap"
+    },
+    "other_partners": [
+      {"name": "Hunter Walk", "title": "Partner & Co-Founder", "focus": "New Work, consumer-that-monetizes-B2B"}
+    ],
+    "fit_score": 60,
+    "fit_rationale": "Excellent thesis fit ('New Work,' bottom-up B2B) and hands-on seed partners. Scored down because Homebrew Forever invests only the partners' own capital now, so check availability/pace is constrained.",
+    "source": "https://news.crunchbase.com/venture/seed-series-homebrew-founders-hunter-walk-and-satya-patel/ ; https://ventureunlocked.substack.com/p/satya-patel-and-hunter-walk-on-learnings"
+  },
+  {
+    "firm": "SaaStr Fund",
+    "type": "VC",
+    "website": "https://www.saastr.ai/fund",
+    "hq": "San Francisco Bay Area, CA",
+    "category": ["B2B SaaS", "AI", "Productivity"],
+    "stages": ["Seed"],
+    "check_size": "$500K-$4M, leads; $90M fund",
+    "leads_rounds": true,
+    "thesis": "Concentrated B2B/B2D/AI seed fund (4-5 investments/yr) targeting companies at $0.1M-$2M ARR with 10+ unaffiliated customers; leads rounds and provides the SaaStr GTM playbook and community.",
+    "relevant_portfolio": [
+      "Salesloft, G2, Talkdesk, Algolia — B2B SaaS operational/GTM tools with strong outcomes",
+      "Broad B2B-SaaS focus — ReRoute is a revenue-generating B2B SaaS matching their ARR criteria"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Jason Lemkin",
+      "title": "Founder & Managing Director",
+      "focus": "Early-stage B2B SaaS with measurable ARR and GTM traction",
+      "why_this_partner": "Runs the fund and evaluates on B2B SaaS fundamentals (ARR, customer count, GTM); if ReRoute has $10K+ MRR he is a natural lead with unmatched SaaS-GTM distribution via SaaStr.",
+      "linkedin": "https://www.linkedin.com/in/jasonmlemkin/",
+      "twitter_x": "https://x.com/jasonlk"
+    },
+    "other_partners": [],
+    "fit_score": 58,
+    "fit_rationale": "Pure B2B-SaaS lead with a strong GTM platform; ReRoute qualifies on shape and (likely) ARR. Requires demonstrated MRR traction and is sector-agnostic on commerce, so fit depends on ReRoute's revenue stage.",
+    "source": "https://www.saastr.ai/fund ; https://coda.io/@jasonmlemkin/saastrfund"
+  },
+  {
+    "firm": "Freestyle Capital",
+    "type": "VC",
+    "website": "https://www.freestyle.vc",
+    "hq": "San Francisco, CA",
+    "category": ["B2B SaaS", "Commerce", "Generalist"],
+    "stages": ["Seed"],
+    "check_size": "$500K-$2M, leads",
+    "leads_rounds": true,
+    "thesis": "Founder-led seed firm investing in SaaS and consumer/commerce in North America, run by two serial entrepreneurs who lead rounds and stay hands-on.",
+    "relevant_portfolio": [
+      "Enterprise-applications and vertical-SaaS portfolio — align with ReRoute's B2B workflow product",
+      "Commerce/marketplace investments — adjacent to ReRoute's marketplace context"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Jenny Lefcourt",
+      "title": "General Partner",
+      "focus": "Seed-stage SaaS and commerce; serial founder (WeddingChannel, Bella Pictures)",
+      "why_this_partner": "A repeat commerce founder now leading Freestyle's SaaS and commerce seed deals; understands both the commerce context and the operational-SaaS build ReRoute is pursuing.",
+      "linkedin": "https://www.linkedin.com/in/jennylefcourt/",
+      "twitter_x": "https://x.com/jennylefcourt"
+    },
+    "other_partners": [
+      {"name": "Dave Samuel", "title": "General Partner", "focus": "SaaS and infrastructure (serial founder, Spinner/Freeloader)"}
+    ],
+    "fit_score": 56,
+    "fit_rationale": "Hands-on SaaS/commerce seed lead with founder-empathetic partners. Generalist mandate and modest recent deployment pace cap the score, but commerce plus SaaS coverage is on-thesis.",
+    "source": "https://en.wikipedia.org/wiki/Freestyle_Capital ; https://www.vcsheet.com/fund/freestyle-capital"
+  },
+  {
+    "firm": "Rahul Vohra (angel)",
+    "type": "Angel",
+    "website": "https://www.toddandrahulangelfund.com",
+    "hq": "San Francisco, CA",
+    "category": ["Productivity", "B2B SaaS", "Consumer"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "Angel checks (via Todd & Rahul Angel Fund, $35M+ across 100+ companies)",
+    "leads_rounds": false,
+    "thesis": "Founder/CEO of Superhuman (acquired by Grammarly, 2025) and prolific angel across B2B and consumer 'viral SaaS,' with a special affinity for productivity software and product-led growth.",
+    "relevant_portfolio": [
+      "Mercury, Clearbit, Placer — B2B SaaS/data-tooling angel bets",
+      "Superhuman (founder) — deep operator credibility in productivity software, ReRoute's secondary surface"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Rahul Vohra",
+      "title": "Angel Investor; Founder of Superhuman; Advisor at Boldstart Ventures",
+      "focus": "Productivity software, product-led B2B SaaS, viral SaaS",
+      "why_this_partner": "A leading productivity-software operator-angel who invests at pre-seed/seed; ReRoute's work-productivity surface for brand teams is exactly the product category he understands, and his network unlocks follow-on institutional seeds.",
+      "linkedin": "https://www.linkedin.com/in/rahulvohra/",
+      "twitter_x": "https://x.com/rahulvohra"
+    },
+    "other_partners": [
+      {"name": "Todd Goldberg", "title": "Angel (Todd & Rahul Angel Fund co-manager)", "focus": "B2B and consumer seed angel investing"}
+    ],
+    "fit_score": 56,
+    "fit_rationale": "High-signal productivity operator-angel who can validate ReRoute's work-productivity surface and open doors, but writes angel-sized checks and does not lead a $2.5M round — best as a strategic angel, not the lead.",
+    "source": "https://venturecapitalarchive.com/limited-partners/rahul-vohra-superhuman-com ; https://www.crunchbase.com/person/rahul-vohra"
+  },
+  {
+    "firm": "Costanoa Ventures",
+    "type": "VC",
+    "website": "https://www.costanoa.vc",
+    "hq": "Palo Alto, CA",
+    "category": ["B2B SaaS", "AI", "Fintech"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "Leads seeds; Fund V $275M (2024), reserves 50%+ for follow-on",
+    "leads_rounds": true,
+    "thesis": "Pre-seed/seed/Series A B2B specialist and strong seed lead. Current focus centers on applied AI, AI infrastructure and B2B fintech; deep conviction and heavy follow-on reserves.",
+    "relevant_portfolio": [
+      "Applied-AI and B2B-workflow portfolio — ReRoute's applied-AI-plus-workflow shape is broadly on-thesis",
+      "Vertical B2B applications solving concrete pain points — analogous to ReRoute's operational tool"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Greg Sands",
+      "title": "Founder & Managing Partner",
+      "focus": "B2B SaaS, applied AI, data-driven enterprise software at seed",
+      "why_this_partner": "Founder of the firm and its lead B2B-SaaS generalist; ReRoute's data-driven B2B workflow fits his applied-software thesis, and he leads and reserves for follow-on.",
+      "linkedin": "https://www.linkedin.com/in/gregsands/",
+      "twitter_x": "https://x.com/gregsands"
+    },
+    "other_partners": [
+      {"name": "Amy Cheetham", "title": "Partner", "focus": "B2B fintech and applications"},
+      {"name": "John Cowgill", "title": "General Partner", "focus": "Security, applied AI, infrastructure"}
+    ],
+    "fit_score": 55,
+    "fit_rationale": "Genuine B2B-SaaS seed lead with strong follow-on reserves, but the firm's current center of gravity is applied AI / AI-infra / fintech rather than commerce, making ReRoute a moderate rather than natural fit.",
+    "source": "https://www.costanoa.vc/team ; https://news.crunchbase.com/venture/vertical-ai-investment-costanoa-sands-cowgill/"
+  },
+  {
+    "firm": "Tola Capital",
+    "type": "VC",
+    "website": "https://tolacapital.com",
+    "hq": "Seattle, WA",
+    "category": ["AI", "B2B SaaS", "Productivity"],
+    "stages": ["Seed"],
+    "check_size": "$1M-$15M across seed/Series A/B; Fund III $230M",
+    "leads_rounds": true,
+    "thesis": "Enterprise-software and AI investor focused on the 'enterprise scaffolding' of AI — the layer that makes AI trustworthy, measurable and deployable at enterprise scale. Founder is a former Microsoft enterprise-IT exec.",
+    "relevant_portfolio": [
+      "Enterprise AI-enabled software portfolio — ReRoute's AI-assisted enforcement workflow aligns loosely",
+      "OneTrust (compliance workflow) — operational governance software, adjacent to ReRoute's enforcement ops"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Sheila Gulati",
+      "title": "Founder & Managing Director",
+      "focus": "AI-enabled enterprise software; ex-Microsoft (led Azure GTM, enterprise IT strategy)",
+      "why_this_partner": "Leads Tola's enterprise-software thesis with deep enterprise-GTM credibility; ReRoute's AI-assisted operational workflow could fit her 'enterprise scaffolding' framing if positioned as enterprise-grade.",
+      "linkedin": "https://www.linkedin.com/in/sheilagulati/",
+      "twitter_x": ""
+    },
+    "other_partners": [
+      {"name": "Vahe Torossian", "title": "Venture Partner", "focus": "Enterprise technology and go-to-market (joined July 2025)"}
+    ],
+    "fit_score": 50,
+    "fit_rationale": "Capable enterprise-software seed/A lead, but the thesis is AI-infrastructure/enterprise-scaffolding heavy and commerce-agnostic; ReRoute would be a stretch unless framed as enterprise AI ops. Lowest of the set on commerce alignment.",
+    "source": "https://tolacapital.com/our-team/sheila-gulati ; https://pitchbook.com/news/articles/tola-capital-enterprise-ai-venture-investing"
+  }
+]

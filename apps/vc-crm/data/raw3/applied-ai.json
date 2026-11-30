@@ -1,0 +1,526 @@
+{
+  "investors": [
+    {
+      "firm": "Chemistry",
+      "type": "VC",
+      "website": "https://www.chemistry.vc",
+      "hq": "San Francisco, CA, USA",
+      "category": ["AI", "B2B SaaS", "Fintech", "Productivity"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$3M–$15M",
+      "leads_rounds": true,
+      "thesis": "Founded in 2024 by Mark Goldberg (ex-Index), Ethan Kurzweil (ex-Bessemer) and Kristina Shen (ex-a16z), Chemistry backs early-stage AI-native application and infrastructure companies with hands-on, high-conviction partner engagement. Launched with a $350M fund and is raising a ~$500M Fund II. Each partner does only 2–3 deals a year, so they go deep — a fit for a category-defining 'AI agents run marketplace commerce' story.",
+      "relevant_portfolio": [
+        "Decagon — AI customer-service agents that autonomously do the work of a support team; direct proof of their conviction in agentic software replacing manual workflows",
+        "Serval — AI agents for IT/employee support, another autonomous-work bet",
+        "Persona — identity infrastructure spanning commerce and fintech workflows",
+        "Granola — AI-native productivity app, evidence of applied-AI application taste"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Mark Goldberg",
+        "title": "Co-Founder & General Partner",
+        "focus": "AI-native applications, fintech, agentic software",
+        "why_this_partner": "Led Chemistry's investment in Decagon (autonomous AI support agents) — the closest analog in their book to ReRoute's 'agents doing commerce work for the brand' thesis. He came from Index Ventures where he backed applied fintech/SaaS.",
+        "linkedin": "https://www.linkedin.com/in/markcgoldberg/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Ethan Kurzweil (Co-Founder & GP, ex-Bessemer; dev tools & work software)", "Kristina Shen (Co-Founder & GP, ex-a16z; enterprise SaaS)"],
+      "fit_score": 73,
+      "fit_rationale": "Applied-AI application fund with a proven appetite for agentic-workflow companies (Decagon, Serval). Leans slightly generalist across fintech/work software rather than commerce-specific, but the agent-does-the-work thesis maps cleanly onto ReRoute.",
+      "source": "https://techcrunch.com/2024/10/23/bessemer-index-and-a16z-alum-launch-vc-firm-chemistry/ ; https://techcrunch.com/2026/07/07/chemistry-ventures-is-raising-500m-for-its-second-fund/ ; https://www.chemistry.vc/"
+    },
+    {
+      "firm": "1984 Ventures",
+      "type": "Micro-VC",
+      "website": "https://1984.vc",
+      "hq": "San Francisco, CA, USA",
+      "category": ["Commerce", "Marketplace", "Supply Chain", "Logistics", "B2B SaaS", "AI"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$1M–$3M",
+      "leads_rounds": true,
+      "thesis": "Founder Ramy Adeeb (ex-Khosla Ventures principal) runs 1984 as a contrarian pre-seed/seed fund that deliberately backs 'unsexy' industries — logistics, supply chain, marketplaces, vertical SaaS, proptech — where software (increasingly AI) disrupts antiquated incumbents. Explicitly avoids hype sectors. This is arguably the most on-thesis fund for ReRoute in the segment: real-world commerce plumbing, not chatbots.",
+      "relevant_portfolio": [
+        "Vizion — ocean-freight/container tracking and supply-chain data; direct commerce-logistics adjacency",
+        "Fairmarkit — AI-driven procurement/sourcing automation for enterprises",
+        "BuildOps — vertical SaaS unicorn for commercial contractors; proof they build category leaders in 'boring' verticals",
+        "Seso — agricultural labor marketplace; quintessential real-world-marketplace bet",
+        "PostHog — developer/product analytics unicorn"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Ramy Adeeb",
+        "title": "Founder & Managing Partner",
+        "focus": "Vertical SaaS, logistics, supply chain, marketplaces",
+        "why_this_partner": "Sole check-writer and firm thesis-owner; his 'software eats unsexy industries' framing is exactly ReRoute's pitch — recovering revenue in the messy real world of marketplace commerce.",
+        "linkedin": "https://www.linkedin.com/in/ramyadeeb/",
+        "twitter_x": "https://x.com/ramy"
+      },
+      "other_partners": [],
+      "fit_score": 83,
+      "fit_rationale": "Best-in-segment thematic fit: pre-seed/seed lead, vertical-SaaS + logistics + marketplace focus, contrarian on 'unsexy' commerce infrastructure. AI is applied, not the whole pitch — which matches ReRoute's positioning.",
+      "source": "https://1984.vc/ ; https://signal.nfx.com/investors/ramy-adeeb ; https://www.vcbacked.co/directory/investors/1984-ventures"
+    },
+    {
+      "firm": "Gradient Ventures",
+      "type": "VC",
+      "website": "https://www.gradient.com",
+      "hq": "San Francisco, CA, USA",
+      "category": ["AI", "B2B SaaS", "Commerce", "Supply Chain"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$1M–$5M",
+      "leads_rounds": true,
+      "thesis": "Formerly Google/Alphabet's AI-focused fund, Gradient spun out independent in 2025 and closed a $220M Fund V (nearly $1.2B AUM across five funds) dedicated to seeding AI-first founders. Ten years of AI investing across 500+ startups. Explicitly seed-stage and AI-native — and notably already holds AI-commerce bets, making the ReRoute story native to their book.",
+      "relevant_portfolio": [
+        "Syrup — AI/ML predictive software for inventory and merchandising decisions in commerce; direct commerce-AI analog",
+        "Recurate — enables brands to run integrated resale marketplaces on their own e-commerce stores; brand-controlled marketplace thesis, adjacent to ReRoute",
+        "Writer — enterprise generative-AI platform",
+        "Krea — AI creative tooling"
+      ],
+      "conflicts": [
+        "Recurate — brand-owned resale/marketplace software; adjacent-but-not-identical, worth flagging as a potential thematic overlap"
+      ],
+      "best_partner": {
+        "name": "Zach Bratun-Glennon",
+        "title": "Managing Partner",
+        "focus": "AI-first companies at seed, applied AI across verticals",
+        "why_this_partner": "Leads the firm post-spinout and its Fund V AI seed strategy; has publicly framed Gradient around backing the next generation of applied-AI founders — and the fund already owns commerce-AI (Syrup, Recurate).",
+        "linkedin": "https://www.linkedin.com/in/zachbg/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Darian Shirazi (General Partner)", "Eylul Kayin (Partner)"],
+      "fit_score": 80,
+      "fit_rationale": "Dedicated AI seed fund that already backs commerce-AI (Syrup) and brand-marketplace software (Recurate). Deep AI credibility from Google lineage plus an explicit seed mandate. Recurate overlap is a mild conflict to note but also proves thematic conviction.",
+      "source": "https://www.gradient.com/blog/posts/fund-5/ ; https://www.businesswire.com/news/home/20260317890946/en/ ; https://www.gradient.com/portfolio/"
+    },
+    {
+      "firm": "Foundation Capital",
+      "type": "VC",
+      "website": "https://foundationcapital.com",
+      "hq": "San Francisco, CA, USA",
+      "category": ["AI", "B2B SaaS", "Fintech", "Productivity"],
+      "stages": ["Pre-seed", "Seed", "Series A"],
+      "check_size": "$1M–$5M initial (reserves through Series A/B)",
+      "leads_rounds": true,
+      "thesis": "Foundation invests very early (80% of investments pre-revenue, often pre-inception) in technical founders. GP Joanne Chen leads an 'automated enterprise' thesis: AI-first B2B applications and agents that convert legacy systems-of-record from passive databases into active participants that do the work. That framing — software that performs the task rather than logging it — is precisely ReRoute's agent-runs-commerce pitch.",
+      "relevant_portfolio": [
+        "Tennr — AI agents automating paper-based healthcare authorization workflows; agentic-work exemplar",
+        "Tonkean — no-code enterprise process/ops automation",
+        "Arcade — AI-native marketplace/commerce product for custom goods",
+        "Jasper — generative-AI application (Joanne led the 2021 seed), proof of early applied-AI conviction",
+        "CaptivateIQ — sales-comp automation SaaS"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Joanne Chen",
+        "title": "General Partner",
+        "focus": "AI-first B2B applications, agents, the automated enterprise",
+        "why_this_partner": "Her published thesis — 'future winners are systems that ingest real-time interactions to perform work instantly' rather than record it after the fact — is the same argument ReRoute makes about marketplace commerce. She leads seeds in this exact area (Tennr, Tonkean).",
+        "linkedin": "https://www.linkedin.com/in/joanne-chen-8486677/",
+        "twitter_x": "https://x.com/joannezchen"
+      },
+      "other_partners": ["Ashu Garg (General Partner, enterprise AI/infra)", "Steve Vassallo (General Partner)"],
+      "fit_score": 74,
+      "fit_rationale": "Strong applied-AI/agent thesis (automated enterprise) and a genuine seed-lead posture despite larger reserves. Slightly generalist across enterprise verticals rather than commerce-specific, hence mid-70s.",
+      "source": "https://foundationcapital.com/team-members/joanne-chen ; https://news.crunchbase.com/venture/ai-foundation-capital-11th-fund-vassallo/ ; https://signal.nfx.com/investors/joanne-chen"
+    },
+    {
+      "firm": "Nexus Venture Partners",
+      "type": "VC",
+      "website": "https://nexusvp.com",
+      "hq": "Menlo Park, CA, USA (offices in Mumbai & Bengaluru)",
+      "category": ["AI", "B2B SaaS", "Marketplace", "Commerce", "Supply Chain"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$5M at seed",
+      "leads_rounds": true,
+      "thesis": "US–India cross-border fund investing in 'transformative AI & software' in the US and digital-native/commerce businesses in India. Its latest ~$700M fund is roughly half AI, half India, and it is one of the most active seed investors in AI/ML, enterprise SaaS and dev tools — while its India book is steeped in commerce, logistics and marketplaces (a rare combination for the ReRoute story).",
+      "relevant_portfolio": [
+        "Firecrawl — AI web-data/agent infrastructure; current applied-AI conviction",
+        "Postman — API platform unicorn (developer + commerce integrations)",
+        "Delhivery — logistics/supply-chain unicorn; real commerce plumbing",
+        "Zepto — quick-commerce marketplace unicorn",
+        "Apollo.io — GTM automation SaaS"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Jishnu Bhattacharjee",
+        "title": "Managing Director",
+        "focus": "US AI/ML, enterprise SaaS, data infrastructure",
+        "why_this_partner": "Leads Nexus's US transformative-AI investing and has backed developer/AI-infra companies; the natural owner for an AI-agent commerce thesis that also leverages the firm's deep commerce/logistics pattern-matching from India.",
+        "linkedin": "https://www.linkedin.com/in/jishnu-bhattacharjee-1a3b4/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Abhishek Sharma (Managing Director)", "Anand Datta (Partner)"],
+      "fit_score": 74,
+      "fit_rationale": "Active seed AI/enterprise-SaaS investor whose commerce, marketplace and logistics DNA (Zepto, Delhivery) makes it unusually receptive to an AI-commerce story. Larger multistage firm, so seed-lead but not a pure micro-VC — mid-70s.",
+      "source": "https://techcrunch.com/2025/12/04/nexus-isnt-going-all-in-on-ai-keeping-its-new-700m-fund-balanced-with-india-bets/ ; https://nexusvp.com/"
+    },
+    {
+      "firm": "Abstract Ventures",
+      "type": "VC",
+      "website": "https://abstract.vc",
+      "hq": "San Francisco, CA, USA",
+      "category": ["AI", "B2B SaaS", "Fintech", "Generalist"],
+      "stages": ["Pre-seed", "Seed", "Series A"],
+      "check_size": "$500K–$5M initial",
+      "leads_rounds": true,
+      "thesis": "Founded by Ramtin Naimi in 2016, Abstract is a sector-agnostic seed firm with an intense concentration in AI applications and agents. It has quietly built one of the deepest early-stage AI books in SF (100+ AI companies), backing technical founders with hands-on engineering support. A strong fit for a technically ambitious AI-agent commerce team.",
+      "relevant_portfolio": [
+        "Lindy — no-code AI agents that automate business workflows; the purest 'agents do the work' analog in their book",
+        "Cognition — autonomous AI software engineering agents (Devin)",
+        "LangChain — the dominant framework for building AI agents/apps",
+        "Vapi — voice AI agent infrastructure",
+        "Rippling — enterprise workforce platform (early seed)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Ramtin Naimi",
+        "title": "Founder & Managing Partner",
+        "focus": "AI applications and agents, sector-agnostic seed",
+        "why_this_partner": "Firm founder and lead check-writer; has personally assembled an AI-agent-heavy portfolio (Lindy, Cognition, LangChain) and moves fast at seed — a natural believer in agents executing real work.",
+        "linkedin": "https://www.linkedin.com/in/ramtin-naimi-9391a220/",
+        "twitter_x": ""
+      },
+      "other_partners": [],
+      "fit_score": 73,
+      "fit_rationale": "Deep AI-agent seed conviction (Lindy, Cognition) and fast, founder-friendly. Generalist rather than commerce-focused, so scores in the low-70s despite the strong agent thesis.",
+      "source": "https://abstract.vc ; https://f4.fund/firms/abstract-ventures ; https://startupintros.com/orgs/abstract-ventures"
+    },
+    {
+      "firm": "Motier Ventures",
+      "type": "VC",
+      "website": "https://www.motier.vc",
+      "hq": "Paris, France",
+      "category": ["Commerce", "E-Commerce", "Retail", "AI", "Consumer", "Fintech"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "€300K angel / up to €3M follow-on",
+      "leads_rounds": false,
+      "thesis": "The venture arm of the Moulin-Houzé family (owners of Galeries Lafayette Group). Motier invests in the 'future of commerce', fintech, consumer and future-of-work, with AI as a transversal expertise — and can plug portfolio companies into a real multi-brand retail empire (Galeries Lafayette, La Redoute, Eataly, etc.). For an AI-agent commerce startup, this is a strategically loaded seed backer.",
+      "relevant_portfolio": [
+        "Mistral AI — flagship European foundation-model company; signals top-tier AI access and conviction",
+        "Mirakl — enterprise marketplace platform unicorn; direct marketplace-commerce DNA",
+        "Poolside — AI coding models",
+        "Freqens — B2B pricing-intelligence, commerce-adjacent"
+      ],
+      "conflicts": [
+        "Mirakl — marketplace-platform software; adjacent commerce-infrastructure bet worth flagging"
+      ],
+      "best_partner": {
+        "name": "Nicolas Essayan",
+        "title": "Managing Partner",
+        "focus": "Future of commerce, AI, fintech",
+        "why_this_partner": "Runs Motier's investing day-to-day around a 'future of commerce + AI' mandate and can connect a marketplace-orchestration startup to the Galeries Lafayette retail group — a rare strategic edge for ReRoute in Europe.",
+        "linkedin": "https://www.linkedin.com/in/nicolasessayan/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Guillaume Houzé (family principal / Galeries Lafayette)"],
+      "fit_score": 84,
+      "fit_rationale": "Rare intersection of an explicit 'future of commerce' thesis, AI as core competency (Mistral, Poolside), a marketplace unicorn (Mirakl) already in the book, and strategic retail distribution via Galeries Lafayette. Top of segment. Does not typically lead, which slightly caps it.",
+      "source": "https://www.motier.vc/ ; https://www.crunchbase.com/organization/motier-ventures ; https://tracxn.com/d/venture-capital/motier/"
+    },
+    {
+      "firm": "Visionaries Club",
+      "type": "VC",
+      "website": "https://visionaries.vc",
+      "hq": "Berlin, Germany",
+      "category": ["B2B SaaS", "AI", "Productivity", "Supply Chain", "Commerce"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "€1M–€5M at seed",
+      "leads_rounds": true,
+      "thesis": "Europe's leading pure-play B2B fund, run by Robert Lacher and Sebastian Pollok with a €150M seed fund inside ~€400M AUM. LP base is a who's-who of European B2B founders (UiPath, Personio, Mollie, Adyen) plus industrial family dynasties. Thesis centers on B2B software and workflow automation — including commerce-supplier software and AI-native automation.",
+      "relevant_portfolio": [
+        "Choco — software connecting restaurants and food suppliers; B2B commerce-supply-chain digitization",
+        "n8n — workflow-automation platform (AI agents/automation), unicorn; directly on the automation-of-work thesis",
+        "Lovable — AI-native app builder",
+        "Pigment — business-planning SaaS",
+        "Personio — HR SaaS unicorn"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Robert Lacher",
+        "title": "Founding Partner",
+        "focus": "B2B SaaS, workflow automation, AI-native software",
+        "why_this_partner": "Co-founded the firm around European B2B software and has backed automation/agent platforms like n8n and supplier-commerce software like Choco — the intersection ReRoute occupies.",
+        "linkedin": "https://www.linkedin.com/in/robertlacher/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Sebastian Pollok (Founding Partner)"],
+      "fit_score": 78,
+      "fit_rationale": "Pure B2B-SaaS seed lead with real commerce-supply-chain (Choco) and automation (n8n) bets, plus an elite operator LP network. Strong applied thesis; slightly less commerce-specific than 1984/Motier.",
+      "source": "https://visionaries.vc/ ; https://sifted.eu/articles/b2b-fund-visionaries-club-raises-400m ; https://saasvclist.com/vcs/visionaries-club-visionariesvc/"
+    },
+    {
+      "firm": "Project A Ventures",
+      "type": "VC",
+      "website": "https://www.project-a.vc",
+      "hq": "Berlin, Germany",
+      "category": ["B2B SaaS", "AI", "Supply Chain", "Logistics", "Commerce", "Fintech"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "€1M–€8M",
+      "leads_rounds": true,
+      "thesis": "One of Europe's most active early-stage investors (~€1.2B AUM), Project A pairs capital with 100+ in-house operators across product, data, marketing and engineering. Its €325M Fund V targets pre-seed/seed in AI, fintech, defense and — notably — supply-chain software. The operational model and supply-chain lean make it a strong, hands-on backer for commerce-orchestration software.",
+      "relevant_portfolio": [
+        "Sennder — digital road-freight/logistics unicorn; core commerce-supply-chain conviction",
+        "Trade Republic — fintech/brokerage unicorn",
+        "Zepz (WorldRemit) — cross-border payments",
+        "Quantum Systems — AI/autonomy unicorn"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Uwe Horstmann",
+        "title": "General Partner & Co-Founder",
+        "focus": "B2B software, supply chain, AI-enabled operations",
+        "why_this_partner": "Co-founder and a lead GP whose book spans logistics/supply-chain software (Sennder); the operational-support model he built is well suited to a commerce startup that needs go-to-market muscle in Europe.",
+        "linkedin": "https://www.linkedin.com/in/uwehorstmann/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Florian Heinemann (General Partner)", "Anton Waitz (General Partner)", "Thies Sander (General Partner)"],
+      "fit_score": 78,
+      "fit_rationale": "Explicit supply-chain-software mandate plus AI focus, a seed lead, and a heavy operational platform that suits commerce GTM. Supply-chain/logistics DNA (Sennder) makes the AI-commerce story land.",
+      "source": "https://www.project-a.vc/ ; https://www.vestbee.com/insights/articles/project-a-raises-325-m-fund ; https://techcrunch.com/2019/09/25/project-a-iii/"
+    },
+    {
+      "firm": "Fly Ventures",
+      "type": "Micro-VC",
+      "website": "https://fly.vc",
+      "hq": "Berlin, Germany",
+      "category": ["AI", "B2B SaaS", "Productivity", "Supply Chain"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "€1M–€4M",
+      "leads_rounds": true,
+      "thesis": "First-check fund for deeply technical founders across Europe (Berlin/London/Paris/Zurich), running an equal-GP model out of an €80M Fund III. ~45% of investments are AI, with another ~35% in vertical applications and industrial tech. Backs 'day-zero to seed' technical teams building applied AI — a fit for a technically credible AI-agent commerce team.",
+      "relevant_portfolio": [
+        "Lakera — real-time security for generative-AI/agent applications (acquired by Check Point for ~$300M); applied-AI exit credibility",
+        "Evidently AI — ML/LLM monitoring tooling",
+        "GitButler — AI-driven developer workflow automation",
+        "Wayve — autonomous-driving foundation models (embodied applied AI)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Marie Brayer",
+        "title": "Partner",
+        "focus": "Applied AI, technical founders, vertical software",
+        "why_this_partner": "One of Fly's equal GPs (Paris/London), active on applied-AI and vertical-application deals; the firm's technical-founder-first posture fits an engineering-led AI-agent commerce startup.",
+        "linkedin": "https://www.linkedin.com/in/mariebrayer/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Matt Wichrowski (Partner)", "Gabriel Matuschka (Partner)", "Fredrik Bergenlid (Partner)"],
+      "fit_score": 72,
+      "fit_rationale": "Applied-AI-heavy technical seed fund that leads first checks; leans somewhat toward infra/industrial deep tech, so it fits the AI story more than the commerce vertical specifically — low-70s.",
+      "source": "https://fly.vc/ ; https://techcrunch.com/2024/12/06/fly-ventures-sets-its-eyes-on-technical-founders-with-a-fresh-e80m-fund/ ; https://www.vestbee.com/insights/articles/fly-ventures-launches-80-m-fund"
+    },
+    {
+      "firm": "20VC (The 20VC Fund)",
+      "type": "VC",
+      "website": "https://www.20vc.com",
+      "hq": "London, UK",
+      "category": ["AI", "B2B SaaS", "Productivity", "Fintech"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$5M at seed",
+      "leads_rounds": true,
+      "thesis": "Harry Stebbings' firm (of the 20VC podcast) closed a $400M third fund with $125M earmarked for seed and $275M for Series A, backing software, fintech and AI across the US and Europe. Its book is notably weighted toward applied-AI agents and AI-native tools, giving a founder both capital and one of the largest founder-facing distribution platforms in venture.",
+      "relevant_portfolio": [
+        "11x — AI sales agents ('digital workers') that autonomously do GTM work; the closest agent-does-the-job analog in the fund",
+        "Poolside — AI coding models",
+        "Linear — product/engineering workflow software",
+        "Peec AI — AI-native marketing/analytics",
+        "Merge — unified API integrations platform"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Harry Stebbings",
+        "title": "Founder & General Partner",
+        "focus": "Applied AI, agents, seed & Series A software",
+        "why_this_partner": "Firm founder and lead investor; backed 11x (autonomous AI sales agents) and consistently champions the 'AI agents as digital workers' narrative that ReRoute embodies. Unmatched founder-audience reach for a category story.",
+        "linkedin": "https://www.linkedin.com/in/harry-stebbings-9033b451/",
+        "twitter_x": "https://x.com/HarryStebbings"
+      },
+      "other_partners": ["Alexandre Dewez (Partner)", "Paul Bonnet (General Partner)"],
+      "fit_score": 72,
+      "fit_rationale": "Applied-AI/agent conviction (11x) and a real seed allocation with huge distribution. Generalist across software rather than commerce-specific, so low-70s despite the strong agent-worker thesis.",
+      "source": "https://www.vestbee.com/insights/articles/20-vc-closes-400-m-fund ; https://sifted.eu/articles/harry-stebbings-third-fund-400-news ; https://en.wikipedia.org/wiki/20VC"
+    },
+    {
+      "firm": "Cherry Ventures",
+      "type": "VC",
+      "website": "https://www.cherry.vc",
+      "hq": "Berlin, Germany",
+      "category": ["Commerce", "E-Commerce", "Marketplace", "Consumer", "AI", "B2B SaaS"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "€2M–€7M",
+      "leads_rounds": true,
+      "thesis": "Founded in 2013 by operators from Spotify, Zalando and Uber, Cherry is a leading European seed firm investing across software, consumer internet, e-commerce/marketplaces and fintech, with AI as an increasing cross-cutting theme. Its e-commerce and marketplace roots (Zalando lineage) make it receptive to a brand-side commerce-orchestration pitch.",
+      "relevant_portfolio": [
+        "FlixBus (FlixMobility) — marketplace/mobility unicorn; category-defining marketplace bet",
+        "Forto — digital freight-forwarding/logistics unicorn (co-investor)",
+        "Amboss — vertical SaaS for clinicians",
+        "SumUp — commerce/payments (early ecosystem)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Filip Dames",
+        "title": "Founding Partner",
+        "focus": "Consumer, commerce/marketplaces, AI-enabled software",
+        "why_this_partner": "Ex-Zalando operator and firm co-founder with deep e-commerce/marketplace pattern-matching — well positioned to grasp where brands lose margin to resellers and why agent software recaptures it.",
+        "linkedin": "https://www.linkedin.com/in/filipdames/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Christian Meermann (Founding Partner)", "Sophia Bendz (Partner)"],
+      "fit_score": 74,
+      "fit_rationale": "Seed lead with genuine e-commerce/marketplace heritage (Zalando founders) and growing AI focus. Check size skews to the larger seed end; commerce fit is strong even if AI is not the sole thesis.",
+      "source": "https://www.cherry.vc/ ; https://cherry.vc/about ; https://vc-mapping.gilion.com/vc-firms/cherry-ventures"
+    },
+    {
+      "firm": "Emblem",
+      "type": "Micro-VC",
+      "website": "https://www.emblem.vc",
+      "hq": "Paris, France",
+      "category": ["B2B SaaS", "AI", "Commerce", "Fintech", "Productivity"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "€500K–€3M",
+      "leads_rounds": true,
+      "thesis": "French–Nordic (pre)seed fund founded by Bénédicte de Raphélis Soissan and Guillaume Durao, investing out of an ~€80M debut fund with a mandate to lead or co-lead seed rounds. Generalist tech thesis across AI, B2B SaaS, future-of-work, fintech and commerce, backed by an elite operator LP base (Qonto, Spendesk, Pleo, Swile, Zendesk founders).",
+      "relevant_portfolio": [
+        "Volta — B2B e-commerce platform ('Shopify for B2B transactions'); direct commerce-software bet",
+        "Pivot — AI-enabled procurement/spend software (Coupa competitor)",
+        "Altrove — AI + lab automation for new materials",
+        "Pillar — AI-native software"
+      ],
+      "conflicts": [
+        "Volta — B2B commerce platform; adjacent commerce-software company worth flagging"
+      ],
+      "best_partner": {
+        "name": "Bénédicte de Raphélis Soissan",
+        "title": "Founding Partner",
+        "focus": "B2B SaaS, AI, commerce, future of work",
+        "why_this_partner": "Firm co-founder and a lead check-writer; a former founder herself with a book that already includes B2B commerce (Volta) and applied-AI SaaS (Pivot) — receptive to AI-agent commerce.",
+        "linkedin": "https://www.linkedin.com/in/benedictederaphelissoissan/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Guillaume Durao (Founding Partner)"],
+      "fit_score": 72,
+      "fit_rationale": "Seed lead with applied-AI + B2B commerce bets (Volta, Pivot) and a strong operator LP network. Generalist mandate keeps it in the low-70s, but the commerce-software examples are directly on point.",
+      "source": "https://www.emblem.vc/ ; https://techcrunch.com/2025/02/05/european-vc-firm-emblem-raises-85-million-for-its-initial-fund/ ; https://tracxn.com/d/venture-capital/emblem/"
+    },
+    {
+      "firm": "Cavalry Ventures",
+      "type": "Micro-VC",
+      "website": "https://www.cavalry.vc",
+      "hq": "Berlin, Germany",
+      "category": ["B2B SaaS", "AI", "Productivity", "Supply Chain"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "€500K–€4M",
+      "leads_rounds": true,
+      "thesis": "Berlin pre-seed/seed firm (~€260M AUM, EIF-backed) led by founders Claude Ritter, Rouven Dresselhaus and Stefan Walter. Focuses on European enterprise/B2B SaaS and infrastructure — HR, sales, legal, ops software — and typically leads its rounds. Increasingly AI-forward (early in Aleph Alpha), it is a natural lead for applied-AI B2B software.",
+      "relevant_portfolio": [
+        "Aleph Alpha — European generative-AI/LLM company; early conviction in applied AI",
+        "Forto — digital freight-forwarding/logistics unicorn; supply-chain/commerce adjacency",
+        "Usercentrics — consent/compliance SaaS scale-up",
+        "PlanRadar — vertical SaaS for construction/real estate"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Claude Ritter",
+        "title": "Co-Founder & Managing Partner",
+        "focus": "B2B SaaS, AI-native software, marketplaces",
+        "why_this_partner": "Firm co-founder and lead check-writer; a two-time founder (ex-Book a Tiger, ex-eBay via Where2GetIt) with marketplace/commerce operating history — a fit for a brand-side marketplace-orchestration pitch.",
+        "linkedin": "https://www.linkedin.com/in/clauderitter/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Rouven Dresselhaus (Co-Founder & Managing Partner)", "Stefan Walter (Co-Founder & Managing Partner)"],
+      "fit_score": 72,
+      "fit_rationale": "Pre-seed/seed B2B-SaaS lead with early AI conviction (Aleph Alpha) and supply-chain adjacency (Forto). Founder has marketplace operating background, aiding the ReRoute narrative; generalist B2B keeps it low-70s.",
+      "source": "https://www.cavalry.vc ; https://www.openvc.app/fund/Cavalry%20Ventures ; https://www.eu-startups.com/investor/cavalry-ventures/"
+    },
+    {
+      "firm": "Seedcamp",
+      "type": "VC",
+      "website": "https://seedcamp.com",
+      "hq": "London, UK",
+      "category": ["AI", "B2B SaaS", "Fintech", "Productivity"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$300K–$2M first check",
+      "leads_rounds": true,
+      "thesis": "Europe's original first-check fund (since 2007, >$1B AUM). Its new $320M raise ($220M Seedcamp VII core + $100M select) is explicitly aimed at AI-native and software companies at pre-seed/seed. Track record of category-defining, workflow-automation companies (UiPath) plus current AI-agent bets makes it a credible first backer for AI-agent commerce.",
+      "relevant_portfolio": [
+        "UiPath — RPA/automation platform (public); the definitive automation-of-work precedent in their book",
+        "Dust — AI agents for enterprises; current agent conviction",
+        "Synthesia — generative-AI video unicorn",
+        "Revolut / Wise — fintech unicorns (commerce-adjacent payments)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Carlos Espinal",
+        "title": "Managing Partner",
+        "focus": "AI-native software, pre-seed/seed, workflow automation",
+        "why_this_partner": "Long-time managing partner who first-checks AI and automation companies; Seedcamp's UiPath-to-Dust lineage shows a durable belief in software that automates work — ReRoute's core claim.",
+        "linkedin": "https://www.linkedin.com/in/carlosespinal/",
+        "twitter_x": "https://x.com/cee"
+      },
+      "other_partners": ["Reshma Sohoni (Co-Founder & Managing Partner)", "Tom Wilson (Partner)"],
+      "fit_score": 70,
+      "fit_rationale": "Strong AI-native pre-seed/seed first-check fund with a genuine automation heritage (UiPath) and current agent bets (Dust). Generalist European seed scope keeps it around 70.",
+      "source": "https://seedcamp.com/ ; https://www.businesswire.com/news/home/20260622584739/en/ ; https://pitchbook.com/news/articles/seedcamp-eyes-physical-ai-with-320m-raise"
+    },
+    {
+      "firm": "LocalGlobe (Phoenix Court)",
+      "type": "VC",
+      "website": "https://localglobe.vc",
+      "hq": "London, UK",
+      "category": ["AI", "B2B SaaS", "Fintech", "Marketplace", "Generalist"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "£500K–£2M",
+      "leads_rounds": true,
+      "thesis": "The pre-seed/seed engine of the Phoenix Court group (formerly LocalGlobe), one of Europe's most prolific and highest-graduating seed investors (~90% Series A rate vs ~40% European average). Backs founders at the earliest stage across fintech, marketplaces and, increasingly, AI agents — a strong first institutional lead for European rounds.",
+      "relevant_portfolio": [
+        "Trent AI — multi-agent AI security platform (LocalGlobe led the 2026 seed); current agent conviction",
+        "Wise — cross-border payments unicorn (commerce-adjacent)",
+        "TravelPerk — B2B travel marketplace unicorn",
+        "Figma — design platform (early backer)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Remus Brett",
+        "title": "Partner",
+        "focus": "B2B software, marketplaces, applied AI at seed",
+        "why_this_partner": "Leads B2B/software and marketplace investing at LocalGlobe; the firm's move into multi-agent AI (Trent AI) plus its marketplace track record makes him a fitting owner for an AI-agent commerce deal.",
+        "linkedin": "https://www.linkedin.com/in/remusbrett/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Saul Klein (Co-Founder)", "Ziv Reichert (Partner)", "George Henry (Partner)"],
+      "fit_score": 70,
+      "fit_rationale": "Elite early-stage lead with marketplace heritage and fresh AI-agent bets (Trent AI). Broad generalist mandate rather than commerce-specialist, placing it around 70.",
+      "source": "https://localglobe.vc/ ; https://www.phoenixcourt.vc/localglobe ; https://f4.fund/firms/localglobe"
+    },
+    {
+      "firm": "Concept Ventures",
+      "type": "Micro-VC",
+      "website": "https://concept.vc",
+      "hq": "London, UK",
+      "category": ["AI", "B2B SaaS", "Consumer", "Generalist"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "up to $1.5M first check",
+      "leads_rounds": true,
+      "thesis": "The UK's largest dedicated pre-seed fund (~$200M AUM after an $88M Fund II), Concept writes first checks into technical founders across work, play and learning — with a heavy and growing AI concentration. 100% of Fund I companies raised follow-ons; often the first VC conversation a founder has. A strong pure pre-seed lead for an AI-native commerce startup.",
+      "relevant_portfolio": [
+        "ElevenLabs — voice-AI unicorn (Concept backed the pre-seed); flagship applied-AI outcome",
+        "Anam — AI avatar/agent generation",
+        "Treefera — AI data platform for supply-chain/decarbonisation",
+        "VSim — AI physics simulation"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Reece Chowdhry",
+        "title": "Founder & General Partner",
+        "focus": "Pre-seed AI, technical founders",
+        "why_this_partner": "Firm founder and lead check-writer who backed ElevenLabs at pre-seed; Concept's model is to be the first believer in ambitious AI-native founders, exactly where a $2.5M ReRoute seed's earliest checks come from.",
+        "linkedin": "https://www.linkedin.com/in/reecechowdhry/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Kirsten Connell (Partner)", "Oliver Kicks (Principal)"],
+      "fit_score": 68,
+      "fit_rationale": "Strong dedicated pre-seed AI lead with a marquee applied-AI outcome (ElevenLabs). Generalist across work/play/learning rather than commerce-focused, so upper-60s despite excellent AI credentials.",
+      "source": "https://concept.vc/ ; https://tech.eu/2025/09/30/concept-ventures-closes-88m-fund-ii-cementing-position-as-europes-largest-pre-seed-fund/ ; https://sifted.eu/articles/concept-ventures-raises-pre-seed-fund-88m"
+    }
+  ]
+}

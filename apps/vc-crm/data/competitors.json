@@ -1,0 +1,882 @@
+[
+ {
+  "name": "Threecolts",
+  "what": "Amazon/marketplace seller software roll-up & management suite",
+  "backers": [
+   "Crossbeam Venture Partners",
+   "General Global Capital",
+   "Stratos Technologies",
+   "CoVenture",
+   "Cooper Square Ventures"
+  ]
+ },
+ {
+  "name": "Tinuiti",
+  "what": "Performance marketing agency (Amazon + retail media + paid search/social); largest independent of its kind",
+  "backers": [
+   "New Mountain Capital (majority PE, 2020)",
+   "Mountaingate Capital (prior PE, exited)"
+  ]
+ },
+ {
+  "name": "Pattern",
+  "what": "Amazon/marketplace ecommerce accelerator & brand management, incl. Pattern Brands (buys/optimizes brand inventory)",
+  "backers": [
+   "Knox Lane",
+   "University Growth Fund",
+   "Ambridge Capital",
+   "Primary Venture Partners",
+   "RRE Ventures"
+  ]
+ },
+ {
+  "name": "Whitebox",
+  "what": "Ecommerce fulfillment + marketplace management tech/logistics platform (Baltimore); ~$47.6M raised",
+  "backers": [
+   "TDF Ventures",
+   "Noro-Moseley Partners",
+   "Delta-v Capital",
+   "TCP Venture Capital (Propel Baltimore Fund)",
+   "MRE Capital",
+   "Kilkea Capital"
+  ]
+ },
+ {
+  "name": "Ideoclick",
+  "what": "Amazon ecommerce optimization / managed services",
+  "backers": [
+   "GLP (Ignition/Global Landing Partners)"
+  ]
+ },
+ {
+  "name": "Front Row (fka Fortress Brand)",
+  "what": "Ecommerce accelerator / outsourced marketplace + brand management (beauty, health, CPG)",
+  "backers": [
+   "Charlesbank Capital Partners (PE, 2024)",
+   "HighPost Capital",
+   "CD Private Equity",
+   "Trivest Partners (predecessor)"
+  ]
+ },
+ {
+  "name": "Blue Wheel (merged with Retail Bloom)",
+  "what": "Omni-channel digital commerce agency (Amazon/Walmart advertising, retail media, DTC); >$1B revenue under management",
+  "backers": [
+   "Longshore Capital Partners (control PE)"
+  ]
+ },
+ {
+  "name": "Retail Bloom",
+  "what": "Marketplace management / digital commerce agency (Michigan); merged into Blue Wheel",
+  "backers": [
+   "Longshore Capital Partners (control PE)"
+  ]
+ },
+ {
+  "name": "Podean",
+  "what": "Global Amazon / marketplace-focused marketing agency",
+  "backers": [
+   "Mountaingate Capital (majority PE, 2025)"
+  ]
+ },
+ {
+  "name": "The Mars Agency / Mars United Commerce",
+  "what": "Global commerce / shopper-marketing agency",
+  "backers": [
+   "Mountaingate Capital (minority PE 2021, exited)",
+   "Publicis Groupe (acquirer, 2024)"
+  ]
+ },
+ {
+  "name": "Flywheel Digital",
+  "what": "Amazon/retail-media advertising & marketplace optimization; bootstrapped, acquired by Ascential (2018) then Omnicom (2024) \u2014 no VC backers.",
+  "backers": []
+ },
+ {
+  "name": "Power Digital",
+  "what": "Tech-enabled digital/performance marketing agency with commerce practice (San Diego)",
+  "backers": [
+   "Court Square Capital Partners (majority PE, 2022)",
+   "Periscope Equity (prior PE, exited)"
+  ]
+ },
+ {
+  "name": "Wpromote",
+  "what": "Independent digital/performance-marketing agency with commerce",
+  "backers": [
+   "ZMC / Zelnick Media Capital (control PE, 2022)",
+   "Shamrock Capital (minority, exited)"
+  ]
+ },
+ {
+  "name": "Stella Rising",
+  "what": "Digital media & marketing agency (beauty/food/health/retail); fka Women's Marketing Inc.",
+  "backers": [
+   "Stephens Capital Partners (majority PE, 2016)",
+   "Benefit Street Partners",
+   "Shoreline Equity Partners"
+  ]
+ },
+ {
+  "name": "Sellozo",
+  "what": "Amazon PPC automation (acquired by Netrush)",
+  "backers": [
+   "Netrush",
+   "v2 Ventures"
+  ]
+ },
+ {
+  "name": "Buy Box Experts",
+  "what": "Amazon performance-marketing / account-management agency (Lehi, UT)",
+  "backers": [
+   "Spreetail (acquirer, 2022)",
+   "McCarthy Capital (ult. PE via Spreetail)"
+  ]
+ },
+ {
+  "name": "MerchantSpring",
+  "what": "Marketplace analytics / reporting SaaS for agencies & brands (Melbourne)",
+  "backers": [
+   "Investible (minority seed VC)"
+  ]
+ },
+ {
+  "name": "Acadia",
+  "what": "Growth/retail-media + marketplace agency built via acquisitions (rolls up Bobsled Marketing); founder-funded",
+  "backers": [
+   "Sean Belnick (co-founder / sole angel backer)"
+  ]
+ },
+ {
+  "name": "Bobsled Marketing",
+  "what": "Amazon/Walmart/Instacart/Target marketplace agency (founded by Kiri Masters); now part of Acadia",
+  "backers": [
+   "Acquired by Acadia (2022); no VC/angel"
+  ]
+ },
+ {
+  "name": "Orca Pacific",
+  "what": "Seattle full-service Amazon agency; now 'Orca Pacific, a Monks company'",
+  "backers": [
+   "S4 Capital / Media.Monks (acquirer, 2020, public co)"
+  ]
+ },
+ {
+  "name": "Common Thread Collective",
+  "what": "Ecommerce growth/performance agency for DTC brands",
+  "backers": [
+   "The Acacia Group (PE, 2025, structure undisclosed)"
+  ]
+ },
+ {
+  "name": "Media.Monks (commerce)",
+  "what": "Digital marketing/commerce arm of S4 Capital plc",
+  "backers": [
+   "S4 Capital plc (public, LSE: SFOR)"
+  ]
+ },
+ {
+  "name": "Advantage Unified Commerce",
+  "what": "Commerce-marketing agency (billed as Amazon's largest full-service partner); division of Advantage Solutions",
+  "backers": [
+   "Advantage Solutions Inc. (public, NASDAQ: ADV; ex-Leonard Green / Centerview PE)"
+  ]
+ },
+ {
+  "name": "MuteSix",
+  "what": "Performance/DTC marketing agency (paid social + creative)",
+  "backers": [
+   "Dentsu (acquirer, 2019)"
+  ]
+ },
+ {
+  "name": "Belardi Wong",
+  "what": "Full-service direct/DTC marketing and CRM agency (300+ DTC brands)",
+  "backers": [
+   "Conduit (acquirer, 2023)"
+  ]
+ },
+ {
+  "name": "Kaspien (fka etailz)",
+  "what": "Amazon/Walmart/eBay marketplace management software+services; ceased operations May 2024",
+  "backers": [
+   "Trans World Entertainment (public parent)",
+   "Encina Business Credit (debt)"
+  ]
+ },
+ {
+  "name": "Momentum Commerce",
+  "what": "Data-driven Amazon/retail-media agency + Velocity marketplace-intelligence platform",
+  "backers": [
+   "PMG (strategic acquirer, 2025); no VC/PE equity found"
+  ]
+ },
+ {
+  "name": "eShopportunity",
+  "what": "Full-service Amazon agency for consumer brands; rolled into Advantage Unified Commerce",
+  "backers": [
+   "Advantage Solutions (acquirer, 2021); bootstrapped pre-sale"
+  ]
+ },
+ {
+  "name": "ChannelKey",
+  "what": "Full-service Amazon/omnichannel marketplace management agency (Las Vegas)",
+  "backers": []
+ },
+ {
+  "name": "Sunken Stone",
+  "what": "Turn-key Amazon brand-management agency using custom software (San Diego); ran a Wefunder crowdfund",
+  "backers": [
+   "Wefunder crowd (no institutional VC)"
+  ]
+ },
+ {
+  "name": "Nuanced Media",
+  "what": "Ecommerce & Amazon marketing services agency (Tucson, AZ)",
+  "backers": []
+ },
+ {
+  "name": "Envision Horizons",
+  "what": "Full-service Amazon/multichannel marketplace growth agency (NYC); bootstrapped",
+  "backers": []
+ },
+ {
+  "name": "VaynerCommerce / VaynerMedia",
+  "what": "Commerce practice within VaynerX (Gary Vaynerchuk); privately held, bootstrapped",
+  "backers": []
+ },
+ {
+  "name": "Trivium Group",
+  "what": "Full-service Amazon advertising/marketing agency (~80 staff); bootstrapped",
+  "backers": []
+ },
+ {
+  "name": "Canopy Management",
+  "what": "Full-service Amazon growth agency (~$3.2B+ managed revenue, 1,000+ brands); bootstrapped",
+  "backers": []
+ },
+ {
+  "name": "AMZ Advisers",
+  "what": "Full-service Amazon/ecommerce agency & Amazon Ads Advanced Partner; bootstrapped",
+  "backers": []
+ },
+ {
+  "name": "My Amazon Guy",
+  "what": "Amazon marketplace management agency (Steven Pope, ~$20M rev, 500+ clients); bootstrapped",
+  "backers": []
+ },
+ {
+  "name": "Thrasio",
+  "what": "Adjacent \u2014 largest Amazon FBA aggregator; buys and operates 3P Amazon brands at scale (raised ~$3.4B).",
+  "backers": [
+   "Advent International",
+   "Silver Lake",
+   "Upper90",
+   "Oaktree Capital Management",
+   "PEAK6 Investments",
+   "Corner Capital",
+   "RiverPark Ventures",
+   "Western Technology Investment",
+   "Jason Finger",
+   "Craig Kallman"
+  ]
+ },
+ {
+  "name": "Perch",
+  "what": "Adjacent \u2014 Boston-based Amazon aggregator; raised $775M Series A led by SoftBank Vision Fund 2.",
+  "backers": [
+   "SoftBank Vision Fund 2",
+   "Spark Capital",
+   "Victory Park Capital",
+   "Tectonic Ventures",
+   "Boston Seed Capital"
+  ]
+ },
+ {
+  "name": "Heyday",
+  "what": "Adjacent \u2014 San Francisco Amazon/marketplace aggregator; raised ~$800M incl. $555M Series C.",
+  "backers": [
+   "General Catalyst",
+   "Khosla Ventures",
+   "Arbor Ventures",
+   "The Raine Group",
+   "Premji Invest",
+   "Victory Park Capital"
+  ]
+ },
+ {
+  "name": "SellerX",
+  "what": "Adjacent \u2014 Berlin Amazon FBA aggregator; raised ~$900M, reached unicorn status.",
+  "backers": [
+   "L Catterton",
+   "Sofina",
+   "Cherry Ventures",
+   "Felix Capital",
+   "83North",
+   "BlackRock",
+   "Partech",
+   "Victory Park Capital",
+   "Abu Dhabi Investment Authority"
+  ]
+ },
+ {
+  "name": "Berlin Brands Group",
+  "what": "Adjacent \u2014 German e-commerce roll-up (Klarstein, Auna, Blumfeldt) selling on Amazon; $700M led by Bain Capital (PE, not the venture arm).",
+  "backers": [
+   "Bain Capital",
+   "Ardian"
+  ]
+ },
+ {
+  "name": "Razor Group",
+  "what": "Adjacent \u2014 Berlin Amazon FBA aggregator; raised ~$1B, merged with Perch at $1.7B valuation.",
+  "backers": [
+   "468 Capital",
+   "Presight Capital",
+   "Global Founders Capital",
+   "Redalpine Venture Partners",
+   "FJ Labs",
+   "L Catterton",
+   "BlackRock",
+   "Victory Park Capital",
+   "Fortress Investment Group",
+   "General Catalyst",
+   "Claret Capital Partners"
+  ]
+ },
+ {
+  "name": "Branded Group",
+  "what": "Adjacent \u2014 Amazon/marketplace roll-up buying and scaling top FBA brands.",
+  "backers": [
+   "Target Global",
+   "Declaration Partners",
+   "Tiger Global",
+   "Kreos Capital",
+   "Lurra Capital",
+   "Regah Ventures",
+   "Kima Ventures",
+   "Vine Ventures"
+  ]
+ },
+ {
+  "name": "Unybrands",
+  "what": "Adjacent \u2014 Amazon FBA / e-commerce aggregator; raised ~$325M. Note: AlleyCorp/a16z/Plug & Play surfaced in unreliable aggregations but are NOT in the authoritative seed PR or Crunchbase \u2014 excluded to avoid a false positive.",
+  "backers": [
+   "Nordstar",
+   "DIA Management",
+   "Day One Ventures",
+   "Nathan Blecharczyk",
+   "166 2nd Financial Services",
+   "Benvolio Group",
+   "Brian McGrath",
+   "Affinity Partners",
+   "Crayhill Capital Management"
+  ]
+ },
+ {
+  "name": "Elevate Brands",
+  "what": "Adjacent \u2014 Austin Amazon aggregator; raised $250M+ debt/equity, later acquired by SellerX.",
+  "backers": [
+   "Soroban Capital",
+   "Upper90",
+   "Oaktree Capital Management",
+   "BlackRock",
+   "Hersch Klaff"
+  ]
+ },
+ {
+  "name": "Boosted Commerce",
+  "what": "Adjacent \u2014 Beverly Hills Amazon/Shopify aggregator; $87M in 2020.",
+  "backers": [
+   "Torch Capital",
+   "Crosscut Ventures",
+   "Spencer Rascoff",
+   "Elie Seidman",
+   "Tucker Kain",
+   "Marc Mezvinsky"
+  ]
+ },
+ {
+  "name": "Acquco",
+  "what": "Adjacent \u2014 NYC ex-Amazonian-founded aggregator scaling FBA businesses; $160M Series A (2021).",
+  "backers": [
+   "CoVenture",
+   "Crossbeam Venture Partners",
+   "Singh Capital Partners",
+   "Upper90",
+   "Aman Bhutani"
+  ]
+ },
+ {
+  "name": "Olsam Group",
+  "what": "Adjacent \u2014 London Amazon FBA/D2C aggregator; ~$165M Series A (2021); later hit by winding-up petition.",
+  "backers": [
+   "Apeiron Investment Group",
+   "Elevat3 Capital",
+   "North Wall Capital"
+  ]
+ },
+ {
+  "name": "Factory14",
+  "what": "Adjacent \u2014 Luxembourg Amazon marketplace roll-up; $200M (equity + debt) in 2021.",
+  "backers": [
+   "DMG Ventures",
+   "DN Capital",
+   "Victory Park Capital"
+  ]
+ },
+ {
+  "name": "CommerceIQ",
+  "what": "Ecommerce management, retail-media & digital-shelf platform for brands on Amazon/Walmart/Instacart",
+  "backers": [
+   "Insight Partners",
+   "Madrona Venture Group",
+   "Shasta Ventures",
+   "Trinity Ventures",
+   "SoftBank Vision Fund 2"
+  ]
+ },
+ {
+  "name": "Pacvue",
+  "what": "Retail-media & commerce advertising management",
+  "backers": [
+   "Assembly / Advent International (owner)"
+  ]
+ },
+ {
+  "name": "Perpetua",
+  "what": "Amazon/marketplace advertising optimization & retail-media automation (acquired by Ascential)",
+  "backers": [
+   "8VC",
+   "Company Ventures",
+   "Nyca Partners",
+   "Allen & Company",
+   "Cherubic Ventures",
+   "Conversion Capital"
+  ]
+ },
+ {
+  "name": "Skai",
+  "what": "Commerce / retail-media marketing platform (formerly Kenshoo) for paid search, retail media and advertising.",
+  "backers": [
+   "Sequoia Capital",
+   "Bain Capital Ventures",
+   "Arts Alliance",
+   "Tenaya Capital",
+   "Pitango",
+   "Qumra Capital"
+  ]
+ },
+ {
+  "name": "Stackline",
+  "what": "Retail intelligence & marketing for Amazon/marketplace brands",
+  "backers": [
+   "Goldman Sachs Growth Equity",
+   "TA Associates"
+  ]
+ },
+ {
+  "name": "Salsify",
+  "what": "Product experience management (PXM) / PIM / digital-shelf platform",
+  "backers": [
+   "Matrix (Matrix Partners US)",
+   "Underscore VC",
+   "Venrock",
+   "North Bridge Venture Partners",
+   "Greenspring Associates",
+   "TPG",
+   "Permira"
+  ]
+ },
+ {
+  "name": "Feedonomics",
+  "what": "Product feed/data-feed management (acquired by BigCommerce)",
+  "backers": [
+   "Bootstrapped \u2014 no VC prior to acquisition"
+  ]
+ },
+ {
+  "name": "ChannelEngine",
+  "what": "Dutch marketplace-management / integration SaaS connecting brands to Amazon, Walmart, etc.",
+  "backers": [
+   "Atomico",
+   "General Catalyst",
+   "INKEF Capital",
+   "Airbridge Equity Partners",
+   "Stephan Schambach"
+  ]
+ },
+ {
+  "name": "Cart.com",
+  "what": "Unified commerce / marketplace-ops + fulfillment platform for consumer brands.",
+  "backers": [
+   "Mercury Fund",
+   "Moonshots Capital",
+   "Arsenal Growth Equity",
+   "Oak HC/FT",
+   "PayPal Ventures",
+   "Clearco",
+   "B. Riley Venture Capital",
+   "Snowflake Ventures",
+   "Prosperity7 Ventures",
+   "BlackRock",
+   "Neuberger Berman"
+  ]
+ },
+ {
+  "name": "Nogin",
+  "what": "Commerce-as-a-Service platform for D2C brands; went public via SPAC 2022, later acquired 2024.",
+  "backers": [
+   "Software Acquisition Group III (SPAC)",
+   "Tenor Capital",
+   "UBS Group",
+   "Horizon Technology Finance"
+  ]
+ },
+ {
+  "name": "Rithum",
+  "what": "Marketplace/channel-management giant formed from CommerceHub + ChannelAdvisor + Dsco.",
+  "backers": [
+   "Insight Partners",
+   "GTCR",
+   "Sycamore Partners",
+   "Goldman Sachs Asset Management",
+   "Sixth Street (debt)",
+   "Golub Capital (debt)"
+  ]
+ },
+ {
+  "name": "Productsup",
+  "what": "Product content / feed & marketplace syndication platform (P2C).",
+  "backers": [
+   "Bregal Milestone",
+   "Nordwind Capital"
+  ]
+ },
+ {
+  "name": "Channable",
+  "what": "Dutch product-feed management & marketplace/PPC automation platform for online retailers.",
+  "backers": [
+   "Partech",
+   "Peak (Peak Capital)"
+  ]
+ },
+ {
+  "name": "Spreetail",
+  "what": "E-commerce accelerator providing logistics and marketplace channel management for manufacturers.",
+  "backers": [
+   "M-One Capital",
+   "McCarthy Capital"
+  ]
+ },
+ {
+  "name": "B-Stock",
+  "what": "B2B liquidation / resale marketplace platform for returned & excess retail inventory.",
+  "backers": [
+   "Spectrum Equity",
+   "True Ventures",
+   "Susquehanna Growth Equity"
+  ]
+ },
+ {
+  "name": "Spangle AI",
+  "what": "2025-26 agentic-commerce startup (ex-Amazon execs) using AI agents to auto-generate storefronts and manage commerce.",
+  "backers": [
+   "Madrona Venture Group",
+   "NewRoad Capital Partners",
+   "DNX Ventures",
+   "Streamlined Ventures"
+  ]
+ },
+ {
+  "name": "Zentail",
+  "what": "Multichannel e-commerce listing, inventory and order management SaaS for Amazon/Walmart sellers.",
+  "backers": [
+   "Initialized Capital",
+   "Y Combinator",
+   "FundersClub",
+   "Scott Banister",
+   "Hadi Partovi",
+   "Ali Partovi"
+  ]
+ },
+ {
+  "name": "Sellbrite",
+  "what": "Multichannel listing & inventory management for online sellers; acquired by GoDaddy (2019).",
+  "backers": [
+   "Idealab",
+   "Clearstone Venture Partners",
+   "BoomStartup",
+   "Lighter Capital",
+   "Quixotic Ventures"
+  ]
+ },
+ {
+  "name": "Linnworks",
+  "what": "Order, inventory and channel-management platform for multichannel retailers on Amazon/eBay/Walmart.",
+  "backers": [
+   "Marlin Equity Partners"
+  ]
+ },
+ {
+  "name": "Teikametrics",
+  "what": "AI Amazon/Walmart/TikTok advertising & marketplace optimization for sellers",
+  "backers": [
+   "Jump Capital",
+   "Intel Capital",
+   "Granite Point Capital",
+   "GoDaddy",
+   "Centana Growth Partners",
+   "Lydia Jett (angel)"
+  ]
+ },
+ {
+  "name": "Trellis",
+  "what": "Amazon/Walmart advertising & merchandising automation",
+  "backers": [
+   "Sentiero Ventures",
+   "Sand Hill North"
+  ]
+ },
+ {
+  "name": "Skai (formerly Kenshoo)",
+  "what": "Retail-media & marketplace/digital advertising optimization",
+  "backers": [
+   "Bain Capital Ventures",
+   "Sequoia Capital",
+   "Arts Alliance",
+   "Tenaya Capital",
+   "Qumra Capital"
+  ]
+ },
+ {
+  "name": "8fig",
+  "what": "Ecommerce seller growth-funding & supply-chain/cash-flow planning",
+  "backers": [
+   "Battery Ventures",
+   "LocalGlobe (Phoenix Court)",
+   "Koch Disruptive Technologies",
+   "Hetz Ventures"
+  ]
+ },
+ {
+  "name": "ChannelAdvisor / Rithum",
+  "what": "Multichannel ecommerce / marketplace management & seller software",
+  "backers": [
+   "New Enterprise Associates (NEA)",
+   "Access Venture Partners",
+   "Advanced Technology Ventures",
+   "Kodiak Venture Partners",
+   "eBay"
+  ]
+ },
+ {
+  "name": "Particl",
+  "what": "Retail/competitive pricing & digital-shelf market-research analytics for ecommerce brands",
+  "backers": [
+   "GTMfund",
+   "Peterson Ventures",
+   "Tandem Capital",
+   "Album VC",
+   "Pari Passu Venture Partners",
+   "University Growth Fund"
+  ]
+ },
+ {
+  "name": "Ampd",
+  "what": "Amazon/commerce advertising & retail-media attribution platform",
+  "backers": [
+   "Founders' Co-op",
+   "Pioneer Square Labs (PSL Ventures)",
+   "Techstars",
+   "Broadway Angels",
+   "Elementum Ventures",
+   "Geekdom Fund"
+  ]
+ },
+ {
+  "name": "Wiser Solutions",
+  "what": "Retail pricing intelligence & MAP monitoring",
+  "backers": [
+   "Plug and Play Tech Center",
+   "InterWest Partners",
+   "NXT Ventures",
+   "Bridges Israel",
+   "Elevator Fund"
+  ]
+ },
+ {
+  "name": "TrackStreet",
+  "what": "MAP/UPP price-policy monitoring & automated brand-protection enforcement",
+  "backers": [
+   "SaaS Ventures",
+   "Okapi Capital",
+   "Stage Venture Partners",
+   "The Cove Fund",
+   "Early Light Ventures"
+  ]
+ },
+ {
+  "name": "Profitero",
+  "what": "Ecommerce / digital-shelf analytics (acquired by Publicis)",
+  "backers": [
+   "Seedcamp",
+   "Polaris Partners",
+   "Scaleworks",
+   "Delta Partners",
+   "Enterprise Ireland"
+  ]
+ },
+ {
+  "name": "Red Points",
+  "what": "Online brand protection, anti-counterfeiting & marketplace takedowns",
+  "backers": [
+   "Northzone",
+   "Mangrove Capital Partners",
+   "Eight Roads Ventures",
+   "Summit Partners",
+   "Sabadell Venture Capital"
+  ]
+ },
+ {
+  "name": "Bloomreach",
+  "what": "Commerce search/personalization & product discovery (digital-shelf adjacent)",
+  "backers": [
+   "Bain Capital Ventures",
+   "Lightspeed Venture Partners",
+   "New Enterprise Associates (NEA)",
+   "Sixth Street Growth",
+   "Goldman Sachs Asset Management"
+  ]
+ },
+ {
+  "name": "Podqi",
+  "what": "AI IP/brand-protection & counterfeit-removal platform",
+  "backers": [
+   "General Catalyst",
+   "Afore Capital",
+   "Soma Capital"
+  ]
+ },
+ {
+  "name": "MarqVision",
+  "what": "AI counterfeit detection & brand-protection takedowns across 1,500+ marketplaces",
+  "backers": [
+   "Y Combinator",
+   "SoftBank Ventures Asia",
+   "DST Global",
+   "Atinum Investment",
+   "Bass Investment"
+  ]
+ },
+ {
+  "name": "Jungle Scout",
+  "what": "Amazon seller software / product research",
+  "backers": [
+   "Summit Partners"
+  ]
+ },
+ {
+  "name": "Helium 10 (Assembly / Pacvue)",
+  "what": "Amazon seller software suite",
+  "backers": [
+   "Providence Strategic Growth (PSG)",
+   "Advent International"
+  ]
+ },
+ {
+  "name": "Carbon6",
+  "what": "Amazon seller software suite (acquired by SPS Commerce)",
+  "backers": [
+   "White Star Capital",
+   "Kale Investment Fund",
+   "Benevolent Capital",
+   "MidCap Financial"
+  ]
+ },
+ {
+  "name": "Intentwise",
+  "what": "Amazon advertising analytics",
+  "backers": [
+   "Bootstrapped \u2014 no institutional investors"
+  ]
+ },
+ {
+  "name": "Sellerise",
+  "what": "Amazon seller operations suite",
+  "backers": [
+   "Bootstrapped \u2014 no disclosed funding"
+  ]
+ },
+ {
+  "name": "DataWeave",
+  "what": "Competitive pricing & digital-shelf analytics",
+  "backers": [
+   "WaterBridge Ventures",
+   "Brand Capital",
+   "Recruit Strategic Partners",
+   "FreakOut Holdings"
+  ]
+ },
+ {
+  "name": "Corsearch",
+  "what": "Trademark, domain & brand protection / anti-counterfeiting",
+  "backers": [
+   "Astorg (PE)",
+   "Cobepa",
+   "Audax Private Equity (prior)"
+  ]
+ },
+ {
+  "name": "INCOPRO",
+  "what": "Online brand & IP protection platform (now part of Corsearch)",
+  "backers": [
+   "Highland Europe"
+  ]
+ },
+ {
+  "name": "GreyScout",
+  "what": "Grey-market seller & IP-infringement detection/enforcement",
+  "backers": [
+   "Act Venture Capital",
+   "Furthr VC",
+   "Enterprise Ireland"
+  ]
+ },
+ {
+  "name": "Vorys eControl",
+  "what": "Brand protection / MAP enforcement legal-tech & takedowns",
+  "backers": [
+   "Law-firm owned (Vorys) \u2014 no VC/PE"
+  ]
+ },
+ {
+  "name": "Market Defense",
+  "what": "Amazon brand protection & marketplace management agency",
+  "backers": [
+   "Bootstrapped agency \u2014 no disclosed funding"
+  ]
+ },
+ {
+  "name": "Riverbend Consulting",
+  "what": "Amazon/Walmart seller account reinstatement & appeals",
+  "backers": [
+   "Owner-operated (sold to individual) \u2014 no VC/PE"
+  ]
+ },
+ {
+  "name": "Flywheel Digital / Ascential",
+  "what": "Retail-media / digital-commerce advertising & analytics",
+  "backers": [
+   "Omnicom Group (owner)",
+   "Ascential plc (former parent)"
+  ]
+ },
+ {
+  "name": "Blue Wheel",
+  "what": "Omni-channel Amazon/marketplace management agency",
+  "backers": [
+   "Longshore Capital Partners"
+  ]
+ }
+]

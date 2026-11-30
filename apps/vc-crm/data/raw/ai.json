@@ -1,0 +1,525 @@
+[
+  {
+    "firm": "Conviction",
+    "type": "VC",
+    "website": "https://www.conviction.com/",
+    "hq": "San Francisco, CA",
+    "category": ["AI", "B2B SaaS"],
+    "stages": ["Seed"],
+    "check_size": "$1M-$10M (Seed & Series A; ~$230M+ across three funds)",
+    "leads_rounds": true,
+    "thesis": "AI-only early-stage fund built on the belief that 'Software 3.0' — AI applications and agents — will rebuild every category of software and services. Backs applied-AI companies where agents do real work for a business (Sierra, Harvey, Cognition).",
+    "relevant_portfolio": [
+      "Sierra — conversational AI agents doing customer-facing business work; closest analog to ReRoute's 'agents working for the brand' thesis",
+      "Harvey — vertical applied-AI agent for a specific professional workflow (legal), validates the vertical-agent model",
+      "Cognition — autonomous agent executing end-to-end workflows"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Sarah Guo",
+      "title": "Founder & General Partner",
+      "focus": "Applied AI, AI agents, Software 3.0, enterprise applications",
+      "why_this_partner": "Founded the firm on the exact thesis ReRoute pitches — AI agents doing real work for a business rather than infra/models. She personally leads applied-agent deals (Sierra, Harvey) and makes fast, high-conviction seed bets.",
+      "linkedin": "https://www.linkedin.com/in/sarahxguo/",
+      "twitter_x": "https://x.com/saranormous"
+    },
+    "other_partners": [
+      {"name": "Mike Vernal", "title": "General Partner", "focus": "Ex-Sequoia/Meta; consumer + enterprise product, applied AI"},
+      {"name": "Pranav Reddy", "title": "Investor", "focus": "AI applications and infrastructure"}
+    ],
+    "fit_score": 86,
+    "fit_rationale": "Pure applied-AI/agents thesis that matches ReRoute's 'Autopilot / agents for the brand' framing almost word-for-word. Leads seed rounds and writes checks that fit a $2.5M raise. Slight mismatch: they lean toward frontier/technical-founder AI, and commerce is not a stated vertical — ReRoute must sell the agent story, not the marketplace-ops story.",
+    "source": "https://www.conviction.com/ ; https://www.forbes.com/sites/rashishrivastava/2026/05/27/sarah-guo-bet-everything-on-ai-pre-chatgpt-now-shes-one-of-the-worlds-top-investors/"
+  },
+  {
+    "firm": "Basis Set Ventures",
+    "type": "VC",
+    "website": "https://www.basisset.com/",
+    "hq": "Menlo Park, CA",
+    "category": ["AI", "Productivity", "B2B SaaS"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$1M-$5M initial (Fund IV $250M, 50% reserves)",
+    "leads_rounds": true,
+    "thesis": "Backs technical founders building AI that automates real work — infrastructure, collaboration, automation, and autonomy. Explicitly a bet on AI transforming how businesses operate and removing manual labor from workflows.",
+    "relevant_portfolio": [
+      "Cognition IP (legal AI) — applied vertical AI automating a professional workflow",
+      "Drata — compliance automation; shows appetite for software that continuously monitors and enforces rules (parallels ReRoute's Monitor/Auto-enforce)",
+      "WorkOS — B2B infrastructure sold into operators"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Lan Xuezhao",
+      "title": "Founder & Managing Partner",
+      "focus": "AI automation of work, autonomous systems, enterprise automation",
+      "why_this_partner": "Built the firm's entire thesis around AI that automates work and 'autonomy' — ReRoute's auto-enforce agent is a direct fit. Data-scientist background means she evaluates the offer_snapshot data moat seriously.",
+      "linkedin": "https://www.linkedin.com/in/xuezhao/",
+      "twitter_x": "https://x.com/xuezhao_lan"
+    },
+    "other_partners": [
+      {"name": "Chang Xu", "title": "Partner", "focus": "AI and automation, enterprise SaaS"},
+      {"name": "Rachel Wong", "title": "Partner", "focus": "AI applications and infrastructure"}
+    ],
+    "fit_score": 82,
+    "fit_rationale": "Automation-of-work thesis maps cleanly onto ReRoute's Monitor/Recommend/Auto-enforce loop. Leads pre-seed/seed at check sizes that fit. Weaker on commerce-specific portfolio, and they favor deeply technical founders — the data moat is the wedge to lead with.",
+    "source": "https://www.basisset.com/ ; https://f4.fund/firms/basis-set-ventures"
+  },
+  {
+    "firm": "Zetta Venture Partners",
+    "type": "VC",
+    "website": "https://www.zettavp.com/",
+    "hq": "San Francisco, CA (also NYC)",
+    "category": ["AI", "B2B SaaS"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$1M-$5M initial; leads/co-leads the majority of its rounds",
+    "leads_rounds": true,
+    "thesis": "The first VC exclusively focused on AI-native B2B startups. Leads pre-seed/seed in AI applications, dev tools, and data infra — with strong conviction that proprietary data is the durable moat for AI applications.",
+    "relevant_portfolio": [
+      "AI-native application-layer B2B companies across verticals — Zetta's core sweet spot is exactly ReRoute's shape (AI app + proprietary data + B2B)",
+      "Data-moat AI companies — directly rewards ReRoute's offer_snapshot data asset"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Jocelyn Goldfein",
+      "title": "General Partner",
+      "focus": "AI-native B2B applications, product, enterprise go-to-market",
+      "why_this_partner": "Ex-Facebook/VMware product operator who backs application-layer AI-native B2B — ReRoute's category. Values the proprietary-data thesis Zetta is built on, which is ReRoute's central defensibility claim.",
+      "linkedin": "https://www.linkedin.com/in/jgoldfein/",
+      "twitter_x": "https://x.com/jgoldfein"
+    },
+    "other_partners": [
+      {"name": "Apoorva Pandhi", "title": "Managing Director", "focus": "AI applications, data & AI community, application layer"},
+      {"name": "Mark Gorenberg", "title": "Managing Director", "focus": "AI-first enterprise, founding partner"}
+    ],
+    "fit_score": 85,
+    "fit_rationale": "AI-native B2B is Zetta's entire mandate and they LEAD seed rounds at a $2.5M-compatible size — a rare combination. Data-as-moat framing is tailor-made for the offer_snapshot pitch. Only knock: they want the company to be genuinely 'AI-native,' so ReRoute must frame the agent as the product, not a feature.",
+    "source": "https://www.zettavp.com/ ; https://f4.fund/firms/zetta-venture-partners"
+  },
+  {
+    "firm": "Costanoa Ventures",
+    "type": "VC",
+    "website": "https://costanoa.vc/",
+    "hq": "Palo Alto, CA",
+    "category": ["AI", "B2B SaaS", "Fintech"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "Seed / Series A; Fund V $275M closed Sept 2024",
+    "leads_rounds": true,
+    "thesis": "Applied AI and AI infrastructure for B2B, plus B2B fintech. Explicitly focused on vertical/applied AI that changes how a specific business function operates, backing seed and Series A operators.",
+    "relevant_portfolio": [
+      "Applied-AI B2B companies (vertical AI practice led by Cowgill) — ReRoute's exact category",
+      "AppOmni / Cyberhaven — data-monitoring and enforcement software; parallels ReRoute's Monitor/enforce posture"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "John Cowgill",
+      "title": "General Partner",
+      "focus": "Applied AI, AI infrastructure, vertical AI, B2B",
+      "why_this_partner": "Runs Costanoa's applied/vertical-AI practice and has publicly articulated a thesis on vertical AI opportunities — ReRoute (applied AI for a specific commerce workflow) is squarely in his lane. Invests at seed and can lead.",
+      "linkedin": "https://www.linkedin.com/in/jcowgill/",
+      "twitter_x": "https://x.com/johncowgill"
+    },
+    "other_partners": [
+      {"name": "Greg Sands", "title": "Founder & Managing Partner", "focus": "B2B SaaS, data-driven applications, applied AI"},
+      {"name": "Amy Cheetham", "title": "Partner", "focus": "B2B fintech, applied AI applications"}
+    ],
+    "fit_score": 84,
+    "fit_rationale": "Costanoa explicitly hunts vertical/applied AI for B2B at seed and leads rounds — a precise match for ReRoute. Cowgill's public vertical-AI thesis gives a clear sponsor. Commerce isn't a named vertical, but the applied-AI-workflow framing carries the fit.",
+    "source": "https://costanoa.vc/team/investors/john-cowgill/ ; https://news.crunchbase.com/venture/vertical-ai-investment-costanoa-sands-cowgill/"
+  },
+  {
+    "firm": "Craft Ventures",
+    "type": "VC",
+    "website": "https://www.craftventures.com/",
+    "hq": "San Francisco, CA",
+    "category": ["B2B SaaS", "AI", "Marketplace", "Commerce"],
+    "stages": ["Seed"],
+    "check_size": "Dedicated Seed funds (Seed VC II active 2026); $3.5B+ AUM",
+    "leads_rounds": true,
+    "thesis": "B2B software and marketplaces with generative-AI capabilities, prioritizing AI that drives real business outcomes (revenue, cost) over research. SaaS-metrics-driven investors who understand marketplace dynamics deeply.",
+    "relevant_portfolio": [
+      "Marketplace and commerce-adjacent B2B companies — partners' operating DNA is StubHub/PayPal, so they grasp Buy Box / seller-count mechanics fast",
+      "Applied-AI B2B tools tied to revenue outcomes — ReRoute's '$380K/mo recovered margin' is exactly the outcome framing they reward"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Jeff Fluhr",
+      "title": "General Partner",
+      "focus": "B2B SaaS, marketplaces, applied AI with real business outcomes",
+      "why_this_partner": "Founder/ex-CEO of StubHub — he understands marketplace economics and third-party-seller dynamics viscerally, which is ReRoute's entire problem space. He explicitly backs AI that produces measurable business outcomes.",
+      "linkedin": "https://www.linkedin.com/in/jefffluhr/",
+      "twitter_x": "https://x.com/jefffluhr"
+    },
+    "other_partners": [
+      {"name": "Bryan Rosenblatt", "title": "Partner", "focus": "Commerce, consumer & B2B apps, applied AI"},
+      {"name": "David Sacks", "title": "Co-Founder & General Partner", "focus": "B2B SaaS, enterprise, founder (Yammer/PayPal)"}
+    ],
+    "fit_score": 83,
+    "fit_rationale": "Rare combination of marketplace operating expertise (StubHub) and an applied-AI-for-outcomes thesis — Fluhr will grasp the reseller/Buy Box problem instantly. Runs dedicated seed funds. Slight risk: Craft is large and metrics-strict, so ReRoute's traction narrative must be tight.",
+    "source": "https://www.craftventures.com/team/jeff-fluhr ; https://f4.fund/firms/craft-ventures"
+  },
+  {
+    "firm": "Felicis",
+    "type": "VC",
+    "website": "https://www.felicis.com/",
+    "hq": "Menlo Park, CA",
+    "category": ["AI", "Marketplace", "B2B SaaS", "Consumer"],
+    "stages": ["Seed"],
+    "check_size": "Seed–Series A; Fund X $900M (>60% of recent funds is seed)",
+    "leads_rounds": true,
+    "thesis": "Multi-stage fund that now deploys ~3 of every 4 dollars into AI. Backs category-defining companies from inception, with a dedicated interest in marketplaces and applied AI applications.",
+    "relevant_portfolio": [
+      "n8n — workflow automation; adjacent to ReRoute's automate-the-ops thesis",
+      "Marketplace investments (Astasia Myers' focus area) — she understands 3P-seller/marketplace mechanics",
+      "Broad applied-AI application portfolio funded from seed"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Astasia Myers",
+      "title": "General Partner",
+      "focus": "Marketplaces, AI, data/dev tools, inception–Series A",
+      "why_this_partner": "One of the few tier-1 GPs who explicitly covers BOTH marketplaces AND applied AI — the precise intersection ReRoute occupies. Invests from inception and can lead a seed.",
+      "linkedin": "https://www.linkedin.com/in/astasiamyers/",
+      "twitter_x": "https://x.com/AstasiaMyers"
+    },
+    "other_partners": [
+      {"name": "Aydin Senkut", "title": "Founder & Managing Partner", "focus": "AI, infrastructure, category-defining companies"},
+      {"name": "Viviana Faga", "title": "General Partner", "focus": "Enterprise SaaS, go-to-market"}
+    ],
+    "fit_score": 82,
+    "fit_rationale": "Astasia Myers sitting at the marketplace + applied-AI intersection is an unusually precise partner match, and Felicis leads seeds. Firm is large and can be selective, but the AI-heavy mandate and a marketplace-fluent GP make this a strong target.",
+    "source": "https://www.felicis.com/focus-areas/artificial-intelligence ; https://news.crunchbase.com/venture/ai-seed-funding-felicis-haskaraman/"
+  },
+  {
+    "firm": "Wing Venture Capital",
+    "type": "VC",
+    "website": "https://www.wing.vc/",
+    "hq": "Menlo Park, CA",
+    "category": ["AI", "B2B SaaS", "Productivity"],
+    "stages": ["Seed"],
+    "check_size": "Seed, often pre-product/pre-revenue",
+    "leads_rounds": true,
+    "thesis": "Backs early-stage B2B companies building the 'Modern Enterprise' powered by AI. Explicit focus on agentic applications and 'digital workers' at defensible layers of the AI stack.",
+    "relevant_portfolio": [
+      "AirOps — AI-powered work/ops automation; same 'AI to work' framing as ReRoute",
+      "Agentic-application portfolio (DeWitt's focus) — directly aligned with ReRoute's Autopilot agent"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Zach DeWitt",
+      "title": "Partner",
+      "focus": "AI-powered applications, agentic apps, digital workers, PLG",
+      "why_this_partner": "Explicitly invests in 'digital workers' and agentic applications — ReRoute's Autopilot is exactly a digital worker for the brand. Ex-founder (Drop, sold to Snap) who backs pre-product AI teams.",
+      "linkedin": "https://www.linkedin.com/in/zachary-dewitt-a5a8b816/",
+      "twitter_x": "https://x.com/zachdewitt"
+    },
+    "other_partners": [
+      {"name": "Peter Wagner", "title": "Founding Partner", "focus": "Enterprise, AI infrastructure"},
+      {"name": "Jake Flomenberg", "title": "Partner", "focus": "Enterprise data & AI applications"}
+    ],
+    "fit_score": 80,
+    "fit_rationale": "'Digital workers / agentic applications' is Wing's stated focus and matches ReRoute's agent framing directly; they lead seeds pre-revenue. Enterprise-generalist rather than commerce-specific, so the pitch should foreground the agent, not the vertical.",
+    "source": "https://www.wing.vc/people/zach-dewitt ; https://www.wing.vc/content/partnering-airops-ai-ops-seed-funding"
+  },
+  {
+    "firm": "Amplify Partners",
+    "type": "VC",
+    "website": "https://www.amplifypartners.com/",
+    "hq": "Menlo Park, CA",
+    "category": ["AI", "B2B SaaS", "Productivity"],
+    "stages": ["Seed"],
+    "check_size": "$500K-$10M (seed stage)",
+    "leads_rounds": true,
+    "thesis": "Technical, applied-AI seed fund backing machine-intelligence, data, and developer-facing companies. Deep conviction in AI-native products that turn data into ROI.",
+    "relevant_portfolio": [
+      "DatologyAI and other data/AI-native companies — Amplify rewards a strong proprietary-data story like offer_snapshot",
+      "Applied machine-intelligence application companies at seed"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Sarah Catanzaro",
+      "title": "General Partner",
+      "focus": "Machine intelligence, data, AI applications and tooling",
+      "why_this_partner": "Leads Amplify's AI/data seed investing and evaluates data-driven products rigorously — a good sponsor for ReRoute's data-moat argument. Writes $500K-$10M seed checks that fit the round.",
+      "linkedin": "https://www.linkedin.com/in/sarah-catanzaro-9770b98/",
+      "twitter_x": "https://x.com/sarahcat21"
+    },
+    "other_partners": [
+      {"name": "Mike Dauber", "title": "General Partner", "focus": "Enterprise infrastructure, applied AI"},
+      {"name": "Lenny Pruss", "title": "General Partner", "focus": "Infrastructure, dev tools, AI"}
+    ],
+    "fit_score": 74,
+    "fit_rationale": "Strong applied-AI seed fund that leads and appreciates data moats. Bias toward technical/infra and data-tooling founders means ReRoute's commerce-ops story is less native — the offer_snapshot data asset is the wedge to make it resonate.",
+    "source": "https://www.amplifypartners.com/team/sarah-catanzaro ; https://www.crunchbase.com/person/sarah-catanzaro"
+  },
+  {
+    "firm": "Work-Bench",
+    "type": "VC",
+    "website": "https://www.work-bench.com/",
+    "hq": "New York, NY",
+    "category": ["B2B SaaS", "AI", "Productivity"],
+    "stages": ["Seed"],
+    "check_size": "Seed; Fund IV $160M (2025)",
+    "leads_rounds": true,
+    "thesis": "Seed-stage enterprise-software specialist. Believes go-to-market is the core moat for early enterprise companies and backs gritty, domain-expert founders selling into the enterprise, with growing focus on enterprise AI.",
+    "relevant_portfolio": [
+      "Enterprise AI and infrastructure companies (Runhouse, etc.) — comfort with AI-driven enterprise tooling",
+      "Enterprise SaaS with hands-on GTM support — relevant to ReRoute's need to land brand accounts"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Jonathan Lehr",
+      "title": "Co-Founder & General Partner",
+      "focus": "AI/ML, enterprise software, dev tools, infrastructure",
+      "why_this_partner": "Leads Work-Bench's AI/ML enterprise investing and the firm's thesis that GTM is the moat — helpful for a founder like Sean who must sell into consumer brands. Leads seed rounds.",
+      "linkedin": "https://www.linkedin.com/in/jlehr1",
+      "twitter_x": "https://x.com/jonathanlehr"
+    },
+    "other_partners": [
+      {"name": "Priyanka Somrah", "title": "Principal", "focus": "Data, ML, cloud-native infrastructure; author of The Data Source"},
+      {"name": "Jessica Lin", "title": "Co-Founder & General Partner", "focus": "Enterprise SaaS, future of work"}
+    ],
+    "fit_score": 72,
+    "fit_rationale": "Seed-stage enterprise-AI specialist that leads and obsesses over GTM — useful for ReRoute's enterprise-brand sales motion. Leans infra/technical enterprise rather than commerce vertical, so it's a solid-but-not-perfect thematic fit.",
+    "source": "https://www.work-bench.com/team ; https://f4.fund/firms/work-bench"
+  },
+  {
+    "firm": "Bloomberg Beta",
+    "type": "VC",
+    "website": "https://www.bloombergbeta.com/",
+    "hq": "San Francisco / New York",
+    "category": ["AI", "Productivity", "B2B SaaS"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "Seed ($75M funds); typically early / first checks",
+    "leads_rounds": true,
+    "thesis": "Invests in the future of work and the application of machine intelligence to business and society. Co-authors the widely cited Machine Intelligence landscape maps.",
+    "relevant_portfolio": [
+      "Applied machine-intelligence-for-business companies (Cham's thesis) — ReRoute's category",
+      "Future-of-work automation tools — parallels the 'agent does the brand's marketplace work' framing"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "James Cham",
+      "title": "Partner",
+      "focus": "Applying machine intelligence to businesses; future of work",
+      "why_this_partner": "Invests specifically in companies applying machine intelligence to real business problems (a top-3 Seed 100 investor). ReRoute's applied-AI-for-a-business-function is exactly his stated focus, and Bloomberg Beta writes early first checks.",
+      "linkedin": "https://www.linkedin.com/in/jamescham/",
+      "twitter_x": "https://x.com/jamescham"
+    },
+    "other_partners": [
+      {"name": "Karin Klein", "title": "Founding Partner", "focus": "Future of work, enterprise, early-stage"},
+      {"name": "Roy Bahat", "title": "Head of Bloomberg Beta", "focus": "Future of work, AI and labor"}
+    ],
+    "fit_score": 73,
+    "fit_rationale": "'Applied machine intelligence to business' is Cham's literal thesis and Bloomberg Beta leads early seeds. Generalist-across-verticals rather than commerce-focused, but the applied-AI framing is a natural fit and Cham is an influential signal.",
+    "source": "https://www.bloomberg.com/company/stories/bloomberg-betas-james-cham-on-venture-investing-the-future-of-work/ ; https://www.crunchbase.com/person/james-cham"
+  },
+  {
+    "firm": "Boldstart Ventures",
+    "type": "VC",
+    "website": "https://boldstart.vc/",
+    "hq": "New York, NY",
+    "category": ["B2B SaaS", "AI", "Productivity"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "Inception / day-one checks; $1.1B AUM (Fund VII)",
+    "leads_rounds": true,
+    "thesis": "'Inception investing' — backs technical enterprise founders from day zero, before product or revenue. Focused on the 'autonomous enterprise' and AI-native companies redefining enterprise categories.",
+    "relevant_portfolio": [
+      "Autonomous-enterprise / enterprise-AI portfolio — aligned with ReRoute's auto-enforce agent",
+      "Day-one enterprise SaaS bets — comfort funding pre-scale with strong founder-market fit"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Ed Sim",
+      "title": "Founder & Managing Partner",
+      "focus": "Inception-stage enterprise AI, autonomous enterprise, technical founders",
+      "why_this_partner": "Coined 'inception investing' and is explicitly focused on the autonomous enterprise for 2026 — ReRoute's agent-runs-the-brand's-marketplace vision fits. Leads day-one rounds at a $2.5M-compatible size.",
+      "linkedin": "https://www.linkedin.com/in/edsim/",
+      "twitter_x": "https://x.com/edsim"
+    },
+    "other_partners": [
+      {"name": "Shomik Ghosh", "title": "Partner", "focus": "Enterprise AI applications, dev tools, infrastructure"},
+      {"name": "Eliot Durbin", "title": "General Partner", "focus": "Enterprise software, infrastructure"}
+    ],
+    "fit_score": 71,
+    "fit_rationale": "Autonomous-enterprise thesis and willingness to lead at inception fit ReRoute. Boldstart strongly favors deeply technical, often infra-oriented founders selling horizontal enterprise software, so ReRoute's vertical-commerce angle is a slight stretch — lead with the agent/automation platform, not the niche.",
+    "source": "https://boldstart.vc/team/ed-sim/ ; https://boldstart.vc/news/boldstart-2025-recap/"
+  },
+  {
+    "firm": "Afore Capital",
+    "type": "VC",
+    "website": "https://www.afore.vc/",
+    "hq": "San Francisco, CA",
+    "category": ["AI", "B2B SaaS", "Consumer", "Marketplace"],
+    "stages": ["Pre-seed"],
+    "check_size": "$500K-$2M+ (pre-seed); Fund IV $185M (2025)",
+    "leads_rounds": true,
+    "thesis": "Pure pre-seed specialist backing pre-traction, pre-formation founders. AI & ML is the primary performance driver of the portfolio, spanning SaaS, consumer/marketplace, and fintech.",
+    "relevant_portfolio": [
+      "AI/ML pre-seed companies (the portfolio's stated primary driver)",
+      "Consumer & marketplace investments — comfort with commerce/marketplace-adjacent models"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Anamitra Banerji",
+      "title": "Co-Founder & Managing Partner",
+      "focus": "Pre-seed AI/SaaS applications; ex-Twitter first PM, ex-Foundation Capital EIR",
+      "why_this_partner": "Product-operator investor who leads pre-seed AI application deals and understands going from zero. Afore's check size ($500K-$2M) fits participating in — or anchoring the early part of — a $2.5M seed.",
+      "linkedin": "https://www.linkedin.com/in/anamitra/",
+      "twitter_x": "https://x.com/anamitra"
+    },
+    "other_partners": [
+      {"name": "Gaurav Jain", "title": "Co-Founder & Managing Partner", "focus": "Pre-seed, ex-Google Android PM, hardware/AI"}
+    ],
+    "fit_score": 70,
+    "fit_rationale": "Dedicated pre-seed lead whose AI-heavy portfolio and comfort with marketplace/consumer models suit ReRoute; check size fits. Note ReRoute is framed as a seed (has live product/traction), so Afore may see it as slightly past its pre-seed sweet spot — still a credible early lead or anchor.",
+    "source": "https://f4.fund/firms/afore-capital ; https://techcrunch.com/2025/02/20/pre-seed-firm-afore-capital-has-a-fresh-185m-fund-and-a-new-program-to-help-founders-discover-ideas/"
+  },
+  {
+    "firm": "Radical Ventures",
+    "type": "VC",
+    "website": "https://radical.vc/",
+    "hq": "Toronto, Canada (Bay Area office)",
+    "category": ["AI", "B2B SaaS"],
+    "stages": ["Seed"],
+    "check_size": "Seed–Series A (AI-focused funds)",
+    "leads_rounds": true,
+    "thesis": "AI-first venture firm investing across the AI stack, from foundational research to applied AI transforming industries. Backs companies deploying AI into real-world workflows.",
+    "relevant_portfolio": [
+      "Hebbia — applied AI agent for knowledge work; validates vertical-agent deployments",
+      "Applied-AI application companies deploying into industry workflows (Toews' deals)"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Rob Toews",
+      "title": "Partner",
+      "focus": "Applied AI, AI applications, leads Bay Area investing",
+      "why_this_partner": "Leads Radical's Bay Area applied-AI investing (Hebbia, Datology) and writes a widely read AI column — a strong signal partner who backs AI deployed into real workflows, which is ReRoute's shape.",
+      "linkedin": "https://www.linkedin.com/in/robtoews/",
+      "twitter_x": "https://x.com/_RobToews"
+    },
+    "other_partners": [
+      {"name": "Jordan Jacobs", "title": "Co-Founder & Managing Partner", "focus": "AI companies across the stack"},
+      {"name": "Molly Welch", "title": "Partner", "focus": "Applied AI applications"}
+    ],
+    "fit_score": 66,
+    "fit_rationale": "Credible applied-AI seed sponsor with a partner (Toews) focused on AI in real workflows. Radical skews toward frontier/deep-tech AI and larger AI-native bets, so ReRoute's commerce-ops vertical is a less obvious fit; include as a stretch target on the strength of the applied-agent narrative.",
+    "source": "https://radical.vc/team/rob-toews/ ; https://radical.vc/10-ai-predictions-for-2026/"
+  },
+  {
+    "firm": "South Park Commons",
+    "type": "Studio",
+    "website": "https://www.southparkcommons.com/",
+    "hq": "San Francisco, CA (also NYC)",
+    "category": ["AI", "Generalist", "B2B SaaS"],
+    "stages": ["Pre-seed"],
+    "check_size": "Pre-seed / 'minus one to zero'; Fund IV ~$500M (2026)",
+    "leads_rounds": true,
+    "thesis": "Community and fund for the 'minus one to zero' pre-ideation stage. Heavily AI, enterprise, and deep-tech focused; backs technical founders very early and helps them find the idea.",
+    "relevant_portfolio": [
+      "250+ companies, AI-heavy recent cohort — strong applied-AI density",
+      "Enterprise-software and AI-application founders backed at inception"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Ruchi Sanghvi",
+      "title": "Founder & Partner",
+      "focus": "Pre-ideation technical founders, AI, enterprise software",
+      "why_this_partner": "Ex-Facebook/Dropbox operator who founded SPC to back technical founders at the earliest stage; leads the fund's investing alongside Aditya Agarwal. Fits a founder-driven, applied-AI early bet.",
+      "linkedin": "https://www.linkedin.com/in/rsanghvi",
+      "twitter_x": "https://x.com/rsanghvi"
+    },
+    "other_partners": [
+      {"name": "Aditya Agarwal", "title": "Founder & Partner", "focus": "Enterprise, AI, technical founders"},
+      {"name": "Mark Jacobstein", "title": "Partner", "focus": "Growth, go-to-market, AI companies"}
+    ],
+    "fit_score": 64,
+    "fit_rationale": "AI-dense pre-seed community that backs technical founders very early and can lead. Its 'minus one to zero' focus is aimed at pre-formation founders discovering an idea; ReRoute already has product and traction, so it may sit just past SPC's ideal entry point — relevant mainly for its network and applied-AI density.",
+    "source": "https://www.southparkcommons.com/ ; https://f4.fund/firms/south-park-commons"
+  },
+  {
+    "firm": "Foundation Capital",
+    "type": "VC",
+    "website": "https://foundationcapital.com/",
+    "hq": "Palo Alto, CA",
+    "category": ["AI", "B2B SaaS", "Fintech"],
+    "stages": ["Seed"],
+    "check_size": "$1M-$5M early checks (larger reserves through A/B)",
+    "leads_rounds": true,
+    "thesis": "Champions the '$4.6T services-as-software' opportunity — AI that replaces human labor and services, not just SaaS seats. Backs applied-AI companies reinventing existing software and services categories from seed.",
+    "relevant_portfolio": [
+      "Applied enterprise-AI companies reinventing software categories (Garg's investments) — ReRoute's shape",
+      "Services-as-software AI companies — ReRoute's '$207K contract replaces margin lost to resellers' maps to the labor/services-capture thesis"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Ashu Garg",
+      "title": "General Partner",
+      "focus": "Enterprise applied AI, services-as-software, AI-native business applications",
+      "why_this_partner": "Author of the 'services-as-software' thesis and a prolific enterprise-AI seed backer. ReRoute recovering revenue an intermediary captures is a clean services-as-software story he can champion.",
+      "linkedin": "https://www.linkedin.com/in/ashugargvc/",
+      "twitter_x": "https://x.com/ashugarg"
+    },
+    "other_partners": [
+      {"name": "Jaya Gupta", "title": "Investor/Partner", "focus": "Applied AI, services-as-software"},
+      {"name": "Steve Vassallo", "title": "General Partner", "focus": "Design-led B2B, 'zero-billion-dollar markets', early AI"}
+    ],
+    "fit_score": 68,
+    "fit_rationale": "Garg's services-as-software thesis is a genuinely resonant frame for ReRoute (recovering margin captured by middlemen). Foundation writes early checks but reserves large follow-on and often steers toward bigger initial rounds than $2.5M, so it may want to lead a larger seed or come in as a strong participant.",
+    "source": "https://foundationcapital.com/team-members/ashu-garg ; https://news.crunchbase.com/venture/ai-foundation-capital-11th-fund-vassallo/"
+  },
+  {
+    "firm": "Gokul Rajaram",
+    "type": "Angel",
+    "website": "https://www.gokulrajaram.com/",
+    "hq": "San Francisco, CA",
+    "category": ["Commerce", "AI", "B2B SaaS", "Marketplace"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$50K-$250K per deal (700+ investments)",
+    "leads_rounds": false,
+    "thesis": "Prolific operator-angel (ex-Google AdSense, DoorDash, board of Coinbase/Pinterest/The Trade Desk) backing pre-seed/seed software, AI, and commerce companies with both a builder and a seller on the team.",
+    "relevant_portfolio": [
+      "Commerce/ads-infrastructure companies — deep operator understanding of marketplace and seller economics (AdSense, DoorDash, Trade Desk)",
+      "Applied-AI B2B tools (Figma, Airtable, Vercel, Runway) — comfort backing product-led AI software"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Gokul Rajaram",
+      "title": "Angel Investor / Product Leader (DoorDash)",
+      "focus": "Commerce, ads/marketplace monetization, applied-AI B2B, product-led growth",
+      "why_this_partner": "Uniquely sits at commerce + marketplace-monetization + applied AI — the exact intersection ReRoute occupies. As an operator who ran AdSense monetization and DoorDash marketplace product, he grasps 'brands vs. intermediaries capturing margin' instantly, and adds a high-signal name to the cap table.",
+      "linkedin": "https://www.linkedin.com/in/gokulrajaram1/",
+      "twitter_x": "https://x.com/gokulr"
+    },
+    "other_partners": [],
+    "fit_score": 78,
+    "fit_rationale": "Best thematic angel fit in the list: commerce/marketplace operator who invests actively in applied-AI B2B at seed and adds strong signal. Writes small checks and does not lead, so he's a strategic add to the round rather than the anchor.",
+    "source": "https://www.gokulrajaram.com/ ; https://www.evalyze.ai/investors/gokul-rajaram"
+  },
+  {
+    "firm": "Elad Gil",
+    "type": "Angel",
+    "website": "https://eladgil.com/",
+    "hq": "San Francisco, CA",
+    "category": ["AI", "B2B SaaS", "Fintech"],
+    "stages": ["Seed"],
+    "check_size": "$250K-$1M+ as angel (now also runs a larger solo fund)",
+    "leads_rounds": null,
+    "thesis": "One of the most successful applied-AI angels (early in Perplexity, Character.AI, Harvey). Increasingly focused on AI-native software and AI-powered roll-ups that consolidate fragmented markets.",
+    "relevant_portfolio": [
+      "Harvey — applied vertical-AI agent for professional workflows; template for ReRoute's vertical agent",
+      "AI-powered roll-up thesis — appreciates AI attacking fragmented, intermediary-heavy markets like reseller-fragmented marketplaces"
+    ],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Elad Gil",
+      "title": "Angel Investor / Solo GP",
+      "focus": "Applied AI, AI-native SaaS, AI-powered roll-ups, category-defining companies",
+      "why_this_partner": "Elite applied-AI angel who moves fast on pattern recognition and specifically likes AI attacking fragmented, margin-leaking markets. A check from him is a strong seed signal for an AI company.",
+      "linkedin": "https://www.linkedin.com/in/eladgil/",
+      "twitter_x": "https://x.com/eladgil"
+    },
+    "other_partners": [],
+    "fit_score": 67,
+    "fit_rationale": "High-signal applied-AI angel whose roll-up/fragmented-market thesis aligns with ReRoute attacking reseller margin capture. Now deploying a large institutional fund with bigger checks skewed toward hotter AI-native/infra deals, so a seed angel check is possible but competitive for attention.",
+    "source": "https://eladgil.com/ ; https://techcrunch.com/2025/06/01/early-ai-investor-elad-gil-finds-his-next-big-bet-ai-powered-rollups/"
+  }
+]

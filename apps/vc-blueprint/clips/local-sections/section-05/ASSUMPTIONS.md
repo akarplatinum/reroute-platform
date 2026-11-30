@@ -1,0 +1,1 @@
+Prices $35/$33/$30; flat modeled channel cost $10; seller payout $25/$23/$20; inventory acquisition $20; reseller margin $5/$3/$0. Brand wholesale receipt is already $20 upstream, not zero and not paid twice. Direct scenario remains $35 minus $11 costs equals $24, versus $20 wholesale.

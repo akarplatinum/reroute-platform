@@ -1,0 +1,15 @@
+{
+	"name": "reroute-story-room",
+	"main": "worker.mjs",
+	"account_id": "f610439492e5ada2a18e2ea988b5478e",
+	"compatibility_date": "2026-11-16",
+	"workers_dev": true,
+	"preview_urls": false,
+	"d1_databases": [
+		{
+			"binding": "NOTES",
+			"database_name": "reroute-story-room-notes",
+			"database_id": "50639a07-f383-4e19-b527-8b3410a85371"
+		}
+	]
+}

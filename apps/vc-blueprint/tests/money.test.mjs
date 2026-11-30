@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {calculateMoney,waterfallRows} from '../money-model.js';
+const fixture={sale:100,wholesale:60,marketplace:15,fulfillment:8,operations:5,agency:8};
+const m=calculateMoney(fixture);
+assert.equal(m.direct,72);assert.equal(m.wholesale,60);assert.equal(m.resellerRemainder,12);assert.equal(m.agencyNet,64);assert.equal(m.upliftPercent,20);
+const rows=waterfallRows(m,'reseller');assert.equal(rows.at(-1).end,12);assert.equal(rows[4].amount,60);
+assert.throws(()=>calculateMoney({...fixture,sale:''}));assert.throws(()=>calculateMoney({...fixture,operations:-3}));
+const zero=calculateMoney({...fixture,wholesale:0});assert.equal(zero.upliftPercent,null);
+const loss=calculateMoney({...fixture,operations:100});assert.ok(loss.direct<0);assert.equal(waterfallRows(loss,'direct').at(-1).end,-23);
+console.log('PASS money model: no double-counting, 20% denominator, agency fees, invalid/empty inputs, zero wholesale and negative outcomes.');

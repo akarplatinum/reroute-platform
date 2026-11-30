@@ -1,0 +1,15 @@
+{
+  "file": "closing-40.mp4",
+  "start_in_ending": 40,
+  "duration_seconds": 5,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "render_seconds": 77.29,
+  "sha256": "b45d24ee2df2a8b5053dd59408bf2a49ada96ca92b569fbbfaceee355e313a3e",
+  "source": "Original local assets and animation; no provider calls",
+  "voiceover": false,
+  "creative_approval": "pending"
+}

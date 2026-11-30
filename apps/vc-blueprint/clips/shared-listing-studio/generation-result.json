@@ -1,0 +1,54 @@
+[
+  {
+    "created_at": "2026-11-14T18:33:47.258618Z",
+    "display_name": "Cinema Studio 4.0",
+    "id": "f21ff366-be85-41cc-ae04-8ed6a32147ab",
+    "job_type": "cinematic_studio_video_4_0",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "16:9",
+      "bitrate_mode": "standard",
+      "camera_aperture": null,
+      "camera_lens": null,
+      "camera_model": null,
+      "color_palette": null,
+      "draft": false,
+      "draft_job_id": null,
+      "duration": 10,
+      "era_control": null,
+      "extension_mode": null,
+      "generate_audio": true,
+      "genre": null,
+      "genre_control": null,
+      "height": 720,
+      "light": null,
+      "light_custom": null,
+      "light_preset": null,
+      "medias": [
+        {
+          "data": {
+            "id": "94abf072-7c6e-44a4-8066-30453558850f",
+            "type": "video_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Eas6bSh0MEyVFxknDmqpBOgKLJ/94abf072-7c6e-44a4-8066-30453558850f.mp4"
+          },
+          "role": "video"
+        }
+      ],
+      "model": "default",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "pacing": null,
+      "prompt": "Original polished educational animation, 10 seconds, 16:9. The ONLY media reference is the original dark-navy animation video. Use its finished visual language: dark navy environment, rounded filled silhouettes, clean large graphic shapes, soft tonal separation, subtle edge highlights, expressive small eyes and lively restrained movements. Do not copy the previously generated clip or any sketch. Do not render a whiteboard, rough SVG, thick black cartoon outlines or a sketchbook aesthetic. No live-action photography, plastic3D toys or realistic camera bokeh.\n\nOne marketplace-inspired product page, one ordinary fictional product carton, five sellers. Establish one page/product clearly; sellers make competing offers on that same page.\n\nCast is described in text only. Helpful reseller: a tidy rounded quail with organized posture and a small offer tag. Arbitrageurs: two derpy chickens with floppy red crests, slightly unfocused eyes, scanners/offer tags and comically confident posture. Theft character: a separate bird wearing a ski mask, with unbranded inventory boxes. Counterfeit character: a separate bird holding an obviously mismatched fictional product carton. These are distinct silhouettes. No characters copied from the reference video's crowd, and no visual references from the earlier sketch assets. Exactly five birds.\n\n0–1.2s: One helpful quail calmly operates an offer under the product.\n1.2–4.6s: Two chickens, masked bird and counterfeit bird arrive one at a time with small red-edged pops, each adding an offer to the same listing. Keep the product visible and the page fixed. Settle the five birds in clear positions.\n4.6–5.2s: They stop and notice one another. Brief silence.\n5.2–7.6s: Four concise eye close-ups: quail, derpy chicken, masked bird, counterfeit bird. They look at one another with maintained screen geography. Quail left looks right; its chicken counterpart looks left. Masked bird on the right looks left toward the group. Counterfeit bird behind/right looks diagonally down-left. Never stare at the camera or all in the same direction.\n7.6–8.2s: Diagonal split panels bring those opposing glances together, separated by thin red graphic slashes. Absurdly serious comic standoff; original design, no copied game interface or recognizable music.\n8.2–10s: Snap back to the same wide view and five sellers. One chicken nudges its offer forward. The quail has a small resigned reaction. Hold on one product, one page, multiple competing sellers.\n\nNATIVE SOUND ON. Four restrained arrival pops, tiny cardboard/offer-card taps. Drop the ambience for the eye-contact standoff; add a short original low dramatic sting and crisp eye-cut ticks. A dry card scrape or tiny cluck punctures the tension on the return wide. No copyrighted melody. Short neutral English narration:0–1.2s “One product page.”;1.2–4.6s “More sellers. Different motives.”; no narration over5.2–8.2s;8.2–10s “Same sale.” Birds do not speak or lip-sync.\n\nDirector settings intent: comedy, dynamic multi-shot pacing, clean sharp rendering and deep focus so every character and the product remain legible. No single-shot pacing, photorealistic lens treatment, handheld shake or action camera movement. Typeset essential UI and final caption in post. Blank clean price tags are preferable to generated text. Do not invent platform logos or a winning-offer algorithm.\n",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "720p",
+      "seed": 963448578,
+      "speedramp": "auto",
+      "width": 1280
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Eas6bSh0MEyVFxknDmqpBOgKLJ/hf_20261114_183347_f21ff366-be85-41cc-ae04-8ed6a32147ab.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3Eas6bSh0MEyVFxknDmqpBOgKLJ/hf_20261114_183347_f21ff366-be85-41cc-ae04-8ed6a32147ab_thumbnail.webp"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "id": "E05_motion_lab_01_user_rejection",
+  "status": "failed",
+  "question": "Did the connected arm test satisfy the bird-anatomy objective?",
+  "observation": "Sean rejected the thin forewing as phallic, then identified the missing second wing. Geometry, decode and earlier still review had not detected those perceptual failures. V1 is not accepted for reuse. New static candidate explicitly draws broad feathered near and far wings; poses require review before motion.",
+  "scope": "User creative feedback; no claim of model training or completed V2 animation.",
+  "recorded_at": "2026-11-17T04:00:56.700792+00:00",
+  "principles": [
+    "P01",
+    "P11",
+    "P12",
+    "P21"
+  ],
+  "artifacts": [
+    {
+      "path": "/home/sean/reroute-vc-blueprint/clips/local-sections/wing-design-v2/rig-candidate.py",
+      "sha256": "a5a885d64ffd1c735a2d972bd9d18ecec04b96bfe3393f3504af8613fcbb1d0d"
+    }
+  ]
+}

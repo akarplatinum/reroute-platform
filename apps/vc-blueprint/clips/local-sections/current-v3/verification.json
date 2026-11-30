@@ -1,0 +1,32 @@
+{
+  "utc": "2026-11-16T17:39:37.569466+00:00",
+  "rendered_remotely": true,
+  "video": {
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "24/1",
+    "duration": "180.000000",
+    "nb_read_frames": "4320"
+  },
+  "audio": {
+    "codec_type": "audio",
+    "r_frame_rate": "0/0",
+    "duration": "180.000000",
+    "nb_read_frames": "8289"
+  },
+  "full_decode": "passed",
+  "video_packet_sha256": "SHA256=613bcfe10edbeed111ac55be1ace5aed54b1ae9840ea67efac07ece10ca84f81",
+  "video_packets_preserved": true,
+  "previous_audio": {
+    "codec_type": "audio",
+    "r_frame_rate": "0/0",
+    "duration": "179.517000",
+    "nb_read_frames": "8266"
+  },
+  "repair": "Audio tail padded; video stream copied unchanged",
+  "sha256": "afc4434fa6950316d4c7662c66740bfe5c45e2dadf427d200b3109910830f9e5",
+  "voiceover": false,
+  "provider_calls": 0,
+  "training_job": false
+}

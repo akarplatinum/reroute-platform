@@ -1,0 +1,22 @@
+{
+  "status": "technical render completed; creative result rejected",
+  "model": "Wan2.2-TI2V-5B",
+  "remote_output": "/home/ubuntu/video_generation/outputs/wan-directed-action-v2/reference-motion-wan.mp4",
+  "sha256": "7ed161f6e54faf89dfb76447a0b0422fe3172da4b37a40e45fe096be2aaa1b51",
+  "bytes": 791695,
+  "frames": 33,
+  "resolution": [
+    1280,
+    704
+  ],
+  "steps": 35,
+  "seed": 731105,
+  "elapsed_seconds": 274.3,
+  "peak_torch_gpu_gib": 14.78,
+  "changed_variable": "positive direction prompt only",
+  "requested_action": "center green bird turns head/eyes toward gold neighbor and holds; body/camera stable",
+  "observed_defect": "front wing becomes beak-like projection; body elongates and legs change; not a clean head turn",
+  "scope": "specific crowded-reference test; does not establish failure of all model use",
+  "included_in_delivered_edit": false,
+  "higgsfield_credits_used": 0
+}

@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<title>ReRoute · Intro board</title>
+<style>
+/* ── ReRoute design tokens ────────────────────────────────────────────────────
+   The warm editorial system from the Three-System design package §07: paper and
+   panel grounds, night rail, coral signal. Light only — no dark theme, by
+   decision. Every colour below the token layer resolves through one of these;
+   `design-check.py` fails the build if a literal appears.
+
+   Two adjustments to the source palette, both to clear WCAG 2.2 AA, which §10
+   requires:
+     · --muted  #607483 measured 4.41:1 on paper. Metadata is 11–12px, so AA
+                wants 4.5:1. #566875 measures 5.21 on paper,
+                5.69 on panel and 4.82 on the inset step.
+     · --amber  #ae6d15 carries white at 4.25:1. As a fill it is #8a5510 (6.26);
+                the source value survives as --signal-amber for large graphics.
+   ─────────────────────────────────────────────────────────────────────────── */
+:root{
+  color-scheme:light;
+
+  /* Ground: paper behind, panel on top, plus the inset steps a dense work
+     surface needs — a table head, a drawer, a disabled cell. */
+  --bg:#f6f2e9; --surface:#fffdf7; --surface2:#f0eadc; --raise:#ffffff; --sunken:#e9e2d2;
+  --line:#d9d2c3; --line-soft:#e6e0d2;
+  --ink:#102536; --ink2:#3e4e5c; --muted:#566875;
+
+  /* Coral, in two variants that are NOT interchangeable:
+       --brand    reads as text or a border, and carries white as a fill
+       --brand-d  the deeper end, for gradients, hover and pressed
+     The source #ef5b3f carries white at only 3.37:1, so it stays --signal for
+     large graphics and headline type where AA-large applies. */
+  --brand:#c7371c; --brand-d:#a82c13; --on-fill:#ffffff;
+  --signal:#ef5b3f;   /* the source coral: 3.37:1 on white, so large graphics only */
+
+  /* Night rail. Chrome, not content — it has its own ink set. */
+  --side:#122b3b; --rail-ink:#f2ede2; --rail-ink2:#a9bac6; --rail-muted:#8a9ca9;
+  --rail-fill:rgba(255,255,255,.08); --rail-fill-soft:rgba(255,255,255,.05);
+  --rail-fill-hi:rgba(255,255,255,.11); --rail-line:rgba(255,255,255,.10);
+  --rail-danger:#f08a72;
+
+  /* Status — semantic, never decorative. Each carries --on-fill. */
+  --green:#217a54; --amber:#8a5510; --orange:#c24a1e; --red:#a93f3f; --slate:#566875;
+  /* Pipeline ramp — one hue per stage, fixed order, never reused for decoration. */
+  --blue:#24557e; --cyan:#1f7a86; --teal:#126f6a; --violet:#55407f; --pink:#9e3765;
+  /* Score ramp: fills, not text. Each carries white at badge size. */
+  --score-4:#15694a; --score-3:#1b6e66; --score-2:#8a5510; --score-1:#9c4a2a;
+
+  --scrim:rgba(16,37,54,.42);
+  --shadow-btn:0 1px 2px rgba(16,37,54,.14);
+  --shadow:0 1px 2px rgba(22,39,51,.05),0 8px 24px rgba(22,39,51,.07),0 22px 55px rgba(22,39,51,.10);
+  /* Radius scale. Nothing below the token layer carries a raw radius, so the
+     whole geometry retunes from here. 999px pills and 50% circles are shape,
+     not scale, and stay literal. */
+  --radius:22px;      /* cards, panels, drawers */
+  --radius-md:14px;   /* inputs, selects, list rows */
+  --radius-ctl:12px;  /* buttons, tabs, chips-with-corners */
+  --radius-sm:10px;   /* small controls, icon buttons */
+  --radius-xs:8px;    /* badges, inline marks */
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.006em}
+a{color:var(--brand);text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer;border:none;background:none}
+input,select,textarea{font:inherit;color:inherit;outline:none}
+.wrap{max-width:1440px;margin:0 auto;padding:0 20px 140px}
+
+/* ---- PIN gate ---- */
+.gate{min-height:100vh;display:grid;place-items:center;padding:24px}
+.gatecard{width:100%;max-width:400px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:30px 28px;box-shadow:var(--shadow);text-align:center}
+.gatecard h2{margin:16px 0 6px;font-size:20px;letter-spacing:-.025em}
+.gatecard p{margin:0 0 20px;color:var(--muted);font-size:13.5px}
+.pinput{width:100%;text-align:center;font-size:26px;letter-spacing:.38em;font-weight:700;background:var(--surface2);border:1px solid var(--line);border-radius:var(--radius-md);padding:14px 10px 14px 18px}
+.pinput:focus{border-color:var(--brand)}
+.gatebtn{width:100%;margin-top:14px;background:var(--brand-d);color:var(--on-fill);font-weight:700;border-radius:var(--radius-ctl);padding:12px}
+.gatebtn:hover{filter:brightness(1.12)}
+.gateerr{color:var(--red);font-size:13px;margin-top:12px;min-height:18px}
+
+/* ---- header ---- */
+.top{border-bottom:1px solid var(--line);background:var(--surface)}
+.top .wrap{padding-top:26px;padding-bottom:22px}
+.mk{width:30px;height:30px;border-radius:var(--radius-ctl);background:linear-gradient(135deg,var(--signal),var(--brand));display:grid;place-items:center;font-weight:800;color:var(--on-fill);font-size:15px}
+.brandrow{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:-.02em}
+h1{font-size:26px;letter-spacing:-.03em;margin:16px 0 4px;font-weight:700}
+.sub{color:var(--muted);font-size:13.5px}
+.introline{margin-top:14px;padding:13px 15px;background:var(--surface2);border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:var(--radius-ctl);font-size:13.5px;color:var(--ink2);white-space:pre-wrap}
+.stamp{margin-top:12px;font-size:12px;color:var(--muted)}
+
+.sec{margin:30px 0 12px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;scroll-margin-top:64px}
+/* The jump bar. Twenty-nine rows in two sections is more than fits on a screen,
+   so the way back to the other section, and the way to hide what is already
+   answered, follow you down the page instead of living at the top of it. */
+.nav{position:sticky;top:0;z-index:30;display:flex;gap:8px;align-items:center;flex-wrap:wrap;
+  padding:10px 0 9px;margin-bottom:2px;background:color-mix(in srgb,var(--bg) 93%,transparent);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line-soft)}
+.nav button{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 13px;
+  font:inherit;font-size:12.5px;font-weight:600;color:var(--ink2);cursor:pointer;min-height:32px;white-space:nowrap}
+.nav button:hover{border-color:var(--brand);color:var(--ink)}
+.nav button.on{background:var(--brand);border-color:var(--brand);color:var(--on-fill)}
+.nav .navdone{margin-left:auto;color:var(--muted);font-size:12.5px;font-variant-numeric:tabular-nums}
+@media(max-width:560px){.nav .navdone{margin-left:0;width:100%;order:-1}}
+.sec h2{font-size:16px;margin:0;letter-spacing:-.02em}
+.sec .sh{color:var(--muted);font-size:12.5px}
+
+/* ---- the board ----
+   One row per fund, laid out as info on the left and the answer on the right.
+   The previous version was a six-column table: on a phone every fund collapsed
+   into three labelled panels, and on a desktop the vertical rules turned a
+   simple list into a spreadsheet. A row needs one hairline, not five. */
+.tbl{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 24px;align-items:start;padding:17px 20px;border-top:1px solid var(--line-soft)}
+.row:first-child{border-top:none}
+.row:hover{background:color-mix(in srgb,var(--surface2) 55%,transparent)}
+.row.dirty{box-shadow:inset 3px 0 0 var(--amber)}
+.row.answered .info{opacity:.68}
+.row:hover .info{opacity:1}
+.info{min-width:0}
+.firm{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap}
+.firm b{font-size:15.5px;font-weight:650;letter-spacing:-.016em}
+/* Names are links, but they should read as names: colour only on hover, so a
+   row of 42 does not turn into a wall of green. */
+.firm a,.meta a{color:inherit;border-bottom:1px solid transparent}
+.firm a:hover,.meta a:hover{color:var(--brand);border-bottom-color:color-mix(in srgb,var(--brand) 45%,transparent)}
+.score{font-size:11.5px;font-weight:700;color:var(--muted);white-space:nowrap;display:inline-flex;align-items:center;gap:6px;font-variant-numeric:tabular-nums}
+/* Fit strength as four bars. A bare number invites arithmetic; bars are read
+   at a glance while scanning a long list. */
+.meta{color:var(--muted);font-size:12.5px;margin-top:3px;overflow:hidden;text-overflow:ellipsis}
+.meta b{color:var(--ink2);font-weight:600}
+.moved{color:var(--amber);font-weight:600}
+.why{margin-top:9px;font-size:11.5px;color:var(--muted);border:1px solid var(--line);border-radius:var(--radius-sm);padding:4px 10px}
+.why:hover{color:var(--ink);border-color:var(--brand)}
+/* Three answers as one control, so the choice reads as a single question. */
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:var(--radius-ctl);overflow:hidden;background:var(--surface2)}
+.seg button{padding:9px 15px;font-size:12.5px;font-weight:600;color:var(--ink2);border-right:1px solid var(--line);white-space:nowrap;transition:.14s}
+.seg button:last-child{border-right:none}
+.seg button:hover{color:var(--ink);background:color-mix(in srgb,var(--brand) 12%,transparent)}
+.seg button.on{color:var(--on-fill)}
+.seg button.on[data-a="can_intro"]{background:var(--brand-d)}
+.seg button.on[data-a="pass"]{background:var(--slate)}
+.seg button.on[data-a="done"]{background:var(--green)}
+.saved{font-size:11.5px;color:var(--muted);margin-top:8px;text-align:right}
+.note2{grid-column:1/-1;width:100%;background:transparent;border:1px solid var(--line);border-radius:var(--radius-ctl);padding:8px 12px;font-size:13px;resize:none;min-height:38px;line-height:1.5}
+.note2:hover{background:var(--surface2)}
+.note2:focus{border-color:var(--brand)}
+.note2::placeholder{color:var(--muted)}
+.pillq{background:var(--surface2);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:1px 8px;font-size:10.5px;white-space:nowrap}
+.pill{font-size:10.5px;font-weight:700;border-radius:999px;padding:2px 8px;color:var(--on-fill);white-space:nowrap}
+.detail{grid-column:1/-1;border-top:1px solid var(--line);margin-top:4px;padding-top:12px;font-size:13px;color:var(--ink2);line-height:1.6}
+.detail .lbl{font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700;display:block;margin:11px 0 3px}
+.detail .lbl:first-child{margin-top:0}
+.detail ul{margin:4px 0 0;padding-left:17px}
+.detail a{color:var(--brand);border-bottom:1px solid transparent}
+.detail a:hover{border-bottom-color:color-mix(in srgb,var(--brand) 45%,transparent)}
+.prog{height:5px;background:var(--line);border-radius:999px;overflow:hidden;margin-top:16px;max-width:420px}
+.prog i{display:block;height:100%;background:var(--brand);border-radius:999px;transition:width .35s ease}
+@media(max-width:520px){.seg .lg{display:none}}
+@media(max-width:760px){
+  /* The answer becomes a full-width control under the fund rather than a
+     third column squeezed against it. */
+  .row{grid-template-columns:1fr;padding:16px 16px 18px}
+  .seg{width:100%}
+  .seg button{flex:1;padding:11px 4px;text-align:center}
+  .saved{text-align:left;margin-top:9px}
+}
+
+/* ---- save bar ---- */
+.savebar{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--surface) 94%,transparent);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:12px 20px;display:flex;align-items:center;gap:14px;justify-content:center;transform:translateY(120%);transition:.22s;z-index:40;visibility:hidden;pointer-events:none}
+.savebar.on{transform:none;visibility:visible;pointer-events:auto}
+.savebar .cnt{font-size:13px;color:var(--ink2)}
+.savebar .go{background:var(--brand-d);color:var(--on-fill);font-weight:700;border-radius:var(--radius-ctl);padding:10px 22px}
+.savebar .go:hover{filter:brightness(1.12)}
+.savebar .undo{color:var(--muted);font-size:12.5px;border:1px solid var(--line);border-radius:var(--radius-ctl);padding:9px 14px}
+
+.empty{padding:34px;text-align:center;color:var(--muted);background:var(--surface);border:1px dashed var(--line);border-radius:var(--radius);font-size:13.5px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:15px 16px;box-shadow:var(--shadow)}
+/* Who is answering, on a board several colleagues share. Big enough to hit on a
+   phone, since that is where these get opened. */
+.who{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:9px 15px;font:inherit;font-size:14px;color:var(--ink2);cursor:pointer;min-height:40px}
+.who:hover{border-color:var(--brand);color:var(--ink)}
+.who.on{background:var(--brand);border-color:var(--brand);color:var(--on-fill);font-weight:600}
+.fev{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px}
+.fev:last-child{border-bottom:none}
+.fdot{width:8px;height:8px;border-radius:50%;flex:none;margin-top:6px}
+.ftime{margin-left:auto;color:var(--muted);font-size:11.5px;white-space:nowrap}
+.toast{position:fixed;bottom:80px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:var(--radius-ctl);font-size:13px;font-weight:600;opacity:0;transition:.2s;z-index:80;pointer-events:none}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+.foot{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+/* RER-909 motion rule: under reduced motion, drop non-essential transitions and
+   show the final state immediately. Nothing here is load-bearing information —
+   every animated state is also carried by text or a glyph. */
+/* §07 component states: every interactive element needs a visible 2px focus ring.
+   `input,select,textarea{outline:none}` above removed the browser default and put
+   nothing back, so keyboard users had no focus indicator on any field — a WCAG
+   2.4.7 failure, not a style preference. :focus-visible so a mouse click stays
+   quiet and a Tab does not. */
+:where(a,button,input,select,textarea,[tabindex]):focus-visible{
+  outline:2px solid var(--brand);outline-offset:2px}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;
+    transition-duration:.01ms !important;scroll-behavior:auto !important}
+}
+
+</style>
+</head>
+<body>
+
+<div class="gate" id="gate">
+  <div class="gatecard">
+    <div style="display:flex;justify-content:center"><span class="mk">R</span></div>
+    <h2>Enter your PIN</h2>
+    <p>I sent you a six-digit PIN in the same message as this link.</p>
+    <input class="pinput" id="pin" aria-label="Six-digit PIN" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="000000">
+    <button class="gatebtn" id="unlock">Open my board</button>
+    <div class="gateerr" id="gateerr"></div>
+  </div>
+</div>
+
+<div id="app" style="display:none">
+  <div class="top"><div class="wrap">
+    <div class="brandrow"><span class="mk">R</span> ReRoute</div>
+    <h1 id="hi">Loading…</h1>
+    <div class="sub" id="sub"></div>
+    <div class="introline" id="intro" style="display:none"></div>
+    <div class="stamp" id="stamp"></div>
+  </div></div>
+  <div class="wrap" id="body"></div>
+</div>
+
+<div class="savebar" id="savebar">
+  <span class="cnt" id="savecnt"></span>
+  <button class="undo" id="discard">Discard</button>
+  <button class="go" id="saveall">Update</button>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const TOKEN=(location.pathname.match(/^\/p\/([0-9a-f]+)/)||[])[1]||new URLSearchParams(location.search).get("t")||"";
+let D=null,DIRTY={},OPEN={};
+const esc=s=>(s==null?"":String(s)).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+const scoreColor=s=>s>=80?'var(--score-4)':s>=65?'var(--score-3)':s>=50?'var(--score-2)':'var(--score-1)';
+const fmtCheck=n=>n==null?"":n>=1e6?"$"+(+(n/1e6).toFixed(n%1e6?1:0))+"M":"$"+Math.round(n/1e3)+"K";
+const fullTime=ts=>new Date(ts).toLocaleString([],{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"});
+const relTime=ts=>{const s=(Date.now()-ts)/1000;return s<60?"just now":s<3600?Math.floor(s/60)+"m ago":s<86400?Math.floor(s/3600)+"h ago":Math.floor(s/86400)+"d ago";};
+// The status ladder the guest picks from. `idea` is the resting state — on the
+// list, not yet answered — so a row can be parked without pretending it is a no.
+// One question per row, three answers. An earlier version had five options in a
+// dropdown, including "I know them", which asked the reader to decide what
+// knowing someone obliged them to do. Three buttons need no such decision.
+// Two answers. "Already sent" was a third state that only a handful of people
+// would ever have reason to pick, and it made the control wider than the
+// question deserved. Old rows carrying it still render through ALABEL.
+const STATUSES=[["can_intro",'Yes<span class="lg">, I can intro</span>'],["pass",'Not a<span class="lg"> good</span> fit']];
+// A colleague's row asks a different question. Sean cannot reach Danielle,
+// Stacey, Alexander or Nick directly; this board is the way in, and the person
+// holding it is the one who can walk down the hall. So on their rows the offer
+// is not "can you do an intro" but "do you know them too, and will you ask".
+const STATUSES_THEIRS=(who)=>[
+  ["already_know",'I know them<span class="lg"> too</span>'],
+  ["will_ask",'I\'ll ask'+(who?' <span class="lg">'+esc(who)+'</span>':'<span class="lg"> them</span>')],
+  ["pass",'Not a<span class="lg"> good</span> fit'],
+];
+const ALABEL={can_intro:"You said yes",already_know:"You know them too",will_ask:"You said you'd ask",done:"You'd already sent it",pass:"Not a good fit",idea:"On your list"};
+const ACOLOR={can_intro:"var(--brand)",already_know:"var(--cyan)",will_ask:"var(--violet)",done:"var(--green)",pass:"var(--slate)",idea:"var(--muted)"};
+
+function toast(t){const el=document.getElementById("toast");el.textContent=t;el.classList.add("on");clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove("on"),2400);}
+
+// ---- PIN gate ----
+async function unlock(){
+  const pin=document.getElementById("pin").value.replace(/\D/g,"");
+  const err=document.getElementById("gateerr");
+  if(pin.length<6){err.textContent="Six digits, please.";return;}
+  const btn=document.getElementById("unlock");btn.disabled=true;btn.textContent="Checking…";
+  try{
+  const r=await fetch("/api/p/unlock",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({t:TOKEN,pin})});
+  const j=await r.json().catch(()=>({}));
+  btn.disabled=false;btn.textContent="Open my board";
+  if(!r.ok||j.error){err.textContent=j.error||"That PIN didn't work.";return;}
+  err.textContent="";await boot();
+  }catch(_){err.textContent="Couldn't reach the server. Please try again.";}
+  finally{btn.disabled=false;btn.textContent="Open my board";}
+}
+document.getElementById("unlock").onclick=unlock;
+document.getElementById("pin").addEventListener("keydown",e=>{if(e.key==="Enter")unlock();});
+
+async function boot(){
+  // The cache-buster is deliberate. This response is per-guest and scoped to
+  // what Sean assigned them, and the edge has been observed caching this app's
+  // API responses despite no-store — a stale body here would show someone a
+  // list they are no longer meant to see.
+  const r=await fetch("/api/p/data?t="+encodeURIComponent(TOKEN)+"&_="+Date.now(),{cache:"no-store"});
+  const j=await r.json().catch(()=>({error:"Couldn't reach the server."}));
+  if(j.locked){document.getElementById("gate").style.display="grid";document.getElementById("app").style.display="none";document.getElementById("pin").focus();return;}
+  document.getElementById("gate").style.display="none";
+  document.getElementById("app").style.display="block";
+  if(!r.ok||j.error){
+    document.getElementById("hi").textContent="This link isn't working";
+    document.getElementById("sub").textContent=j.error||"Ask Sean for a fresh one.";
+    return;
+  }
+  D=j;D.byId={};D.investors.forEach(v=>D.byId[v.id]=v);
+  // The link was addressed to somebody, so that is who is answering. It beats
+  // anything in localStorage: one link goes to one person, and a name left in
+  // this browser by an earlier session is the likelier thing to be wrong.
+  if(D.guest&&D.guest.you)WHO=D.guest.you;
+  else if(!WHO&&D.guest&&D.guest.members&&D.guest.members.length===1)WHO=D.guest.members[0].name;
+  render();
+}
+
+// A row is on the board if Sean tagged this person on the deal, or if they put
+// it there themselves.
+function myRows(){
+  const ids=new Set();
+  Object.entries(D.deals).forEach(([id,d])=>{if(d.tagged)ids.add(id);});
+  Object.keys(D.claims).forEach(id=>ids.add(id));
+  return [...ids].filter(id=>D.byId[id]).map(id=>({id,v:D.byId[id],d:D.deals[id]||{},c:D.claims[id]}))
+    .sort((a,b)=>{
+      const rank=x=>{const s=cur(x.id).status;return s==="idea"?0:s==="can_intro"?1:2;};
+      // On a shared firm board the rows you are personally the path on come
+      // first: thirty-three funds pooled across five colleagues is a long list
+      // to read before finding your own eight.
+      return mineFirst(a)-mineFirst(b)||rank(a)-rank(b)||b.v.fit_score-a.v.fit_score;
+    });
+}
+// Whether this row is one the current person is named on, on a shared board.
+function isYours(d){
+  if(!isFirmBoard()||!WHO)return false;
+  const k=personKeyJS(WHO);
+  return ((d&&d.who)||[]).some(n=>personKeyJS(n)===k);
+}
+const mineFirst=x=>isYours(x.d)?0:1;
+// The colleague to ask on a row that is not yours. First name only: the button
+// reads "I'll ask Danielle", which is how the sentence is said out loud.
+function askWho(d){
+  if(!isFirmBoard()||isYours(d))return "";
+  const k=personKeyJS(WHO);
+  const them=((d&&d.who)||[]).filter(n=>personKeyJS(n)!==k);
+  return them.length===1?(them[0].split(" ")[0]||them[0]):"";
+}
+
+// Current value of a row = the pending edit if there is one, else what's saved.
+function cur(id){
+  if(DIRTY[id])return DIRTY[id];
+  const c=D.claims[id];
+  return {status:c?c.status:"idea",note:c?c.note:""};
+}
+function edit(id,field,val){
+  const base=cur(id);
+  const next={status:base.status,note:base.note,[field]:val};
+  const c=D.claims[id];
+  const same=c?(c.status===next.status&&c.note===next.note):(next.status==="idea"&&!next.note);
+  if(same)delete DIRTY[id];else DIRTY[id]=next;
+  document.querySelector(`.row[data-id="${id}"]`)?.classList.toggle("dirty",!!DIRTY[id]);
+  paintBar();
+  renderNav(boardGroups(myRows()));
+}
+function paintBar(){
+  const n=Object.keys(DIRTY).length;
+  document.getElementById("savebar").classList.toggle("on",n>0);
+  document.getElementById("savecnt").textContent=n?`${n} change${n===1?"":"s"} not sent yet`:"";
+}
+
+// On a firm board several colleagues share one link, so an answer has to say who
+// gave it. Remembered per device, changeable at any time, and never guessed:
+// "1517 said yes" is not something Sean can act on, "Zak said yes" is.
+const WHO_KEY="rr_who_"+(TOKEN||"").slice(0,8);
+let WHO=(()=>{try{return localStorage.getItem(WHO_KEY)||"";}catch(e){return "";}})();
+function setWho(n){WHO=n;try{localStorage.setItem(WHO_KEY,n);}catch(e){}render();}
+const members=()=>(D.guest&&D.guest.members)||[];
+const isFirmBoard=()=>!!(D.guest&&D.guest.umbrella)&&members().length>0;
+
+function render(){
+  const first=(D.guest.display||"").split(" ")[0]||D.guest.display;
+  document.getElementById("hi").textContent=isFirmBoard()
+    ? (WHO?"Hi "+(WHO.split(" ")[0]||WHO)+", here are the funds I'd love to meet":"Funds I'm hoping "+D.guest.umbrella+" can introduce me to")
+    : "Hi "+first+", here are the funds I'd love to meet";
+  const rows=myRows(),open=rows.filter(x=>cur(x.id).status==="idea").length,done=rows.length-open;
+  document.getElementById("sub").innerHTML=rows.length
+    ? `${open?`<b style="color:var(--ink)">${open}</b> of ${rows.length} left to answer`:`All ${rows.length} answered. Thank you.`}
+       <div class="prog"><i style="width:${Math.round((done/rows.length)*100)}%"></i></div>`
+    : "Nothing here yet. Funds show up as I add them.";
+  const il=document.getElementById("intro");
+  if(D.guest.intro){il.style.display="block";il.textContent=D.guest.intro;}
+  document.getElementById("stamp").textContent="New funds show up as I add them · loaded "+fullTime(D.now)
+    +(isFirmBoard()&&D.guest.you?" · answering as "+WHO:"");
+
+  // The picker is for a board whose link went to a firm rather than to a person.
+  // When Sean addressed it to someone, asking them which of their colleagues
+  // they are is a question with one answer, and the colleagues are named on the
+  // rows they are the path on anyway.
+  const picker=isFirmBoard()&&!D.guest.you?`
+    <div class="card" style="padding:14px 16px;margin-bottom:14px">
+      <div style="font-weight:650;margin-bottom:4px">${WHO?"You're answering as "+esc(WHO):"Who's answering?"}</div>
+      <div style="color:var(--muted);font-size:13px;margin-bottom:10px">${WHO
+        ? "I'll note your answers under your name. Change it if someone else takes over."
+        : "Everyone at "+esc(D.guest.umbrella)+" shares this link. Pick your name so I know who answered."}</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        ${members().map(m=>`<button class="who${personKeyJS(m.name)===personKeyJS(WHO)?" on":""}" data-who="${esc(m.name)}">${esc(m.name)}<span style="opacity:.6;font-size:11px"> · ${m.firms}</span></button>`).join("")}
+        <button class="who${WHO&&!members().some(m=>personKeyJS(m.name)===personKeyJS(WHO))?" on":""}" data-whoother>Someone else</button>
+      </div>
+    </div>`:"";
+  document.getElementById("body").innerHTML=picker+`
+    <div class="sec"><h2>${isFirmBoard()?"Who do you know?":"Can you do an intro?"}</h2><span class="sh">answer any row, then hit Update</span></div>
+    <div class="nav" id="nav"></div>
+    <div id="board"></div>
+    <div class="sec"><h2>What you've sent</h2><span class="sh">newest first</span></div>
+    <div class="card" id="feed"></div>
+    <div class="foot">${isFirmBoard()
+      ? "Everyone at "+esc(D.guest.umbrella)+" shares this link, and it only shows the funds I've asked you about. Your answers go down under the name you picked, so please don't forward the link or the PIN."
+      : "This page is yours alone, and it only shows the funds I've asked you about. It takes the link and your PIN to open, so please don't forward either."}</div>`;
+  document.querySelectorAll("[data-who]").forEach(b=>b.onclick=()=>setWho(b.dataset.who));
+  const other=document.querySelector("[data-whoother]");
+  if(other)other.onclick=()=>{const n=(prompt("Your name, so I know who answered")||"").trim();if(n)setWho(n);};
+  renderBoard();renderFeed();paintBar();
+}
+
+// Mirrors personKey() on the server so the picker highlights the right name.
+const personKeyJS=s=>String(s||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"")
+  .replace(/\([^)]*\)/g," ").toLowerCase().replace(/[^a-z0-9 ]+/g,"").replace(/\s+/g," ").trim();
+
+// The note field is where the relationship goes. "Add a note" got notes about
+// anything or nothing; what Sean can actually use is how well this person is
+// known and by whom, which is the one fact the fund page cannot tell him.
+//
+// Every guest-facing string on this page is in Sean's own voice, first person. The
+// board is a note from him, not a form from a system, and third person made it
+// read like one: "Sean can see it now" is a status line, "I can see it now" is a
+// person on the other end of the link.
+function notePrompt(d){
+  if(isFirmBoard()&&!isYours(d)){
+    const w=askWho(d);
+    return w?"How well does "+w+" know them?":
+             "How well do they know them?";
+  }
+  return "How do you know them? Worked together, invested alongside, met once";
+}
+
+function statusBits(d){
+  let s="";
+  if(d.stage==="intro")s+=`<span class="pill" style="background:var(--amber)">intro sent</span>`;
+  else if(d.stage&&d.stage!=="submitted")s+=`<span class="pill" style="background:var(--teal)">in progress</span>`;
+  else if(d.needIntro)s+=`<span class="pill" style="background:var(--violet)">no intro yet</span>`;
+  // Everyone named in `who` is on this board and already printed on the row, so
+  // counting them again as "other paths" told Zak there was an outside route
+  // when the outside route was Nick, sitting one line above.
+  const others=(d.paths||0)-((d.who||[]).length||(d.tagged?1:0));
+  if(others>0)s+=`<span class="pillq">${others} other${others===1?"":"s"} could help</span>`;
+  return s;
+}
+
+// 90+ is Sean's shortlist, 85+ strong, 80+ solid, below that a longer shot.
+function sigBars(score){
+  const lvl=score>=90?4:score>=85?3:score>=80?2:1;
+  return `<span class="sig s${lvl}"><i></i><i></i><i></i><i></i></span>`;
+}
+
+function boardRow({id,v,d,c}){
+  const p=v.partner||{};const st=cur(id);
+  const answered=st.status&&st.status!=="idea";
+  // The fund name and the partner name are themselves the links, so someone
+  // deciding whether they know a person can check in one click instead of
+  // hunting for a "LinkedIn" label at the end of the line.
+  const partnerName=p.name?(p.linkedin
+    ?`<a href="${esc(p.linkedin)}" target="_blank" rel="noopener"><b>${esc(p.name)}</b></a>`
+    :`<b>${esc(p.name)}</b>`):"";
+  const partner=[partnerName,p.title&&esc(p.title),
+    p.moved&&`<span class="moved" title="Their LinkedIn no longer mentions this fund">may have moved: ${esc(p.moved)}</span>`]
+    .filter(Boolean).join(" · ");
+  const facts=[esc(v.type),v.hq&&esc(v.hq.split("(")[0].trim()),v.check_avg&&fmtCheck(v.check_avg)+" check"].filter(Boolean).join(" · ");
+  // Whose path this is. Only on a shared board, and only worth printing when it
+  // is somebody else's: "yours" is already said by the row being at the top.
+  // Once the board is split into Yours and theirs, a "yours" pill on every row of
+  // the first section is saying the heading again.
+  // Who this fund is referenced to. In the Yours section the heading has already
+  // said it is yours, but a colleague standing on the same fund is worth a word:
+  // it is the difference between asking Sean for an intro and walking next door.
+  const alsoThem=((d.who||[]).filter(n=>personKeyJS(n)!==personKeyJS(WHO))).map(n=>n.split(" ")[0]||n);
+  const via=isFirmBoard()&&(d.who||[]).length
+    ? (isYours(d)
+      ? (GROUPED?(alsoThem.length?`<span class="pillq">also ${esc(alsoThem.join(", "))}</span>`:"")
+               :`<span class="pillq" title="You are the path Sean has on this one">yours</span>`)
+      : `<span class="pillq">via ${esc((d.who||[]).join(", "))}</span>`)
+    : "";
+  return `<div class="row${DIRTY[id]?" dirty":""}${answered?" answered":""}" data-id="${id}">
+    <div class="info">
+      <div class="firm">${v.website?`<a href="${esc(v.website)}" target="_blank" rel="noopener" title="${esc(v.website)}"><b>${esc(v.firm)}</b></a>`:`<b>${esc(v.firm)}</b>`}<span class="score" title="Fit ${v.fit_score} of 99, how closely they match what I'm building">${sigBars(v.fit_score)}${v.fit_score}</span>${via}${statusBits(d)}</div>
+      ${partner?`<div class="meta">${partner}</div>`:""}
+      <div class="meta">${facts}</div>
+      <button class="why" data-x="${id}">${OPEN[id]?"Hide":"Why this fund"}</button>
+    </div>
+    <div>
+      <div class="seg">${(isFirmBoard()&&!isYours(d)?STATUSES_THEIRS(askWho(d)):STATUSES)
+        .map(([k,l])=>`<button data-a="${k}" data-row="${id}" class="${st.status===k?"on":""}">${l}</button>`).join("")}</div>
+      <div class="saved" data-t="${id}">${c&&c.ts?"saved "+relTime(c.ts):"&nbsp;"}</div>
+    </div>
+    <textarea class="note2" data-n="${id}" placeholder="${esc(notePrompt(d))}" aria-label="${esc(notePrompt(d))}">${esc(st.note)}</textarea>
+    ${OPEN[id]?`<div class="detail">
+      <span class="lbl">Why I want to meet them</span>${esc(v.why||v.thesis)}
+      ${p.why?`<span class="lbl">Why this partner</span>${esc(p.why)}`:""}
+      ${v.others&&v.others.length?`<span class="lbl">Other partners there</span>${v.others.map(o=>o.linkedin
+        ?`<a href="${esc(o.linkedin)}" target="_blank" rel="noopener">${esc(o.name)}</a>${o.title?` <span style="color:var(--muted)">(${esc(o.title)})</span>`:""}`
+        :`${esc(o.name)}${o.title?` <span style="color:var(--muted)">(${esc(o.title)})</span>`:""}`).join(", ")}`:""}
+      ${v.portfolio&&v.portfolio.length?`<span class="lbl">What they've backed</span><ul>${v.portfolio.map(t=>`<li>${esc(t)}</li>`).join("")}</ul>`:""}
+      <span class="lbl">Look them up</span>
+      ${v.website?`<a href="${esc(v.website)}" target="_blank" rel="noopener">Website</a> · `:""}<a href="https://www.linkedin.com/search/results/companies/?keywords=${encodeURIComponent(v.firm)}" target="_blank" rel="noopener">Find the fund on LinkedIn</a>${p.linkedin?` · <a href="${esc(p.linkedin)}" target="_blank" rel="noopener">${esc(p.name)} on LinkedIn</a>`:""}
+    </div>`:""}
+  </div>`;
+}
+
+// On a shared board the two halves are two different jobs, so they are two
+// sections rather than one list with a tag: the top half is what this person can
+// open themselves, the bottom half is what a colleague can, and the only person
+// who can walk down the hall and ask them is the one reading the page.
+function boardGroups(rows){
+  if(!isFirmBoard()||!WHO)return [{id:"all",rows}];
+  const yours=rows.filter(x=>isYours(x.d)),theirs=rows.filter(x=>!isYours(x.d));
+  if(!yours.length||!theirs.length)return [{id:"all",rows}];
+  const names=[...new Set(theirs.flatMap(x=>(x.d.who||[])))]
+    .filter(n=>personKeyJS(n)!==personKeyJS(WHO)).map(n=>n.split(" ")[0]||n);
+  const list=names.length>1?names.slice(0,-1).join(", ")+" and "+names[names.length-1]:(names[0]||"the rest of the team");
+  return [
+    { id:"yours", tab:"Yours", rows: yours, head: "Yours", sub: "the "+yours.length+" I have you down for" },
+    { id:"theirs", tab:"The rest of the team", rows: theirs, head: list,
+      sub: "these are theirs, not yours. Ask them, or tell me if you know the fund too" },
+  ];
+}
+const answeredIn=g=>g.rows.filter(x=>cur(x.id).status!=="idea").length;
+
+// The bar that follows you down the page: where the other section is, how much
+// of each is left, and a way to clear away what is already done. Redrawn on its
+// own after every answer, because a full renderBoard would move the page under
+// the thumb that just tapped.
+let HIDE_DONE=false;
+function renderNav(groups){
+  const el=document.getElementById("nav");
+  if(!el)return;
+  const all=groups.reduce((n,g)=>n+g.rows.length,0),done=groups.reduce((n,g)=>n+answeredIn(g),0);
+  const jumps=groups.length>1?groups.map(g=>{
+    const left=g.rows.length-answeredIn(g);
+    return `<button data-jump="${g.id}">${esc(g.tab)} · ${left?left+" left":"done"}</button>`;
+  }).join(""):"";
+  el.innerHTML=jumps
+    +(done?`<button data-hide class="${HIDE_DONE?"on":""}">${HIDE_DONE?"Showing what is left":"Hide answered"}</button>`:"")
+    +`<span class="navdone">${done} of ${all} answered</span>`;
+  el.querySelectorAll("[data-jump]").forEach(b=>b.onclick=()=>
+    document.getElementById("sec-"+b.dataset.jump)?.scrollIntoView({behavior:"smooth",block:"start"}));
+  const h=el.querySelector("[data-hide]");
+  if(h)h.onclick=()=>{HIDE_DONE=!HIDE_DONE;renderBoard();};
+}
+
+let GROUPED=false;
+function renderBoard(){
+  const rows=myRows(),el=document.getElementById("board");
+  if(!rows.length){el.innerHTML=`<div class="empty">Nothing here yet. Funds show up as I add them.</div>`;return;}
+  const groups=boardGroups(rows);GROUPED=groups.length>1;
+  renderNav(groups);
+  el.innerHTML=groups.map(g=>{
+    const done=answeredIn(g);
+    // A row you have edited but not sent stays put whatever the filter says:
+    // hiding what you just touched looks like it was lost.
+    const show=HIDE_DONE?g.rows.filter(x=>cur(x.id).status==="idea"||DIRTY[x.id]):g.rows;
+    return (g.head?`<div class="sec" id="sec-${g.id}"><h2>${esc(g.head)}</h2><span class="sh">${esc(g.sub)}${
+      done?" · "+done+" of "+g.rows.length+" answered":""}</span></div>`:"")
+      +(show.length?`<div class="tbl">${show.map(boardRow).join("")}</div>`
+        :`<div class="empty">All ${g.rows.length} answered.</div>`);
+  }).join("");
+  // Tapping the answer you already gave takes it back, so there is a way out
+  // of an answer without a "none of these" option cluttering the control.
+  el.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>{
+    const id=b.dataset.row,next=cur(id).status===b.dataset.a?"idea":b.dataset.a;
+    edit(id,"status",next);
+    const row=el.querySelector(`.row[data-id="${id}"]`);
+    row?.querySelectorAll("[data-a]").forEach(x=>x.classList.toggle("on",x.dataset.a===next));
+    row?.classList.toggle("answered",next!=="idea");
+  });
+  el.querySelectorAll("[data-n]").forEach(t=>{
+    grow(t);
+    t.oninput=()=>{edit(t.dataset.n,"note",t.value);grow(t);};
+  });
+  el.querySelectorAll("[data-x]").forEach(b=>b.onclick=()=>{const id=b.dataset.x;OPEN[id]=!OPEN[id];renderBoard();});
+}
+function grow(t){t.style.height="auto";t.style.height=Math.min(220,Math.max(38,t.scrollHeight))+"px";}
+
+function renderFeed(){
+  const ev=D.events||[];
+  document.getElementById("feed").innerHTML=ev.length?ev.map(e=>{
+    const v=D.byId[e.deal_id];
+    return `<div class="fev"><span class="fdot" style="background:${ACOLOR[e.kind]||"var(--muted)"}"></span>
+      <div><b>${esc(v?v.firm:e.deal_id)}</b> · ${esc(ALABEL[e.kind]||e.kind)}${e.detail?`<div style="color:var(--muted);font-size:12.5px">${esc(e.detail)}</div>`:""}</div>
+      <span class="ftime" title="${fullTime(e.ts)}">${relTime(e.ts)}</span></div>`;
+  }).join(""):`<div style="color:var(--muted)">Nothing yet. Everything you send shows up here.</div>`;
+}
+
+async function saveAll(){
+  const ids=Object.keys(DIRTY);
+  if(!ids.length)return;
+  const rows=ids.map(id=>({id,status:DIRTY[id].status,note:DIRTY[id].note}));
+  // Only a board whose link went to a firm can be missing a name. An addressed
+  // one falls back to the addressee rather than telling the guest to use a
+  // picker that is not on their screen.
+  if(isFirmBoard()&&!WHO){
+    if(D.guest.you)WHO=D.guest.you;
+    else{toast("Pick your name first so I know who answered");return;}
+  }
+  const btn=document.getElementById("saveall");btn.disabled=true;btn.textContent="Updating…";
+  try{
+  const r=await fetch("/api/p/claims",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({t:TOKEN,rows,by:WHO})});
+  const j=await r.json().catch(()=>({}));
+  btn.disabled=false;btn.textContent="Update";
+  if(!r.ok||j.error||!Number.isFinite(j.ts)||!Array.isArray(j.saved)){toast("⚠ Not saved: "+(j.error||"No save confirmation received"));return;}
+  const confirmed=rows.filter(row=>j.saved.includes(row.id));
+  confirmed.forEach(row=>{
+    D.claims[row.id]={deal_id:row.id,status:row.status,note:row.note,ts:j.ts,accepted:0};
+    D.events=[{deal_id:row.id,kind:row.status,detail:row.note,ts:j.ts},...(D.events||[])];
+    // Keep changes made while this request was in flight. Only the sent
+    // snapshot has been acknowledged by the server.
+    if(DIRTY[row.id]&&DIRTY[row.id].status===row.status&&DIRTY[row.id].note===row.note)delete DIRTY[row.id];
+  });
+  render();
+  if(confirmed.length!==rows.length)toast("Some answers weren't saved. Your remaining changes are still here.");
+  else toast(confirmed.length===1?"Updated · I can see it now":confirmed.length+" rows updated · I can see them now");
+  }catch(_){toast("⚠ Not saved: couldn't reach the server. Your changes are still here.");}
+  finally{btn.disabled=false;btn.textContent="Update";}
+}
+document.getElementById("saveall").onclick=saveAll;
+document.getElementById("discard").onclick=()=>{DIRTY={};renderBoard();paintBar();toast("Changes discarded");};
+addEventListener("keydown",e=>{if((e.metaKey||e.ctrlKey)&&e.key==="s"){e.preventDefault();saveAll();}});
+addEventListener("beforeunload",e=>{if(Object.keys(DIRTY).length){e.preventDefault();e.returnValue="";}});
+
+boot();
+
+</script>
+</body>
+</html>

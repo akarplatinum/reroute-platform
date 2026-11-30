@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {productFixture,productState,renderProductDemo,productLabelSvg} from '../product-demo.js';
+import {videoStoryboards} from '../creative-storyboard.js';
+assert.equal(productState(0).units,60);assert.equal(productState(1).units,100);assert.equal(productState(1).cartons,5);
+assert.equal(productState(3).submitted,true);assert.equal(productState(3).accepted,false);assert.equal(productState(3).labelsReady,false);assert.equal(productState(4).accepted,true);assert.equal(productState(4).labelsReady,true);
+assert.match(renderProductDemo(3),/data-product-label disabled/);assert.ok(!renderProductDemo(4).includes('data-product-label disabled'));
+assert.match(productLabelSvg(),/DEMO \/ VOID/);assert.match(productLabelSvg(),/NOT FOR SHIPPING/);
+const video=videoStoryboards.find(v=>v.id==='V06');assert.equal(video.shots.length,6);assert.equal(video.shots.reduce((n,s)=>n+s.seconds,0),60);
+assert.deepEqual(video.shots.map(s=>s.sceneKey),['dashboard','forecast','forecast','shipment','labels','tasks']);
+assert.match(JSON.stringify(video),/RR-NS01-001/);
+console.log('PASS V06 composition: forecast arithmetic,100 units/5 cartons, submitted versus accepted, label gating and six-shot video alignment.');

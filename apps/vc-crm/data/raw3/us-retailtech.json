@@ -1,0 +1,477 @@
+{
+  "investors": [
+    {
+      "firm": "Vinyl Capital",
+      "type": "Micro-VC",
+      "website": "https://vinyl.vc",
+      "hq": "Boston, MA",
+      "category": ["Commerce", "E-Commerce", "Supply Chain", "B2B SaaS", "Payments"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$250K–$3M (sweet spot ~$1.5M)",
+      "leads_rounds": true,
+      "thesis": "Vinyl invests exclusively in commerce infrastructure and enablement — the picks-and-shovels that power modern commerce transactions rather than consumer-facing brands, spanning marketing/finance automation, supply chain, payments/financing, returns and warehouse tooling. ReRoute's marketplace-orchestration software (recapturing reseller revenue across Amazon/Walmart/eBay) sits squarely in the commerce-enablement layer Vinyl was purpose-built to fund.",
+      "relevant_portfolio": [
+        "Two Boxes — returns-processing software for 3PLs, a commerce-ops enablement wedge parallel to ReRoute",
+        "Blue Onion — commerce financial data reconciliation across sales channels, adjacent marketplace-data problem",
+        "Postscript — SMS marketing platform for Shopify/e-commerce brands, direct brand-revenue tooling",
+        "Intelligems — profit/price A/B testing for e-commerce brands",
+        "Skipify — one-click checkout / commerce identity infrastructure"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "TJ Mahony",
+        "title": "Co-Founder & General Partner",
+        "focus": "Commerce infrastructure, marketplaces, e-commerce enablement",
+        "why_this_partner": "Repeat commerce founder (co-founded FlipKey, acquired by TripAdvisor; early Compete.com) and long-time seed investor; his entire fund thesis is commerce enablement, so ReRoute maps directly to his sourcing filter.",
+        "linkedin": null,
+        "twitter_x": null
+      },
+      "other_partners": ["Travis Lowry (Co-Founder)", "Jake Cohen (Co-Founder)"],
+      "fit_score": 88,
+      "fit_rationale": "Purest thesis match in the set — a dedicated commerce-infrastructure seed fund that leads pre-seed/seed and has already backed returns, checkout, price-testing and channel-reconciliation tools very close to ReRoute's category.",
+      "source": "vinyl.vc; NFX Signal; CB Insights; Tracxn; Crunchbase"
+    },
+    {
+      "firm": "Silicon Road Ventures",
+      "type": "VC",
+      "website": "https://www.siliconroad.vc",
+      "hq": "Atlanta, GA",
+      "category": ["Commerce", "Retail", "E-Commerce", "Supply Chain", "Payments"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "~$500K–$1.5M initial",
+      "leads_rounds": true,
+      "thesis": "Silicon Road is a commerce-only fund 'building the future of commerce,' concentrating on in-store/shopper tech, multi-channel commerce, supply chain & logistics, and fintech/payments. It backs its portfolio with a Corporate Connect program and a physical Retail Sandbox tied to major retailers (Macy's, Walmart, Home Depot via advisor Frank Blake) — a strong distribution edge for a marketplace-orchestration tool like ReRoute.",
+      "relevant_portfolio": [
+        "Perch Interactive — in-store retail display and shopper-engagement tech (commerce category)",
+        "Wripple — on-demand marketplace for marketing talent (marketplace model)",
+        "Turn — commerce/retail tech investment",
+        "Makeswift — visual web builder for commerce sites (acquired)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Sid Mookerji",
+        "title": "Founder & Managing Partner",
+        "focus": "Commerce technology, retail innovation, e-commerce enablement",
+        "why_this_partner": "Built the firm exclusively around commerce tech and runs the retailer-connection programs; a founder pitching marketplace-revenue recapture fits his single-category mandate and retailer network.",
+        "linkedin": "https://www.linkedin.com/in/mookerji",
+        "twitter_x": null
+      },
+      "other_partners": ["Ross Kimbel (General Partner, ex-Coca-Cola ventures)", "Frank Tighe (General Partner)", "Ajay Mahajan (Managing Director & Partner)"],
+      "fit_score": 84,
+      "fit_rationale": "Dedicated commerce/retail-tech seed-to-A fund with a retailer-distribution engine; multi-channel commerce and supply-chain focus overlaps ReRoute's marketplace-orchestration positioning.",
+      "source": "siliconroad.vc; Crunchbase news; PRNewswire; Tracxn; CB Insights"
+    },
+    {
+      "firm": "1984 Ventures",
+      "type": "VC",
+      "website": "https://1984.vc",
+      "hq": "San Francisco, CA",
+      "category": ["Commerce", "Marketplace", "Logistics", "Supply Chain", "B2B SaaS", "AI"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "~$500K–$2M initial",
+      "leads_rounds": true,
+      "thesis": "1984 leads pre-seed/seed for capital-efficient software applied to large, 'unsexy' real-world industries — logistics, marketplaces, business back-office and finance. ReRoute's software wedge into the messy, fragmented world of third-party marketplace resellers is exactly the applied-software-eats-an-old-industry pattern the fund hunts.",
+      "relevant_portfolio": [
+        "Fairmarkit — procurement/sourcing software modernizing B2B purchasing",
+        "Trust & Will — software productizing a fragmented offline service",
+        "PostHog — product analytics infrastructure (developer/commerce data)",
+        "Deepgram — applied-AI infrastructure demonstrating the fund's real-world-software thesis"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Samit Kalra",
+        "title": "Partner",
+        "focus": "SaaS and marketplaces",
+        "why_this_partner": "Explicitly leads the firm's SaaS & marketplaces coverage, the exact intersection ReRoute occupies (marketplace software sold to brands).",
+        "linkedin": null,
+        "twitter_x": null
+      },
+      "other_partners": ["Ramy Adeeb (Founder & General Partner)", "Mark Percival (Partner, Infrastructure)", "Farzad Soleimani (Partner)"],
+      "fit_score": 82,
+      "fit_rationale": "High-conviction pre-seed/seed lead with a marketplaces + applied-software-in-old-industries thesis; ReRoute is a clean fit for the SaaS/marketplaces partner.",
+      "source": "1984.vc; f4.fund; CB Insights; startupintros"
+    },
+    {
+      "firm": "RiverPark Ventures",
+      "type": "VC",
+      "website": "https://riverparkvc.com",
+      "hq": "New York, NY",
+      "category": ["Marketplace", "Commerce", "E-Commerce", "B2B SaaS", "Supply Chain"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "Institutional seed (~$1M+ into ~$4M rounds)",
+      "leads_rounds": true,
+      "thesis": "RiverPark's core thesis is disruption through marketplace economics and value-chain optimization — businesses that eliminate intermediaries and compress value chains. ReRoute's premise (brands recapturing margin that third-party resellers extract) is a direct value-chain-compression story, and RiverPark already backs Amazon-marketplace consolidation (Thrasio).",
+      "relevant_portfolio": [
+        "Thrasio — Amazon-marketplace brand aggregator; same Amazon third-party-seller ecosystem ReRoute targets, showing deep domain familiarity",
+        "Via — mobility marketplace / value-chain compression",
+        "Procore — vertical B2B SaaS scaling a fragmented industry"
+      ],
+      "conflicts": ["Thrasio operates as an Amazon reseller/aggregator; conceptually adjacent to the resellers ReRoute helps brands manage, though not a direct product conflict"],
+      "best_partner": {
+        "name": "Andy Appelbaum",
+        "title": "Managing Partner",
+        "focus": "Marketplaces and disrupting inefficient supply chains",
+        "why_this_partner": "Co-founder of Seamless and a career marketplace/supply-chain entrepreneur; his stated focus (marketplaces that shorten value chains) is precisely ReRoute's pitch.",
+        "linkedin": null,
+        "twitter_x": null
+      },
+      "other_partners": ["Spencer Krug (Partner)"],
+      "fit_score": 80,
+      "fit_rationale": "Marketplace/commerce-enablement seed fund with an Amazon-marketplace portfolio company (Thrasio) evidencing domain fluency; managing partner's thesis maps to ReRoute exactly.",
+      "source": "riverparkvc.com; NFX Signal; Tracxn; Crunchbase"
+    },
+    {
+      "firm": "Data Point Capital",
+      "type": "VC",
+      "website": "https://www.datapointcapital.com",
+      "hq": "Boston, MA",
+      "category": ["E-Commerce", "Commerce", "B2B SaaS", "Consumer"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "~$500K–$2M",
+      "leads_rounds": false,
+      "thesis": "Founded by internet/e-commerce operators, Data Point invests in e-commerce, cloud enterprise software and the industrial internet. The partners built and scaled e-commerce businesses themselves, giving them native understanding of the marketplace-margin problem ReRoute addresses.",
+      "relevant_portfolio": [
+        "FloorFound — e-commerce returns and recommerce platform, a commerce-ops enablement peer",
+        "Rent The Runway — commerce/marketplace consumer platform",
+        "Optiversal — AI content platform for retail/e-commerce",
+        "Paintzen — services marketplace"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Scott Savitz",
+        "title": "Founder & Managing Partner",
+        "focus": "E-commerce, consumer internet, marketplaces",
+        "why_this_partner": "Founder of Shoebuy.com (pioneering e-commerce retailer); a founder who lived the online-retail margin fight is well-primed for ReRoute's marketplace-revenue thesis.",
+        "linkedin": null,
+        "twitter_x": null
+      },
+      "other_partners": ["Geoff Oblak (Managing Partner)", "Jonathan Schwartz (General Partner)", "Mike Majors (Managing Partner)"],
+      "fit_score": 79,
+      "fit_rationale": "Operator-led e-commerce seed/Series A fund with returns/recommerce and retail-AI bets; strong domain empathy though it typically co-invests rather than leads.",
+      "source": "datapointcapital.com; PitchBook; Tracxn; Crunchbase"
+    },
+    {
+      "firm": "Elizabeth Street Ventures",
+      "type": "Micro-VC",
+      "website": "https://elizabethstreet.vc",
+      "hq": "New York, NY",
+      "category": ["Commerce", "E-Commerce", "Consumer", "Marketplace", "Fintech"],
+      "stages": ["Pre-seed", "Seed", "Series A"],
+      "check_size": "~$250K–$1.5M",
+      "leads_rounds": false,
+      "thesis": "Elizabeth Street funds digital-commerce and consumer-fintech businesses transforming large verticals with obsessive attention to customer experience, spanning marketplaces, CPG and consumer internet. ReRoute's brand-facing marketplace software fits its digital-commerce mandate.",
+      "relevant_portfolio": [
+        "Contentsquare — AI digital-experience/analytics platform for e-commerce",
+        "Bilt Rewards — commerce/loyalty infrastructure",
+        "ADAY — digital-first apparel brand (digital-commerce thesis)",
+        "RISE Brewing Co. — CPG/commerce brand"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Ben Sontheimer",
+        "title": "Co-Founder & General Partner",
+        "focus": "Digital commerce, consumer fintech, marketplaces",
+        "why_this_partner": "Co-founded the firm around digital-commerce category-builders; ReRoute's channel-revenue software matches the digital-commerce/marketplace lane he sources.",
+        "linkedin": null,
+        "twitter_x": null
+      },
+      "other_partners": ["William McClelland (Co-Founder & General Partner)", "Karen Moon (Venture Partner)", "Eric Brinker (Venture Partner)"],
+      "fit_score": 78,
+      "fit_rationale": "Digital-commerce-focused pre-seed/seed fund with marketplace and commerce-analytics bets; consumer-brand adjacency is strong even if it usually follows rather than leads.",
+      "source": "elizabethstreet.vc; CB Insights; Tracxn; Crunchbase"
+    },
+    {
+      "firm": "TMV",
+      "type": "VC",
+      "website": "https://www.tmv.vc",
+      "hq": "New York, NY",
+      "category": ["Consumer", "Commerce", "Marketplace", "Logistics", "B2B SaaS"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "~$500K–$2M",
+      "leads_rounds": true,
+      "thesis": "TMV is a seed-through-Series A firm backing 'triple bottom-line' companies across commerce, consumer, logistics/mobility and the future of work. Its consumer-commerce roots (Casper, FIGS, Hungryroot, Mavely) give it fluency in brands wrestling with distribution and channel economics — ReRoute's exact pain point.",
+      "relevant_portfolio": [
+        "Mavely — creator-commerce / affiliate marketplace for brands, closely adjacent to ReRoute's channel-revenue thesis",
+        "FIGS — direct-to-consumer commerce brand that scaled around channel control",
+        "Topline Pro — SMB software / go-to-market enablement",
+        "Hungryroot — commerce/subscription consumer platform"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Soraya Darabi",
+        "title": "Co-Founder & General Partner",
+        "focus": "Consumer, commerce, marketplaces",
+        "why_this_partner": "Repeat consumer-commerce founder (Foodspotting, acquired by OpenTable) and prolific consumer-commerce seed investor; ReRoute's brand-channel software fits her commerce sourcing lens.",
+        "linkedin": null,
+        "twitter_x": "https://twitter.com/sorayadarabi"
+      },
+      "other_partners": ["Marina Hadjipateras (Co-Founder & General Partner)"],
+      "fit_score": 75,
+      "fit_rationale": "Consumer/commerce seed fund that leads rounds and holds a creator-commerce marketplace (Mavely) plus DTC brands; strong brand-side empathy, slightly broader than pure retail-tech.",
+      "source": "tmv.vc; Forbes; Tracxn; Crunchbase"
+    },
+    {
+      "firm": "Lightbank",
+      "type": "VC",
+      "website": "https://www.lightbank.com",
+      "hq": "Chicago, IL",
+      "category": ["E-Commerce", "Commerce", "B2B SaaS", "Consumer", "AI"],
+      "stages": ["Pre-seed", "Seed", "Series A"],
+      "check_size": "$250K–$5M initial",
+      "leads_rounds": true,
+      "thesis": "Founded by the Groupon founders, Lightbank writes pre-seed/seed/A checks with a strong thematic focus on e-commerce, software and consumer, often in overlooked Midwest geographies. Its commerce DNA (Groupon, Fiverr) fits ReRoute's marketplace-software category.",
+      "relevant_portfolio": [
+        "Fiverr — services marketplace (commerce/marketplace exit)",
+        "Udemy — marketplace-model education commerce",
+        "Sprout Social — B2B SaaS for brand/social management"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Vic Pascucci III",
+        "title": "Managing General Partner",
+        "focus": "Consumer, commerce and vertical software",
+        "why_this_partner": "Leads Lightbank's current fund with a consumer/commerce and vertical-software mandate; ReRoute's e-commerce enablement wedge fits the firm's stated commerce theme.",
+        "linkedin": null,
+        "twitter_x": null
+      },
+      "other_partners": ["Eric Ong (Partner)", "Matt Sacks (Partner)", "Bill Pescatello (Partner)"],
+      "fit_score": 74,
+      "fit_rationale": "Operator-founded seed fund with explicit e-commerce/commerce thematic focus and marketplace exits; generalist breadth tempers the score but commerce fit is real.",
+      "source": "lightbank.com; Wikipedia; CB Insights; Tracxn"
+    },
+    {
+      "firm": "NOMO Ventures",
+      "type": "Micro-VC",
+      "website": "https://www.nomo.vc",
+      "hq": "San Francisco, CA",
+      "category": ["Commerce", "E-Commerce", "Fintech", "B2B SaaS", "Consumer"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$100K–$500K initial",
+      "leads_rounds": false,
+      "thesis": "NOMO writes first checks at inception into fintech, commerce enablement and customer-insights startups, holding board-level relationships through exit. 'Commerce enablement' is a named focus area, and it already backs a commerce-enablement platform (Nostra), making ReRoute on-thesis.",
+      "relevant_portfolio": [
+        "Nostra — e-commerce performance/enablement platform, a direct commerce-enablement peer",
+        "MeUndies — DTC commerce brand",
+        "Batch — commerce/consumer platform",
+        "Railz — financial-data infrastructure (fintech adjacency)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Rahul Prakash",
+        "title": "Founder & Managing Director",
+        "focus": "Commerce enablement, fintech, customer insights",
+        "why_this_partner": "Runs the fund's investment decisions and lists commerce enablement as a core theme; ReRoute fits the pre-institutional first-check profile NOMO writes.",
+        "linkedin": null,
+        "twitter_x": null
+      },
+      "other_partners": ["Kate (Investing Partner)"],
+      "fit_score": 73,
+      "fit_rationale": "Pre-seed first-check fund with commerce enablement as a named focus and a direct e-commerce-enablement portfolio company; small checks and non-lead posture cap the score.",
+      "source": "nomo.vc; VCSheet; CB Insights; Tracxn"
+    },
+    {
+      "firm": "Capitalize VC",
+      "type": "Micro-VC",
+      "website": "https://www.capitalizevc.com",
+      "hq": "Chicago, IL",
+      "category": ["Commerce", "E-Commerce", "Fintech", "Consumer", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$50K–$250K initial",
+      "leads_rounds": false,
+      "thesis": "Capitalize invests specifically in commerce-enablement technology at the intersection of e-commerce, fintech and consumer brands, backing tools that help retailers, brands, creators and manufacturers navigate a shifting landscape. ReRoute's marketplace-orchestration software is a textbook commerce-enablement bet for the firm.",
+      "relevant_portfolio": [
+        "Digiphy — connected-packaging / commerce-engagement platform for brands",
+        "Symphonie — commerce-enablement technology investment",
+        "Waitify — commerce/consumer software"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Tessa Flippin",
+        "title": "Managing Partner & Founder",
+        "focus": "Commerce enablement, e-commerce technology, consumer",
+        "why_this_partner": "Built the fund's entire thesis around commerce-enablement tech for retailers and brands and sources actively; ReRoute maps directly to her mandate.",
+        "linkedin": null,
+        "twitter_x": null
+      },
+      "other_partners": ["Vanessa Stephens (Principal)"],
+      "fit_score": 72,
+      "fit_rationale": "Thesis-pure commerce-enablement pre-seed/seed fund; small $10M fund and $50–250K checks (usually not lead) limit the score despite an ideal thematic match.",
+      "source": "capitalizevc.com; VCSheet; f4.fund; Crunchbase"
+    },
+    {
+      "firm": "Bullish",
+      "type": "Micro-VC",
+      "website": "https://www.bullish.co",
+      "hq": "New York, NY",
+      "category": ["Consumer", "Commerce", "E-Commerce", "Retail"],
+      "stages": ["Pre-seed", "Seed", "Series A"],
+      "check_size": "$500K–$3M",
+      "leads_rounds": true,
+      "thesis": "Bullish is an early-stage consumer investment firm that also acts as lead creative/brand partner, backing brands that scaled by mastering distribution and customer acquisition (Warby Parker, Harry's, Casper, Peloton). It understands the channel-and-margin dynamics ReRoute helps brands control.",
+      "relevant_portfolio": [
+        "Harry's — DTC brand that built channel control across retail and direct",
+        "Warby Parker — omni-channel commerce brand",
+        "Casper — DTC/retail commerce brand",
+        "Hu Chocolate — CPG brand navigating retail and marketplace channels"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Michael Duda",
+        "title": "Managing Partner & Co-Founder",
+        "focus": "Consumer brands, commerce, go-to-market",
+        "why_this_partner": "Built Bullish as a hybrid brand-and-capital partner obsessed with how consumer brands win distribution; ReRoute's promise to recover channel revenue resonates with his brand-economics lens.",
+        "linkedin": "https://www.linkedin.com/in/mduda",
+        "twitter_x": null
+      },
+      "other_partners": ["Brent Vartan (Managing Partner & Co-Founder)", "Thomas Balderston (Co-Founder)"],
+      "fit_score": 71,
+      "fit_rationale": "Consumer/commerce seed fund with deep brand-distribution expertise and marquee DTC portfolio; leans brand-side rather than pure infra, but the customer is exactly ReRoute's buyer.",
+      "source": "bullish.co; TechCrunch; VCSheet; Crunchbase"
+    },
+    {
+      "firm": "Assembly Ventures",
+      "type": "VC",
+      "website": "https://www.assemblyventures.com",
+      "hq": "Detroit, MI",
+      "category": ["Supply Chain", "Logistics", "Commerce", "B2B SaaS", "AI"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "~$1M–$4M",
+      "leads_rounds": true,
+      "thesis": "Assembly invests in the physical and digital movement of people, goods, data and energy — with supply-chain optimization a core theme. ReRoute's supply-chain-adjacent view of how products flow (and leak margin) through third-party marketplace channels fits the firm's goods-movement lens.",
+      "relevant_portfolio": [
+        "Metropolis Technologies — computer-vision commerce/payments platform for parking (frictionless checkout)",
+        "Navit — corporate carbon/logistics tracking software",
+        "Sortera — AI applied to the recycling supply chain"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Chris Thomas",
+        "title": "Co-Founder & Partner",
+        "focus": "Supply chain, logistics, movement of goods",
+        "why_this_partner": "Co-founded the firm around goods-movement and supply-chain software; ReRoute's channel/supply-chain-adjacent angle is the closest fit to his mandate.",
+        "linkedin": null,
+        "twitter_x": null
+      },
+      "other_partners": ["Jessica Robinson (Co-Founder & Partner)", "Felix Scheuffelen (Co-Founder & Partner)"],
+      "fit_score": 68,
+      "fit_rationale": "Supply-chain/logistics seed-to-B fund that leads rounds; ReRoute's supply-chain adjacency is real but the fund's mobility/goods-movement center of gravity is only partially overlapping.",
+      "source": "assemblyventures.com; PRNewswire; Detroit News; superscout"
+    },
+    {
+      "firm": "Prehype",
+      "type": "Micro-VC",
+      "website": "https://prehype.com",
+      "hq": "New York, NY",
+      "category": ["Consumer", "Commerce", "Marketplace", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "~$100K–$1M",
+      "leads_rounds": false,
+      "thesis": "Prehype is a venture-development firm and seed investor that has built and backed commerce and consumer companies (BarkBox, Managed by Q, Ro), often co-founding around distribution and subscription commerce. Its operator-builder posture suits an early ReRoute check plus hands-on go-to-market help.",
+      "relevant_portfolio": [
+        "BarkBox (Bark & Co) — subscription commerce brand it co-built",
+        "Managed by Q — B2B marketplace/operations platform",
+        "Ro (Roman) — direct-to-consumer commerce/health platform"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Henrik Werdelin",
+        "title": "Founder & Managing Partner",
+        "focus": "Consumer commerce, subscription, venture building",
+        "why_this_partner": "Serial commerce venture-builder (co-founded BarkBox) who backs and co-founds commerce companies at inception; ReRoute suits his applied-entrepreneurship, hands-on seed model.",
+        "linkedin": null,
+        "twitter_x": null
+      },
+      "other_partners": ["Nicholas Thorne (Partner)"],
+      "fit_score": 66,
+      "fit_rationale": "Consumer/commerce venture-builder and seed investor with real commerce exits; hands-on value-add is a plus, but the studio model and non-lead checks temper fit for a pure B2B software raise.",
+      "source": "prehype.com; Wikipedia; Crunchbase; Tracxn"
+    },
+    {
+      "firm": "Loeb.nyc",
+      "type": "Micro-VC",
+      "website": "https://www.loeb.nyc",
+      "hq": "New York, NY",
+      "category": ["E-Commerce", "Commerce", "Consumer", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "~$250K–$1.5M plus in-kind services",
+      "leads_rounds": true,
+      "thesis": "Loeb.nyc is a venture collective / company factory pairing capital with in-house marketing and operational infrastructure, investing across DTC, e-commerce, subscription and CPG. For a commerce-software startup, its embedded growth-marketing and commerce-operations muscle is a differentiated value-add.",
+      "relevant_portfolio": [
+        "Payoneer — cross-border commerce payments infrastructure (portfolio unicorn)",
+        "Fetch — commerce/logistics platform (acquired)",
+        "Independent-grocer e-commerce and e-commerce-optimization platforms across the portfolio"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Michael Loeb",
+        "title": "Founder & CEO",
+        "focus": "E-commerce, DTC, subscription commerce",
+        "why_this_partner": "Serial commerce entrepreneur (founded Synapse) who runs Loeb.nyc's build-and-back model around commerce; ReRoute fits both his capital and shared-services commerce thesis.",
+        "linkedin": null,
+        "twitter_x": null
+      },
+      "other_partners": ["Richard Vogel (CFO / Co-Founder)"],
+      "fit_score": 64,
+      "fit_rationale": "Commerce-heavy venture studio with real e-commerce/payments exits and hands-on marketing infrastructure; studio/services orientation makes it a partial fit for a straight equity seed.",
+      "source": "loeb.nyc; VCSheet; Tracxn; PitchBook"
+    },
+    {
+      "firm": "Alante Capital",
+      "type": "Micro-VC",
+      "website": "https://www.alantecapital.com",
+      "hq": "Santa Barbara, CA",
+      "category": ["Retail", "Commerce", "Supply Chain", "AI", "B2B SaaS"],
+      "stages": ["Pre-seed", "Seed", "Series A"],
+      "check_size": "~$500K–$2M",
+      "leads_rounds": false,
+      "thesis": "Alante invests in technology and enterprise software for the retail, fashion, home and outdoor industries — including supply-chain, returns/recommerce and AI tooling that modernizes how brands operate. ReRoute's brand-facing marketplace software sits inside its retail-industry enterprise-software focus.",
+      "relevant_portfolio": [
+        "Retraced — supply-chain/sustainability management software for retail brands",
+        "Sway — materials/retail supply-chain innovation",
+        "MannyAI — AI software reducing overproduction for fashion/retail brands"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Karla Mora",
+        "title": "Founder & Managing Partner",
+        "focus": "Retail technology, enterprise software for fashion/home/outdoor, supply chain",
+        "why_this_partner": "Founded the firm to fund technology for the retail industry; a brand-operations software like ReRoute fits her retail-enterprise-software sourcing filter.",
+        "linkedin": null,
+        "twitter_x": null
+      },
+      "other_partners": ["Leslie Harwell (Managing Partner)"],
+      "fit_score": 66,
+      "fit_rationale": "Retail-industry enterprise-software seed fund with supply-chain and returns bets; strong retail-tech alignment, though its fashion/sustainability lean is narrower than ReRoute's marketplace-orchestration core.",
+      "source": "alantecapital.com; Tracxn; VCSheet; Crunchbase"
+    },
+    {
+      "firm": "Watertower Ventures",
+      "type": "Micro-VC",
+      "website": "https://www.watertowerventures.com",
+      "hq": "Los Angeles, CA",
+      "category": ["Commerce", "E-Commerce", "B2B SaaS", "Consumer", "AI"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$100K–$1M first-institutional; up to ~$5M total",
+      "leads_rounds": true,
+      "thesis": "Watertower provides first institutional capital and lists the 'Future of Commerce' as one of its four core themes (alongside AI enterprise optimization, media-tech and capital-markets infrastructure), acting as an outsourced corporate-development engine with deep relationships at Google, Apple, Disney and Microsoft. That distribution muscle can help ReRoute land marketplace and retailer partnerships.",
+      "relevant_portfolio": [
+        "Brainbase — brand IP/licensing management software (brand-commerce adjacency)",
+        "Wondery — media/commerce content platform (acquired by Amazon)",
+        "GameClub — subscription/consumer platform"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Derek Norton",
+        "title": "Founder & Managing General Partner",
+        "focus": "Future of commerce, AI-enabled enterprise, media-tech",
+        "why_this_partner": "Names 'Future of Commerce' as a core investing theme and runs a corporate-development-style value-add engine; ReRoute fits the commerce theme and benefits from his enterprise relationships.",
+        "linkedin": "https://www.linkedin.com/in/dereknorton",
+        "twitter_x": null
+      },
+      "other_partners": ["Jeremy Milken (Managing Partner)"],
+      "fit_score": 65,
+      "fit_rationale": "Leads pre-seed/seed with an explicit commerce theme and strong BD value-add, but its portfolio skews media/consumer, so commerce-infra fit is thematic more than demonstrated.",
+      "source": "watertowerventures.com; dot.LA; NFX Signal; Tracxn"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "E04_motion_lab_01_delivery",
+  "status": "verified",
+  "question": "Did V5 review notes lead to bounded rig/acting changes and a verifiable preview rather than another whole-film render?",
+  "observation": "Ten-second authored clip with separate head/neck, lower two-link wings, fixed limb lengths, timed catch, weighted landing and staggered gaze reactions rendered remotely. Independent review caught crest/catalog collision and opposing mirrored head lean; revised source and still sheet address both. Geometry101 samples and full decode passed; local download SHA matches. Creative motion acceptance and reuse approval pending. No weights trained or provider credits spent.",
+  "scope": "Delivery/integrity and source geometry verified; not acting-quality approval or proof of viewer comprehension.",
+  "recorded_at": "2026-11-17T03:22:25.852502+00:00",
+  "principles": [
+    "P01",
+    "P11",
+    "P12",
+    "P13",
+    "P21"
+  ],
+  "artifacts": [
+    {
+      "path": "/home/sean/reroute-vc-blueprint/clips/local-sections/motion-lab-v1/render.py",
+      "sha256": "5e8ba1277ae55806382d0943fe2d7e4d5672793ac82565b4ac07d37f42b7a4f3"
+    },
+    {
+      "path": "/home/sean/reroute-vc-blueprint/clips/local-sections/motion-lab-v1/learning-contract.json",
+      "sha256": "0fd68ac2a983014fba81231694d12aa54ac8d7fb15c5df2ea4c556fceb7ff85e"
+    },
+    {
+      "path": "/home/sean/reroute-vc-blueprint/clips/local-sections/motion-lab-v1/verification.json",
+      "sha256": "b82ef0c61f8659718f9e42d4ca9110f2723aee9d2c1e36a0416b1aa117936c9e"
+    },
+    {
+      "path": "/home/sean/reroute-vc-blueprint/clips/local-sections/motion-lab-v1/reroute-motion-test-v1.mp4",
+      "sha256": "2ef7898dcc0b90da6009b60a798ce040df337a22a06899c8a65e6dec097077f5"
+    }
+  ]
+}

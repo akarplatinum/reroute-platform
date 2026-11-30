@@ -1,0 +1,190 @@
+{
+  "full": {
+    "file": "reroute-opening-1080.mp4",
+    "seconds": 180,
+    "frames": 4320,
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "fps": 24,
+    "full_decode": "passed",
+    "sha256": "cb53f62c79b61a2f0630ba9f384c6452706c94e2539e5b0564238bf484a04113"
+  },
+  "parts": [
+    {
+      "file": "part-01-1080.mp4",
+      "seconds": 82,
+      "frames": 1968,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "full_decode": "passed",
+      "sha256": "6d7697be7f781c2b3eaf754c301c8ebe6423f109cd3f9b64d4314479283443dd",
+      "verification_reused_for_identical_bytes": true
+    },
+    {
+      "file": "part-02-1080.mp4",
+      "seconds": 48,
+      "frames": 1152,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "full_decode": "passed",
+      "sha256": "139cb333786250b964f403990fb793a89490151723382c60f8795551ea441fed",
+      "verification_reused_for_identical_bytes": true
+    },
+    {
+      "file": "part-03-1080.mp4",
+      "seconds": 50,
+      "frames": 1200,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "full_decode": "passed",
+      "sha256": "7eec2b4d6158d38c7fff2cd5749c190e2598176ff2cc4bd995b14afbc2a80b85"
+    }
+  ],
+  "sections": [
+    {
+      "file": "section-01-1080.mp4",
+      "seconds": 34,
+      "frames": 816,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "full_decode": "passed",
+      "sha256": "ae95570a2d1035fa9b8afbaf9fee31db960218697b4065c22e45b67538b261ad",
+      "verification_reused_for_identical_bytes": true
+    },
+    {
+      "file": "section-02-1080.mp4",
+      "seconds": 24,
+      "frames": 576,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "full_decode": "passed",
+      "sha256": "7f7427cc62d2e5dac64cd45357fd2da437a8af4437aef12abf3d3f9d3add58d5",
+      "verification_reused_for_identical_bytes": true
+    },
+    {
+      "file": "section-03-1080.mp4",
+      "seconds": 24,
+      "frames": 576,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "full_decode": "passed",
+      "sha256": "5c873d2cc74114be7e211ddefafc476a9bf5d747df67f0cdd72a80d906cf0c73",
+      "verification_reused_for_identical_bytes": true
+    },
+    {
+      "file": "section-04-1080.mp4",
+      "seconds": 24,
+      "frames": 576,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "full_decode": "passed",
+      "sha256": "0a0539f49b506832bf68953241cd2da8a37d92287178d2c2b6a4b0ec5dc1baf2",
+      "verification_reused_for_identical_bytes": true
+    },
+    {
+      "file": "section-05-1080.mp4",
+      "seconds": 24,
+      "frames": 576,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "full_decode": "passed",
+      "sha256": "f6357f094665d96301d5b4ea11ddd6e0840f9097dface3ac1b21b38bc33879c8",
+      "verification_reused_for_identical_bytes": true
+    },
+    {
+      "file": "section-06-1080.mp4",
+      "seconds": 10,
+      "frames": 240,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "full_decode": "passed",
+      "sha256": "b3423a0bc9ab8fd7ecdddeecba557c4b1b5892668d259c896624a485445fe560"
+    },
+    {
+      "file": "section-07-1080.mp4",
+      "seconds": 10,
+      "frames": 240,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "full_decode": "passed",
+      "sha256": "0a0af2330bd97b344ceb4ddcbbfe916502e49dbd4a4bbee14ea767c21400c931",
+      "verification_reused_for_identical_bytes": true
+    },
+    {
+      "file": "section-08-1080.mp4",
+      "seconds": 10,
+      "frames": 240,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "full_decode": "passed",
+      "sha256": "08b0e9f0342a782fc4aa46467680e6a84ae7acbb293b55d404e5839dc4378118",
+      "verification_reused_for_identical_bytes": true
+    },
+    {
+      "file": "section-09-1080.mp4",
+      "seconds": 10,
+      "frames": 240,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "full_decode": "passed",
+      "sha256": "d177267f843b27012bf6e6dbd6d95a5765f2da62e74a2a93886a8f812ca792ff",
+      "verification_reused_for_identical_bytes": true
+    },
+    {
+      "file": "section-10-1080.mp4",
+      "seconds": 10,
+      "frames": 240,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "full_decode": "passed",
+      "sha256": "b2b13c0586cb48555559701d6b361c8b17202e10fafa6399e16e122f2e02dc5d",
+      "verification_reused_for_identical_bytes": true
+    }
+  ],
+  "native_source_rendering": true,
+  "browser_playback": "not tested",
+  "creative_approval": "pending",
+  "voiceover": "not recorded",
+  "higgsfield_calls": 0
+}

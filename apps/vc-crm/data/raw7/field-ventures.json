@@ -1,0 +1,42 @@
+{
+  "investors": [
+    {
+      "firm": "Field Ventures",
+      "type": "VC",
+      "website": "https://www.fieldvc.com/",
+      "hq": "New York, USA",
+      "category": ["B2B SaaS", "AI", "Commerce", "Fintech", "Supply Chain"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M–$5M (avg ~$3M)",
+      "leads_rounds": true,
+      "thesis": "Early-stage fund (founded 2025) backing domain experts who build vertical software that modernizes antiquated industries. Core belief is a paradigm shift from Software-as-a-Service to 'Service-as-a-Software' / agentic commerce — AI that does the work rather than just tooling it. Focus on vertical software and vertical fintech.",
+      "relevant_portfolio": [
+        "Superpanel — Field's flagship $5M seed (Sept 2025); AI vertical software automating legal/professional-services workflows, illustrating the 'service-as-a-software' agentic thesis ReRoute's applied-AI orchestration aligns with",
+        "Suppli — vertical fintech / AR automation and payments for building-materials distributors; a commerce-and-supply-chain software bet adjacent to ReRoute's channel-revenue focus",
+        "Bikky — restaurant customer-data platform / CRM; vertical software built on transactional commerce data, showing appetite for commerce-data-driven SaaS",
+        "Wrapbook — production payroll and workflow software (from partners' prior track record); vertical B2B SaaS modernizing a legacy industry"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Jillian Williams",
+        "title": "Partner & Co-Founder",
+        "focus": "Vertical software, vertical fintech, and agentic commerce",
+        "why_this_partner": "Her explicit thesis on the shift from vertical SaaS to 'Service-as-a-Software' and agentic commerce is the closest match to ReRoute's applied-AI marketplace-orchestration angle; commerce/fintech background from Cowboy Ventures and Anthemis makes ReRoute's channel-revenue and marketplace mechanics legible to her.",
+        "linkedin": "https://www.linkedin.com/in/jillwillnyc/",
+        "twitter_x": ""
+      },
+      "other_partners": [
+        {
+          "name": "Richard Kerby",
+          "title": "Managing Partner & Co-Founder",
+          "focus": "Vertical software and vertical fintech; previously Co-Founder/Co-Managing Partner at Equal Ventures (strong commerce, retail-tech and supply-chain thesis)",
+          "linkedin": "https://www.linkedin.com/in/richardkerby/",
+          "twitter_x": ""
+        }
+      ],
+      "fit_score": 6,
+      "fit_rationale": "Stage fit is strong: Field writes seed-to-Series-A checks (~$1M–$5M, led the $5M Superpanel seed), a clean match for ReRoute's $2.5M seed, and they lead rounds. Thematic overlap is real but partial — both partners come from commerce/retail-tech/fintech backgrounds (Equal Ventures, Cowboy, Anthemis) and are explicitly chasing 'agentic commerce' and applied-AI software, which touches ReRoute's marketplace-orchestration + applied-AI story. The gap is thesis framing: Field targets vertical software that modernizes a single antiquated industry, whereas ReRoute is a horizontal commerce-orchestration layer spanning Amazon/Walmart/eBay. Worth a warm pitch positioning ReRoute as vertical software for the brand-manufacturer channel, but not a bullseye thesis match.",
+      "source": "https://www.fieldvc.com/ (site, team, portfolio pages); startupintros.com/orgs/field-ventures; PitchBook profile (753127-12); LinkedIn profiles of Richard Kerby (richardkerby) and Jillian Williams (jillwillnyc); Richard Kerby 'Rise of Service-as-a-Software' post. Verified July 2026."
+    }
+  ]
+}

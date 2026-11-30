@@ -1,0 +1,544 @@
+{
+  "investors": [
+    {
+      "firm": "Cherry Ventures",
+      "type": "VC",
+      "website": "https://www.cherry.vc/",
+      "hq": "Berlin, Germany",
+      "category": ["E-Commerce", "Marketplace", "Commerce", "B2B SaaS", "Consumer"],
+      "stages": ["Pre-seed", "Seed", "Series A"],
+      "check_size": "$1M-$7M",
+      "leads_rounds": true,
+      "thesis": "Founder-first pan-European seed fund built by former operators from Zalando and Spotify, with a deep track record in e-commerce and marketplaces. They backed SellerX (an Amazon FBA aggregator) and Flink from seed, so marketplace-revenue software for consumer brands sits squarely in their pattern.",
+      "relevant_portfolio": [
+        "SellerX — Amazon FBA/marketplace aggregator, directly adjacent to ReRoute's brand-vs-reseller problem",
+        "Forto — digital freight forwarding / supply-chain software",
+        "Flink — q-commerce operator showing their consumer-commerce conviction",
+        "Juni — fintech for e-commerce businesses"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Filip Dames",
+        "title": "Founding Partner",
+        "focus": "Consumer, commerce and marketplaces (ex-Zalando)",
+        "why_this_partner": "Built and scaled Zalando's marketplace before founding Cherry; his lens on brands, resellers and marketplace economics maps directly onto ReRoute.",
+        "linkedin": "https://www.linkedin.com/in/filipdames/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Christian Meermann (Founding Partner)", "Daniel Glasner (Partner)"],
+      "fit_score": 82,
+      "fit_rationale": "One of Europe's strongest commerce/marketplace seed funds with a portfolio (SellerX, Forto) that is almost a mirror of ReRoute's problem space.",
+      "source": "https://www.cherry.vc/ ; https://sifted.eu/articles/cherry-ventures-seed-fund"
+    },
+    {
+      "firm": "Project A Ventures",
+      "type": "VC",
+      "website": "https://www.project-a.vc/",
+      "hq": "Berlin, Germany",
+      "category": ["E-Commerce", "B2B SaaS", "Marketplace", "Supply Chain", "Logistics"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M-$8M",
+      "leads_rounds": true,
+      "thesis": "Operator-led early-stage fund with ~$1B AUM and 100+ in-house operational experts across engineering, BI and marketing. Long history in e-commerce, marketplaces and commerce-enabling logistics software, exactly the enablement layer ReRoute occupies.",
+      "relevant_portfolio": [
+        "Intelipost — logistics and freight management software for e-commerce and retail",
+        "Kfzteile24 — digital automotive-parts marketplace/retailer",
+        "Catawiki (via ecosystem) — online marketplace category expertise",
+        "Sennder — digital freight / supply-chain platform"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Uwe Horstmann",
+        "title": "General Partner & Co-Founder",
+        "focus": "Commerce, marketplaces and enterprise software",
+        "why_this_partner": "Co-founded Project A after building Rocket Internet commerce ventures; deeply fluent in marketplace and e-commerce operating models.",
+        "linkedin": "https://www.linkedin.com/in/uwehorstmann/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Florian Heinemann (General Partner)", "Anton Waitz (General Partner)"],
+      "fit_score": 78,
+      "fit_rationale": "Commerce-and-logistics DNA plus hands-on operational support make them a strong fit for a marketplace-orchestration SaaS at seed.",
+      "source": "https://www.project-a.vc/ ; https://signal.nfx.com/firms/project-a-ventures"
+    },
+    {
+      "firm": "Speedinvest",
+      "type": "VC",
+      "website": "https://www.speedinvest.com/",
+      "hq": "Vienna, Austria",
+      "category": ["Marketplace", "Consumer", "E-Commerce", "B2B SaaS", "Fintech"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$500K-$3M",
+      "leads_rounds": true,
+      "thesis": "One of Europe's most active early-stage investors (>EUR1B AUM) with a dedicated Marketplaces & Consumer team that autonomously builds its own sub-portfolio. Their network-effects and commerce focus aligns with ReRoute's marketplace-orchestration wedge.",
+      "relevant_portfolio": [
+        "Billie — B2B payments/BNPL infrastructure for commerce",
+        "TIER (via consumer team) — consumer marketplace/network-effects conviction",
+        "Wayflyer-adjacent commerce enablement bets across the M&C portfolio",
+        "Luko / Bitpanda — platform businesses showing multi-sided expertise"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Marie-Helene Ametsreiter",
+        "title": "General Partner, Marketplaces & Consumer",
+        "focus": "Marketplaces, consumer and commerce",
+        "why_this_partner": "Leads the Marketplaces & Consumer team that owns exactly the thesis ReRoute sits in.",
+        "linkedin": "https://www.linkedin.com/in/marie-helene-ametsreiter/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Oliver Holle (CEO & Managing Partner)"],
+      "fit_score": 79,
+      "fit_rationale": "A dedicated marketplaces-and-consumer team investing pre-seed/seed across Europe is a near-ideal home for ReRoute.",
+      "source": "https://www.speedinvest.com/marketplaces-and-consumer ; https://www.speedinvest.com/how-we-work"
+    },
+    {
+      "firm": "Northzone",
+      "type": "VC",
+      "website": "https://northzone.com/",
+      "hq": "London, United Kingdom",
+      "category": ["Marketplace", "E-Commerce", "Consumer", "B2B SaaS", "Fintech"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M-$10M",
+      "leads_rounds": true,
+      "thesis": "Multi-stage pan-European/US fund (backers of Spotify and Klarna) that explicitly targets consumer internet, SaaS, e-commerce and marketplaces from seed to growth. Commerce and marketplace software is a core, repeated theme.",
+      "relevant_portfolio": [
+        "Klarna — commerce payments at massive scale",
+        "Trustpilot — commerce trust/reviews infrastructure for brands",
+        "Spring Health / Personio — enterprise-software scaling proof",
+        "Marketplace portfolio across consumer internet (55+ consumer investments)"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Michiel Kotting",
+        "title": "Partner",
+        "focus": "B2B software and marketplaces",
+        "why_this_partner": "Focuses on software and marketplace businesses across Europe and can anchor a commerce-enablement seed round.",
+        "linkedin": "https://www.linkedin.com/in/michielkotting/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Jeppe Zink (Partner)", "Wendy Xiao Schadeck (Partner)"],
+      "fit_score": 72,
+      "fit_rationale": "Deep commerce/marketplace heritage, though they lean slightly later than a $2.5M seed; strong if they lead the seed.",
+      "source": "https://northzone.com/team ; https://www.cbinsights.com/investor/northzone-ventures"
+    },
+    {
+      "firm": "Peak",
+      "type": "VC",
+      "website": "https://peak.capital/",
+      "hq": "Amsterdam, Netherlands",
+      "category": ["Marketplace", "B2B SaaS", "E-Commerce", "Commerce"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$250K-$4M",
+      "leads_rounds": true,
+      "thesis": "Founder-funded seed VC with an explicit, singular focus on SaaS, marketplaces and platforms across the Nordics, DACH and Benelux. ReRoute is a marketplace/platform SaaS, which is precisely their stated mandate.",
+      "relevant_portfolio": [
+        "Catawiki — online curated marketplace",
+        "SendCloud — shipping/fulfillment software for e-commerce merchants",
+        "United Wardrobe — fashion resale marketplace (acquired by Vinted)",
+        "Trengo — commerce customer-engagement platform"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Johan van Mil",
+        "title": "Founding Partner",
+        "focus": "SaaS, marketplaces and platforms",
+        "why_this_partner": "Founder of Peak whose entire thesis is marketplace and platform software at seed, matching ReRoute's category exactly.",
+        "linkedin": "https://www.linkedin.com/in/johanvanmil/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Madeline Buijs (Partner)", "Sander Hoogendoorn (Partner)"],
+      "fit_score": 80,
+      "fit_rationale": "A pure SaaS/marketplace/platform seed thesis with the right check size for a $2.5M round makes Peak an excellent fit.",
+      "source": "https://peak.capital/focus/ ; https://www.eu-startups.com/2019/08/amsterdams-peak-capital-launches-new-e66-million-fund-to-invest-in-20-fast-growing-european-marketplace-platform-and-saas-companies/"
+    },
+    {
+      "firm": "Connect Ventures",
+      "type": "VC",
+      "website": "https://www.connectventures.co/",
+      "hq": "London, United Kingdom",
+      "category": ["B2B SaaS", "Productivity", "Marketplace", "AI"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$500K-$3M",
+      "leads_rounds": true,
+      "thesis": "Product-first, partner-only pan-European seed firm that leads pre-seed/seed rounds in product-led B2B software and vertical networks. ReRoute's product-led marketplace-orchestration angle fits their 'product companies' lens.",
+      "relevant_portfolio": [
+        "Typeform — product-led SaaS scaled from seed",
+        "Curve — commerce/fintech consumer platform",
+        "Oyster — vertical B2B SaaS",
+        "TrueLayer — financial infrastructure / platform"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Pietro Bezza",
+        "title": "Co-Founder & Managing Partner",
+        "focus": "Product-led B2B SaaS at seed",
+        "why_this_partner": "Eight-plus years leading seed rounds in product-first SaaS (Typeform, TrueLayer); a natural lead for a commerce-software seed.",
+        "linkedin": "https://www.linkedin.com/in/pietrobezza",
+        "twitter_x": ""
+      },
+      "other_partners": ["Sitar Teli (Managing Partner)", "Rory Stirling (Partner)"],
+      "fit_score": 70,
+      "fit_rationale": "Strong product-led B2B SaaS seed lead with vertical-network interest; commerce is adjacent rather than central to the thesis.",
+      "source": "https://www.connectventures.co/ ; https://techcrunch.com/2020/07/07/how-european-seed-firm-connect-ventures-finds-product-first-founders/"
+    },
+    {
+      "firm": "Entrée Capital",
+      "type": "VC",
+      "website": "https://entreecap.com/",
+      "hq": "Tel Aviv, Israel",
+      "category": ["Marketplace", "B2B SaaS", "E-Commerce", "Fintech", "Consumer"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$500K-$3M",
+      "leads_rounds": true,
+      "thesis": "Multi-stage fund with a dedicated pre-seed/seed core fund and a portfolio thick with marketplaces and commerce (Deliveroo, Coupang, Glovo, monday.com). Marketplace-and-commerce software is a proven part of their pattern.",
+      "relevant_portfolio": [
+        "Coupang — marketplace commerce at scale",
+        "Deliveroo — consumer marketplace",
+        "Glovo — on-demand commerce marketplace",
+        "Riskified — e-commerce fraud/trust infrastructure for brands"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Aviad (Avi) Eyal",
+        "title": "Co-Founder & Managing Partner",
+        "focus": "Seed-stage marketplaces, commerce and SaaS",
+        "why_this_partner": "Serial founder-investor who has backed marketplace and commerce winners from seed across the US, UK and Israel.",
+        "linkedin": "https://www.linkedin.com/in/avieyal/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Ran Achituv (Managing Partner)"],
+      "fit_score": 75,
+      "fit_rationale": "Heavy marketplace/commerce portfolio and an active seed fund; a strong thesis match if ReRoute is on their radar.",
+      "source": "https://entreecap.com/we ; https://www.calcalistech.com/ctechnews/article/bkymiav11wl"
+    },
+    {
+      "firm": "Notion Capital",
+      "type": "VC",
+      "website": "https://www.notioncapital.com/",
+      "hq": "London, United Kingdom",
+      "category": ["B2B SaaS", "Marketplace", "AI", "Productivity"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M-$5M",
+      "leads_rounds": true,
+      "thesis": "Europe's leading B2B SaaS & Cloud specialist, founded by B2B software operators, investing at seed and Series A. ReRoute is B2B commerce-enablement SaaS, right in their category.",
+      "relevant_portfolio": [
+        "Tradeshift — B2B commerce/supply-chain network",
+        "Paddle — commerce/payments infrastructure for software sellers",
+        "GoCardless — payments infrastructure",
+        "Mews — vertical B2B SaaS scaling story"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Stephen Chandler",
+        "title": "Co-Founder & Managing Partner",
+        "focus": "B2B SaaS and cloud",
+        "why_this_partner": "Co-founded Notion as a B2B SaaS operator; ideal to underwrite a commerce-software company that sells to brands.",
+        "linkedin": "https://www.linkedin.com/in/stephen-chandler-7a06366",
+        "twitter_x": ""
+      },
+      "other_partners": ["Jos White (General Partner)", "Kamil Mieczakowski (Partner)"],
+      "fit_score": 71,
+      "fit_rationale": "Pure B2B SaaS thesis with commerce-network experience (Tradeshift, Paddle); slightly enterprise-leaning but a clean fit.",
+      "source": "https://www.notioncapital.com/team ; https://www.notioncapital.com/resources/notion-capital-launches-new-120m-fund"
+    },
+    {
+      "firm": "henQ",
+      "type": "VC",
+      "website": "https://www.henq.vc/",
+      "hq": "Amsterdam, Netherlands",
+      "category": ["B2B SaaS", "Marketplace", "Productivity"],
+      "stages": ["Pre-seed", "Seed", "Series A"],
+      "check_size": "$500K-$5M",
+      "leads_rounds": true,
+      "thesis": "Contrarian Amsterdam B2B-software seed fund that deliberately backs overlooked markets and atypical business models. Marketplace-orchestration for brands fighting resellers is exactly the kind of 'boring but big' B2B wedge they like.",
+      "relevant_portfolio": [
+        "SendCloud — shipping software for e-commerce merchants",
+        "Mews — vertical B2B SaaS scaled to unicorn",
+        "Mendix — enterprise software (>$700M exit to Siemens)",
+        "Orderchamp — B2B wholesale marketplace"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Jan Andriessen",
+        "title": "Partner",
+        "focus": "European B2B software at pre-seed/seed",
+        "why_this_partner": "Leads B2B software deals and is vocal about backing atypical, overlooked-market founders, which describes ReRoute's niche well.",
+        "linkedin": "https://www.linkedin.com/in/janandriessen/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Coen van Duiven (Partner)", "Mick Mackaay (Partner)"],
+      "fit_score": 69,
+      "fit_rationale": "B2B-software seed lead comfortable with unusual commerce-enablement wedges; commerce is adjacent to their core enterprise focus.",
+      "source": "https://www.henq.vc/ ; https://siliconcanals.com/news/henq-4-amsterdam-vcs-european-b2b-software-startups/"
+    },
+    {
+      "firm": "Cavalry Ventures",
+      "type": "VC",
+      "website": "https://www.cavalry.vc/",
+      "hq": "Berlin, Germany",
+      "category": ["B2B SaaS", "Marketplace", "Supply Chain", "Productivity"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$500K-$3M",
+      "leads_rounds": true,
+      "thesis": "Operator-first Berlin pre-seed/seed fund focused on European enterprise and B2B infrastructure software. Their portfolio (Forto, REKKI) spans commerce, supply-chain and food-supply software adjacent to ReRoute.",
+      "relevant_portfolio": [
+        "REKKI — B2B ordering platform for restaurants and suppliers",
+        "Forto — supply-chain / digital freight software",
+        "PlanRadar — vertical SaaS scaling story",
+        "McMakler — digital real-estate marketplace"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Claude Ritter",
+        "title": "Co-Founder & Managing Partner",
+        "focus": "B2B SaaS and marketplaces (ex-founder)",
+        "why_this_partner": "Serial marketplace/commerce founder before Cavalry; understands multi-sided commerce dynamics ReRoute deals with.",
+        "linkedin": "https://www.linkedin.com/in/clauderitter/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Rouven Dresselhaus (Managing Partner)", "Stefan Walter (Partner)"],
+      "fit_score": 70,
+      "fit_rationale": "Berlin seed lead with commerce/supply-chain B2B portfolio and the right check size; solid thesis alignment.",
+      "source": "https://www.eu-startups.com/investor/cavalry-ventures/ ; https://startupintros.com/orgs/cavalry-ventures"
+    },
+    {
+      "firm": "Slingshot Ventures",
+      "type": "VC",
+      "website": "https://www.slingshot.ventures/",
+      "hq": "Amsterdam, Netherlands",
+      "category": ["Consumer", "E-Commerce", "Commerce", "Marketplace"],
+      "stages": ["Pre-seed", "Seed", "Series A"],
+      "check_size": "$200K-$4M",
+      "leads_rounds": true,
+      "thesis": "Entrepreneur-backed fund investing in the future of digital consumer life across D2C, B2C and B2B2C. They understand consumer brands selling online, which is precisely ReRoute's customer base.",
+      "relevant_portfolio": [
+        "Wild — D2C sustainable personal-care brand selling across marketplaces",
+        "KatKin — D2C pet-food brand",
+        "Chronext — online watch marketplace",
+        "XOXO — better-for-you consumer beverage brand"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Boudewijn Boom",
+        "title": "Partner",
+        "focus": "Digital consumer brands and commerce",
+        "why_this_partner": "Invests in D2C consumer brands that live or die on marketplace and online-channel economics, the exact pain ReRoute solves for them.",
+        "linkedin": "https://www.linkedin.com/in/boudewijnboom/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Robbert-Jan Sombeek (Partner)"],
+      "fit_score": 73,
+      "fit_rationale": "Deep consumer-brand/D2C thesis means they intimately know the reseller-and-marketplace problem ReRoute addresses, though they back brands more than the software layer.",
+      "source": "https://www.slingshot.ventures/ ; https://superscout.co/investor/slingshot-ventures"
+    },
+    {
+      "firm": "Seedcamp",
+      "type": "VC",
+      "website": "https://seedcamp.com/",
+      "hq": "London, United Kingdom",
+      "category": ["B2B SaaS", "Fintech", "Marketplace", "AI", "Generalist"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$350K-$1M",
+      "leads_rounds": false,
+      "thesis": "Europe's most prolific pre-seed fund (Revolut, Wise, UiPath, Sorare), sector-agnostic within software and technology. A commerce-orchestration SaaS fits their broad first-cheque mandate and marketplace track record (Sorare, Hopin).",
+      "relevant_portfolio": [
+        "Sorare — marketplace/platform network effects",
+        "Wise — cross-border commerce/payments infrastructure",
+        "Pleo — B2B spend software for scaling companies",
+        "UiPath — automation software scaled from early stage"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Carlos Espinal",
+        "title": "Managing Partner",
+        "focus": "Pre-seed software across Europe",
+        "why_this_partner": "Sector-agnostic pre-seed lead who has backed marketplace and platform companies and can open Europe's largest founder network.",
+        "linkedin": "https://www.linkedin.com/in/carlosespinal/",
+        "twitter_x": "https://x.com/cee"
+      },
+      "other_partners": ["Reshma Sohoni (Managing Partner)", "Tom Wilson (Partner)"],
+      "fit_score": 66,
+      "fit_rationale": "Top-tier pre-seed check with the right size, but sector-agnostic rather than commerce-specialist; more a strong first-cheque partner than a thesis lead.",
+      "source": "https://seedcamp.com/our-team/ ; https://en.wikipedia.org/wiki/Seedcamp"
+    },
+    {
+      "firm": "Balderton Capital",
+      "type": "VC",
+      "website": "https://www.balderton.com/",
+      "hq": "London, United Kingdom",
+      "category": ["E-Commerce", "Marketplace", "Consumer", "B2B SaaS", "Fintech"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M-$10M",
+      "leads_rounds": true,
+      "thesis": "Leading European multi-stage fund with a dedicated seed program and a strong e-commerce/marketplace history (Depop from seed, THG, Revolut). Commerce and marketplace software is a long-running theme in the portfolio.",
+      "relevant_portfolio": [
+        "Depop — fashion resale marketplace, backed from seed (acq. by Etsy $1.6B)",
+        "THG — e-commerce/commerce-tech platform (IPO)",
+        "Brigad — online staffing marketplace",
+        "Arive — curated e-commerce app"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Suranga Chandratillake",
+        "title": "General Partner",
+        "focus": "Software, AI and marketplaces",
+        "why_this_partner": "Founder-turned-GP who invests across software and marketplace businesses and can lead a seed with follow-on firepower.",
+        "linkedin": "https://www.linkedin.com/in/surangac/",
+        "twitter_x": "https://x.com/suranga"
+      },
+      "other_partners": ["Rob Moffat (Partner)", "Bernard Liautaud (Managing Partner)"],
+      "fit_score": 70,
+      "fit_rationale": "Strong commerce/marketplace pedigree and a real seed program; leans larger than a pure $2.5M round but a credible lead.",
+      "source": "https://www.balderton.com/companies/ ; https://www.balderton.com/team/"
+    },
+    {
+      "firm": "Ada Ventures",
+      "type": "VC",
+      "website": "https://www.adaventures.com/",
+      "hq": "London, United Kingdom",
+      "category": ["Consumer", "B2B SaaS", "Marketplace", "Generalist"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$300K-$1.3M",
+      "leads_rounds": true,
+      "thesis": "Pure pre-seed fund (~GBP100M AUM) backing overlooked founders across economic-empowerment and consumer themes. They lead first cheques of the right size for ReRoute's round and are open to commerce-enablement models.",
+      "relevant_portfolio": [
+        "Huboo — e-commerce fulfillment platform for online sellers",
+        "Bubble — consumer marketplace for childcare",
+        "Curated bets across economic-empowerment commerce tools",
+        "Fertifa — vertical B2B platform"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Matt Penneycard",
+        "title": "Founding Partner",
+        "focus": "Pre-seed across consumer and software",
+        "why_this_partner": "Fifteen-plus years of pre-seed investing and leads first cheques; comfortable underwriting non-obvious commerce-tooling bets.",
+        "linkedin": "https://www.linkedin.com/in/matt-penneycard/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Check Warner (Founding Partner)"],
+      "fit_score": 62,
+      "fit_rationale": "Right-sized pre-seed lead, but their thesis centers on overlooked founders and impact themes rather than commerce specifically.",
+      "source": "https://www.adaventures.com/ ; https://www.british-business-bank.co.uk/news-and-events/news/ada-ventures-closes-flagship-34m-fund-to-invest-in-overlooked-founders"
+    },
+    {
+      "firm": "Kima Ventures",
+      "type": "VC",
+      "website": "https://www.kimaventures.com/",
+      "hq": "Paris, France",
+      "category": ["Marketplace", "E-Commerce", "B2B SaaS", "Fintech", "Generalist"],
+      "stages": ["Pre-seed", "Seed"],
+      "check_size": "$150K-$500K",
+      "leads_rounds": false,
+      "thesis": "Xavier Niel's ultra-active angel fund doing ~100 deals a year globally, explicitly open to e-commerce, marketplace and SaaS. A fast, low-friction way to get a credible European name into a $2.5M seed.",
+      "relevant_portfolio": [
+        "Wise — commerce/payments infrastructure",
+        "Carta — cap-table SaaS",
+        "PayFit — vertical B2B SaaS",
+        "Numerous marketplace and e-commerce early bets"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Jean de La Rochebrochard",
+        "title": "Managing Partner",
+        "focus": "High-velocity seed across software, marketplace and commerce",
+        "why_this_partner": "Runs Kima's deal machine and moves fast on founder-led commerce and marketplace bets.",
+        "linkedin": "https://www.linkedin.com/in/jeanrochebrochard/",
+        "twitter_x": "https://x.com/2rila"
+      },
+      "other_partners": ["Xavier Niel (Founder)"],
+      "fit_score": 63,
+      "fit_rationale": "Sector-agnostic small-check speed play; not a lead, but a fast credible add to a round with genuine commerce/marketplace history.",
+      "source": "https://www.kimaventures.com/ ; https://tracxn.com/d/venture-capital/kima-ventures/"
+    },
+    {
+      "firm": "Partech",
+      "type": "VC",
+      "website": "https://partechpartners.com/",
+      "hq": "Paris, France",
+      "category": ["E-Commerce", "Marketplace", "B2B SaaS", "Fintech", "Logistics"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$500K-$4M",
+      "leads_rounds": true,
+      "thesis": "Global platform with a dedicated EUR120M seed fund (Partech Entrepreneur IV) and explicit e-commerce/marketplace, retail and logistics focus. They have backed commerce aggregators (Merama) and payments infrastructure, adjacent to ReRoute.",
+      "relevant_portfolio": [
+        "Merama — e-commerce aggregator building marketplace brands",
+        "Sorare — marketplace/platform",
+        "Xendit — commerce payments infrastructure",
+        "ManoMano (ecosystem) — home-improvement marketplace"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Romain Lavault",
+        "title": "General Partner (Seed)",
+        "focus": "Seed-stage software, commerce and marketplaces",
+        "why_this_partner": "Leads Partech's seed practice across commerce, SaaS and marketplace deals in Europe.",
+        "linkedin": "https://www.linkedin.com/in/romainlavault/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Boris Golden (Partner, Seed)", "Reza Malekzadeh (Partner)"],
+      "fit_score": 72,
+      "fit_rationale": "Dedicated seed fund with clear e-commerce/marketplace/logistics mandate and commerce-aggregator experience makes them a strong thesis fit.",
+      "source": "https://partechpartners.com/companies ; https://partechpartners.com/news/partech-closes-its-fourth-seed-fund-partech-entrepreneur-iv-at-120m-to-back-entrepreneurs-from-day-1"
+    },
+    {
+      "firm": "468 Capital",
+      "type": "VC",
+      "website": "https://468cap.com/",
+      "hq": "Berlin, Germany",
+      "category": ["B2B SaaS", "Supply Chain", "AI", "Consumer"],
+      "stages": ["Pre-seed", "Seed", "Series A"],
+      "check_size": "$1M-$5M",
+      "leads_rounds": true,
+      "thesis": "Berlin/SF fund investing from day-0 through Series B across infrastructure & enterprise software, automation and prosumer/consumer. Their enterprise-software and automation focus fits commerce-orchestration tooling for brands.",
+      "relevant_portfolio": [
+        "Pigment — enterprise planning software",
+        "Automation and infra software bets relevant to commerce operations",
+        "Prosumer/consumer software portfolio",
+        "Enterprise SaaS scaling companies across DACH and US"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Ludwig Ensthaler",
+        "title": "Co-Founder & General Partner",
+        "focus": "Enterprise software, automation and commerce infrastructure",
+        "why_this_partner": "Co-founder focused on infrastructure and enterprise software, the layer ReRoute operates in for consumer brands.",
+        "linkedin": "https://www.linkedin.com/in/ludwig-ensthaler-1051301/",
+        "twitter_x": ""
+      },
+      "other_partners": ["Florian Leibert (General Partner)", "Alexander Kudlich (General Partner)"],
+      "fit_score": 64,
+      "fit_rationale": "Strong enterprise-software and automation thesis with day-0 checks, but commerce/marketplace is adjacent rather than a stated focus.",
+      "source": "https://468cap.com/leadership_team/florian-leibert/ ; https://www.crunchbase.com/organization/468-capital"
+    },
+    {
+      "firm": "Felix Capital",
+      "type": "VC",
+      "website": "https://www.felixcap.com/",
+      "hq": "London, United Kingdom",
+      "category": ["Consumer", "E-Commerce", "Commerce", "Marketplace"],
+      "stages": ["Seed", "Series A"],
+      "check_size": "$1M-$5M",
+      "leads_rounds": true,
+      "thesis": "Consumer-and-lifestyle specialist ('VC for the creative class') at the intersection of technology, commerce and brand. They invest in digital-commerce and enabling consumer technology, the world ReRoute's customers live in.",
+      "relevant_portfolio": [
+        "Farfetch (early) — luxury e-commerce marketplace",
+        "Deliveroo — consumer marketplace",
+        "Peloton (early) — consumer commerce brand",
+        "Digital-commerce enabling-tech investments across the portfolio"
+      ],
+      "conflicts": [],
+      "best_partner": {
+        "name": "Frederic Court",
+        "title": "Founder & Managing Partner",
+        "focus": "Digital commerce, consumer brands and enabling technology",
+        "why_this_partner": "Built Felix around digital commerce and consumer enabling-tech; understands the brand/marketplace tension ReRoute solves.",
+        "linkedin": "https://www.linkedin.com/in/fredericcourt/",
+        "twitter_x": "https://x.com/fjcourt"
+      },
+      "other_partners": ["Julien Codorniou (Partner)", "Susan Lin (Partner)"],
+      "fit_score": 68,
+      "fit_rationale": "Consumer-commerce and enabling-tech thesis is well aligned, though Felix often enters at Series A and skews toward brands over B2B software.",
+      "source": "https://www.felixcap.com/ ; https://www.crunchbase.com/organization/felix-capital"
+    }
+  ]
+}

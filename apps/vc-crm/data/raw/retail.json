@@ -1,0 +1,449 @@
+[
+  {
+    "firm": "Commerce Ventures",
+    "type": "VC",
+    "website": "https://commerce.vc",
+    "hq": "San Francisco, CA",
+    "category": ["Retail", "Commerce", "E-Commerce", "Fintech", "B2B SaaS"],
+    "stages": ["Seed"],
+    "check_size": "~$500K–$2M initial (thesis-driven, often non-lead seed checks, scales into winners)",
+    "leads_rounds": null,
+    "thesis": "Thesis-driven early-stage firm investing exclusively in the retail and financial-services value chains, backed by a dense B2B network of banks, retailers, insurers and payment partners it uses to help portfolio companies win enterprise customers.",
+    "relevant_portfolio": ["Retail/commerce enablement — the firm's entire mandate is retail + fintech infrastructure, exactly ReRoute's lane (brand tooling for marketplaces)", "Bridg / retail data plays — retailer-facing SaaS distribution fits ReRoute's ICP"],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Dan Rosen",
+      "title": "Founder & General Partner",
+      "focus": "Retail tech, commerce infrastructure, fintech/payments",
+      "why_this_partner": "Founder and lead GP; has invested in retail/commerce infrastructure for 20+ years and personally sources across retail SaaS. Most likely sponsor for a marketplace-orchestration tool for brands. (Verified via commerce.vc and Crunchbase.)",
+      "linkedin": "",
+      "twitter_x": ""
+    },
+    "other_partners": [],
+    "fit_score": 93,
+    "fit_rationale": "Purest thematic match in the category: a fund whose entire thesis is retail + commerce infrastructure at seed, with a retailer/enterprise network that de-risks ReRoute's GTM. Stage fits a $2.5M seed.",
+    "source": "https://commerce.vc/team/dan-rosen/ ; https://www.crunchbase.com/organization/commerce-ventures"
+  },
+  {
+    "firm": "Equal Ventures",
+    "type": "VC",
+    "website": "https://www.equal.vc",
+    "hq": "New York, NY",
+    "category": ["Retail", "Supply Chain", "Commerce", "B2B SaaS"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "~$1.5M initial (concentrated, conviction-led)",
+    "leads_rounds": true,
+    "thesis": "Seed-stage, research-driven fund that only invests in a few legacy industries — retail, supply chain, insurance, climate — publishing deep sector maps and making concentrated ~$1.5M lead checks into founders digitizing those verticals.",
+    "relevant_portfolio": ["Retail vertical thesis — Equal publishes a dedicated retail research practice; ReRoute (brand tooling for marketplace revenue recapture) sits squarely in it", "Supply-chain / commerce operations portfolio — adjacent buyers and channel to ReRoute's brand ICP"],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Rick Zullo",
+      "title": "Co-founder & General Partner",
+      "focus": "Retail and supply-chain digitization at seed",
+      "why_this_partner": "Co-founder who leads the firm's retail thesis and writes concentrated lead checks. Publicly maps retail-tech problem spaces, making him the natural sponsor for a retail marketplace-orchestration SaaS. (Verified via equal.vc and Crunchbase.)",
+      "linkedin": "https://www.linkedin.com/in/rickzullo",
+      "twitter_x": "https://x.com/Rick_Zullo"
+    },
+    "other_partners": [
+      {"name": "Richard Kirby", "title": "Co-founder & General Partner", "focus": "Insurance, supply chain, enterprise software"}
+    ],
+    "fit_score": 90,
+    "fit_rationale": "Dedicated retail + supply-chain seed thesis, leads rounds at exactly ReRoute's check size, and does deep sector research that rewards a differentiated wedge like reseller revenue recapture.",
+    "source": "https://www.equal.vc/team ; https://news.crunchbase.com/venture/equal-ventures-closes-on-56m-seed-stage-fund-to-transform-society-and-industry/"
+  },
+  {
+    "firm": "Crossbeam Venture Partners",
+    "type": "VC",
+    "website": "https://www.crossbeam.vc",
+    "hq": "New York, NY",
+    "category": ["E-Commerce", "Commerce", "Marketplace", "Fintech", "B2B SaaS"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "Pre-seed to Series A; ~$70M Fund II",
+    "leads_rounds": true,
+    "thesis": "Backs companies built on top of platform economies (Amazon, Shopify, YouTube). Unusually deep in the Amazon third-party seller ecosystem — even ran a dedicated sidecar fund for it — giving them a differentiated view of marketplace/reseller economics.",
+    "relevant_portfolio": ["Acquco — Amazon third-party seller aggregator; direct evidence Crossbeam understands Buy Box / 3P-seller dynamics ReRoute addresses", "Amazon 3P seller ecosystem sidecar fund — thesis explicitly covers the exact market (brands vs. resellers on Amazon) ReRoute plays in"],
+    "conflicts": ["Acquco / Amazon aggregators — Crossbeam has backed reseller/aggregator businesses, whose interests can run opposite to ReRoute's 'help brands beat resellers' framing; worth diligencing but also means deep domain understanding"],
+    "best_partner": {
+      "name": "Ali Hamed",
+      "title": "Founder & General Partner",
+      "focus": "Platform-economy and Amazon 3P-seller businesses; novel commerce asset classes",
+      "why_this_partner": "Founder/GP who has publicly authored analyses of Amazon seller 'super powers' and aggregator economics — the most marketplace-fluent investor on this list for a Buy Box / reseller-gap thesis. (Verified via crossbeam.vc and TechCrunch.)",
+      "linkedin": "",
+      "twitter_x": ""
+    },
+    "other_partners": [
+      {"name": "Christopher Ryan", "title": "Co-founder / Partner", "focus": "Commerce, fintech, platform economies"}
+    ],
+    "fit_score": 88,
+    "fit_rationale": "Few investors understand Amazon 3P-seller mechanics as deeply. Stage (pre-seed/Series A) fits. The one caveat: they've backed aggregators, so ReRoute's 'brands vs. resellers' angle needs a careful pitch.",
+    "source": "https://www.crossbeam.vc/team/ali-hamed ; https://techcrunch.com/2023/03/07/threecolts-raises-90m-to-build-out-its-toolkit-for-third-parties-selling-on-marketplaces-like-amazon/"
+  },
+  {
+    "firm": "Interlace Ventures",
+    "type": "Micro-VC",
+    "website": "https://www.interlace.vc",
+    "hq": "San Francisco / New York",
+    "category": ["Retail", "Commerce", "E-Commerce", "Supply Chain", "B2B SaaS"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "$150K–$500K (sweet spot ~$250K)",
+    "leads_rounds": null,
+    "thesis": "Early-stage firm investing exclusively in commerce infrastructure — the tech-enabled tooling that powers a more personalized, sustainable future of shopping for brands and retailers. Backed by Bain Capital Ventures and major retail/fashion/CPG strategics.",
+    "relevant_portfolio": ["Commerce-infrastructure portfolio (omnichannel tooling for brands & retailers) — same buyer and category as ReRoute", "Retail-tech strategics as LPs — a distribution asset for a brand-facing SaaS"],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Vincent Diallo",
+      "title": "Managing Partner",
+      "focus": "Omnichannel commerce tech for brands and retailers across the consumer journey",
+      "why_this_partner": "Managing partner who states he is 'most interested in omnichannel tech solutions for brands and retailers'; a former commerce operator (CFO scaling an import business). Direct fit for marketplace-orchestration software. (Verified via Signal/vcsheet and PRNewswire.)",
+      "linkedin": "",
+      "twitter_x": ""
+    },
+    "other_partners": [
+      {"name": "Joseph Sartre", "title": "Managing Partner", "focus": "Commerce infrastructure, retail tech"}
+    ],
+    "fit_score": 87,
+    "fit_rationale": "Commerce-infrastructure-only thesis at pre-seed/seed with retail strategics as LPs; check size fits leading or co-leading part of a $2.5M round. Slightly smaller checks than the round needs a lead, but ideal thematic partner.",
+    "source": "https://www.prnewswire.com/news-releases/interlace-ventures-raises-14m-for-its-debut-fund-dedicated-to-supporting-a-post-covid-commerce-world-301310425.html ; https://www.vcsheet.com/who/vincent-diallo"
+  },
+  {
+    "firm": "NextView Ventures",
+    "type": "VC",
+    "website": "https://nextview.vc",
+    "hq": "Boston, MA / New York, NY",
+    "category": ["E-Commerce", "Retail", "Marketplace", "B2B SaaS", "Commerce"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "Seed lead checks (~$1–3M)",
+    "leads_rounds": true,
+    "thesis": "Seed-stage firm investing in the 'Everyday Economy' — software and AI redesigning how mass-market users and merchants engage with time, money and attention. Strong e-commerce and marketplace lineage.",
+    "relevant_portfolio": ["thredUP — online resale/marketplace commerce; team understands marketplace mechanics", "Grove Collaborative — DTC consumer brand scaling across channels, ReRoute's ICP", "Marketplaces expertise (Rob Go ex-eBay) — direct relevance to Buy Box / marketplace dynamics"],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Rob Go",
+      "title": "Co-founder & General Partner",
+      "focus": "Marketplaces, consumer, vertical SaaS",
+      "why_this_partner": "Co-founder, ex-eBay product lead and ex-Spark Capital; his stated focus is marketplaces and vertical SaaS — the cleanest match for a marketplace-orchestration tool. (Verified via nextview.vc and Signal.)",
+      "linkedin": "",
+      "twitter_x": ""
+    },
+    "other_partners": [
+      {"name": "David Beisel", "title": "Co-founder & General Partner", "focus": "E-commerce, marketing technology, SaaS"}
+    ],
+    "fit_score": 80,
+    "fit_rationale": "Leads seed rounds at ReRoute's size, with an explicit e-commerce/marketplace focus and an ex-eBay partner. Slightly more consumer/marketplace than pure retail-ops SaaS, but a strong sponsor.",
+    "source": "https://nextview.vc/team/david-beisel/ ; https://signal.nfx.com/investors/david-beisel"
+  },
+  {
+    "firm": "Alpaca VC",
+    "type": "VC",
+    "website": "https://alpaca.vc",
+    "hq": "New York, NY",
+    "category": ["Commerce", "E-Commerce", "Supply Chain", "Marketplace", "Fintech"],
+    "stages": ["Seed"],
+    "check_size": "~$1M–$2M",
+    "leads_rounds": null,
+    "thesis": "Multi-stage-leaning-early firm (fka Corigin Ventures) investing at the intersection of the digital and physical worlds — commerce enablement, supply chain, marketplaces, proptech and fintech.",
+    "relevant_portfolio": ["Pack (headless commerce for brands) — brand-facing commerce tooling, adjacent to ReRoute", "Commerce-enablement / supply-chain portfolio — same brand and retailer buyers"],
+    "conflicts": [],
+    "best_partner": {
+      "name": "David Goldberg",
+      "title": "General Partner / Board Partner (commerce)",
+      "focus": "Commerce enablement, marketplaces, consumer",
+      "why_this_partner": "Co-founder and the firm's commerce-focused investor (ex-CEO of a DTC subscription brand). Note: his bio now describes a Board Partner role, so confirm whether he or another GP would lead a new commerce deal; Ryan Freedman (Exec Chairman) is the other principal. (Verified via alpaca.vc and Signal.)",
+      "linkedin": "https://www.linkedin.com/in/david-goldberg-056a973/",
+      "twitter_x": ""
+    },
+    "other_partners": [
+      {"name": "Ryan Freedman", "title": "Co-founder & Executive Chairman", "focus": "Proptech, specialty finance, commerce"}
+    ],
+    "fit_score": 76,
+    "fit_rationale": "Commerce-enablement + supply-chain + marketplaces thesis at seed with ~$1–2M checks fits well; small caveat on exactly which partner sponsors commerce deals today.",
+    "source": "https://alpaca.vc/team ; https://signal.nfx.com/investors/david-goldberg"
+  },
+  {
+    "firm": "Company Ventures",
+    "type": "VC",
+    "website": "https://www.companyventures.com",
+    "hq": "New York, NY",
+    "category": ["B2B SaaS", "Commerce", "Marketplace", "Fintech"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "~$1M typical",
+    "leads_rounds": true,
+    "thesis": "NYC pre-seed/seed firm (evolved from Grand Central Tech) backing technology-driven businesses at the earliest stages across B2B SaaS, fintech, commerce and marketplaces, with a hands-on community/programming model.",
+    "relevant_portfolio": ["B2B SaaS + commerce/marketplace portfolio — ReRoute's exact software category and NYC brand network", "Enterprise-facing early-stage companies — Company Ventures' distribution model suits a brand-facing SaaS"],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Matt Harrigan",
+      "title": "Co-founder, CEO & Managing Partner",
+      "focus": "B2B software, commerce, marketplaces at pre-seed/seed",
+      "why_this_partner": "Firm founder and lead decision-maker who has built the portfolio around B2B SaaS and commerce; the natural sponsor for a NYC-relevant retail SaaS. (Verified via Tech:NYC and Crunchbase.)",
+      "linkedin": "https://www.linkedin.com/in/matthew-harrigan-1935975",
+      "twitter_x": ""
+    },
+    "other_partners": [],
+    "fit_score": 74,
+    "fit_rationale": "Pre-seed/seed lead investor in B2B SaaS and commerce with ~$1M checks; strong NYC network for brand and enterprise intros. Slightly generalist within B2B, but a clean stage and category fit.",
+    "source": "https://www.blog.technyc.org/news/vc-spotlight-matt-harrigan ; https://www.companyventures.com/"
+  },
+  {
+    "firm": "Corazon Capital",
+    "type": "VC",
+    "website": "https://www.corazon.com",
+    "hq": "Chicago, IL",
+    "category": ["Consumer", "E-Commerce", "Commerce", "AI", "B2B SaaS"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "Seed / early (Fund IV = $100M, pre-seed to Series A)",
+    "leads_rounds": null,
+    "thesis": "Early-stage firm from the team that built consumer/commerce platforms (ShopRunner, OkCupid, Match); Fund IV backs AI-native companies built around enduring human behaviors across consumer, e-commerce and enterprise apps.",
+    "relevant_portfolio": ["ShopRunner (Sam Yagan's operating background) — deep e-commerce/marketplace operating DNA relevant to ReRoute", "Consumer + e-commerce portfolio — adjacent to ReRoute's brand customers"],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Sam Yagan",
+      "title": "Co-founder & Managing Partner",
+      "focus": "Consumer internet, e-commerce/marketplaces, AI-native software",
+      "why_this_partner": "Co-founder and lead partner; ran ShopRunner and Match, giving him operator-grade fluency in marketplace and e-commerce economics. (Verified via corazon.com and Crain's.)",
+      "linkedin": "",
+      "twitter_x": ""
+    },
+    "other_partners": [
+      {"name": "Steve Farsht", "title": "Co-founder & Managing Partner", "focus": "Early-stage consumer and enterprise"}
+    ],
+    "fit_score": 72,
+    "fit_rationale": "Pre-seed to Series A, with a managing partner who operated a major e-commerce marketplace (ShopRunner). Leans consumer/AI, so ReRoute would be pitched as AI-native retail-ops software.",
+    "source": "https://www.corazon.com/team ; https://www.chicagobusiness.com/banking-finance/ccb-corazon-venture-capital-yagan-20260401/"
+  },
+  {
+    "firm": "Lerer Hippeau",
+    "type": "VC",
+    "website": "https://www.lererhippeau.com",
+    "hq": "New York, NY",
+    "category": ["Consumer", "Commerce", "E-Commerce", "B2B SaaS", "Generalist"],
+    "stages": ["Seed"],
+    "check_size": "Seed lead checks (Fund IX = $200M, 2025)",
+    "leads_rounds": true,
+    "thesis": "NYC's flagship seed fund; generalist across enterprise and consumer but with a celebrated commerce/DTC lineage (Warby Parker, Glossier, Casper). Invests at the earliest stages and leads rounds.",
+    "relevant_portfolio": ["Warby Parker — iconic brand-building/commerce win; deep network of brand founders who are ReRoute's customers", "Commerce/DTC portfolio broadly — warm-intro pipeline to brand ICPs and channel expertise"],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Ben Lerer",
+      "title": "Managing Partner",
+      "focus": "Consumer, commerce, generalist early-stage",
+      "why_this_partner": "Managing partner and the firm's most public commerce/consumer voice. Note: LH also has partners who focus specifically on commerce/enterprise (e.g., Andrea Hippeau); identify the current commerce lead during outreach — I did not individually verify each partner's 2026 focus this session. (Verified: Ben Lerer & Eric Hippeau are Managing Partners.)",
+      "linkedin": "",
+      "twitter_x": ""
+    },
+    "other_partners": [
+      {"name": "Eric Hippeau", "title": "Managing Partner", "focus": "Consumer, media, enterprise"}
+    ],
+    "fit_score": 70,
+    "fit_rationale": "Leads seed rounds and has the deepest brand-founder network of any NYC seed fund — valuable for ReRoute's GTM. Generalist rather than retail-tech-specialist, so a specific commerce partner should be targeted.",
+    "source": "https://techcrunch.com/2025/04/09/more-good-news-for-new-york-startups-lerer-hippeau-raised-another-200m/ ; https://www.lererhippeau.com/team"
+  },
+  {
+    "firm": "Forerunner Ventures",
+    "type": "VC",
+    "website": "https://www.forerunnerventures.com",
+    "hq": "San Francisco, CA",
+    "category": ["Consumer", "Commerce", "E-Commerce", "Marketplace"],
+    "stages": ["Seed"],
+    "check_size": "Seed / Series A",
+    "leads_rounds": true,
+    "thesis": "The original 'modern consumer' VC, founded by a former retail equity analyst; invests at the intersection of emerging user demand, technology and business-model change, spanning DTC brands, commerce and merchant-empowering software/marketplaces.",
+    "relevant_portfolio": ["Warby Parker, Glossier, Chime, Dollar Shave Club — canonical commerce/brand wins; unrivaled brand-operator network for ReRoute's ICP", "Software/marketplaces empowering merchants (Brian O'Malley's focus) — direct thematic overlap with brand tooling"],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Brian O'Malley",
+      "title": "Partner",
+      "focus": "Consumer and commerce; software and marketplaces that empower merchants",
+      "why_this_partner": "20+ years exclusively in consumer/commerce; explicitly backs 'software and marketplaces that empower small merchants' — the closest partner-level thesis to ReRoute's brand tooling. (Verified via forerunnerventures.com/team and vcsheet.)",
+      "linkedin": "",
+      "twitter_x": ""
+    },
+    "other_partners": [
+      {"name": "Kirsten Green", "title": "Founder & Managing Partner", "focus": "Modern consumer, retail, commerce"},
+      {"name": "Eurie Kim", "title": "Managing Partner", "focus": "Consumer, marketplaces"}
+    ],
+    "fit_score": 68,
+    "fit_rationale": "Elite commerce brand network and a partner focused on merchant-empowering software. Leans consumer-brand rather than B2B retail-ops SaaS, but O'Malley's merchant-software thesis is a real hook.",
+    "source": "https://www.forerunnerventures.com/team ; https://www.vcsheet.com/who/brian-o-malley"
+  },
+  {
+    "firm": "Maveron",
+    "type": "VC",
+    "website": "https://www.maveron.com",
+    "hq": "Seattle, WA / San Francisco, CA",
+    "category": ["Consumer", "E-Commerce", "Marketplace", "Commerce"],
+    "stages": ["Seed"],
+    "check_size": "Seed / Series A (consumer-only)",
+    "leads_rounds": true,
+    "thesis": "Consumer-only VC (co-founded by Howard Schultz and Dan Levitan) investing early in technology-enabled commerce, education, and health/wellness; strong e-commerce and marketplace track record.",
+    "relevant_portfolio": ["Allbirds, Everlane, Zulily — brand/commerce companies that are ReRoute's ICP and channel-management archetypes", "E-commerce & marketplaces (Jason Stoffer's focus) — adjacent to marketplace-orchestration software"],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Jason Stoffer",
+      "title": "Chief Investment Officer & General Partner",
+      "focus": "E-commerce, marketplaces, web-enabled consumer businesses",
+      "why_this_partner": "Lead GP with stated expertise in e-commerce and marketplaces; identifies and invests in web-enabled consumer/commerce companies. (Verified via maveron.com and LinkedIn.)",
+      "linkedin": "https://www.linkedin.com/in/jstoffer/",
+      "twitter_x": ""
+    },
+    "other_partners": [
+      {"name": "Dan Levitan", "title": "Co-founder & General Partner", "focus": "Consumer, commerce"}
+    ],
+    "fit_score": 66,
+    "fit_rationale": "Consumer-only fund with strong e-commerce/marketplace history and a GP focused on exactly that. Primarily backs consumer brands rather than B2B tooling, so ReRoute is an adjacent (not core) thesis.",
+    "source": "https://www.maveron.com/portfolio ; https://www.linkedin.com/in/jstoffer/"
+  },
+  {
+    "firm": "VMG Catalyst",
+    "type": "VC",
+    "website": "https://catalyst.vmgpartners.com",
+    "hq": "San Francisco, CA",
+    "category": ["Retail", "Commerce", "E-Commerce", "Supply Chain", "B2B SaaS"],
+    "stages": ["Seed"],
+    "check_size": "Seed–Series B (Fund II = $400M); leads seed rounds",
+    "leads_rounds": true,
+    "thesis": "Venture arm of consumer-brand PE firm VMG Partners, investing in technology and supply chains that power the next generation of iconic brands and retailers — i.e., the software layer under modern commerce.",
+    "relevant_portfolio": ["Retail/commerce enablement software (fund thesis) — 'software and technically advanced supply chains' behind brands and retailers is ReRoute's category", "Consumer-brand PE parent (VMG) — direct pipeline of brand customers/design partners for ReRoute"],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Carle Stenmark",
+      "title": "Partner (Founding Team)",
+      "focus": "Commerce-enabling technology and supply chain for brands and retailers",
+      "why_this_partner": "Founding-team partner of VMG Catalyst, whose mandate is software supporting commerce and consumer brands — matches ReRoute's brand-tooling positioning. (Verified via PRNewswire and Medium announcement.)",
+      "linkedin": "",
+      "twitter_x": ""
+    },
+    "other_partners": [
+      {"name": "Brooke Kiley", "title": "Partner", "focus": "Commerce tech, consumer"},
+      {"name": "Jeff Truong", "title": "Partner", "focus": "Commerce infrastructure, supply chain"}
+    ],
+    "fit_score": 65,
+    "fit_rationale": "Explicitly funds the software behind brands/retailers and can lead seed, with a consumer-brand PE parent as a customer pipeline. Multi-stage (through Series B), so ensure a genuine seed appetite for the current fund.",
+    "source": "https://www.prnewswire.com/news-releases/vmg-catalyst-closes-400m-fund-ii-building-on-reputation-as-a-leader-in-scalable-commerce-301598632.html ; https://catalyst.vmgpartners.com/"
+  },
+  {
+    "firm": "Struck Capital",
+    "type": "VC",
+    "website": "https://struckcapital.com",
+    "hq": "Santa Monica, CA",
+    "category": ["B2B SaaS", "AI", "Commerce", "Generalist"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "Pre-seed / seed (AUM ~$220M)",
+    "leads_rounds": true,
+    "thesis": "Seed and pre-seed B2B firm backing founders using information asymmetries and core technology to transform industries; studio-style, hands-on from ideation. Has commerce roots (Postmates) and a founder with a CPG operating background.",
+    "relevant_portfolio": ["Postmates — commerce/logistics marketplace exit; understands transaction-layer commerce", "B2B SaaS portfolio (Sendoso, Apollo.io) — GTM/vertical SaaS motions similar to ReRoute"],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Adam Struck",
+      "title": "Founder & Managing Partner",
+      "focus": "Pre-seed/seed B2B SaaS and AI; ex-CPG operator",
+      "why_this_partner": "Founder/decision-maker with a CPG (consumer-brand) operating background before VC, relevant to ReRoute's brand customers; leads early B2B SaaS deals. (Verified via struckcapital.com and Signal.)",
+      "linkedin": "",
+      "twitter_x": ""
+    },
+    "other_partners": [],
+    "fit_score": 55,
+    "fit_rationale": "Right stage (pre-seed/seed lead) and B2B SaaS focus with some commerce/CPG DNA, but a generalist rather than a retail-tech specialist — included as a credible seed lead, not a thematic bullseye.",
+    "source": "https://struckcapital.com/team/ ; https://signal.nfx.com/investors/adam-struck"
+  },
+  {
+    "firm": "Web Smith (2PM Inc.)",
+    "type": "Angel",
+    "website": "https://2pml.com",
+    "hq": "Columbus, OH",
+    "category": ["Retail", "E-Commerce", "Commerce", "B2B SaaS"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "Angel checks (quarterly allocation from 2PM profits); also GGV/Notable Capital venture scout",
+    "leads_rounds": false,
+    "thesis": "Foremost DTC/retail commerce analyst (2PM newsletter and databases); angel-invests each quarter in modern brands, commerce SaaS, media and services, and scouts for a major growth fund.",
+    "relevant_portfolio": ["Commerce SaaS + modern-brand angel portfolio — invests directly in ReRoute's category and audience", "2PM media/data platform — unmatched distribution to DTC/retail operators and brand decision-makers"],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Web Smith",
+      "title": "Founder, 2PM Inc. (angel investor / venture scout)",
+      "focus": "DTC, retail commerce, e-commerce SaaS, Amazon/marketplace strategy",
+      "why_this_partner": "Sole principal; deeply fluent in Amazon selling and marketplace economics (writes on 'selling the right way on Amazon'). A small check plus his amplification would be strong social proof for ReRoute. (Verified via 2pml.com/about.)",
+      "linkedin": "",
+      "twitter_x": ""
+    },
+    "other_partners": [],
+    "fit_score": 70,
+    "fit_rationale": "Highest-signal retail operator-angel for ReRoute: writes the definitive DTC/marketplace analysis, invests in commerce SaaS, and reaches exactly the buyers ReRoute wants. Angel-sized check, not a round lead.",
+    "source": "https://2pml.com/about/ ; https://www.shopify.com/enterprise/blog/web-smith-ecommerce-returns"
+  },
+  {
+    "firm": "Nik Sharma (Sharma Brands / Masala Capital)",
+    "type": "Angel",
+    "website": "https://www.nik.co",
+    "hq": "New York, NY / Los Angeles, CA",
+    "category": ["E-Commerce", "Commerce", "Consumer", "B2B SaaS"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "Angel + rolling fund (Masala Capital)",
+    "leads_rounds": false,
+    "thesis": "'The DTC Guy' — operator/advisor to 80+ modern brands who angel-invests and runs Masala Capital (a rolling fund) into early-stage consumer and commerce-tech companies.",
+    "relevant_portfolio": ["Rebuy — e-commerce merchandising/personalization SaaS for brands; directly adjacent to ReRoute's tooling category", "Postscript — commerce marketing SaaS sold to brands; same buyer as ReRoute", "80+ DTC brand portfolio/advisory relationships — warm channel to ReRoute's ICP"],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Nik Sharma",
+      "title": "CEO, Sharma Brands; GP, Masala Capital",
+      "focus": "DTC/e-commerce brands and commerce-enablement SaaS",
+      "why_this_partner": "Prolific commerce operator-angel who has backed brand-facing SaaS (Rebuy, Postscript) and advises dozens of brands — both a check and a distribution engine for ReRoute. (Verified via nik.co and LinkedIn.)",
+      "linkedin": "https://www.linkedin.com/in/mrniksharma/",
+      "twitter_x": ""
+    },
+    "other_partners": [],
+    "fit_score": 66,
+    "fit_rationale": "Invests in exactly the commerce-SaaS category ReRoute occupies and has enormous reach into DTC brand buyers. Angel/rolling-fund checks, so useful as a signal/strategic angel rather than round lead.",
+    "source": "https://www.nik.co/ ; https://www.linkedin.com/in/mrniksharma/"
+  },
+  {
+    "firm": "Andy Dunn (Red Swan)",
+    "type": "Angel",
+    "website": "https://www.linkedin.com/in/andyrdunn/",
+    "hq": "New York, NY / Chicago, IL",
+    "category": ["Commerce", "E-Commerce", "Consumer", "Retail"],
+    "stages": ["Pre-seed", "Seed"],
+    "check_size": "Angel checks (via Red Swan)",
+    "leads_rounds": false,
+    "thesis": "Bonobos co-founder (sold to Walmart for $310M) turned prolific angel; has backed 80+ startups including Warby Parker, Away, Glossier and Parade — a marquee retail/commerce operator-angel.",
+    "relevant_portfolio": ["Bonobos → Walmart (operating background) — lived the brand-vs-marketplace and omnichannel problem ReRoute solves", "Warby Parker, Away, Glossier, Parade — commerce brand network overlapping ReRoute's ICP"],
+    "conflicts": [],
+    "best_partner": {
+      "name": "Andy Dunn",
+      "title": "Founder, Bonobos (Red Swan angel investor)",
+      "focus": "Consumer/commerce brands and commerce tooling",
+      "why_this_partner": "One of the best-known DTC/retail operators; his Walmart operating experience maps directly onto ReRoute's marketplace/reseller thesis, and his name is strong seed-round social proof. (Verified via Wikipedia and Tracxn.)",
+      "linkedin": "https://www.linkedin.com/in/andyrdunn/",
+      "twitter_x": ""
+    },
+    "other_partners": [],
+    "fit_score": 62,
+    "fit_rationale": "High-credibility retail operator-angel whose Walmart/Bonobos background fits ReRoute's marketplace story. Angel checks and consumer-brand (vs. B2B SaaS) tilt keep this a signal play rather than a lead.",
+    "source": "https://en.wikipedia.org/wiki/Andy_Dunn ; https://tracxn.com/d/people/andy-dunn/__AWyGWrHldyFYsQkja6PRQfN1xJcQHGnIIwWwavdUdto"
+  },
+  {
+    "firm": "Simon Ventures",
+    "type": "VC",
+    "website": "https://simonventures.co",
+    "hq": "Indianapolis, IN / New York, NY",
+    "category": ["Retail", "Commerce", "E-Commerce", "Marketplace"],
+    "stages": ["Seed"],
+    "check_size": "$250K–$5M, seed through growth (strategic/corporate VC)",
+    "leads_rounds": null,
+    "thesis": "Retail-tech corporate venture arm of Simon Property Group, investing in next-generation commerce and retail technology from seed to growth; strategic value via access to retail/mall tenant and brand relationships.",
+    "relevant_portfolio": ["Retail-tech portfolio (next-gen commerce) — ReRoute's category and a strategic retailer/brand distribution asset", "Retail real-estate parent — unique channel to physical-and-digital brand operators"],
+    "conflicts": [],
+    "best_partner": {
+      "name": "",
+      "title": "Investment lead (verify current)",
+      "focus": "Retail technology and next-generation commerce",
+      "why_this_partner": "UNSURE of the current investing lead: the group was historically led by J. Skyler Fernandes (who has since moved on), so the present-day partner must be verified directly with Simon Ventures before outreach — I did not confirm a current named lead this session.",
+      "linkedin": "",
+      "twitter_x": ""
+    },
+    "other_partners": [],
+    "fit_score": 50,
+    "fit_rationale": "Thematically pure retail-tech with a strategic retailer parent, but it is a multi-stage corporate VC (seed to growth) and the current investing lead is unverified — treat as a strategic option, not a core seed lead.",
+    "source": "https://simonventures.co/ ; https://investors.simon.com/news-releases/news-release-details/simon-venture-group-launched-invest-retail-innovation"
+  }
+]

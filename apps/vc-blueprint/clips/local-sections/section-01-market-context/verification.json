@@ -1,0 +1,10 @@
+{
+  "duration": "34.000000",
+  "video_frames": "816",
+  "sha256": "07bf692032545e829102d395b1dcb8e9e56e258ad452808dca8c9bbbc96099a1",
+  "full_decode": "passed",
+  "page_links": "passed",
+  "page_js_syntax": "passed",
+  "browser_playback": "not tested",
+  "creative_approval": "pending"
+}

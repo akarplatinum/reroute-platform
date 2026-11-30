@@ -1,0 +1,5 @@
+0–4s: Ask the agent to review inventory, take notes, and prepare the work.
+
+4–7s: Watch it type, save notes, and create linked tasks.
+
+7–10s: Conversation, notes, tasks, and records stay connected.

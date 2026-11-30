@@ -1,0 +1,22 @@
+-- ReRoute VC CRM — bold, italic and highlight in the composer.
+--
+-- Apply once per database (the ALTERs error harmlessly if you run it twice,
+-- which is the signal it has already been applied):
+--   npx wrangler d1 execute reroute-vc-crm-db --remote --file=schema-richtext.sql
+--
+-- WHY A SECOND COLUMN AND NOT A FORMAT ON `body`.
+--
+-- `body` is read by more than the mailer. It is the corpus loadLearning() teaches
+-- the voice from, the text priorAsks() shows so the next email does not repeat
+-- itself, what a nudge quotes back, and what humanCheck() runs its rules over.
+-- Every one of those wants the sentences and none of them wants the markup: an
+-- example email full of <b> tags teaches a model to write tags, and a checker
+-- counting "b" as a word is a checker that has stopped working.
+--
+-- So `body` stays exactly what it is, the plain text, and stays canonical. The
+-- formatted copy lives beside it and is read by one thing, the mailer, which
+-- sends it as the text/html alternative. Anything that cannot find a body_html
+-- behaves as it did before, which is what makes this safe to apply before the
+-- Worker that writes it is deployed.
+ALTER TABLE outbox ADD COLUMN body_html TEXT NOT NULL DEFAULT '';
+ALTER TABLE intros ADD COLUMN body_html TEXT NOT NULL DEFAULT '';

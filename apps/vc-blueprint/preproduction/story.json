@@ -1,0 +1,355 @@
+{
+  "version": "preproduction-direction-v1",
+  "status": "working draft; not approved or rendered",
+  "mode": "script_and_storyboard",
+  "target_seconds": 176,
+  "timing": "provisional; lock after direction review, not padded to a fixed length",
+  "voiceover": "draft text only; not recorded",
+  "sound": "effects planned; no audio generated",
+  "beats": [
+    {
+      "id": "O01",
+      "start": 0,
+      "end": 14,
+      "title": "Retail first",
+      "vo_draft": "Your favorite brands know what sells in stores. Online marketplaces brought a different business: product pages, competing sellers, and a whole new operating playbook.",
+      "poses": [
+        "ReRoute in the clouds; the store is already coming into view.",
+        "A shopper picks the familiar product; a cashier scans it.",
+        "The same product reaches the brand boardroom; the marketplace screen appears."
+      ],
+      "animation_direction": "Logo is present at frame zero; begin the move immediately. Use connected reach, pickup, scan and release poses. Keep one SKU as the visual carrier. No synchronized confused-human loops.",
+      "camera": "Cloud push into the store; match the product at checkout to the product on the boardroom table.",
+      "sound": "Store chatter and one checkout scan establish the motif; no voiceover recording yet.",
+      "handoff": "The product on the table becomes the product the reseller will operate.",
+      "proposed_production_route": "Higgsfield performance/environment plates are candidates; exact logo, product labels and typography remain composited.",
+      "brain_principles": [
+        "P11",
+        "P12",
+        "P13",
+        "P21"
+      ],
+      "on_screen": [
+        "Marketplace autopilots for legacy brands"
+      ],
+      "approval": "awaiting_direction_review",
+      "word_count": 24,
+      "wpm": 102.9
+    },
+    {
+      "id": "O02",
+      "start": 14,
+      "end": 29,
+      "title": "Small channel, giant checklist",
+      "vo_draft": "Even today, e-commerce is only about seventeen percent of U.S. retail. Early marketplaces were much smaller. The setup work looked like a distraction, so brands handed it to middlemen.",
+      "poses": [
+        "A modern retail bar shows the smaller e-commerce portion.",
+        "REWIND. A brand operator clicks Set up marketplace sales; a checklist unrolls off the desk.",
+        "The helpful quail knocks at the window and accepts the marketplace work."
+      ],
+      "animation_direction": "Show NOW then a clearly labeled rewind; do not use modern percentages as historical data. The checklist develops in one unrolling action, ending in a laptop handoff with visible contact.",
+      "camera": "Focus on one operator and one bird; avoid another wide boardroom setup.",
+      "sound": "Click, falling paper, two knocks and laptop contact. A brief comic pause earns the joke.",
+      "handoff": "The quail receives the same product/account work instead of a disconnected dashboard.",
+      "proposed_production_route": "Authored chart and checklist over a controlled character plate; final generation route waits for approved poses.",
+      "brain_principles": [
+        "P01",
+        "P11",
+        "P12",
+        "P13"
+      ],
+      "on_screen": [
+        "17.1% \u00b7 U.S. retail e-commerce \u00b7 Q2 2026 \u00b7 seasonally adjusted",
+        "REWIND: early marketplaces"
+      ],
+      "approval": "awaiting_direction_review",
+      "word_count": 29,
+      "wpm": 116.0
+    },
+    {
+      "id": "O03",
+      "start": 29,
+      "end": 41,
+      "title": "The useful reseller",
+      "vo_draft": "Those resellers did useful work. They created offers, managed pricing, stocked inventory, and arranged fulfillment. Then the tools\u2014and the opportunity\u2014became widely available.",
+      "poses": [
+        "The quail sits at an empty seller workspace for the same product.",
+        "It creates the offer, sets the price and prepares fulfillment in sequence.",
+        "Pull back: research, pricing and shipment software support the bird\u2019s decisions."
+      ],
+      "animation_direction": "One job develops through three actions. Both wings/hands participate where appropriate; the UI responds on contact. No early sale/payout demonstration.",
+      "camera": "Medium working shot, then a purposeful pullback revealing the tool stack.",
+      "sound": "Typing only while typing is visible; save, paper and a restrained confirmation.",
+      "handoff": "The software screen becomes the screen being demonstrated by the course seller.",
+      "proposed_production_route": "Character action plus deterministic offer/price/shipment overlays.",
+      "brain_principles": [
+        "P04",
+        "P11",
+        "P12",
+        "P13"
+      ],
+      "on_screen": [
+        "Create offer",
+        "Set price",
+        "Prepare fulfillment"
+      ],
+      "approval": "awaiting_direction_review",
+      "word_count": 22,
+      "wpm": 110.0
+    },
+    {
+      "id": "O04",
+      "start": 41,
+      "end": 59,
+      "title": "The playbook becomes a class",
+      "vo_draft": "Demand trackers, margin calculators, repricers. Soon, the playbook itself was for sale. A chicken with a webcam could teach thousands more chickens to chase the same products.",
+      "poses": [
+        "The working tool screen is now inside a creator\u2019s tutorial video.",
+        "A derpy chicken watches HOW TO SELL ON AMAZON; SIGN UP FOR MY CLASS! appears.",
+        "It clicks. A portal begins forming, carrying the click toward the shared listing."
+      ],
+      "animation_direction": "The guru overperforms while the student tries to follow. Use head turns, wing gestures, anticipation and a distinct click. One physical response at a time; the class joke is not a static thumbnail.",
+      "camera": "Match-cut the tool window into a recognizable tutorial-video layout. Follow the student\u2019s click.",
+      "sound": "Play cue, desk/keyboard sounds, comic cluck and portal anticipation. Guru speech remains optional future audio, not generated now.",
+      "handoff": "The class click motivates the new seller\u2019s eventual arrival on the existing listing.",
+      "proposed_production_route": "Higgsfield character-performance candidate; compose the readable tutorial title and signup button ourselves.",
+      "brain_principles": [
+        "P11",
+        "P13",
+        "P21",
+        "P24"
+      ],
+      "on_screen": [
+        "HOW TO SELL ON AMAZON",
+        "SIGN UP FOR MY CLASS!"
+      ],
+      "approval": "awaiting_direction_review",
+      "word_count": 27,
+      "wpm": 90.0
+    },
+    {
+      "id": "O05",
+      "start": 59,
+      "end": 72,
+      "title": "Different sources, different actors",
+      "vo_draft": "Some found legitimate clearance stock. Others used the same visibility to target stores or sell stolen goods. Counterfeiters brought fake products onto genuine listings.",
+      "poses": [
+        "A legitimate arbitrageur scans discounted retail inventory.",
+        "A different bird pulls on a clearly visible ski mask; the familiar store loses stock.",
+        "A separate counterfeit seller presents a fake version of the same product."
+      ],
+      "animation_direction": "Keep legitimate sourcing, theft and counterfeiting distinct. Mask is unmistakable. The product is a prop; it never substitutes for a bird. Do not imply that every arbitrageur is a criminal.",
+      "camera": "Three short connected source vignettes; carry the familiar SKU into the shared listing.",
+      "sound": "Scan, mask/cloth rustle, shop movement and one wrong-product accent; no cash loop.",
+      "handoff": "The product identity remains the same while its seller/source changes.",
+      "proposed_production_route": "Separate controlled performance plates and exact source labels; no generative text dependency.",
+      "brain_principles": [
+        "P12",
+        "P13",
+        "P21"
+      ],
+      "on_screen": [
+        "Retail clearance",
+        "Stolen genuine goods",
+        "Counterfeit goods"
+      ],
+      "approval": "awaiting_direction_review",
+      "word_count": 24,
+      "wpm": 110.8
+    },
+    {
+      "id": "O06",
+      "start": 72,
+      "end": 92,
+      "title": "One listing, one queue, one waterfall",
+      "vo_draft": "The marketplace pays the seller. But more sellers do not automatically create more demand. They compete for the same orders. Prices fall. The waterfall shows what remains after costs. This example loses money\u2014and retail stores face that same online price.",
+      "poses": [
+        "Original quail in line under the real product-page representation; one labeled marketplace payout rains onto it.",
+        "Rivals teleport into the same queue with different sources and prices; reciprocal glares motivate undercutting.",
+        "The upper listing becomes one floating waterfall; the lower queue stays visible, then the online price meets the retail shelf price."
+      ],
+      "animation_direction": "One original settlement at $35 retail/$25 payout after assumed $10 channel costs. Stagger the arrivals; let each existing bird react. A short deliberate glare precedes the reprice. Track the original legitimate quail\u2019s NEXT illustrative sale at $26: \u2212$10 channel costs = $16 payout; \u2212$20 inventory = \u2212$4 contribution. Do not replay another cash shower or deduct the payout subtotal twice. Keep the $26 offer active during the retail comparison.",
+      "camera": "Anchor one stage. Cash has an explicit marketplace source. Close eyelines into a brief standoff, return to the same queue, then turn the listing panel into the waterfall.",
+      "sound": "One settlement shower, staggered portals, four dry eye accents, a brief silence, price ticks, one loss impact and restrained accounting cues.",
+      "handoff": "Hold on the product at the retail shelf. Match cut to the founders\u2019 own supplement brand to move from the market problem to firsthand experience.",
+      "proposed_production_route": "Hybrid: approved character-performance layers if viable; queue placement, offers, cash path, prices and waterfall remain authored and composited. Validate exact actor count before scaling.",
+      "brain_principles": [
+        "P11",
+        "P12",
+        "P13",
+        "P16",
+        "P21",
+        "P24"
+      ],
+      "on_screen": [
+        "One catalog entry \u00b7 separate seller offers",
+        "Illustrative unit economics \u00b7 before overhead and taxes",
+        "Retail shelf $35 \u00b7 online offer $26"
+      ],
+      "approval": "awaiting_direction_review",
+      "word_count": 40,
+      "wpm": 120.0,
+      "microtiming": [
+        {
+          "start": 0,
+          "end": 2.6,
+          "action": "One original settlement:35sale,25payout after assumed10channel costs."
+        },
+        {
+          "start": 2.6,
+          "end": 6.8,
+          "action": "Three staggered portal arrivals; different offers and original seller reactions."
+        },
+        {
+          "start": 6.8,
+          "end": 8.2,
+          "action": "Reciprocal standoff; brief deliberate stillness."
+        },
+        {
+          "start": 8.2,
+          "end": 10.2,
+          "action": "Original legitimate seller reprices to29then26."
+        },
+        {
+          "start": 10.2,
+          "end": 14.2,
+          "action": "NEXT SALE label; one floating waterfall builds26\u221210=16;16\u221220=\u22124."
+        },
+        {
+          "start": 14.2,
+          "end": 17.2,
+          "action": "Accounting reading hold, with a motivated seller reaction; no generic idle loop."
+        },
+        {
+          "start": 17.2,
+          "end": 20,
+          "action": "Same product:35shelf versus26online; retail/brand reaction."
+        }
+      ]
+    },
+    {
+      "id": "O07",
+      "start": 92,
+      "end": 116,
+      "title": "From resellers to brand operators",
+      "vo_draft": "We started as marketplace resellers. Then we built and sold our own supplement brand, so we knew the brand side, too. At Invidica, we built tools that helped resellers find inventory and sell it. One reseller was a grandmother who struggled with email, and she was taking Amazon orders. We saw what those tools could do for brands.",
+      "poses": [
+        "Match cut from the shelf to the founder timeline: marketplace resellers, their own supplement brand, and Invidica reseller tools.",
+        "Follow a product through Invidica\u2019s reseller workspace. The grandmother looks for an email, then notices an Amazon order.",
+        "Hold on the order card. Match cut to a product card in the brand\u2019s own account, where the operator starts a restocking request."
+      ],
+      "animation_direction": "Reveal founder roles in narration order without dated milestones. Give the grandmother a brief pause at the inbox and a confident response to the order. Match the card position across the cut into a separate brand workflow.",
+      "camera": "Shelf match cut to founder timeline, then push into the reseller workspace. Hold the order card in the same screen position as the product card that opens the brand demo.",
+      "sound": "A restrained inbox click and one order chime. Carry the workspace ambience into the brand demo.",
+      "handoff": "The order-card match cut carries the workflow idea into ReRoute. The brand operator starts a fresh restocking request in its own account.",
+      "proposed_production_route": "Authored founder timeline and workflow cards with a short character reaction.",
+      "brain_principles": [
+        "P03",
+        "P11",
+        "P13",
+        "P23"
+      ],
+      "on_screen": [
+        "Marketplace reseller",
+        "Supplement brand founder",
+        "Invidica \u00b7 reseller tools"
+      ],
+      "approval": "awaiting_direction_review",
+      "word_count": 58,
+      "wpm": 145.0
+    },
+    {
+      "id": "O08",
+      "start": 116,
+      "end": 146,
+      "title": "The brand uses ReRoute",
+      "vo_draft": "That\u2019s why we built ReRoute for brands. Here, the brand asks what needs restocking in its own marketplace account. Our robotic pigeon checks demand and inventory, puts together a shipment draft, and prepares the paperwork. The brand reviews the plan and tracks the work in the same place.",
+      "poses": [
+        "Match the product card from the previous cut. The human brand operator opens a restocking request in the brand-owned seller account with the ReRoute robot visible.",
+        "One request produces forecasting notes, a replenishment recommendation, a shipment draft and a prepared label/document.",
+        "The brand approves the proposed work; task, document and record states visibly update."
+      ],
+      "animation_direction": "The robot types only while creating a visible note/object. UI tabs expose Tasks, Shipments, Documents and Records without losing the central assistant. Show proposed/approved/submitted states precisely; do not show warehouse receipt when only a shipment draft exists. Keep account ownership unmistakable.",
+      "camera": "Begin with the brand operator, push into the desktop, then follow one request across connected tabs. No long floating dashboard montage.",
+      "sound": "Consistent keyboard/UI family, paper/label preparation, send and confirmation aligned to actual changes.",
+      "handoff": "Finish the restocking/inbound-shipment example. Make an explicit FUTURE VISION transition, then introduce a different customer order for potential store fulfillment. Do not transform an inbound replenishment task into that customer order.",
+      "proposed_production_route": "Authored UI/demo state machine and compositing are authoritative; Higgsfield may provide a character performance layer. Do not ask generation to invent screen text or actual task confirmations.",
+      "brain_principles": [
+        "P01",
+        "P09",
+        "P10",
+        "P13",
+        "P18",
+        "P21"
+      ],
+      "on_screen": [
+        "Illustrative product demo",
+        "ACCOUNT OWNER: THE BRAND",
+        "Proposed \u2192 Approved \u2192 Submitted / Needs attention"
+      ],
+      "approval": "awaiting_direction_review",
+      "word_count": 48,
+      "wpm": 96.0
+    },
+    {
+      "id": "O09",
+      "start": 146,
+      "end": 166,
+      "title": "The same store, a new job",
+      "vo_draft": "Marketplace operations are our starting point. Next, we want to route eligible online orders through participating retail stores. The same shelves become part of a coordinated fulfillment network\u2014with inventory, capacity, and delivery promises deciding where an order goes.",
+      "poses": [
+        "FUTURE VISION. A NEW CUSTOMER ORDER reaches the same participating retail store; the location checks eligibility and accepts.",
+        "A worker picks the same SKU, scans it and prepares a label.",
+        "Visible carrier handoff, then pull back to the routing network."
+      ],
+      "animation_direction": "Show acceptance, pick, scan, label and handoff before the map. Hands stay attached to props; withdraw the arm before the printer label passes through its space. The storefront and SKU must match the opening. Mark the entire retail expansion FUTURE VISION. This is a new customer-order example, distinct from the earlier inbound replenishment shipment.",
+      "camera": "Recognizable store callback \u2192 product/hand close-up \u2192 physical handoff \u2192 network pullback.",
+      "sound": "Return the original checkout scan motif, then pick, label printer and door/handoff.",
+      "handoff": "The retail network resolves into the ReRoute closing mark and next click.",
+      "proposed_production_route": "Controlled character/store action plus authored routing visualization. Current matching-location capability remains a proposed method until validated.",
+      "brain_principles": [
+        "P11",
+        "P12",
+        "P13",
+        "P21"
+      ],
+      "on_screen": [
+        "FUTURE VISION",
+        "Participating stores \u00b7 inventory \u00b7 capacity \u00b7 delivery promise"
+      ],
+      "approval": "awaiting_direction_review",
+      "word_count": 38,
+      "wpm": 114.0
+    },
+    {
+      "id": "O10",
+      "start": 166,
+      "end": 176,
+      "title": "Raise and next click",
+      "vo_draft": "We\u2019re raising three million dollars to build that infrastructure. Explore the listing and follow the money below.",
+      "poses": [
+        "The network resolves into ReRoute.",
+        "The $3M raise and existing slogan appear with one purposeful settling movement.",
+        "A clear Learn more / Follow the money CTA holds long enough to read."
+      ],
+      "animation_direction": "One calm ending, without a full recap montage. The page carries sources, verified traction and a persistent booking CTA. Do not invent metrics or customer logos.",
+      "camera": "Resolve to a stable closing composition; hold for reading only.",
+      "sound": "One restrained signature cue with a clean tail. Voiceover remains draft text.",
+      "handoff": "The investor clicks into interactive listings/economics, then can book a founder walkthrough.",
+      "proposed_production_route": "Deterministic logo/type and page CTA; no new generative closing required.",
+      "brain_principles": [
+        "P02",
+        "P10",
+        "P13"
+      ],
+      "on_screen": [
+        "Raising $3M",
+        "Marketplace autopilots for legacy brands",
+        "Follow the money \u2193"
+      ],
+      "approval": "awaiting_direction_review",
+      "word_count": 17,
+      "wpm": 102.0
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "@reroute/video-production",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multi-agent video production coordination",
+  "scripts": {
+    "dev": "echo 'Video Production - multi-agent coordination'",
+    "build": "echo 'No build needed'"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "duration_seconds": 180,
+  "frames": 4320,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "fps": 24,
+  "full_decode": "passed",
+  "audio": "captions and local effects; final voiceover pending",
+  "creative_approval": "pending",
+  "browser_playback": "not tested",
+  "higgsfield_calls": 0,
+  "sha256": "020df2bb56e03c0ba6e7ec9c91c88c52e757189781d991414e87f6e82a395ff5",
+  "chapters": [
+    {
+      "id": "01",
+      "folder": "section-01-market-context",
+      "title": "Retail brands meet marketplaces.",
+      "duration": 34,
+      "start": 0,
+      "poster": "scene-21.5.png",
+      "video": "section-01-local.mp4"
+    },
+    {
+      "id": "02",
+      "folder": "section-02",
+      "title": "From helpful reseller to a crowded playbook.",
+      "duration": 24,
+      "start": 34,
+      "poster": "scene-18.5.png",
+      "video": "section-02-local.mp4"
+    },
+    {
+      "id": "03",
+      "folder": "section-03",
+      "title": "Sourcing, theft and counterfeit abuse.",
+      "duration": 24,
+      "start": 58,
+      "poster": "scene-14.5.png",
+      "video": "section-03-local.mp4"
+    },
+    {
+      "id": "04",
+      "folder": "section-04",
+      "title": "One product page. Competing offers..",
+      "duration": 24,
+      "start": 82,
+      "poster": "scene-23.0.png",
+      "video": "section-04-local.mp4"
+    },
+    {
+      "id": "05",
+      "folder": "section-05",
+      "title": "Follow the money. See the consequences..",
+      "duration": 24,
+      "start": 106,
+      "poster": "scene-08.5.png",
+      "video": "section-05-local.mp4"
+    },
+    {
+      "id": "06",
+      "folder": "section-06",
+      "title": "Give the operating power to the brand",
+      "duration": 10,
+      "start": 130,
+      "poster": "scene-04.5.png",
+      "video": "section-06-local.mp4"
+    },
+    {
+      "id": "07",
+      "folder": "section-07",
+      "title": "Ask ReRoute what needs attention",
+      "duration": 10,
+      "start": 140,
+      "poster": "scene-04.5.png",
+      "video": "section-07-local.mp4"
+    },
+    {
+      "id": "08",
+      "folder": "section-08",
+      "title": "Turn a request into accountable work",
+      "duration": 10,
+      "start": 150,
+      "poster": "scene-04.5.png",
+      "video": "section-08-local.mp4"
+    },
+    {
+      "id": "09",
+      "folder": "section-09",
+      "title": "Route demand through participating retail",
+      "duration": 10,
+      "start": 160,
+      "poster": "scene-04.5.png",
+      "video": "section-09-local.mp4"
+    },
+    {
+      "id": "10",
+      "folder": "section-10",
+      "title": "Marketplace commerce first. Retail next.",
+      "duration": 10,
+      "start": 170,
+      "poster": "scene-04.5.png",
+      "video": "section-10-local.mp4"
+    }
+  ]
+}

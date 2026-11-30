@@ -1,0 +1,167 @@
+{
+  "previous": [
+    {
+      "actor": "quail",
+      "seconds": 5.3,
+      "expected_screen_direction": "right",
+      "pupil_offsets_pixels": [
+        18.09,
+        18.58
+      ],
+      "matches_gaze_plan": true
+    },
+    {
+      "actor": "arbitrageur",
+      "seconds": 6.02,
+      "expected_screen_direction": "left",
+      "pupil_offsets_pixels": [
+        -36.26,
+        -36.29
+      ],
+      "matches_gaze_plan": true
+    },
+    {
+      "actor": "masked",
+      "seconds": 6.62,
+      "expected_screen_direction": "right",
+      "pupil_offsets_pixels": [
+        -35.03,
+        -35.22
+      ],
+      "matches_gaze_plan": false
+    },
+    {
+      "actor": "counterfeit",
+      "seconds": 7.24,
+      "expected_screen_direction": "left",
+      "pupil_offsets_pixels": [
+        35.02,
+        34.64
+      ],
+      "matches_gaze_plan": false
+    },
+    {
+      "actor": "quail",
+      "shot": "split",
+      "pupil_offsets_pixels": [
+        18.97,
+        18.92
+      ],
+      "matches_gaze_plan": true
+    },
+    {
+      "actor": "arbitrageur",
+      "shot": "split",
+      "pupil_offsets_pixels": [
+        -20.1,
+        -19.8
+      ],
+      "matches_gaze_plan": true
+    },
+    {
+      "actor": "masked",
+      "shot": "split",
+      "pupil_offsets_pixels": [
+        19.05,
+        19.26
+      ],
+      "matches_gaze_plan": true
+    },
+    {
+      "actor": "counterfeit",
+      "shot": "split",
+      "pupil_offsets_pixels": [
+        -19.22,
+        -19.23
+      ],
+      "matches_gaze_plan": true
+    }
+  ],
+  "revised": [
+    {
+      "actor": "quail",
+      "seconds": 5.3,
+      "expected_screen_direction": "right",
+      "pupil_offsets_pixels": [
+        45.88,
+        45.38
+      ],
+      "matches_gaze_plan": true
+    },
+    {
+      "actor": "arbitrageur",
+      "seconds": 6.02,
+      "expected_screen_direction": "left",
+      "pupil_offsets_pixels": [
+        -45.6,
+        -45.85
+      ],
+      "matches_gaze_plan": true
+    },
+    {
+      "actor": "masked",
+      "seconds": 6.62,
+      "expected_screen_direction": "right",
+      "pupil_offsets_pixels": [
+        45.73,
+        45.16
+      ],
+      "matches_gaze_plan": true
+    },
+    {
+      "actor": "counterfeit",
+      "seconds": 7.24,
+      "expected_screen_direction": "left",
+      "pupil_offsets_pixels": [
+        -45.55,
+        -45.85
+      ],
+      "matches_gaze_plan": true
+    },
+    {
+      "actor": "quail",
+      "shot": "split",
+      "pupil_offsets_pixels": [
+        26.35,
+        25.92
+      ],
+      "matches_gaze_plan": true
+    },
+    {
+      "actor": "arbitrageur",
+      "shot": "split",
+      "pupil_offsets_pixels": [
+        -26.17,
+        -26.48
+      ],
+      "matches_gaze_plan": true
+    },
+    {
+      "actor": "masked",
+      "shot": "split",
+      "pupil_offsets_pixels": [
+        26.1,
+        26.04
+      ],
+      "matches_gaze_plan": true
+    },
+    {
+      "actor": "counterfeit",
+      "shot": "split",
+      "pupil_offsets_pixels": [
+        -26.06,
+        -25.99
+      ],
+      "matches_gaze_plan": true
+    }
+  ],
+  "provenance": {
+    "inputs": {
+      "previous": "9639e2f289faad5400b78d6909a38d13c2f6b567da454c5eb464180b39bec021",
+      "revised": "bf928530f868f1bbe0f92fab1113a79780d6df785a08a9c2acdace9d5a2af3ab"
+    },
+    "evaluator_sha256": "4f3c0285baa9f524283b80f753b58b2d87c917a2853af648ab75a858d8f18113",
+    "contract_sha256": "cd3ae7e7deb81fc59889a735afc221c2b1e4447f04da73101885d664502765ef",
+    "limitations": "Eight sampled eyelines only; not a full temporal, narrative or style-fidelity evaluation."
+  }
+}

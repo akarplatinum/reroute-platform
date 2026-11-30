@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "criterion": "sampled_eyeline_direction",
+  "actors": [
+    [
+      "quail",
+      5.3,
+      1
+    ],
+    [
+      "arbitrageur",
+      6.02,
+      -1
+    ],
+    [
+      "masked",
+      6.62,
+      1
+    ],
+    [
+      "counterfeit",
+      7.24,
+      -1
+    ]
+  ],
+  "split_seconds": 7.9,
+  "minimum_pupil_offset_pixels": 3,
+  "limitation": "Eight sampled eyelines only; not a full temporal, narrative or style-fidelity evaluation."
+}

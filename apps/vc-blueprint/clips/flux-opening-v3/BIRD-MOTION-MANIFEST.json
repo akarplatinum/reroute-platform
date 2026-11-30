@@ -1,0 +1,25 @@
+{
+  "status": "internal unapproved quality study",
+  "duration_seconds": 6,
+  "fps": 24,
+  "resolution": [
+    1280,
+    720
+  ],
+  "audio": false,
+  "method": "cleaned generated artwork with deterministic facial, tag and sale-reaction animation",
+  "sequence": "original seller receives illustrative sale; three new sellers appear; reciprocal standoff",
+  "not_complete": [
+    "full opener",
+    "voiceover",
+    "distinct cast identities",
+    "full-speed human playback review"
+  ],
+  "reference": "original navy video; rough storyboard excluded",
+  "verification": {
+    "full_file_decode": "passed",
+    "sampled_art_and_choreography": "Astra accepted bounded proof; final transaction cue also visually checked",
+    "full_speed_human_playback": false
+  },
+  "sha256": "3465efa34a21aae15dabcdd48473c7242d00bffdbbababe9ee964b9eb6d9ed0a"
+}
