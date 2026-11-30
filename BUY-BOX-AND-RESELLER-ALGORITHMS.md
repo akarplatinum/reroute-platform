@@ -36,9 +36,11 @@ Remove the last:   1/(0+1) = 1,000 units/month (the whole listing)
 
 **NOT every seller on the listing is in N.** Only sellers who actually compete for buy box:
 
-✅ **Must be FBA or Seller Fulfilled Prime**
-- FBM sellers don't rotate through buy box
-- Fulfillment outranks price (it's a gate, not a factor)
+✅ **FBA/SFP sellers have strong preference**
+- FBA sellers compete first (priority pool)
+- FBM sellers CAN win if no FBA sellers are competitively priced
+- Fulfillment is a PREFERENCE, not an absolute gate
+- **This is why competitive/non-competitive labeling matters**
 
 ✅ **Must be priced within +/-2.5% of anchor price**
 - Anchor = current buy box holder's price
@@ -164,11 +166,12 @@ $0 (equal)                   40% win rate baseline
 - 0.85x multiplier
 
 **FBM (Fulfilled by Merchant):**
-- Significant disadvantage
-- Cannot win buy box vs equal-priced FBA
-- 0.40x multiplier
+- Significant disadvantage vs FBA
+- CAN win buy box if no FBA sellers are competitively priced
+- 0.40x multiplier vs FBA
+- If FBM-only listing, competes normally
 
-**Key insight:** Fulfillment outranks price (it's a gate, not a factor)
+**Key insight:** Fulfillment is a strong PREFERENCE (Amazon picks FBA first), but NOT an absolute gate. FBM can win when FBA sellers are non-competitive (priced too high).
 
 #### 3. Seller Performance (15-20% weight) ⭐
 
@@ -215,8 +218,18 @@ Stock Level                  Impact
 ### Buy Box Win Rate Formula
 
 ```typescript
-function estimateBuyBoxWinRate(seller: Seller, buyBoxWinner: Seller): number {
+function estimateBuyBoxWinRate(
+  seller: Seller, 
+  buyBoxWinner: Seller,
+  allOffers: Seller[]
+): number {
   let score = 1.0;
+  
+  // Check if any FBA sellers are competitive
+  const fbaOffers = allOffers.filter(o => o.fulfillment === 'FBA');
+  const competitiveFBA = fbaOffers.filter(o => 
+    Math.abs(o.price - buyBoxWinner.price) <= 200 // Within $2
+  );
   
   // 1. PRICE FACTOR (40% weight)
   const priceDelta = seller.price - buyBoxWinner.price;
@@ -240,8 +253,15 @@ function estimateBuyBoxWinRate(seller: Seller, buyBoxWinner: Seller): number {
     score *= 1.0; // Best
   } else if (seller.fulfillment === 'SFP') {
     score *= 0.85; // Prime but not FBA
-  } else {
-    score *= 0.40; // FBM - major penalty
+  } else if (seller.fulfillment === 'FBM') {
+    // FBM: Check if any competitive FBA sellers exist
+    if (competitiveFBA.length === 0) {
+      // NO competitive FBA = FBM can compete normally
+      score *= 0.90; // Minor penalty for not being Prime
+    } else {
+      // Competitive FBA exists = FBM heavily penalized
+      score *= 0.20; // Major penalty (can still win if priced very low)
+    }
   }
   
   // 3. SELLER PERFORMANCE (15% weight)
@@ -263,6 +283,34 @@ function estimateBuyBoxWinRate(seller: Seller, buyBoxWinner: Seller): number {
   }
   
   return Math.min(score, 0.95); // Cap at 95%
+}
+
+// Helper: Check if seller counts toward N in 1/(N+1)
+function countsTowardN(
+  seller: Seller,
+  buyBoxPrice: number,
+  allOffers: Seller[]
+): boolean {
+  const priceDelta = seller.price - buyBoxPrice;
+  
+  // Must be within competitive price range
+  if (priceDelta > 500) return false; // >$5 above = non-competitive
+  
+  // FBA/SFP always count if competitively priced
+  if (seller.fulfillment === 'FBA' || seller.fulfillment === 'SFP') {
+    return true;
+  }
+  
+  // FBM: Only counts if no competitive FBA sellers
+  if (seller.fulfillment === 'FBM') {
+    const competitiveFBA = allOffers.filter(o => 
+      (o.fulfillment === 'FBA' || o.fulfillment === 'SFP') &&
+      Math.abs(o.price - buyBoxPrice) <= 200
+    );
+    return competitiveFBA.length === 0;
+  }
+  
+  return false;
 }
 ```
 
