@@ -2,35 +2,81 @@
   <NuxtLayout name="default">
     <div class="p-8">
       <!-- Header -->
-      <div class="mb-8">
-        <h1 class="text-3xl font-bold mb-2">Discovery Dashboard</h1>
-        <p class="text-text-secondary">Monitor 107K+ brands across marketplace channels</p>
+      <div class="mb-8 flex justify-between items-start">
+        <div>
+          <h1 class="text-3xl font-bold mb-2">Discovery Dashboard</h1>
+          <p class="text-text-secondary">Live intelligence from {{ stats.totals.brands.toLocaleString() }} brands</p>
+          <div v-if="syncStatus" class="mt-2 text-xs text-text-tertiary">
+            D1 Sync: {{ syncStatus.progress_percent }}% complete ({{ syncStatus.current_brands.toLocaleString() }} / {{ syncStatus.target_brands.toLocaleString() }} brands)
+          </div>
+        </div>
+        <div class="text-right">
+          <div class="text-xs text-text-tertiary">Last updated</div>
+          <div class="text-sm font-mono">{{ lastUpdated }}</div>
+          <button @click="refreshData" class="mt-2 text-xs text-accent-primary hover:text-accent-hover">
+            ↻ Refresh
+          </button>
+        </div>
       </div>
       
-      <!-- Key Metrics -->
+      <!-- Key Metrics - LIVE DATA -->
       <div class="grid grid-cols-4 gap-6 mb-8">
         <div class="card">
           <div class="text-sm text-text-tertiary mb-2">Total Brands</div>
-          <div class="text-3xl font-mono font-bold text-accent-primary">107,284</div>
-          <div class="text-xs text-success mt-2">↑ 2.4% this week</div>
+          <div class="text-3xl font-mono font-bold text-accent-primary">
+            {{ stats.totals.brands.toLocaleString() }}
+          </div>
+          <div class="text-xs text-success mt-2" v-if="stats.recent.brands_last_7d > 0">
+            ↑ {{ stats.recent.brands_last_7d }} this week
+          </div>
         </div>
         
         <div class="card">
           <div class="text-sm text-text-tertiary mb-2">Monthly Volume</div>
-          <div class="text-3xl font-mono font-bold text-chart-brand">$2.4B</div>
+          <div class="text-3xl font-mono font-bold text-chart-brand">
+            ${{ formatRevenue(stats.totals.revenue_monthly_cents) }}
+          </div>
           <div class="text-xs text-text-secondary mt-2">Estimated marketplace sales</div>
         </div>
         
         <div class="card">
-          <div class="text-sm text-text-tertiary mb-2">Active Listings</div>
-          <div class="text-3xl font-mono font-bold text-chart-amazon">1.2M</div>
-          <div class="text-xs text-warning mt-2">245K MAP violations</div>
+          <div class="text-sm text-text-tertiary mb-2">Active ASINs</div>
+          <div class="text-3xl font-mono font-bold text-chart-amazon">
+            {{ formatNumber(stats.totals.asins) }}
+          </div>
+          <div class="text-xs text-info mt-2" v-if="stats.recent.asins_last_7d > 0">
+            +{{ stats.recent.asins_last_7d.toLocaleString() }} this week
+          </div>
         </div>
         
         <div class="card">
-          <div class="text-sm text-text-tertiary mb-2">Resellers Tracked</div>
-          <div class="text-3xl font-mono font-bold text-chart-reseller">48.3K</div>
-          <div class="text-xs text-info mt-2">12.1K unauthorized</div>
+          <div class="text-sm text-text-tertiary mb-2">Sellers Tracked</div>
+          <div class="text-3xl font-mono font-bold text-chart-reseller">
+            {{ formatNumber(stats.totals.sellers) }}
+          </div>
+          <div class="text-xs text-warning mt-2">
+            {{ stats.totals.violations.toLocaleString() }} MAP violations
+          </div>
+        </div>
+      </div>
+
+      <!-- Recent Discoveries -->
+      <div class="card mb-6" v-if="recentDiscoveries.length > 0">
+        <div class="mb-4">
+          <h2 class="text-lg font-semibold">Recent Discoveries (Last 24h)</h2>
+          <p class="text-sm text-text-secondary">{{ recentDiscoveries.length }} new brands found</p>
+        </div>
+        <div class="space-y-2 max-h-48 overflow-y-auto">
+          <div v-for="discovery in recentDiscoveries.slice(0, 10)" :key="discovery.timestamp" 
+               class="flex justify-between items-center p-2 hover:bg-bg-tertiary rounded">
+            <div>
+              <div class="font-medium text-sm">{{ discovery.name }}</div>
+              <div class="text-xs text-text-tertiary">{{ formatTimestamp(discovery.timestamp) }}</div>
+            </div>
+            <div class="text-sm font-mono text-chart-brand">
+              ${{ formatRevenue(discovery.value) }}/mo
+            </div>
+          </div>
         </div>
       </div>
       
@@ -44,23 +90,25 @@
             class="flex-1 bg-bg-primary border border-border-primary rounded-md px-4 py-2 text-sm focus:outline-none focus:border-accent-primary"
           />
           <button class="btn btn-secondary">Filters</button>
-          <button class="btn btn-primary">Export</button>
+          <button class="btn btn-primary" @click="exportData">Export</button>
         </div>
       </div>
       
-      <!-- Brands Table -->
+      <!-- Brands Table - LIVE DATA -->
       <div class="card">
+        <div class="mb-4">
+          <h2 class="text-lg font-semibold">Top Brands by Revenue</h2>
+        </div>
         <div class="overflow-x-auto">
           <table class="w-full">
             <thead class="border-b border-border-primary">
               <tr class="text-left text-xs font-semibold text-text-tertiary uppercase tracking-wider">
                 <th class="pb-3">Brand</th>
-                <th class="pb-3">Category</th>
+                <th class="pb-3">Strategy</th>
                 <th class="pb-3">Monthly Revenue</th>
                 <th class="pb-3">Listings</th>
                 <th class="pb-3">Resellers</th>
-                <th class="pb-3">Violations</th>
-                <th class="pb-3">Score</th>
+                <th class="pb-3">Discovered</th>
                 <th class="pb-3"></th>
               </tr>
             </thead>
@@ -68,22 +116,20 @@
               <tr v-for="brand in topBrands" :key="brand.id" class="hover:bg-bg-tertiary cursor-pointer">
                 <td class="py-4">
                   <div class="font-medium">{{ brand.name }}</div>
-                  <div class="text-xs text-text-tertiary">{{ brand.domain }}</div>
-                </td>
-                <td class="py-4 text-sm text-text-secondary">{{ brand.category }}</td>
-                <td class="py-4 font-mono font-medium text-chart-brand">${{ formatNumber(brand.revenue) }}</td>
-                <td class="py-4 font-mono text-sm">{{ formatNumber(brand.listings) }}</td>
-                <td class="py-4 font-mono text-sm">{{ brand.resellers }}</td>
-                <td class="py-4">
-                  <span v-if="brand.violations > 0" class="text-danger font-mono text-sm">
-                    {{ brand.violations }}
-                  </span>
-                  <span v-else class="text-success text-sm">✓</span>
+                  <div class="text-xs text-text-tertiary">{{ brand.canonical_name }}</div>
                 </td>
                 <td class="py-4">
-                  <span class="px-2 py-1 rounded text-xs font-medium" :class="getScoreClass(brand.score)">
-                    {{ brand.score }}
+                  <span class="px-2 py-1 rounded text-xs font-medium bg-bg-tertiary">
+                    {{ brand.channel_strategy || 'unknown' }}
                   </span>
+                </td>
+                <td class="py-4 font-mono font-medium text-chart-brand">
+                  ${{ formatRevenue(brand.amazon_revenue_monthly_cents) }}
+                </td>
+                <td class="py-4 font-mono text-sm">{{ brand.listing_count || 0 }}</td>
+                <td class="py-4 font-mono text-sm">{{ brand.reseller_count || 0 }}</td>
+                <td class="py-4 text-xs text-text-tertiary">
+                  {{ formatDate(brand.discovered_at) }}
                 </td>
                 <td class="py-4">
                   <button class="text-sm text-accent-primary hover:text-accent-hover">View →</button>
@@ -92,82 +138,120 @@
             </tbody>
           </table>
         </div>
+        <div v-if="loading" class="text-center py-8 text-text-tertiary">
+          Loading live data...
+        </div>
       </div>
     </div>
   </NuxtLayout>
 </template>
 
 <script setup lang="ts">
-const searchQuery = ref('')
+import { ref, onMounted, computed } from 'vue';
 
-const topBrands = ref([
-  {
-    id: '1',
-    name: 'Built Bar',
-    domain: 'builtbar.com',
-    category: 'Nutrition',
-    revenue: 4500000,
-    listings: 142,
-    resellers: 67,
-    violations: 23,
-    score: 92
+const searchQuery = ref('');
+const loading = ref(true);
+const lastUpdated = ref('');
+
+// Live stats from API
+const stats = ref({
+  totals: {
+    brands: 0,
+    asins: 0,
+    sellers: 0,
+    violations: 0,
+    revenue_monthly_cents: 0,
   },
-  {
-    id: '2',
-    name: 'Copper Fit',
-    domain: 'copperfit.com',
-    category: 'Wellness',
-    revenue: 3200000,
-    listings: 218,
-    resellers: 124,
-    violations: 45,
-    score: 87
+  recent: {
+    brands_last_7d: 0,
+    asins_last_7d: 0,
+    sellers_last_7d: 0,
   },
-  {
-    id: '3',
-    name: 'Gravity Blanket',
-    domain: 'gravityblankets.com',
-    category: 'Home & Living',
-    revenue: 2800000,
-    listings: 89,
-    resellers: 56,
-    violations: 12,
-    score: 94
-  },
-  {
-    id: '4',
-    name: 'Pura Vida',
-    domain: 'puravidabracelets.com',
-    category: 'Jewelry',
-    revenue: 2100000,
-    listings: 356,
-    resellers: 203,
-    violations: 67,
-    score: 78
-  },
-  {
-    id: '5',
-    name: 'Bearaby',
-    domain: 'bearaby.com',
-    category: 'Home & Living',
-    revenue: 1900000,
-    listings: 45,
-    resellers: 28,
-    violations: 8,
-    score: 96
+});
+
+const syncStatus = ref<any>(null);
+const topBrands = ref<any[]>([]);
+const recentDiscoveries = ref<any[]>([]);
+
+// Fetch live data
+async function fetchLiveData() {
+  loading.value = true;
+  try {
+    // Get stats
+    const statsRes = await fetch('https://cerebro-os-main.reroute-f61.workers.dev/api/stats/live');
+    const statsData = await statsRes.json();
+    if (statsData.success) {
+      stats.value = statsData;
+      syncStatus.value = statsData.sync_status;
+    }
+
+    // Get top brands
+    const brandsRes = await fetch('https://cerebro-os-main.reroute-f61.workers.dev/api/brands/top?limit=20');
+    const brandsData = await brandsRes.json();
+    if (brandsData.success) {
+      topBrands.value = brandsData.data;
+    }
+
+    // Get recent discoveries
+    const discRes = await fetch('https://cerebro-os-main.reroute-f61.workers.dev/api/discoveries/recent?hours=24');
+    const discData = await discRes.json();
+    if (discData.success) {
+      recentDiscoveries.value = discData.discoveries;
+    }
+
+    lastUpdated.value = new Date().toLocaleTimeString();
+  } catch (error) {
+    console.error('Failed to fetch live data:', error);
+  } finally {
+    loading.value = false;
   }
-])
-
-const formatNumber = (num: number) => {
-  if (num >= 1000000) return (num / 1000000).toFixed(1) + 'M'
-  if (num >= 1000) return (num / 1000).toFixed(1) + 'K'
-  return num.toString()
 }
 
-const getScoreClass = (score: number) => {
-  if (score >= 90) return 'bg-success-bg text-success'
-  if (score >= 75) return 'bg-info-bg text-info'
-  if (score >= 60) return 'bg-warning-bg text-warning'
-  return 'bg-danger-bg text-danger'
+function refreshData() {
+  fetchLiveData();
 }
+
+function formatRevenue(cents: number): string {
+  if (!cents) return '0';
+  const millions = cents / 100 / 1000000;
+  if (millions >= 1) return `${millions.toFixed(1)}M`;
+  const thousands = cents / 100 / 1000;
+  return `${thousands.toFixed(0)}K`;
+}
+
+function formatNumber(num: number): string {
+  if (!num) return '0';
+  if (num >= 1000000) return `${(num / 1000000).toFixed(1)}M`;
+  if (num >= 1000) return `${(num / 1000).toFixed(0)}K`;
+  return num.toString();
+}
+
+function formatDate(dateStr: string): string {
+  if (!dateStr) return 'Unknown';
+  const date = new Date(dateStr);
+  return date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+}
+
+function formatTimestamp(dateStr: string): string {
+  if (!dateStr) return 'Unknown';
+  const date = new Date(dateStr);
+  const now = new Date();
+  const diffMs = now.getTime() - date.getTime();
+  const diffMins = Math.floor(diffMs / 60000);
+  if (diffMins < 60) return `${diffMins}m ago`;
+  const diffHours = Math.floor(diffMins / 60);
+  if (diffHours < 24) return `${diffHours}h ago`;
+  return formatDate(dateStr);
+}
+
+function exportData() {
+  // TODO: Implement CSV export
+  alert('Export functionality coming soon');
+}
+
+onMounted(() => {
+  fetchLiveData();
+  // Refresh every 30 seconds
+  setInterval(fetchLiveData, 30000);
+});
 </script>
