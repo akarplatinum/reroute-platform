@@ -8,7 +8,8 @@
   },
   "dependencies": {
     "@reroute/types": "workspace:*",
-    "@reroute/utils": "workspace:*"
+    "@reroute/utils": "workspace:*",
+    "hono": "^4.13.23"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20241127.0",
