@@ -6,8 +6,8 @@ account_id = "f610439492e5ada2a18e2ea988b5478e"
 
 [[d1_databases]]
 binding = "DB"
-database_name = "cerebro-discovery"
-database_id = "placeholder"
+database_name = "cerebro-os"
+database_id = "3ac24ca5-2eee-476d-8957-12e61206e96e"
 
 [[queues.consumers]]
 queue = "discovery-queue"
