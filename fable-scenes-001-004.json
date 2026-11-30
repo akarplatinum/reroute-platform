@@ -1,0 +1,221 @@
+{
+  "project": "ReRoute VC Demo - Scenes 001-004",
+  "total_duration": "29s",
+  "style": "Educational comic storyboard sketch, black, off-white and signal red, 16:9, expressive birds and human brand team, strong ink contours, restrained cyberpunk machinery, Kurzgesagt-inspired",
+  "transitions": {
+    "enabled": true,
+    "type": "crossfade",
+    "duration": "1s",
+    "note": "Each scene has 1s overlap for smooth transitions"
+  },
+  "scenes": [
+    {
+      "id": "S01",
+      "title": "ReRoute Above the Clouds",
+      "timing": {
+        "start": "0s",
+        "end": "6s",
+        "duration": "6s",
+        "transition_out": "5-6s crossfade to S02"
+      },
+      "narration": "Your favorite brands know retail. Who runs their online sales? ReRoute starts where those brands started: the store.",
+      "visual": {
+        "opening": "ReRoute logo in bright opening between black-and-white clouds",
+        "action": "Red route drops through cloud layer toward retail street below",
+        "elements": [
+          "Black and white clouds",
+          "Bright center opening for ReRoute logo",
+          "Red descending route line",
+          "Distant retail storefront below"
+        ]
+      },
+      "camera": {
+        "shot": "Wide cloud composition",
+        "movement": "Gentle descending move toward street",
+        "focus": "Never product close-up, establish world"
+      },
+      "audio": {
+        "music": "Airy opening note",
+        "sfx": "Distant street ambience begins underneath"
+      },
+      "overlay": "ReRoute / Marketplace Autopilot for legacy brands",
+      "fable_prompt": "Create a 6-second opening scene in educational comic storyboard style.\n\nStyle: Black, off-white and signal red color palette. Kurzgesagt-inspired animation. Strong ink contours. 16:9 format. Clean, professional.\n\nVisual:\n- Open with dramatic black and white clouds filling frame\n- Bright empty center space reserved for ReRoute logo overlay\n- Red route line descends from logo through clouds\n- Distant retail storefront visible below clouds\n- Airy, spacious composition\n\nCamera:\n- Start: Wide establishing shot of clouds\n- Movement: Gentle smooth descent following red route\n- End: Street level visible, transitioning to storefront\n\nAnimation:\n- Clouds slowly part\n- Red route animates downward (smooth path)\n- Subtle parallax as camera descends\n- 1-second crossfade at end for transition\n\nAudio cues:\n- Airy opening musical note\n- Distant street ambience fades in\n\nText overlay (editable): 'ReRoute / Marketplace Autopilot for legacy brands'\n\nTransition: Final 1 second crossfades to exterior retail store scene.",
+      "transition_frame": {
+        "timing": "5-6s",
+        "description": "Red route reaches street level, store facade becomes visible",
+        "setup_for_next": "S02 opens with full store exterior in focus"
+      }
+    },
+    {
+      "id": "S02",
+      "title": "Outside the Retail Store",
+      "timing": {
+        "start": "6s",
+        "end": "13s",
+        "duration": "7s",
+        "transition_in": "5-6s crossfade from S01",
+        "transition_out": "12-13s crossfade to S03"
+      },
+      "characters": ["CH06 (human brand team)"],
+      "narration": "A storefront. A delivery truck. Customers walking in. For the brand, this is a business it understands.",
+      "visual": {
+        "establishing": "Full exterior of local retail store",
+        "elements": [
+          "Store awning",
+          "Wide display window",
+          "Delivery truck parked outside",
+          "Human shoppers walking toward entrance",
+          "Human brand team observing (CH06)",
+          "No real store logos"
+        ],
+        "note": "Emphasize familiar retail activity"
+      },
+      "camera": {
+        "shot": "Street-level three-quarter wide",
+        "movement": "Slow push toward store entrance",
+        "focus": "Complete establishment before entering"
+      },
+      "audio": {
+        "music": "Continue ambient underscore",
+        "sfx": "Street ambience, truck door, footsteps, store bell"
+      },
+      "overlay": "The retail world",
+      "fable_prompt": "Create a 7-second retail exterior scene in educational comic storyboard style.\n\nStyle: Black, off-white and signal red color palette. Kurzgesagt-inspired. Strong ink contours. 16:9. Expressive human characters.\n\nVisual:\n- Complete local retail store exterior\n- Store awning clearly visible\n- Wide display window\n- Delivery truck parked (simple, no brand logos)\n- 2-3 human shoppers walking toward entrance\n- Human brand team (CH06) observing from side\n- Warm, familiar retail atmosphere\n\nCamera:\n- Start: Street-level three-quarter angle\n- Movement: Slow steady push toward store entrance\n- End: Entrance fills frame, ready to enter\n\nAnimation:\n- Shoppers walking (smooth motion)\n- Delivery person closing truck door\n- Store door opens for customer\n- Brand team gestures observing\n- 1-second crossfade at beginning and end\n\nAudio cues:\n- Street ambience\n- Truck door thud\n- Footsteps\n- Store bell as door opens\n\nText overlay (editable): 'The retail world'\n\nTransition in: 1s crossfade from descending red route\nTransition out: Final 1s crossfades to interior checkout scene",
+      "transition_frame": {
+        "timing": "12-13s",
+        "description": "Camera pushes through store entrance, interior shelves becoming visible",
+        "setup_for_next": "S03 opens inside with shoppers at shelves"
+      }
+    },
+    {
+      "id": "S03",
+      "title": "Inside: Shoppers and Checkout",
+      "timing": {
+        "start": "13s",
+        "end": "21s",
+        "duration": "8s",
+        "transition_in": "12-13s crossfade from S02",
+        "transition_out": "20-21s crossfade to S04"
+      },
+      "characters": ["CH06 (human brand team)"],
+      "narration": "Shoppers browse. Registers ring. Products move to checkout. The brand knows the rhythms of stores and replenishment.",
+      "visual": {
+        "interior": "Retail store interior with activity",
+        "elements": [
+          "Interior shelves with generic products",
+          "Shoppers inspecting unbranded goods",
+          "Clerk scanning basket at register",
+          "Short checkout line",
+          "Product assortment visible",
+          "Human figures prominent"
+        ],
+        "note": "Keep products generic, focus on retail activity"
+      },
+      "camera": {
+        "shot": "Gliding interior tracking shot",
+        "movement": "Glide past shelf to checkout area",
+        "focus": "Finish with scanner flash matching boardroom projector"
+      },
+      "audio": {
+        "music": "Underscore continues",
+        "sfx": "Shopping murmur, basket wheel, barcode beep, register, receipt printer"
+      },
+      "overlay": "Products. Shelves. Customers.",
+      "fable_prompt": "Create an 8-second retail interior scene in educational comic storyboard style.\n\nStyle: Black, off-white and signal red color palette. Kurzgesagt-inspired. Strong ink contours. 16:9. Warm comic activity.\n\nVisual:\n- Retail store interior, clear aisle perspective\n- Shelves with generic unbranded products\n- 2-3 distinct shoppers browsing shelves\n- Cashier at checkout counter scanning items\n- Shopping basket visible\n- Short line of 1-2 customers waiting\n- Warm, busy retail atmosphere\n\nCamera:\n- Start: Inside store near entrance\n- Movement: Smooth glide past shelf toward checkout\n- End: Focus on register with scanner flash\n\nAnimation:\n- Shoppers picking up and inspecting products\n- Basket moving along counter\n- Barcode scanner flash (bright moment)\n- Register display updating\n- Receipt printing\n- 1-second crossfades at beginning and end\n\nAudio cues:\n- Shopping murmur (background voices)\n- Basket wheel sound\n- Barcode beep (scanner)\n- Register sounds\n- Receipt printer\n\nText overlay (editable): 'Products. Shelves. Customers.'\n\nKey moment: Scanner flash becomes visual bridge to boardroom projector in next scene\n\nTransition in: 1s crossfade from store entrance\nTransition out: Final 1s, scanner flash intensifies and crossfades to boardroom projector light",
+      "transition_frame": {
+        "timing": "20-21s",
+        "description": "Scanner flash intensifies, white light fills frame, transforms to boardroom projector light",
+        "setup_for_next": "S04 opens with projector light illuminating confused boardroom"
+      }
+    },
+    {
+      "id": "S04",
+      "title": "The Confused Brand Boardroom",
+      "timing": {
+        "start": "21s",
+        "end": "29s",
+        "duration": "8s",
+        "transition_in": "20-21s crossfade from S03 (scanner flash → projector)",
+        "transition_out": "28-29s setup for S05 (marketplace projection)"
+      },
+      "characters": ["CH06 (human brand executives)"],
+      "narration": "The boardroom turns to online sales. The humans look confused: who's selling our products, and who runs that business?",
+      "visual": {
+        "boardroom": "Conference room with confused executives",
+        "elements": [
+          "Human brand executives around conference table",
+          "Expressions shift: confident → puzzled",
+          "Projector beside scattered online printouts",
+          "Empty presentation wall",
+          "Visible confused but capable expressions",
+          "Small comic silence beat"
+        ],
+        "note": "Make confused humans a specific emotional beat"
+      },
+      "camera": {
+        "shot": "Medium-wide boardroom composition",
+        "movement": "Quick reaction cut between two humans",
+        "focus": "Readable expressions, emotional shift"
+      },
+      "audio": {
+        "music": "Retail ambience cuts out",
+        "sfx": "Projector fan, one awkward chair squeak",
+        "note": "Silence emphasizes confusion"
+      },
+      "overlay": "Who's running our online sales?",
+      "fable_prompt": "Create an 8-second boardroom scene in educational comic storyboard style.\n\nStyle: Black, off-white and signal red color palette. Kurzgesagt-inspired. Strong ink contours. 16:9. Expressive human emotions.\n\nVisual:\n- Corporate boardroom with conference table\n- 3-4 human brand executives seated\n- Projector on table (light glowing)\n- Scattered blank marketplace printouts on table\n- Empty presentation wall behind them\n- Expressions: start confident, become visibly puzzled\n- Strong readable facial expressions\n\nCamera:\n- Start: Medium-wide establishing boardroom\n- Cut 1: Close on first executive (confident)\n- Cut 2: Close on second executive (puzzled expression)\n- End: Wide shot showing whole confused team\n\nAnimation:\n- Executives shifting from confident to puzzled\n- One executive glances at printouts\n- Another looks at empty wall\n- Head turns between team members\n- One awkward chair squeak moment\n- Small beat of comic silence\n- 1-second crossfades at beginning and end\n\nAudio cues:\n- Retail sounds fade out\n- Projector fan hum\n- One chair squeak (awkward silence)\n- Quiet room tone\n\nText overlay (editable): 'Who's running our online sales?'\n\nKey emotion: Visual shift from retail confidence to online confusion\n\nTransition in: 1s crossfade from scanner flash (becomes projector light)\nTransition out: Final 1s, projector click prepares for marketplace screen in S05",
+      "transition_frame": {
+        "timing": "28-29s",
+        "description": "Projector clicks on, light intensifies on presentation wall, ready for marketplace slide",
+        "setup_for_next": "S05 opens with Amazon/Walmart/eBay projection on screen",
+        "note": "This is the bridge to S05 - projector warming up for marketplace reveal"
+      }
+    }
+  ],
+  "production_notes": {
+    "style_reference": "Original Kurzgesagt-animation-style-dark-navy MP4 (SHA-256: 55adea3ae06befac7ed142713157e8920622712e1b47b2e39ec7fd3e8e40e27d)",
+    "color_palette": {
+      "primary": "#000000 (black)",
+      "secondary": "#FAF7EF (off-white)",
+      "accent": "#DF3E34 (signal red)"
+    },
+    "characters": {
+      "CH06": "Human brand team - expressive, capable, relatable"
+    },
+    "technical": {
+      "format": "16:9",
+      "resolution": "1920x1080",
+      "framerate": "30fps",
+      "export": "MP4 H.264"
+    },
+    "transition_strategy": {
+      "method": "1-second crossfade overlaps",
+      "timing": "Last 1s of each scene overlaps with first 1s of next",
+      "benefit": "Smooth flow, no jarring cuts",
+      "s01_to_s02": "Red route reaches ground → store exterior materializes",
+      "s02_to_s03": "Camera pushes through door → interior reveals",
+      "s03_to_s04": "Scanner flash → projector light",
+      "s04_to_s05": "Projector click → marketplace slide appears"
+    },
+    "ready_for_s05": {
+      "setup": "S04 ends with projector warming up",
+      "s05_opens_with": "Amazon/Walmart/eBay slide projected on wall",
+      "transition_frame_ready": true,
+      "visual_continuity": "Projector light bridges S04→S05"
+    }
+  },
+  "replit_instructions": {
+    "service": "fable-generator",
+    "endpoint": "/generate-sequence",
+    "method": "POST",
+    "scenes_to_generate": ["S01", "S02", "S03", "S04"],
+    "output_format": "Individual MP4 files + stitched sequence with transitions",
+    "files_created": [
+      "scene-01-clouds-6s.mp4",
+      "scene-02-storefront-7s.mp4",
+      "scene-03-interior-8s.mp4",
+      "scene-04-boardroom-8s.mp4",
+      "reroute-vc-demo-001-004-stitched-29s.mp4"
+    ]
+  }
+}
