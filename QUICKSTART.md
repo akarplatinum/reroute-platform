@@ -114,7 +114,7 @@ Give specific feedback on improvements.
 
 ---
 
-## 🚀 DEPLOY TO PRODUCTION
+## 🚀 DEPLOY TO PRODUCTION (Cloudflare Pages)
 
 After Muse approves:
 
@@ -122,16 +122,27 @@ After Muse approves:
    - Replit: "Version Control" → "Connect to GitHub"
    - Push to repo
 
-2. **Deploy to Vercel:**
-   - https://vercel.com
-   - "Import Project"
+2. **Deploy to Cloudflare Pages:**
+   ```bash
+   # From your local machine
+   cd /home/sean/reroute-platform
+   npm run build
+   npx wrangler pages deploy out --project-name=reroute-ops-platform
+   ```
+
+   Or via Cloudflare Dashboard:
+   - https://dash.cloudflare.com → Pages
+   - "Create application" → "Connect to Git"
    - Select `akarplatinum/reroute-platform`
-   - Add same secrets (OPENAI_API_KEY, NEXT_PUBLIC_API_URL)
+   - Build: `npm run build`
+   - Output: `out/` (or `.next/` for Next.js)
+   - Add environment variables (OPENAI_API_KEY, NEXT_PUBLIC_API_URL)
    - Deploy!
 
 3. **Custom domain:**
-   - Vercel: Settings → Domains
+   - Cloudflare Pages: Settings → Custom domains
    - Add: `ops.getreroute.com`
+   - Already on Cloudflare DNS = instant!
 
 ---
 

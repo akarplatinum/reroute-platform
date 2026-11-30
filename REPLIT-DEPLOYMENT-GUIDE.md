@@ -286,20 +286,46 @@ Please implement these improvements.
 
 ### After Replit Build is Complete
 
-**Deploy to Vercel (Recommended):**
+**Deploy to Cloudflare Pages (Recommended - Your Existing Infrastructure!):**
 
 1. **Connect GitHub:**
    - Replit: "Version Control" → "Connect to GitHub"
    - Push to your repo
 
-2. **Deploy on Vercel:**
-   - Go to: https://vercel.com
-   - "Import Project" → Select your GitHub repo
-   - Vercel auto-detects Next.js
-   - Add environment variables
+2. **Deploy via Wrangler:**
+   ```bash
+   cd /home/sean/reroute-platform
+   npm run build
+   npx wrangler pages deploy out --project-name=reroute-ops-platform
+   ```
+
+3. **Or via Cloudflare Dashboard:**
+   - https://dash.cloudflare.com → Pages
+   - "Create application" → "Connect to Git"
+   - Select your repo: `akarplatinum/reroute-platform`
+   - Framework: Next.js
+   - Build command: `npm run build`
+   - Output directory: `.next/` or `out/`
+   - Add environment variables:
+     - `OPENAI_API_KEY` (from AWS Secrets)
+     - `NEXT_PUBLIC_API_URL=https://cerebro-os-main.reroute-f61.workers.dev`
    - Deploy!
 
-**URL:** `https://ops.getreroute.com` (after custom domain setup)
+4. **Custom Domain:**
+   - Cloudflare Pages → Settings → Custom domains
+   - Add: `ops.getreroute.com`
+   - DNS already on Cloudflare = instant!
+
+**URL:** `https://ops.getreroute.com`
+
+**Why Cloudflare Pages?**
+- ✅ Your entire stack is already Cloudflare (D1, Workers, Pages)
+- ✅ Zero-config integration with your API (same infrastructure)
+- ✅ Instant DNS (already on Cloudflare)
+- ✅ Edge network (faster globally)
+- ✅ Unlimited bandwidth
+- ✅ Free SSL
+- ✅ No vendor lock-in beyond what you already have
 
 ---
 
