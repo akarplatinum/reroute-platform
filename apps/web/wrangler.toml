@@ -1,0 +1,17 @@
+name = "reroute-platform"
+account_id = "f610439492e5ada2a18e2ea988b5478e"
+compatibility_date = "2024-11-01"
+pages_build_output_dir = ".output/public"
+
+[site]
+bucket = ".output/public"
+
+# Environment variables should be set via:
+# wrangler pages deploy --env-var KEY=value
+# Or via Cloudflare dashboard: Pages > Settings > Environment Variables
+# DO NOT commit secrets to this file
+
+[[d1_databases]]
+binding = "DB"
+database_name = "reroute-crm"
+database_id = "64abfeb7-ca38-4cae-a221-9fe43be11f30"

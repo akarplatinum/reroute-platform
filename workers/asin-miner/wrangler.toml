@@ -1,0 +1,23 @@
+name = "cerebro-asin-miner"
+main = "index.ts"
+compatibility_date = "2024-11-26"
+compatibility_flags = ["nodejs_compat"]
+account_id = "f610439492e5ada2a18e2ea988b5478e"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cerebro-discovery"
+database_id = "placeholder"
+
+[[queues.consumers]]
+queue = "discovery-queue"
+max_batch_size = 10
+max_batch_timeout = 30
+
+[[queues.producers]]
+queue = "analysis-queue"
+binding = "ANALYSIS_QUEUE"
+
+[vars]
+BSR_EXPONENT = "-0.75"
+BSR_BASE_COEFFICIENT = "8900"

@@ -1,0 +1,11 @@
+name = "datadog-bridge"
+main = "index.ts"
+compatibility_date = "2024-11-01"
+account_id = "f610439492e5ada2a18e2ea988b5478e"
+
+[vars]
+TELEGRAM_CHAT_ID = "7156365371"
+
+# Secrets (set via: wrangler secret put)
+# - DATADOG_API_KEY
+# - TELEGRAM_BOT_TOKEN

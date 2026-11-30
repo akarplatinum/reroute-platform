@@ -1,0 +1,22 @@
+name = "quality-monitor"
+main = "index.ts"
+compatibility_date = "2024-11-01"
+workers_dev = true
+account_id = "f610439492e5ada2a18e2ea988b5478e"
+
+# D1 Database binding
+[[d1_databases]]
+binding = "DB"
+database_name = "cerebro-os"
+database_id = "3ac24ca5-2eee-476d-8957-12e61206e96e"
+
+# Scheduled triggers (cron) - daily at midnight
+[triggers]
+crons = ["0 0 * * *"]
+
+# Environment variables
+[vars]
+ENVIRONMENT = "production"
+
+[limits]
+cpu_ms = 30000

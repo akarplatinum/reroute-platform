@@ -1,0 +1,31 @@
+name = "cerebro-os-main"
+main = "src/index.ts"
+compatibility_date = "2024-11-26"
+compatibility_flags = ["nodejs_compat"]
+account_id = "f610439492e5ada2a18e2ea988b5478e"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cerebro-os"
+database_id = "3ac24ca5-2eee-476d-8957-12e61206e96e"
+
+[[queues.producers]]
+queue = "discovery-queue"
+binding = "DISCOVERY_QUEUE"
+
+[[queues.producers]]
+queue = "seller-queue"
+binding = "SELLER_QUEUE"
+
+[[queues.producers]]
+queue = "analysis-queue"
+binding = "ANALYSIS_QUEUE"
+
+[vars]
+ENVIRONMENT = "production"
+BSR_EXPONENT = "-0.75"
+BSR_BASE_COEFFICIENT = "8900"
+
+# Secrets to set via CLI:
+# wrangler secret put OPENAI_API_KEY
+# wrangler secret put TELEGRAM_BOT_TOKEN (optional, for notifications)

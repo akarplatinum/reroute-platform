@@ -1,0 +1,16 @@
+name = "delegation-analyzer"
+main = "index.ts"
+compatibility_date = "2024-11-01"
+workers_dev = true
+account_id = "f610439492e5ada2a18e2ea988b5478e"
+
+# No D1 database needed - pure computation
+# No scheduled triggers - API only
+
+# Environment variables
+[vars]
+ENVIRONMENT = "production"
+
+# Performance limits
+[limits]
+cpu_ms = 10000  # Fast analysis target: <100ms

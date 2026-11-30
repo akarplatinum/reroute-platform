@@ -1,0 +1,36 @@
+# ReRoute Mining Infrastructure Dependencies
+
+# Core
+python-dateutil>=2.8.2
+requests>=2.31.0
+
+# Database
+# (sqlite3 is built-in)
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Security Scanning
+bandit>=1.7.5
+semgrep>=1.45.0
+safety>=2.3.5
+detect-secrets>=1.4.0
+
+# AWS (for Bedrock)
+boto3>=1.28.0
+botocore>=1.31.0
+
+# Type Checking
+mypy>=1.5.0
+
+# Linting
+ruff>=0.1.0
+
+# API Clients (TODO: Add when implementing)
+# sp-api>=0.11.0  # Amazon SP-API
+# TODO: Walmart API client
+# TODO: eBay API client
+
+# Utilities
+python-dotenv>=1.0.0

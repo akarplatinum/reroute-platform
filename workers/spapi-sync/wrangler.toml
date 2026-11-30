@@ -1,0 +1,25 @@
+name = "spapi-sync"
+main = "index.ts"
+compatibility_date = "2024-11-01"
+account_id = "f610439492e5ada2a18e2ea988b5478e"
+workers_dev = true
+
+# D1 Database binding
+[[d1_databases]]
+binding = "DB"
+database_name = "cerebro-os"
+database_id = "3ac24ca5-2eee-476d-8957-12e61206e96e"
+
+# Scheduled triggers (cron) - every 4 hours
+[triggers]
+crons = ["0 */4 * * *"]
+
+# Environment variables (secrets via `wrangler secret put`)
+[vars]
+ENVIRONMENT = "production"
+
+# Secrets (set via CLI):
+# wrangler secret put SPAPI_ENCRYPTION_KEY
+
+[limits]
+cpu_ms = 30000

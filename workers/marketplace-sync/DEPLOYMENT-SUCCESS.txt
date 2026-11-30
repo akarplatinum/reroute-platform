@@ -1,0 +1,31 @@
+✅ marketplace-sync Worker Deployment Complete
+
+Deployment Time: 2026-11-29T22:14:51Z
+Worker URL: https://marketplace-sync.reroute-f61.workers.dev
+Version ID: 6973a520-f5ba-4cab-9ab0-fb344d5429e8
+Schedule: 0 */6 * * * (every 6 hours)
+
+Bindings Configured:
+- DB: cerebro-os (3ac24ca5-2eee-476d-8957-12e61206e96e)
+- BROWSER: Cloudflare Browser Run
+- ENVIRONMENT: production
+- SCRAPE_BATCH_SIZE: 100
+
+Health Check Result:
+{
+  "status": "ok",
+  "service": "marketplace-sync-worker",
+  "timestamp": "2026-11-29T22:14:51.057Z"
+}
+
+Configuration Files Updated:
+- wrangler.toml: Added account_id, nodejs_compat, correct D1 database_id
+- package.json: Created with @cloudflare/puppeteer dependency
+- node_modules: Installed (42 packages)
+
+Status: READY FOR PRODUCTION
+
+Telegram Notification Required:
+Message: "✅ marketplace-sync deployed"
+Bot: @Lelouch_sbot
+Owner: 7156365371

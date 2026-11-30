@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Surfaces */
+    --bg-primary: #0a0a0a;
+    --bg-secondary: #161616;
+    --bg-tertiary: #1f1f1f;
+    
+    /* Borders */
+    --border-primary: #262626;
+    --border-secondary: #333333;
+    --border-tertiary: #404040;
+    
+    /* Text */
+    --text-primary: #ffffff;
+    --text-secondary: #9ca3af;
+    --text-tertiary: #6b7280;
+    --text-disabled: #4b5563;
+    
+    /* Brand Accent */
+    --accent-primary: #3938dd;
+    --accent-hover: #4f4ee6;
+    --accent-active: #2825c4;
+    --accent-muted: rgba(57, 56, 221, 0.15);
+    
+    /* Semantic */
+    --success: #10b981;
+    --success-bg: rgba(16, 185, 129, 0.1);
+    --warning: #f59e0b;
+    --warning-bg: rgba(245, 158, 11, 0.1);
+    --danger: #ef4444;
+    --danger-bg: rgba(239, 68, 68, 0.1);
+    --info: #3b82f6;
+    --info-bg: rgba(59, 130, 246, 0.1);
+  }
+  
+  body {
+    @apply bg-bg-primary text-text-primary font-sans antialiased;
+  }
+  
+  /* Typography utilities */
+  .text-mono {
+    @apply font-mono;
+  }
+  
+  .metric {
+    @apply font-mono font-medium;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply h-12 px-6 text-[15px] font-medium rounded-md border-none cursor-pointer transition-all duration-150 ease-in-out;
+  }
+  
+  .btn-primary {
+    @apply bg-accent-primary text-white hover:bg-accent-hover active:bg-accent-active;
+  }
+  
+  .btn-secondary {
+    @apply bg-bg-secondary text-text-primary border border-border-primary hover:bg-bg-tertiary hover:border-border-secondary;
+  }
+  
+  .btn-ghost {
+    @apply bg-transparent text-text-secondary hover:bg-bg-tertiary hover:text-text-primary;
+  }
+  
+  .card {
+    @apply bg-bg-secondary border border-border-primary rounded-lg p-6;
+  }
+  
+  .card-hover {
+    @apply hover:border-border-secondary hover:shadow-md transition-all duration-200;
+  }
+}

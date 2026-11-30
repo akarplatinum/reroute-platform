@@ -1,0 +1,39 @@
+{
+  "name": "reroute-platform",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "workers/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "dev:web": "pnpm --filter @reroute/web dev",
+    "dev:api": "pnpm --filter @reroute/api-gateway dev",
+    "build": "turbo run build",
+    "build:web": "pnpm --filter @reroute/web build",
+    "build:workers": "turbo run build --filter='./workers/*'",
+    "deploy": "./tools/deploy/deploy-all.sh",
+    "deploy:web": "./tools/deploy/deploy-web.sh",
+    "deploy:workers": "./tools/deploy/deploy-workers.sh",
+    "deploy:python": "./tools/deploy/deploy-python.sh",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "migrate:d1": "wrangler d1 migrations apply cerebro-os",
+    "sync-types": "./tools/dev/sync-types.sh"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "turbo": "^2.0.0",
+    "typescript": "^5.5.0",
+    "wrangler": "^3.80.0"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.0.0"
+}

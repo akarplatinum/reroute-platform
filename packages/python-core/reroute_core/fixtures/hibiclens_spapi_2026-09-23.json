@@ -1,0 +1,688 @@
+{
+ "B07D48R2TN": {
+  "offers": [
+   {
+    "ShippingTime": {
+     "maximumHours": 0,
+     "availableDate": "2026-10-05T05:46:00Z",
+     "availabilityType": "FUTURE_WITH_DATE",
+     "minimumHours": 0
+    },
+    "IsFulfilledByAmazon": true,
+    "ListingPrice": {
+     "CurrencyCode": "USD",
+     "Amount": 8.5
+    },
+    "IsBuyBoxWinner": false,
+    "SellerId": "A5W198TSQJIXA",
+    "Shipping": {
+     "CurrencyCode": "USD",
+     "Amount": 0.0
+    },
+    "SubCondition": "new",
+    "IsFeaturedMerchant": true,
+    "SellerFeedbackRating": {
+     "FeedbackCount": 300534,
+     "SellerPositiveFeedbackRating": 100.0
+    },
+    "PrimeInformation": {
+     "IsPrime": true,
+     "IsNationalPrime": true
+    }
+   },
+   {
+    "ShippingTime": {
+     "minimumHours": 0,
+     "maximumHours": 0,
+     "availabilityType": "NOW"
+    },
+    "IsFulfilledByAmazon": true,
+    "ListingPrice": {
+     "CurrencyCode": "USD",
+     "Amount": 8.5
+    },
+    "IsBuyBoxWinner": false,
+    "SellerId": "A2KTSH9PF9VSF4",
+    "Shipping": {
+     "CurrencyCode": "USD",
+     "Amount": 0.0
+    },
+    "SubCondition": "new",
+    "IsFeaturedMerchant": true,
+    "SellerFeedbackRating": {
+     "FeedbackCount": 221,
+     "SellerPositiveFeedbackRating": 94.0
+    },
+    "PrimeInformation": {
+     "IsPrime": true,
+     "IsNationalPrime": true
+    }
+   },
+   {
+    "ShippingTime": {
+     "minimumHours": 0,
+     "maximumHours": 0,
+     "availabilityType": "NOW"
+    },
+    "IsFulfilledByAmazon": true,
+    "ListingPrice": {
+     "CurrencyCode": "USD",
+     "Amount": 8.6
+    },
+    "IsBuyBoxWinner": false,
+    "SellerId": "A6LJS5YWKTMNV",
+    "Shipping": {
+     "CurrencyCode": "USD",
+     "Amount": 0.0
+    },
+    "SubCondition": "new",
+    "IsFeaturedMerchant": true,
+    "SellerFeedbackRating": {
+     "FeedbackCount": 719,
+     "SellerPositiveFeedbackRating": 100.0
+    },
+    "PrimeInformation": {
+     "IsPrime": true,
+     "IsNationalPrime": true
+    }
+   },
+   {
+    "ShippingTime": {
+     "minimumHours": 0,
+     "maximumHours": 0,
+     "availabilityType": "NOW"
+    },
+    "IsFulfilledByAmazon": true,
+    "ListingPrice": {
+     "CurrencyCode": "USD",
+     "Amount": 8.6
+    },
+    "IsBuyBoxWinner": false,
+    "SellerId": "A3PSGY2DGP0Z89",
+    "Shipping": {
+     "CurrencyCode": "USD",
+     "Amount": 0.0
+    },
+    "SubCondition": "new",
+    "IsFeaturedMerchant": true,
+    "SellerFeedbackRating": {
+     "FeedbackCount": 2192,
+     "SellerPositiveFeedbackRating": 99.0
+    },
+    "PrimeInformation": {
+     "IsPrime": true,
+     "IsNationalPrime": true
+    }
+   },
+   {
+    "ShippingTime": {
+     "minimumHours": 0,
+     "maximumHours": 0,
+     "availabilityType": "NOW"
+    },
+    "IsFulfilledByAmazon": true,
+    "ListingPrice": {
+     "CurrencyCode": "USD",
+     "Amount": 8.6
+    },
+    "IsBuyBoxWinner": true,
+    "SellerId": "A3TGQJ0D99FJ0T",
+    "Shipping": {
+     "CurrencyCode": "USD",
+     "Amount": 0.0
+    },
+    "SubCondition": "new",
+    "IsFeaturedMerchant": true,
+    "SellerFeedbackRating": {
+     "FeedbackCount": 3938,
+     "SellerPositiveFeedbackRating": 99.0
+    },
+    "PrimeInformation": {
+     "IsPrime": true,
+     "IsNationalPrime": true
+    }
+   },
+   {
+    "ShippingTime": {
+     "minimumHours": 0,
+     "maximumHours": 0,
+     "availabilityType": "NOW"
+    },
+    "IsFulfilledByAmazon": true,
+    "ListingPrice": {
+     "CurrencyCode": "USD",
+     "Amount": 8.7
+    },
+    "IsBuyBoxWinner": false,
+    "SellerId": "A2V74LV9L3ASTD",
+    "Shipping": {
+     "CurrencyCode": "USD",
+     "Amount": 0.0
+    },
+    "SubCondition": "new",
+    "IsFeaturedMerchant": true,
+    "SellerFeedbackRating": {
+     "FeedbackCount": 28671,
+     "SellerPositiveFeedbackRating": 99.0
+    },
+    "PrimeInformation": {
+     "IsPrime": true,
+     "IsNationalPrime": true
+    }
+   },
+   {
+    "ShippingTime": {
+     "minimumHours": 0,
+     "maximumHours": 0,
+     "availabilityType": "NOW"
+    },
+    "IsFulfilledByAmazon": true,
+    "ListingPrice": {
+     "CurrencyCode": "USD",
+     "Amount": 8.79
+    },
+    "IsBuyBoxWinner": false,
+    "SellerId": "A2X3YQ5HLJ17FS",
+    "Shipping": {
+     "CurrencyCode": "USD",
+     "Amount": 0.0
+    },
+    "SubCondition": "new",
+    "IsFeaturedMerchant": true,
+    "SellerFeedbackRating": {
+     "FeedbackCount": 1631,
+     "SellerPositiveFeedbackRating": 100.0
+    },
+    "PrimeInformation": {
+     "IsPrime": true,
+     "IsNationalPrime": true
+    }
+   },
+   {
+    "ShippingTime": {
+     "minimumHours": 0,
+     "maximumHours": 0,
+     "availabilityType": "NOW"
+    },
+    "IsFulfilledByAmazon": true,
+    "ListingPrice": {
+     "CurrencyCode": "USD",
+     "Amount": 8.81
+    },
+    "IsBuyBoxWinner": false,
+    "SellerId": "AQ58WUQVCCLP7",
+    "Shipping": {
+     "CurrencyCode": "USD",
+     "Amount": 0.0
+    },
+    "SubCondition": "new",
+    "IsFeaturedMerchant": true,
+    "SellerFeedbackRating": {
+     "FeedbackCount": 6992,
+     "SellerPositiveFeedbackRating": 99.0
+    },
+    "PrimeInformation": {
+     "IsPrime": true,
+     "IsNationalPrime": true
+    }
+   },
+   {
+    "ShippingTime": {
+     "minimumHours": 0,
+     "maximumHours": 0,
+     "availabilityType": "NOW"
+    },
+    "IsFulfilledByAmazon": true,
+    "ListingPrice": {
+     "CurrencyCode": "USD",
+     "Amount": 8.95
+    },
+    "IsBuyBoxWinner": false,
+    "SellerId": "A1RYT0M5AEM7JY",
+    "Shipping": {
+     "CurrencyCode": "USD",
+     "Amount": 0.0
+    },
+    "SubCondition": "new",
+    "IsFeaturedMerchant": true,
+    "SellerFeedbackRating": {
+     "FeedbackCount": 3124,
+     "SellerPositiveFeedbackRating": 100.0
+    },
+    "PrimeInformation": {
+     "IsPrime": true,
+     "IsNationalPrime": true
+    }
+   },
+   {
+    "ShippingTime": {
+     "minimumHours": 0,
+     "maximumHours": 0,
+     "availabilityType": "NOW"
+    },
+    "IsFulfilledByAmazon": true,
+    "ListingPrice": {
+     "CurrencyCode": "USD",
+     "Amount": 8.95
+    },
+    "IsBuyBoxWinner": false,
+    "SellerId": "AU4UO8FA083ID",
+    "Shipping": {
+     "CurrencyCode": "USD",
+     "Amount": 0.0
+    },
+    "SubCondition": "new",
+    "IsFeaturedMerchant": true,
+    "SellerFeedbackRating": {
+     "FeedbackCount": 74,
+     "SellerPositiveFeedbackRating": 100.0
+    },
+    "PrimeInformation": {
+     "IsPrime": true,
+     "IsNationalPrime": true
+    }
+   },
+   {
+    "ShippingTime": {
+     "minimumHours": 0,
+     "maximumHours": 0,
+     "availabilityType": "NOW"
+    },
+    "IsFulfilledByAmazon": true,
+    "ListingPrice": {
+     "CurrencyCode": "USD",
+     "Amount": 8.95
+    },
+    "IsBuyBoxWinner": false,
+    "SellerId": "A29OWEYSFJVSZC",
+    "Shipping": {
+     "CurrencyCode": "USD",
+     "Amount": 0.0
+    },
+    "SubCondition": "new",
+    "IsFeaturedMerchant": true,
+    "SellerFeedbackRating": {
+     "FeedbackCount": 32625,
+     "SellerPositiveFeedbackRating": 99.0
+    },
+    "PrimeInformation": {
+     "IsPrime": true,
+     "IsNationalPrime": true
+    }
+   },
+   {
+    "ShippingTime": {
+     "minimumHours": 0,
+     "maximumHours": 0,
+     "availabilityType": "NOW"
+    },
+    "IsFulfilledByAmazon": true,
+    "ListingPrice": {
+     "CurrencyCode": "USD",
+     "Amount": 9.0
+    },
+    "IsBuyBoxWinner": false,
+    "SellerId": "A2GZ0S0EPHFTF6",
+    "Shipping": {
+     "CurrencyCode": "USD",
+     "Amount": 0.0
+    },
+    "SubCondition": "new",
+    "IsFeaturedMerchant": true,
+    "SellerFeedbackRating": {
+     "FeedbackCount": 44035,
+     "SellerPositiveFeedbackRating": 97.0
+    },
+    "PrimeInformation": {
+     "IsPrime": true,
+     "IsNationalPrime": true
+    }
+   },
+   {
+    "ShippingTime": {
+     "minimumHours": 0,
+     "maximumHours": 0,
+     "availabilityType": "NOW"
+    },
+    "IsFulfilledByAmazon": true,
+    "ListingPrice": {
+     "CurrencyCode": "USD",
+     "Amount": 9.2
+    },
+    "IsBuyBoxWinner": false,
+    "SellerId": "A2LYX7FKX6AP16",
+    "Shipping": {
+     "CurrencyCode": "USD",
+     "Amount": 0.0
+    },
+    "SubCondition": "new",
+    "IsFeaturedMerchant": true,
+    "SellerFeedbackRating": {
+     "FeedbackCount": 200438,
+     "SellerPositiveFeedbackRating": 100.0
+    },
+    "PrimeInformation": {
+     "IsPrime": true,
+     "IsNationalPrime": true
+    }
+   },
+   {
+    "ShippingTime": {
+     "minimumHours": 48,
+     "maximumHours": 72,
+     "availabilityType": "NOW"
+    },
+    "IsFulfilledByAmazon": false,
+    "ListingPrice": {
+     "CurrencyCode": "USD",
+     "Amount": 9.5
+    },
+    "IsBuyBoxWinner": false,
+    "SellerId": "A23ZJ91ELXESH4",
+    "Shipping": {
+     "CurrencyCode": "USD",
+     "Amount": 0.0
+    },
+    "ShipsFrom": {
+     "Country": "US",
+     "State": "NC"
+    },
+    "SubCondition": "new",
+    "IsFeaturedMerchant": true,
+    "SellerFeedbackRating": {
+     "FeedbackCount": 3744,
+     "SellerPositiveFeedbackRating": 86.0
+    },
+    "PrimeInformation": {
+     "IsPrime": false,
+     "IsNationalPrime": false
+    }
+   },
+   {
+    "ShippingTime": {
+     "minimumHours": 0,
+     "maximumHours": 0,
+     "availabilityType": "NOW"
+    },
+    "IsFulfilledByAmazon": true,
+    "ListingPrice": {
+     "CurrencyCode": "USD",
+     "Amount": 9.5
+    },
+    "IsBuyBoxWinner": false,
+    "SellerId": "A1TP42GBLF78TB",
+    "Shipping": {
+     "CurrencyCode": "USD",
+     "Amount": 0.0
+    },
+    "SubCondition": "new",
+    "IsFeaturedMerchant": true,
+    "SellerFeedbackRating": {
+     "FeedbackCount": 1109,
+     "SellerPositiveFeedbackRating": 100.0
+    },
+    "PrimeInformation": {
+     "IsPrime": true,
+     "IsNationalPrime": true
+    }
+   },
+   {
+    "ShippingTime": {
+     "minimumHours": 0,
+     "maximumHours": 0,
+     "availabilityType": "NOW"
+    },
+    "IsFulfilledByAmazon": false,
+    "ListingPrice": {
+     "CurrencyCode": "USD",
+     "Amount": 10.2
+    },
+    "IsBuyBoxWinner": false,
+    "SellerId": "AIX1FVSU8KPZF",
+    "Shipping": {
+     "CurrencyCode": "USD",
+     "Amount": 0.0
+    },
+    "ShipsFrom": {
+     "Country": "US",
+     "State": "TX"
+    },
+    "SubCondition": "new",
+    "IsFeaturedMerchant": true,
+    "SellerFeedbackRating": {
+     "FeedbackCount": 2792,
+     "SellerPositiveFeedbackRating": 81.0
+    },
+    "PrimeInformation": {
+     "IsPrime": false,
+     "IsNationalPrime": false
+    }
+   },
+   {
+    "ShippingTime": {
+     "minimumHours": 24,
+     "maximumHours": 24,
+     "availabilityType": "NOW"
+    },
+    "IsFulfilledByAmazon": false,
+    "ListingPrice": {
+     "CurrencyCode": "USD",
+     "Amount": 10.29
+    },
+    "IsBuyBoxWinner": false,
+    "SellerId": "A32YGV37EPHIKJ",
+    "Shipping": {
+     "CurrencyCode": "USD",
+     "Amount": 0.0
+    },
+    "ShipsFrom": {
+     "Country": "US",
+     "State": "TN"
+    },
+    "SubCondition": "new",
+    "IsFeaturedMerchant": true,
+    "SellerFeedbackRating": {
+     "FeedbackCount": 5812,
+     "SellerPositiveFeedbackRating": 81.0
+    },
+    "PrimeInformation": {
+     "IsPrime": false,
+     "IsNationalPrime": false
+    }
+   },
+   {
+    "ShippingTime": {
+     "minimumHours": 24,
+     "maximumHours": 24,
+     "availabilityType": "NOW"
+    },
+    "IsFulfilledByAmazon": false,
+    "ListingPrice": {
+     "CurrencyCode": "USD",
+     "Amount": 11.31
+    },
+    "IsBuyBoxWinner": false,
+    "SellerId": "A3A5024GKCOK6V",
+    "Shipping": {
+     "CurrencyCode": "USD",
+     "Amount": 0.0
+    },
+    "ShipsFrom": {
+     "Country": "US",
+     "State": "TX"
+    },
+    "SubCondition": "new",
+    "IsFeaturedMerchant": true,
+    "SellerFeedbackRating": {
+     "FeedbackCount": 66710,
+     "SellerPositiveFeedbackRating": 84.0
+    },
+    "PrimeInformation": {
+     "IsPrime": false,
+     "IsNationalPrime": false
+    }
+   },
+   {
+    "ShippingTime": {
+     "minimumHours": 24,
+     "maximumHours": 24,
+     "availabilityType": "NOW"
+    },
+    "IsFulfilledByAmazon": false,
+    "ListingPrice": {
+     "CurrencyCode": "USD",
+     "Amount": 11.99
+    },
+    "IsBuyBoxWinner": false,
+    "SellerId": "A1ZN8EPQSWANSC",
+    "Shipping": {
+     "CurrencyCode": "USD",
+     "Amount": 0.0
+    },
+    "ShipsFrom": {
+     "Country": "US",
+     "State": "MI"
+    },
+    "SubCondition": "new",
+    "IsFeaturedMerchant": true,
+    "SellerFeedbackRating": {
+     "FeedbackCount": 583,
+     "SellerPositiveFeedbackRating": 99.0
+    },
+    "PrimeInformation": {
+     "IsPrime": false,
+     "IsNationalPrime": false
+    }
+   },
+   {
+    "ShippingTime": {
+     "minimumHours": 0,
+     "maximumHours": 0,
+     "availabilityType": "NOW"
+    },
+    "IsFulfilledByAmazon": false,
+    "ListingPrice": {
+     "CurrencyCode": "USD",
+     "Amount": 12.85
+    },
+    "IsBuyBoxWinner": false,
+    "SellerId": "A3UACI1DKLHUO0",
+    "Shipping": {
+     "CurrencyCode": "USD",
+     "Amount": 0.0
+    },
+    "ShipsFrom": {
+     "Country": "US",
+     "State": "SC"
+    },
+    "SubCondition": "new",
+    "IsFeaturedMerchant": true,
+    "SellerFeedbackRating": {
+     "FeedbackCount": 5672,
+     "SellerPositiveFeedbackRating": 91.0
+    },
+    "PrimeInformation": {
+     "IsPrime": false,
+     "IsNationalPrime": false
+    }
+   }
+  ],
+  "total": 25,
+  "buy_box_cents": 860,
+  "sales_rank": 135,
+  "read_at": "2026-09-23 19:48:34"
+ },
+ "B00EV1D79A": {
+  "offers": [
+   {
+    "ShippingTime": {
+     "maximumHours": 0,
+     "availableDate": "2026-10-18T10:01:00Z",
+     "availabilityType": "FUTURE_WITH_DATE",
+     "minimumHours": 0
+    },
+    "IsFulfilledByAmazon": true,
+    "ListingPrice": {
+     "CurrencyCode": "USD",
+     "Amount": 27.52
+    },
+    "IsBuyBoxWinner": false,
+    "SellerId": "AJWK7SENNV1MU",
+    "Shipping": {
+     "CurrencyCode": "USD",
+     "Amount": 0.0
+    },
+    "SubCondition": "new",
+    "IsFeaturedMerchant": true,
+    "SellerFeedbackRating": {
+     "FeedbackCount": 1183,
+     "SellerPositiveFeedbackRating": 93.0
+    },
+    "PrimeInformation": {
+     "IsPrime": true,
+     "IsNationalPrime": true
+    }
+   },
+   {
+    "ShippingTime": {
+     "minimumHours": 0,
+     "maximumHours": 0,
+     "availabilityType": "NOW"
+    },
+    "IsFulfilledByAmazon": true,
+    "ListingPrice": {
+     "CurrencyCode": "USD",
+     "Amount": 28.97
+    },
+    "IsBuyBoxWinner": true,
+    "SellerId": "A2R2RITDJNW1Q6",
+    "Shipping": {
+     "CurrencyCode": "USD",
+     "Amount": 0.0
+    },
+    "SubCondition": "new",
+    "IsFeaturedMerchant": true,
+    "SellerFeedbackRating": {
+     "FeedbackCount": 372,
+     "SellerPositiveFeedbackRating": 92.0
+    },
+    "PrimeInformation": {
+     "IsPrime": true,
+     "IsNationalPrime": true
+    }
+   },
+   {
+    "ShippingTime": {
+     "minimumHours": 0,
+     "maximumHours": 0,
+     "availabilityType": "NOW"
+    },
+    "IsFulfilledByAmazon": true,
+    "ListingPrice": {
+     "CurrencyCode": "USD",
+     "Amount": 30.42
+    },
+    "IsBuyBoxWinner": false,
+    "SellerId": "A2V74LV9L3ASTD",
+    "Shipping": {
+     "CurrencyCode": "USD",
+     "Amount": 0.0
+    },
+    "SubCondition": "new",
+    "IsFeaturedMerchant": true,
+    "SellerFeedbackRating": {
+     "FeedbackCount": 28671,
+     "SellerPositiveFeedbackRating": 99.0
+    },
+    "PrimeInformation": {
+     "IsPrime": true,
+     "IsNationalPrime": true
+    }
+   }
+  ],
+  "total": 3,
+  "buy_box_cents": 2897,
+  "sales_rank": 102,
+  "read_at": "2026-09-23 19:48:34"
+ }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "@reroute/web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "deploy": "wrangler pages deploy .output/public",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "@nuxt/ui": "^2.18.7",
+    "@vueuse/core": "^11.0.0",
+    "nuxt": "^3.13.0",
+    "vue": "^3.4.0",
+    "@reroute/types": "workspace:*",
+    "@reroute/utils": "workspace:*"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241127.0",
+    "@nuxt/devtools": "^1.5.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0",
+    "vue-tsc": "^3.3.14",
+    "wrangler": "^3.80.0"
+  }
+}

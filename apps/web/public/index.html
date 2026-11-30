@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReRoute - Marketplace Intelligence Platform</title>
+  <meta name="description" content="Complete marketplace intelligence and enforcement platform for brands, resellers, and investors.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'bg-primary': '#0a0a0a',
+            'bg-secondary': '#161616',
+            'bg-tertiary': '#1f1f1f',
+            'border-primary': '#262626',
+            'border-secondary': '#333333',
+            'text-secondary': '#9ca3af',
+            'text-tertiary': '#6b7280',
+            'accent-primary': '#3938dd',
+            'accent-hover': '#4f4ee6',
+            'chart-brand': '#0E8F5E',
+            'chart-reseller': '#B23A48',
+            'chart-amazon': '#146EB4'
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .metric { font-family: 'JetBrains Mono', monospace; }
+  </style>
+</head>
+<body class="bg-bg-primary text-white antialiased">
+  <div id="app"></div>
+  
+  <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+  <script src="https://unpkg.com/vue-router@4/dist/vue-router.global.prod.js"></script>
+  
+  <script src="./js/app.js"></script>
+</body>
+</html>

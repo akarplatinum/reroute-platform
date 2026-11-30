@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-11-29T22:14:51Z",
+  "service": "marketplace-sync",
+  "event": "deployment_complete",
+  "status": "success",
+  "message": "✅ marketplace-sync deployed",
+  "details": {
+    "worker_url": "https://marketplace-sync.reroute-f61.workers.dev",
+    "version_id": "6973a520-f5ba-4cab-9ab0-fb344d5429e8",
+    "health_check": "ok",
+    "schedule": "0 */6 * * *",
+    "bindings": {
+      "database": "cerebro-os (3ac24ca5-2eee-476d-8957-12e61206e96e)",
+      "browser": "enabled",
+      "environment": "production"
+    }
+  },
+  "notification": {
+    "bot": "@Lelouch_sbot",
+    "owner": "7156365371",
+    "message": "✅ marketplace-sync deployed and health check passed"
+  }
+}
