@@ -4,20 +4,13 @@ compatibility_date = "2024-11-26"
 compatibility_flags = ["nodejs_compat"]
 account_id = "f610439492e5ada2a18e2ea988b5478e"
 
+# D1 Database binding
 [[d1_databases]]
 binding = "DB"
-database_name = "cerebro-os"
+database_name = "reroute-data"
 database_id = "3ac24ca5-2eee-476d-8957-12e61206e96e"
 
-[[queues.consumers]]
-queue = "discovery-queue"
-max_batch_size = 10
-max_batch_timeout = 30
-
+# Queue binding
 [[queues.producers]]
-queue = "analysis-queue"
-binding = "ANALYSIS_QUEUE"
-
-[vars]
-BSR_EXPONENT = "-0.75"
-BSR_BASE_COEFFICIENT = "8900"
+binding = "DISCOVERY_QUEUE"
+queue = "discovery-queue"
